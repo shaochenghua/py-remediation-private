@@ -1,8 +1,9 @@
-"""Utils functions for the PTM remediation scripts"""
+"""Utils relating to cvs commit and checkout"""
+
 import subprocess
 
 
-def run_cvs_commit(file_id, file_path, message, output_log_path):
+def run_cvs_commit(file_id, file_path, message, output_log_path, suppress_errors=False):
     """Run cvs commit
 
     The CWD must be already within the CVS repo for this to work
@@ -12,6 +13,7 @@ def run_cvs_commit(file_id, file_path, message, output_log_path):
         file_path (str): file path of file to commit to CVS
         message (str): commit message
         output_log_path (str): file path of the log file
+        suppress_errors (bool): if True, commit errors do not terminate script
 
     Returns:
         bool: True if successful, False if error occurs
@@ -24,10 +26,15 @@ def run_cvs_commit(file_id, file_path, message, output_log_path):
     if fcommit.returncode == 0:
         with open(output_log_path, "a") as file:
             file.write(f"{file_id} successfully committed \n")
+
         return True
+
     else:
         with open(output_log_path, "a") as file:
             file.write(f"Error occurred during CVS commit of {file_id} \n")
-            #file.write(subprocess.check_output(command_commit))
+
+            if not suppress_errors:
+                raise RuntimeError(f"Error occurred during CVS commit of {file_id}")
+
         return False
 

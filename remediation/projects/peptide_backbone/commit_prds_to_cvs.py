@@ -75,6 +75,7 @@ def run():
             file_path=prdcc_relative_file_path,
             message="Backbone remediation",
             output_log_path=prdcc_output_log,
+            suppress_errors=False,
         )
 
         if result:

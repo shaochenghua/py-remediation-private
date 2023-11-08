@@ -43,6 +43,7 @@ def run(list_file):
             file_path=ccd_relative_file_path,
             message="Backbone remediation",
             output_log_path=output_log,
+            suppress_errors=False,
         )
 
         if result:
