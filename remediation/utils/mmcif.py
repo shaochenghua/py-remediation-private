@@ -1,3 +1,5 @@
+"""Utils related to mmCIF file handling"""
+
 import logging
 import os
 import shutil

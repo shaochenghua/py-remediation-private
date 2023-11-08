@@ -1,3 +1,5 @@
+"""Utils related to ligand definitions and file paths"""
+
 import logging
 import os
 import shutil

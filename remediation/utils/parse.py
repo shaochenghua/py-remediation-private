@@ -1,3 +1,5 @@
+"""Utils related to mmCIF file parsing"""
+
 import pandas as pd
 
 from mmcif.api.DataCategory import DataCategory
@@ -9,6 +11,9 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
 def gemmi_mmcif_category_to_df(gemmi_obj, category_name):
     """Converts a Gemmi mmCIF category into a pandas DF
+
+    This should be avoided where possible and the in-built OneDep parser should be used
+    instead of Gemmi
 
     Args:
         gemmi_obj (gemmi.cif.Block): CIF block object containing CCD data
