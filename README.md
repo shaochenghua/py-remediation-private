@@ -1,4 +1,4 @@
-# PTM Analysis
+# Py-remediation
 
 A set of scripts used to perform PDB archive remediations at each of the wwPDB
 sites.
