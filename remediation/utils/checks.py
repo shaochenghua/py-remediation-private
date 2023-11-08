@@ -1,4 +1,5 @@
-"""Utils functions for the PTM remediation scripts"""
+"""Utils used to run checks, including dict/misc checks for individual files"""
+
 import difflib
 import os
 import subprocess
@@ -38,21 +39,27 @@ def check_entries_uncompressed(entry_list):
 class dict_cif_checker:
     """Class to initialise and run CifCheck tool on local CIF files"""
 
-    def __init__(self, file_path):
+    def __init__(self, file_path, first_block_only=False):
         self.file = file_path
         self.cICommon = ConfigInfoAppCommon()
         self.checker = self.cICommon.get_site_packages_path() + "/dict/bin/CifCheck"
         self.dict_path = self.cICommon.get_mmcif_dict_path() + "/mmcif_pdbx_v50.sdb"
+        self.first_block_only = first_block_only
+
 
     def run(self):
+
         cmd = [
             self.checker,
             "-f",
             self.file,
             "-dictSdb",
             self.dict_path,
-            "-checkFirstBlock",
         ]
+
+        if self.first_block_only:
+            cmd.append("-checkFirstBlock")
+
         subprocess.call(cmd)
 
 

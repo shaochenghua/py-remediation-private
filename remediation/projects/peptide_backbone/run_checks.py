@@ -34,7 +34,7 @@ def check_mmcifs():
     for f in files_path_list:
         print("Checking: ", f)
 
-        d_checker = dict_cif_checker(f)
+        d_checker = dict_cif_checker(f, first_block_only=True)
         d_checker.run()
 
         m_checker = misc_checker(f)
