@@ -363,7 +363,7 @@ def run(
         no_warn (bool): When True, skip all critical warnings about the input dataset
 
     Returns:
-        CSV files: Containing new backbone data
+        CIF files: Containing new backbone data
 
     """
 

@@ -14,7 +14,7 @@ avoided.
 
 1. Change to directory containing remediation scripts
 
-`cd ptm_remediation/pdbe/ptm/backbone_remediation`
+`cd py-remediation/remediation/projects/peptide-backbone`
 
 2. Run bash remediation script
 
@@ -48,7 +48,7 @@ avoided.
 
 2. Change to directory containing remediation scripts:
 
-`cd ptm_remediation/pdbe/ptm/backbone_remediation`
+`cd py_remediation/remediation/projects/peptide-backbone`
 
 3. Update the peptide CCD and PRDs and create lists of CVS files to commit:
 
