@@ -12,6 +12,60 @@ from wwpdb.io.locator.PathInfo import PathInfo
 from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
 from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
+# All the amino acids CCD IDs that occur naturally in polypeptides
+std_amino_acids = [
+        "ALA",
+        "ARG",
+        "ASN",
+        "ASP",
+        "CYS",
+        "GLN",
+        "GLU",
+        "GLY",
+        "HIS",
+        "ILE",
+        "LEU",
+        "LYS",
+        "MET",
+        "PHE",
+        "PRO",
+        "PYL",
+        "SEC",
+        "SER",
+        "THR",
+        "TRP",
+        "TYR",
+        "VAL",
+    ]
+
+# All the amino acids CCD IDs + ACE/NH2 that occur naturally in polypeptides
+std_amino_acids_ACE_NH2 = [
+        "ACE",
+        "ALA",
+        "ARG",
+        "ASN",
+        "ASP",
+        "CYS",
+        "GLN",
+        "GLU",
+        "GLY",
+        "HIS",
+        "ILE",
+        "LEU",
+        "LYS",
+        "MET",
+        "NH2",
+        "PHE",
+        "PRO",
+        "PYL",
+        "SEC",
+        "SER",
+        "THR",
+        "TRP",
+        "TYR",
+        "VAL",
+    ]
+
 
 def get_ccd_path(ccd_id, cICommon):
     """Get the full path to a CCD file within OneDep
@@ -74,4 +128,5 @@ def get_prdcc_path(prd_id, cICommon):
     prdcc_file = os.path.join(prdcc_root_path, prd_id[-1], f"PRDCC_{prd_id[4:]}.cif")
 
     return prdcc_file
+
 
