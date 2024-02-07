@@ -1,0 +1,20 @@
+pcm_id,comp_id,modified_residue,type,category,position,polypeptide_position,modified_residue_atom_id,modification_atom_id,UP_id_specific,UP_id_generic,first_instance_model_db_code
+1,ACE,ALA,None,Terminal acetylation,Amino-acid backbone,N-terminal,?,?,PTM-0199,?,1PAD
+2,ACE,VAL,None,Terminal acetylation,Amino-acid backbone,N-terminal,?,?,PTM-0210,?,1BTQ
+3,ACE,ILE,None,Terminal acetylation,Amino-acid backbone,N-terminal,?,?,PTM-0204,?,1CB3
+4,ACE,MET,None,Terminal acetylation,Amino-acid backbone,N-terminal,?,?,PTM-0205,?,3ADK
+5,ACE,TYR,None,Terminal acetylation,Amino-acid backbone,N-terminal,?,?,PTM-0209,?,1ZNF
+1,NH2,ALA,None,Terminal amidation,Amino-acid backbone,C-terminal,?,?,PTM-0057,?,1TCG
+2,NH2,VAL,None,Terminal amidation,Amino-acid backbone,C-terminal,?,?,PTM-0303,?,1MBK
+3,NH2,ILE,None,Terminal amidation,Amino-acid backbone,C-terminal,?,?,PTM-0161,?,2MIP
+4,NH2,MET,None,Terminal amidation,Amino-acid backbone,C-terminal,?,?,PTM-0173,?,1C98
+5,NH2,TYR,None,Terminal amidation,Amino-acid backbone,C-terminal,?,?,PTM-0302,?,1OMC
+1,CSD,CYS,Oxidation,Named protein modification,Amino-acid side chain,Any position,?,?,PTM-0108,?,?
+2,CSD,CYS,Hydroxylation,Named protein modification,Amino-acid side chain,Any position,?,?,PTM-0108,?,?
+1,CSS,CYS,Sulfhydration,Named protein modification,Amino-acid side chain,Any position,?,?,PTM-0106,?,?
+1,PLM,LYS,Palmitoylation,Lipid/lipid-like,Amino-acid side chain,Any position,NZ,C1,PTM-0197,?,?
+2,PLM,CYS,Palmitoylation,Lipid/lipid-like,Amino-acid backbone,N-terminal,N,C1,PTM-0222,?,?
+3,PLM,GLY,Palmitoylation,Lipid/lipid-like,Amino-acid backbone,N-terminal,N,C1,PTM-0223,?,?
+4,PLM,SER,Palmitoylation,Lipid/lipid-like,Amino-acid side chain,Any position,OG,C1,PTM-0241,?,?
+5,PLM,THR,Palmitoylation,Lipid/lipid-like,Amino-acid side chain,Any position,OG1,C1,PTM-0242,?,?
+6,PLM,CYS,Palmitoylation,Lipid/lipid-like,Amino-acid side chain,Any position,SG,C1,PTM-0281,?,?
