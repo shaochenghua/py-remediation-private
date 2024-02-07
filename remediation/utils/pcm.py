@@ -2,7 +2,6 @@
 
 To do
 #####
-
 Should pdbx_entry_details be completely filled with blank values or not?
     - I've got the code for both but remove one
 
@@ -10,6 +9,9 @@ Should pdbx_entry_details be completely filled with blank values or not?
     - For disulfs type I've set it to ? but this should be considered
     - Need to think about whether the value of type is ? or . if it is empty in the CCD.
     - ? would probably be easier to implement but . is more accurate
+    - For filling in chem_ref_ui it would be hard to specify . vs ?
+    - So for the unfilled items in CCD, e.g. PCM type ? would probably be better
+
 
 If possible, try to find the true parent by comparing the sequences.
   - This would allow us to correctly assign the row where there are multiple possible
@@ -121,7 +123,7 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
         # Annotate Disulfide
         if link["conn_type_id"] == "disulf":
             pcm_link_type = "disulf"
-            disulf_rows = gen_non_std_link_pcm_record(link, "Disulfide")
+            disulf_rows = gen_non_std_link_pcm_record(link, "Disulfide bridge")
             pdbx_mod_feat_rows += disulf_rows
 
         # Annotate Isopeptide
@@ -345,11 +347,11 @@ def gen_pcm_ccd_list(pcm_link_list):
 def gen_non_std_link_pcm_record(sc_rec, pcm_category):
     """Generate Non-standard link PCM records from struct_conn record
 
-    This includes Disulfides, Isopeptide bonds and Non-standard linkages
+    This includes Disulfide bridges, Isopeptide bonds and Non-standard linkages
 
     Args:
         sc_rec (dict): struct_conn record describing a non-standard linkage
-        pcm_category (str): type of non-std link ("Disulfide", "Isopeptide bond"
+        pcm_category (str): type of non-std link ("Disulfide bridge", "Isopeptide bond"
                 or "Non-standard linkage")
 
     Returns:
@@ -359,22 +361,24 @@ def gen_non_std_link_pcm_record(sc_rec, pcm_category):
 
     pdbx_mod_feat_recs = [
         {
-            "label_comp_id": sc_rec["ptnr2_label_comp_id"],
-            "label_asym_id": sc_rec["ptnr2_label_asym_id"],
-            "label_seq_id": sc_rec["ptnr2_label_seq_id"],
-            "modified_residue_label_comp_id": sc_rec["ptnr1_label_comp_id"],
-            "modified_residue_label_asym_id": sc_rec["ptnr1_label_asym_id"],
-            "modified_residue_label_seq_id": sc_rec["ptnr1_label_seq_id"],
-            "auth_comp_id": sc_rec["ptnr2_auth_comp_id"],
-            "auth_asym_id": sc_rec["ptnr2_auth_asym_id"],
-            "auth_seq_id": sc_rec["ptnr2_auth_seq_id"],
-            "PDB_ins_code": sc_rec["pdbx_ptnr2_PDB_ins_code"],
-            "modified_residue_auth_comp_id": sc_rec["ptnr1_auth_comp_id"],
-            "modified_residue_auth_asym_id": sc_rec["ptnr1_auth_asym_id"],
-            "modified_residue_auth_seq_id": sc_rec["ptnr1_auth_seq_id"],
-            "modified_residue_PDB_ins_code": sc_rec["pdbx_ptnr1_PDB_ins_code"],
-            "comp_id_linking_atom": sc_rec["ptnr2_label_atom_id"],
-            "modified_residue_comp_id_linking_atom": sc_rec["ptnr1_label_atom_id"],
+            "label_comp_id": sc_rec["ptnr1_label_comp_id"],
+            "label_asym_id": sc_rec["ptnr1_label_asym_id"],
+            "label_seq_id": sc_rec["ptnr1_label_seq_id"],
+            "modified_residue_label_comp_id": sc_rec["ptnr2_label_comp_id"],
+            "modified_residue_label_asym_id": sc_rec["ptnr2_label_asym_id"],
+            "modified_residue_label_seq_id": sc_rec["ptnr2_label_seq_id"],
+            "auth_comp_id": sc_rec["ptnr1_auth_comp_id"],
+            "auth_asym_id": sc_rec["ptnr1_auth_asym_id"],
+            "auth_seq_id": sc_rec["ptnr1_auth_seq_id"],
+            "PDB_ins_code": sc_rec["pdbx_ptnr1_PDB_ins_code"],
+            "symmetry": sc_rec[f"ptnr1_symmetry"],
+            "modified_residue_auth_comp_id": sc_rec["ptnr2_auth_comp_id"],
+            "modified_residue_auth_asym_id": sc_rec["ptnr2_auth_asym_id"],
+            "modified_residue_auth_seq_id": sc_rec["ptnr2_auth_seq_id"],
+            "modified_residue_PDB_ins_code": sc_rec["pdbx_ptnr2_PDB_ins_code"],
+            "modified_residue_symmetry": sc_rec[f"ptnr2_symmetry"],
+            "comp_id_linking_atom": sc_rec["ptnr1_label_atom_id"],
+            "modified_residue_comp_id_linking_atom": sc_rec["ptnr2_label_atom_id"],
             "modified_residue_id": ".",
             "ref_pcm_id": ".",
             "ref_comp_id": ".",
@@ -450,12 +454,14 @@ def gen_ace_nh2_pcm_record(sc_rec, pcm_defs, cap_id):
             "auth_asym_id": sc_rec[f"{cap_res_ptnr}_auth_asym_id"],
             "auth_seq_id": sc_rec[f"{cap_res_ptnr}_auth_seq_id"],
             "PDB_ins_code": sc_rec[f"pdbx_{cap_res_ptnr}_PDB_ins_code"],
+            "symmetry": sc_rec[f"{cap_res_ptnr}_symmetry"],
             "modified_residue_auth_comp_id": sc_rec[f"{capped_res_ptnr}_auth_comp_id"],
             "modified_residue_auth_asym_id": sc_rec[f"{capped_res_ptnr}_auth_asym_id"],
             "modified_residue_auth_seq_id": sc_rec[f"{capped_res_ptnr}_auth_seq_id"],
             "modified_residue_PDB_ins_code": sc_rec[
                 f"pdbx_{capped_res_ptnr}_PDB_ins_code"
             ],
+            "modified_residue_symmetry": sc_rec[f"{capped_res_ptnr}_symmetry"],
             "comp_id_linking_atom": ".",
             "modified_residue_comp_id_linking_atom": ".",
             "modified_residue_id": pcm_def["modified_residue_id"],
@@ -526,10 +532,12 @@ def gen_linked_pcm_records(sc_rec, pcm_defs):
             "auth_asym_id": sc_rec[f"{linked_mod}_auth_asym_id"],
             "auth_seq_id": sc_rec[f"{linked_mod}_auth_seq_id"],
             "PDB_ins_code": sc_rec[f"pdbx_{linked_mod}_PDB_ins_code"],
+            "symmetry": sc_rec[f"{linked_mod}_symmetry"],
             "modified_residue_auth_comp_id": sc_rec[f"{mod_res}_auth_comp_id"],
             "modified_residue_auth_asym_id": sc_rec[f"{mod_res}_auth_asym_id"],
             "modified_residue_auth_seq_id": sc_rec[f"{mod_res}_auth_seq_id"],
             "modified_residue_PDB_ins_code": sc_rec[f"pdbx_{mod_res}_PDB_ins_code"],
+            "modified_residue_symmetry": sc_rec[f"{mod_res}_symmetry"],
             "comp_id_linking_atom": sc_rec[f"{linked_mod}_label_atom_id"],
             "modified_residue_comp_id_linking_atom": sc_rec[f"{mod_res}_label_atom_id"],
             "modified_residue_id": pcm_def["modified_residue_id"],
@@ -608,10 +616,12 @@ def gen_single_ccd_pcm_records(sc_rec, pcm_defs):
                 "auth_asym_id": sc_rec[f"{ptnr}_auth_asym_id"],
                 "auth_seq_id": sc_rec[f"{ptnr}_auth_seq_id"],
                 "PDB_ins_code": sc_rec[f"pdbx_{ptnr}_PDB_ins_code"],
+                "symmetry": sc_rec[f"{ptnr}_symmetry"],
                 "modified_residue_auth_comp_id": ".",
                 "modified_residue_auth_asym_id": ".",
                 "modified_residue_auth_seq_id": ".",
                 "modified_residue_PDB_ins_code": ".",
+                "modified_residue_symmetry": ".",
                 "comp_id_linking_atom": ".",
                 "modified_residue_comp_id_linking_atom": ".",
                 "modified_residue_id": pcm_def["modified_residue_id"],
@@ -645,22 +655,24 @@ def gen_dummy_pcm_records(sc_rec):
 
     pdbx_mod_feat_recs = [
         {
-            "label_comp_id": sc_rec["ptnr2_label_comp_id"],
-            "label_asym_id": sc_rec["ptnr2_label_asym_id"],
-            "label_seq_id": sc_rec["ptnr2_label_seq_id"],
-            "modified_residue_label_comp_id": sc_rec["ptnr1_label_comp_id"],
-            "modified_residue_label_asym_id": sc_rec["ptnr1_label_asym_id"],
-            "modified_residue_label_seq_id": sc_rec["ptnr1_label_seq_id"],
-            "auth_comp_id": sc_rec["ptnr2_auth_comp_id"],
-            "auth_asym_id": sc_rec["ptnr2_auth_asym_id"],
-            "auth_seq_id": sc_rec["ptnr2_auth_seq_id"],
-            "PDB_ins_code": sc_rec["pdbx_ptnr2_PDB_ins_code"],
-            "modified_residue_auth_comp_id": sc_rec["ptnr1_auth_comp_id"],
-            "modified_residue_auth_asym_id": sc_rec["ptnr1_auth_asym_id"],
-            "modified_residue_auth_seq_id": sc_rec["ptnr1_auth_seq_id"],
-            "modified_residue_PDB_ins_code": sc_rec["pdbx_ptnr1_PDB_ins_code"],
-            "comp_id_linking_atom": sc_rec["ptnr2_label_atom_id"],
-            "modified_residue_comp_id_linking_atom": sc_rec["ptnr1_label_atom_id"],
+            "label_comp_id": sc_rec["ptnr1_label_comp_id"],
+            "label_asym_id": sc_rec["ptnr1_label_asym_id"],
+            "label_seq_id": sc_rec["ptnr1_label_seq_id"],
+            "modified_residue_label_comp_id": sc_rec["ptnr2_label_comp_id"],
+            "modified_residue_label_asym_id": sc_rec["ptnr2_label_asym_id"],
+            "modified_residue_label_seq_id": sc_rec["ptnr2_label_seq_id"],
+            "auth_comp_id": sc_rec["ptnr1_auth_comp_id"],
+            "auth_asym_id": sc_rec["ptnr1_auth_asym_id"],
+            "auth_seq_id": sc_rec["ptnr1_auth_seq_id"],
+            "PDB_ins_code": sc_rec["pdbx_ptnr1_PDB_ins_code"],
+            "symmetry": sc_rec[f"ptnr1_symmetry"],
+            "modified_residue_auth_comp_id": sc_rec["ptnr2_auth_comp_id"],
+            "modified_residue_auth_asym_id": sc_rec["ptnr2_auth_asym_id"],
+            "modified_residue_auth_seq_id": sc_rec["ptnr2_auth_seq_id"],
+            "modified_residue_PDB_ins_code": sc_rec["pdbx_ptnr2_PDB_ins_code"],
+            "modified_residue_symmetry": sc_rec[f"ptnr2_symmetry"],
+            "comp_id_linking_atom": sc_rec["ptnr1_label_atom_id"],
+            "modified_residue_comp_id_linking_atom": sc_rec["ptnr2_label_atom_id"],
             "modified_residue_id": ".",
             "ref_pcm_id": ".",
             "ref_comp_id": ".",
@@ -1000,7 +1012,7 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
         "Biotin": 12,
         "Crosslinker": 13,
         "Covalent chemical modification": 14,
-        "Disulfide": 15,
+        "Disulfide bridge": 15,
         "Isopeptide bond": 16,
         "Non-standard linkage": 17,
     }
@@ -1034,10 +1046,12 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
         "auth_asym_id",
         "auth_seq_id",
         "PDB_ins_code",
+        "symmetry",
         "modified_residue_auth_comp_id",
         "modified_residue_auth_asym_id",
         "modified_residue_auth_seq_id",
         "modified_residue_PDB_ins_code",
+        "modified_residue_symmetry",
         "comp_id_linking_atom",
         "modified_residue_comp_id_linking_atom",
         "modified_residue_id",
