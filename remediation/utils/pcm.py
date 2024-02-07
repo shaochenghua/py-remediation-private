@@ -12,12 +12,6 @@ Should pdbx_entry_details be completely filled with blank values or not?
     - For filling in chem_ref_ui it would be hard to specify . vs ?
     - So for the unfilled items in CCD, e.g. PCM type ? would probably be better
 
-
-If possible, try to find the true parent by comparing the sequences.
-  - This would allow us to correctly assign the row where there are multiple possible
-  parents
-  - The logic would be another for loop
-
 - Test more examples of succinamide
 
 We should have a check to think about what happens if the backbone data isn't added
@@ -45,6 +39,18 @@ For microheterogeneity, its printing all of them out, not just main one
 the polypeptide sequence but have no coodinates.
     - E.g. ACE and DAS in 8F0Z
     - This should only affect single CCD modifications
+
+At the moment, if the single-CCD modification has more than one possible parent, it just
+adds the rows that match the parent in the first row of pdbx_chem_comp_pcm. This is
+because we don't properly handle CCDs where there can be more than one parent.
+    - It would be possible to include multiple parents, but it might introduce bugs
+    - The best way would be to compare the ID sequence with the sequence in
+    _entity_poly.pdbx_seq_one_letter_code_can
+    - The logic would be: get PCM seq_id and match it to the position in this item
+    - There would have to be an exception for when the one letter code is X
+    - There would have to be code to handle chromophores, which would be a challenge
+    - Other approaches using pdbx_struct_mod_residue/struct_ref_seq_dif would not work
+    because there is too much missing data in these categories (e.g. D-amino acids)
 
 """
 
@@ -255,7 +261,8 @@ def gen_has_protein_modification(mmcif_obj):
                 "nonpolymer_details",
                 "sequence_details",
                 "has_ligand_of_interest",
-                "has_protein_modification"],
+                "has_protein_modification",
+            ],
             "values": [[entry_id, "?", "?", "?", "?", "?", has_pcm]],
         }
 
@@ -583,10 +590,9 @@ def gen_single_ccd_pcm_records(sc_rec, pcm_defs):
 
     # For each ptnr, find PCM definition matches and create pdbx_mod_feat rows
     for ptnr in nstd_ptnrs:
-        # !!!!! Here I need to find the parent and filter the rows based on this too
-
         # Find rows of CCD PCM definitions that match struct_conn record
         pcm_defs_in_model = []
+        first_parent = None
         for pcm_def in pcm_defs:
             # Does pcm_def describe a single CCD PCM
             if pcm_def["comp_id_linking_atom"] not in [".", "?"]:
@@ -601,7 +607,12 @@ def gen_single_ccd_pcm_records(sc_rec, pcm_defs):
                 row_ccd_match = False
 
             if row_ccd_match and is_single_ccd_pcm:
-                pcm_defs_in_model.append(pcm_def)
+                # Only add row if modified_residue_id is the same as the first row added
+                if not first_parent:
+                    first_parent = pcm_def["modified_residue_id"]
+
+                if pcm_def["modified_residue_id"] == first_parent:
+                    pcm_defs_in_model.append(pcm_def)
 
         # For each PCM definition match, create pdbx_modification_feature record
         for pcm_def in pcm_defs_in_model:
