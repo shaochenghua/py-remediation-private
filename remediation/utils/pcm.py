@@ -3,15 +3,13 @@
 To do
 #####
 
-- One issue with the current handling is that it does not annotate PCMs which are in
-the polypeptide sequence but have no coodinates.
-    - E.g. ACE and DAS in 8F0Z
-    - This should only affect single CCD modifications
+Should pdbx_entry_details be completely filled with blank values or not?
+    - I've got the code for both but remove one
 
 - Check that the usage of . and ? is correct
     - For disulfs type I've set it to ? but this should be considered
-    - Need to think about whether the value of type is ? or . if it is empty. ? would
-      probably be easier to implement.
+    - Need to think about whether the value of type is ? or . if it is empty in the CCD.
+    - ? would probably be easier to implement but . is more accurate
 
 If possible, try to find the true parent by comparing the sequences.
   - This would allow us to correctly assign the row where there are multiple possible
@@ -31,7 +29,7 @@ straight away. e.g. for capping residues
 Issues that might not need fixing
 #################################
 
-- In some cases of succinamided rings, adds a non-standard linkage record
+- In some cases of succinamide rings, adds a non-standard linkage record
     - If SNN backbone link is between non-terminal atoms
     - E.g. 4CUO has 1 non-standard link
     - I don't think this needs to be fixed
@@ -40,6 +38,11 @@ For microheterogeneity, its printing all of them out, not just main one
     - We think this is the best approach
     - Additional rules can be added to remove the partial occupancy rows but this seems
       unnecessary and is inconsistent with struct_conn handling
+
+- One issue with the current handling is that it does not annotate PCMs which are in
+the polypeptide sequence but have no coodinates.
+    - E.g. ACE and DAS in 8F0Z
+    - This should only affect single CCD modifications
 
 """
 
@@ -52,7 +55,7 @@ from remediation.utils.ligand import (
     std_amino_acids_ACE_NH2,
     get_ccd_path,
 )
-from pcm_local_mmcif import mmcifHandling
+from remediation.utils.mmcif import mmcifHandling
 
 
 def gen_pdbx_modification_feature(cICommon, mmcif_obj):
@@ -206,43 +209,57 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
 
 
 def gen_has_protein_modification(mmcif_obj):
-    """Generate and overwrite pdbx_has_protein_modification
+    """Generate and overwrite _pdbx_entry_details.pdbx_has_protein_modification
 
-    mmcif_obj is modified in place to update pdbx_has_protein_modification
+    mmcif_obj is modified in place to update pdbx_has_protein_modification.
+    If pdbx_entry_details does not exist then it is created
 
     Args:
         mmcif_obj (obj): mmcifHandling obj containing parsed mmCIF data
 
-    Must do the following
-    #####################
-
-    This is a plan of the structure of the PTM annotation logic
-
-    Takes mmCIF obj and generates the category, overwriting it if it exists
-
-    Must be performed after pdbx_modification_feature has been generated
-
-    Called from the script add_pcm_data_to_mmcif.py
-
-    Careful this has to work if the entry does not already have the category
-
-    Logic for has_modification_feature
-    ##################################
-
-    1. Read pdbx_modification_feature as list
-
-    2. If len(pdbx_modification_feature) == 0:
-      - has_pcm = N
-
-    3. Else
-      - has_pcm = Y
-
-    4. Set _pdbx_entry_details.has_protein_modification to has_pcm
-
-    5. Return mmCIF obj
     """
 
-    print("Empty for now")
+    # Check entry has PCM data
+    pdbx_mod_feat = mmcif_obj.get_category_list_of_dictionaries(
+        "pdbx_modification_feature", False
+    )
+
+    if len(pdbx_mod_feat) != 0:
+        has_pcm = "Y"
+    else:
+        has_pcm = "N"
+
+    # Populate pdbx_entry_details
+    pdbx_entry_details = mmcif_obj.get_category_list_of_dictionaries(
+        "pdbx_entry_details", False
+    )
+
+    if len(pdbx_entry_details) != 0:
+        mmcif_obj.set_item("pdbx_entry_details", "has_protein_modification", has_pcm)
+    else:
+        entry_id = mmcif_obj.get_cat_item_value("entry", "id")
+
+        # !!!!!DECIDE IF THIS SHOULD BE USED OR NOT!!!!
+        # entry_details_dict = {
+        #     "items": ["entry_id", "has_protein_modification"],
+        #     "values": [[entry_id, has_pcm]],
+        # }
+
+        entry_details_dict = {
+            "items": [
+                "entry_id",
+                "compound_details",
+                "source_details",
+                "nonpolymer_details",
+                "sequence_details",
+                "has_ligand_of_interest",
+                "has_protein_modification"],
+            "values": [[entry_id, "?", "?", "?", "?", "?", has_pcm]],
+        }
+
+        mmcif_obj.add_new_category("pdbx_entry_details", entry_details_dict)
+
+    return None
 
 
 def gen_pcm_link_list(mmcif_obj):
@@ -995,8 +1012,8 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
             pcm_category_order.get(d["category"], float("inf")),
             d["label_asym_id"],
             d["label_seq_id"],
+            d["ref_comp_id"],
             d["ref_pcm_id"],
-            d["type"],
         ),
     )
 
