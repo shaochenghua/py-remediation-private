@@ -1,0 +1,165 @@
+data_ZDB
+# 
+_chem_comp.id                                    ZDB 
+_chem_comp.name                                  N-BENZOYL-TYROSINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C16 H15 N O4" 
+_chem_comp.mon_nstd_parent_comp_id               TYR 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        285.295 
+_chem_comp.one_letter_code                       Y 
+_chem_comp.three_letter_code                     ZDB 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5LAK 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZDB OXT OXT O 0 1 N Y N N Y Y -1.607 -2.122 -0.777 -0.623 4.293  -0.071 OXT ZDB 1  
+ZDB C   C   C 0 1 N N N N Y Y -0.706 -1.261 -1.177 0.113  3.200  0.185  C   ZDB 2  
+ZDB O   O   O 0 1 N N N N Y Y -0.223 -1.242 -2.285 1.234  3.315  0.620  O   ZDB 3  
+ZDB CA  CA  C 0 1 N N S N Y N -0.317 -0.259 -0.097 -0.459 1.829  -0.070 CA  ZDB 4  
+ZDB CB  CB  C 0 1 N N N N N N -1.138 1.034  -0.263 -1.717 1.635  0.780  CB  ZDB 5  
+ZDB CG  CG  C 0 1 Y N N N N N -2.610 0.870  0.031  -2.357 0.315  0.435  CG  ZDB 6  
+ZDB CD1 CD1 C 0 1 Y N N N N N -3.551 0.825  -0.998 -1.995 -0.828 1.123  CD1 ZDB 7  
+ZDB CE1 CE1 C 0 1 Y N N N N N -4.906 0.675  -0.733 -2.581 -2.039 0.808  CE1 ZDB 8  
+ZDB CZ  CZ  C 0 1 Y N N N N N -5.346 0.566  0.577  -3.532 -2.108 -0.199 CZ  ZDB 9  
+ZDB OH  OH  O 0 1 N N N N N N -6.677 0.418  0.843  -4.110 -3.298 -0.511 OH  ZDB 10 
+ZDB CE2 CE2 C 0 1 Y N N N N N -4.429 0.609  1.616  -3.894 -0.959 -0.888 CE2 ZDB 11 
+ZDB CD2 CD2 C 0 1 Y N N N N N -3.076 0.759  1.340  -3.309 0.251  -0.566 CD2 ZDB 12 
+ZDB N   N   N 0 1 N N N Y Y N 1.108  0.011  -0.117 0.533  0.812  0.287  N   ZDB 13 
+ZDB C10 C10 C 0 1 N N N N N N 2.049  -0.855 0.300  1.473  0.445  -0.607 C10 ZDB 14 
+ZDB O4  O4  O 0 1 N N N N N N 1.772  -1.948 0.796  1.497  0.957  -1.709 O4  ZDB 15 
+ZDB C11 C11 C 0 1 Y N N N N N 3.485  -0.452 0.111  2.474  -0.582 -0.247 C11 ZDB 16 
+ZDB C12 C12 C 0 1 Y N N N N N 4.391  -0.612 1.156  3.448  -0.965 -1.170 C12 ZDB 17 
+ZDB C13 C13 C 0 1 Y N N N N N 5.722  -0.251 0.993  4.380  -1.923 -0.828 C13 ZDB 18 
+ZDB C14 C14 C 0 1 Y N N N N N 6.161  0.262  -0.213 4.350  -2.504 0.427  C14 ZDB 19 
+ZDB C15 C15 C 0 1 Y N N N N N 5.270  0.417  -1.259 3.386  -2.130 1.347  C15 ZDB 20 
+ZDB C16 C16 C 0 1 Y N N N N N 3.939  0.057  -1.103 2.452  -1.169 1.019  C16 ZDB 21 
+ZDB HXT HXT H 0 1 N Y N N Y Y -1.814 -2.717 -1.488 -0.214 5.150  0.109  HXT ZDB 22 
+ZDB HA  HA  H 0 1 N N N N Y N -0.580 -0.697 0.877  -0.715 1.733  -1.125 HA  ZDB 23 
+ZDB HB2 HB2 H 0 1 N N N N N N -0.731 1.792  0.422  -1.446 1.643  1.836  HB2 ZDB 24 
+ZDB HB3 HB3 H 0 1 N N N N N N -1.029 1.382  -1.301 -2.420 2.443  0.578  HB3 ZDB 25 
+ZDB HD1 HD1 H 0 1 N N N N N N -3.219 0.909  -2.022 -1.255 -0.775 1.907  HD1 ZDB 26 
+ZDB HE1 HE1 H 0 1 N N N N N N -5.616 0.643  -1.546 -2.297 -2.933 1.345  HE1 ZDB 27 
+ZDB HH  HH  H 0 1 N N N N N N -6.808 0.359  1.782  -4.915 -3.488 -0.009 HH  ZDB 28 
+ZDB HE2 HE2 H 0 1 N N N N N N -4.766 0.526  2.639  -4.634 -1.010 -1.673 HE2 ZDB 29 
+ZDB HD2 HD2 H 0 1 N N N N N N -2.370 0.790  2.157  -3.594 1.146  -1.099 HD2 ZDB 30 
+ZDB H   H   H 0 1 N N N Y Y N 1.411  0.899  -0.463 0.514  0.403  1.166  H   ZDB 31 
+ZDB H11 H11 H 0 1 N N N N N N 4.057  -1.019 2.099  3.473  -0.512 -2.151 H11 ZDB 32 
+ZDB H12 H12 H 0 1 N N N N N N 6.416  -0.372 1.811  5.135  -2.220 -1.541 H12 ZDB 33 
+ZDB H13 H13 H 0 1 N N N N N N 7.197  0.541  -0.338 5.081  -3.255 0.690  H13 ZDB 34 
+ZDB H14 H14 H 0 1 N N N N N N 5.611  0.820  -2.201 3.368  -2.588 2.325  H14 ZDB 35 
+ZDB H15 H15 H 0 1 N N N N N N 3.251  0.172  -1.928 1.704  -0.874 1.739  H15 ZDB 36 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZDB OXT C   SING N N 1  
+ZDB C   O   DOUB N N 2  
+ZDB C   CA  SING N N 3  
+ZDB CA  CB  SING N N 4  
+ZDB CB  CG  SING N N 5  
+ZDB CG  CD1 DOUB Y N 6  
+ZDB CD1 CE1 SING Y N 7  
+ZDB CE1 CZ  DOUB Y N 8  
+ZDB CZ  OH  SING N N 9  
+ZDB CZ  CE2 SING Y N 10 
+ZDB CE2 CD2 DOUB Y N 11 
+ZDB CA  N   SING N N 12 
+ZDB N   C10 SING N N 13 
+ZDB C10 O4  DOUB N N 14 
+ZDB C10 C11 SING N N 15 
+ZDB C11 C12 DOUB Y N 16 
+ZDB C12 C13 SING Y N 17 
+ZDB C13 C14 DOUB Y N 18 
+ZDB C14 C15 SING Y N 19 
+ZDB C15 C16 DOUB Y N 20 
+ZDB CG  CD2 SING Y N 21 
+ZDB C11 C16 SING Y N 22 
+ZDB OXT HXT SING N N 23 
+ZDB CA  HA  SING N N 24 
+ZDB CB  HB2 SING N N 25 
+ZDB CB  HB3 SING N N 26 
+ZDB CD1 HD1 SING N N 27 
+ZDB CE1 HE1 SING N N 28 
+ZDB OH  HH  SING N N 29 
+ZDB CE2 HE2 SING N N 30 
+ZDB CD2 HD2 SING N N 31 
+ZDB N   H   SING N N 32 
+ZDB C12 H11 SING N N 33 
+ZDB C13 H12 SING N N 34 
+ZDB C14 H13 SING N N 35 
+ZDB C15 H14 SING N N 36 
+ZDB C16 H15 SING N N 37 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZDB InChI            InChI                1.06  "InChI=1S/C16H15NO4/c18-13-8-6-11(7-9-13)10-14(16(20)21)17-15(19)12-4-2-1-3-5-12/h1-9,14,18H,10H2,(H,17,19)(H,20,21)/t14-/m0/s1" 
+ZDB InChIKey         InChI                1.06  KUUUDPTUEOKITK-AWEZNQCLSA-N                                                                                                      
+ZDB SMILES_CANONICAL CACTVS               3.385 "OC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)c2ccccc2"                                                                                        
+ZDB SMILES           CACTVS               3.385 "OC(=O)[CH](Cc1ccc(O)cc1)NC(=O)c2ccccc2"                                                                                         
+ZDB SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "c1ccc(cc1)C(=O)NC(Cc2ccc(cc2)O)C(=O)O"                                                                                          
+ZDB SMILES           "OpenEye OEToolkits" 2.0.7 "c1ccc(cc1)C(=O)NC(Cc2ccc(cc2)O)C(=O)O"                                                                                          
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZDB "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-benzamido-3-(4-hydroxyphenyl)propanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZDB "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZDB "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZDB "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZDB "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

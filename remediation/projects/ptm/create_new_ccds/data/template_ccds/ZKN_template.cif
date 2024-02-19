@@ -1,0 +1,137 @@
+data_ZKN
+_chem_comp.id                     ZKN
+_chem_comp.name                   N-SUCCINYL-PHENYLALANINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id PHE
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        F
+_chem_comp.three_letter_code      ZKN
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 1OYT
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZKN O1  O1  O 0 0 ? N ? N N N -6.187 0.748  -0.589 ? ? ? O1  ZKN 1
+ZKN C1  C1  C 0 0 ? N ? N N N -5.885 -0.410 -0.061 ? ? ? C1  ZKN 2
+ZKN O2  O2  O 0 0 ? N ? N N N -6.616 -1.380 -0.132 ? ? ? O2  ZKN 3
+ZKN C2  C2  C 0 0 ? N ? N N N -4.556 -0.417 0.636  ? ? ? C2  ZKN 4
+ZKN C3  C3  C 0 0 ? N ? N N N -3.385 -0.537 -0.312 ? ? ? C3  ZKN 5
+ZKN C4  C4  C 0 0 ? N ? N N N -2.056 -0.342 0.385  ? ? ? C4  ZKN 6
+ZKN O3  O3  O 0 0 ? N ? N N N -1.941 -0.466 1.614  ? ? ? O3  ZKN 7
+ZKN N   N   N 0 0 ? N ? Y Y N -1.013 -0.036 -0.412 ? ? ? N   ZKN 8
+ZKN CA  CA  C 0 0 ? N ? Y N N 0.336  0.185  0.094  ? ? ? CA  ZKN 9
+ZKN CB  CB  C 0 0 ? N ? N N N 1.376  0.065  -1.035 ? ? ? CB  ZKN 10
+ZKN CG  CG  C 0 0 ? N ? N N N 2.791  -0.108 -0.540 ? ? ? CG  ZKN 11
+ZKN CD1 CD1 C 0 0 ? N ? N N N 3.711  0.940  -0.612 ? ? ? CD1 ZKN 12
+ZKN CE1 CE1 C 0 0 ? N ? N N N 5.015  0.776  -0.153 ? ? ? CE1 ZKN 13
+ZKN CZ  CZ  C 0 0 ? N ? N N N 5.416  -0.433 0.382  ? ? ? CZ  ZKN 14
+ZKN CE2 CE2 C 0 0 ? N ? N N N 4.519  -1.481 0.461  ? ? ? CE2 ZKN 15
+ZKN CD2 CD2 C 0 0 ? N ? N N N 3.214  -1.321 0.004  ? ? ? CD2 ZKN 16
+ZKN C   C   C 0 0 ? N ? Y N Y 0.445  1.550  0.762  ? ? ? C   ZKN 17
+ZKN OXT OXT O 0 0 ? Y ? Y N Y 1.151  1.526  1.865  ? ? ? OXT ZKN 18
+ZKN O   O   O 0 0 ? N ? Y N Y -0.071 2.541  0.302  ? ? ? O   ZKN 19
+ZKN H1  H1  H 0 0 ? N ? N N N -5.677 1.323  -0.257 ? ? ? H1  ZKN 20
+ZKN H2  H2  H 0 0 ? N ? N N N -4.540 -1.164 1.267  ? ? ? H2  ZKN 21
+ZKN H3  H3  H 0 0 ? N ? N N N -4.471 0.409  1.154  ? ? ? H3  ZKN 22
+ZKN H4  H4  H 0 0 ? N ? N N N -3.475 0.133  -1.020 ? ? ? H4  ZKN 23
+ZKN H5  H5  H 0 0 ? N ? N N N -3.398 -1.420 -0.732 ? ? ? H5  ZKN 24
+ZKN H   H   H 0 0 ? N ? Y Y N -1.144 0.035  -1.273 ? ? ? H   ZKN 25
+ZKN HA  HA  H 0 0 ? N ? Y N N 0.534  -0.514 0.767  ? ? ? HA  ZKN 26
+ZKN HB2 HB2 H 0 0 ? N ? N N N 1.330  0.867  -1.595 ? ? ? HB2 ZKN 27
+ZKN HB3 HB3 H 0 0 ? N ? N N N 1.143  -0.703 -1.596 ? ? ? HB3 ZKN 28
+ZKN HD1 HD1 H 0 0 ? N ? N N N 3.444  1.769  -0.976 ? ? ? HD1 ZKN 29
+ZKN HE1 HE1 H 0 0 ? N ? N N N 5.626  1.493  -0.209 ? ? ? HE1 ZKN 30
+ZKN HZ  HZ  H 0 0 ? N ? N N N 6.301  -0.543 0.693  ? ? ? HZ  ZKN 31
+ZKN HE2 HE2 H 0 0 ? N ? N N N 4.791  -2.308 0.827  ? ? ? HE2 ZKN 32
+ZKN HD2 HD2 H 0 0 ? N ? N N N 2.607  -2.042 0.062  ? ? ? HD2 ZKN 33
+ZKN HXT HXT H 0 0 ? Y ? Y N Y 0.971  2.241  2.369  ? ? ? HXT ZKN 34
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZKN O1  C1  SING N N 1
+ZKN C1  O2  DOUB N N 2
+ZKN C1  C2  SING N N 3
+ZKN C2  C3  SING N N 4
+ZKN C3  C4  SING N N 5
+ZKN C4  O3  DOUB N N 6
+ZKN C4  N   SING N N 7
+ZKN N   CA  SING N N 8
+ZKN CA  CB  SING N N 9
+ZKN CB  CG  SING N N 10
+ZKN CG  CD1 DOUB Y N 11
+ZKN CD1 CE1 SING Y N 12
+ZKN CE1 CZ  DOUB Y N 13
+ZKN CZ  CE2 SING Y N 14
+ZKN CE2 CD2 DOUB Y N 15
+ZKN CA  C   SING N N 16
+ZKN C   OXT SING N N 17
+ZKN C   O   DOUB N N 18
+ZKN CG  CD2 SING Y N 19
+ZKN O1  H1  SING N N 20
+ZKN C2  H2  SING N N 21
+ZKN C2  H3  SING N N 22
+ZKN C3  H4  SING N N 23
+ZKN C3  H5  SING N N 24
+ZKN N   H   SING N N 25
+ZKN CA  HA  SING N N 26
+ZKN CB  HB2 SING N N 27
+ZKN CB  HB3 SING N N 28
+ZKN CD1 HD1 SING N N 29
+ZKN CE1 HE1 SING N N 30
+ZKN CZ  HZ  SING N N 31
+ZKN CE2 HE2 SING N N 32
+ZKN CD2 HD2 SING N N 33
+ZKN OXT HXT SING N N 34
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZKN "Create component"   2024-01-22 PDBE MGB ?
+ZKN "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZKN "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZKN "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

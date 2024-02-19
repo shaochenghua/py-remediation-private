@@ -1,0 +1,144 @@
+data_A1LUA
+# 
+_chem_comp.id                                    A1LUA 
+_chem_comp.name                                  "3',5'-DIHYDROXY-TYROSINE" 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C9 H11 N O5" 
+_chem_comp.mon_nstd_parent_comp_id               TYR 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        213.187 
+_chem_comp.one_letter_code                       Y 
+_chem_comp.three_letter_code                     A1LUA 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LUA N   N   N 0 1 N N N Y Y N 3.625  0.664  0.605  -1.988 1.315  -1.016 N   A1LUA 1  
+A1LUA CA  CA  C 0 1 N N S N Y N 2.254  0.168  0.736  -2.217 -0.005 -0.414 CA  A1LUA 2  
+A1LUA CB  CB  C 0 1 N N N N N N 1.454  0.652  -0.484 -1.391 -0.131 0.868  CB  A1LUA 3  
+A1LUA CG  CG  C 0 1 Y N N N N N -0.055 0.456  -0.406 0.076  -0.097 0.526  CG  A1LUA 4  
+A1LUA CD1 CD1 C 0 1 Y N N N N N -0.662 -0.618 -1.051 0.747  1.110  0.486  CD1 A1LUA 5  
+A1LUA CE1 CE1 C 0 1 Y N N N N N -2.039 -0.800 -0.982 2.097  1.145  0.172  CE1 A1LUA 6  
+A1LUA O1  O1  O 0 1 N N N N N N -2.645 -1.855 -1.615 2.757  2.334  0.133  O1  A1LUA 7  
+A1LUA CZ  CZ  C 0 1 Y N N N N N -2.830 0.095  -0.261 2.775  -0.036 -0.104 CZ  A1LUA 8  
+A1LUA OH  OH  O 0 1 N N N N N N -4.183 -0.081 -0.190 4.101  -0.006 -0.413 OH  A1LUA 9  
+A1LUA CE2 CE2 C 0 1 Y N N N N N -2.224 1.172  0.387  2.097  -1.248 -0.063 CE2 A1LUA 10 
+A1LUA O3  O3  O 0 1 N N N N N N -3.010 2.046  1.094  2.756  -2.407 -0.331 O3  A1LUA 11 
+A1LUA CD2 CD2 C 0 1 Y N N N N N -0.846 1.348  0.314  0.748  -1.275 0.258  CD2 A1LUA 12 
+A1LUA C   C   C 0 1 N N N N Y Y 2.186  -1.352 0.862  -3.680 -0.161 -0.087 C   A1LUA 13 
+A1LUA OXT OXT O 0 1 N Y N N Y Y 2.866  -1.972 -0.075 -4.201 -1.386 0.089  OXT A1LUA 14 
+A1LUA O   O   O 0 1 N N N N Y Y 1.567  -1.914 1.738  -4.383 0.816  0.017  O   A1LUA 15 
+A1LUA H   H   H 0 1 N N N Y Y N 4.166  0.361  1.389  -2.472 1.400  -1.898 H   A1LUA 16 
+A1LUA H2  H2  H 0 1 N Y N Y Y N 4.030  0.307  -0.237 -2.259 2.053  -0.383 H2  A1LUA 17 
+A1LUA HA  HA  H 0 1 N N N N Y N 1.800  0.607  1.637  -1.917 -0.782 -1.117 HA  A1LUA 18 
+A1LUA HB2 HB2 H 0 1 N N N N N N 1.649  1.727  -0.611 -1.628 0.698  1.535  HB2 A1LUA 19 
+A1LUA HB3 HB3 H 0 1 N N N N N N 1.820  0.106  -1.366 -1.628 -1.074 1.362  HB3 A1LUA 20 
+A1LUA HD1 HD1 H 0 1 N N N N N N -0.058 -1.317 -1.610 0.219  2.028  0.701  HD1 A1LUA 21 
+A1LUA H7  H7  H 0 1 N N N N N N -3.582 -1.822 -1.461 3.149  2.593  0.978  H7  A1LUA 22 
+A1LUA HH  HH  H 0 1 N N N N N N -4.566 0.612  0.336  4.685  -0.081 0.354  HH  A1LUA 23 
+A1LUA H9  H9  H 0 1 N N N N N N -2.465 2.723  1.478  3.148  -2.826 0.447  H9  A1LUA 24 
+A1LUA HD2 HD2 H 0 1 N N N N N N -0.386 2.184  0.820  0.221  -2.217 0.294  HD2 A1LUA 25 
+A1LUA HXT HXT H 0 1 N Y N N Y Y 2.792  -2.911 0.048  -5.144 -1.436 0.297  HXT A1LUA 26 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LUA N   CA  SING N N 1  
+A1LUA CA  CB  SING N N 2  
+A1LUA CB  CG  SING N N 3  
+A1LUA CG  CD1 DOUB Y N 4  
+A1LUA CD1 CE1 SING Y N 5  
+A1LUA CE1 O1  SING N N 6  
+A1LUA CE1 CZ  DOUB Y N 7  
+A1LUA CZ  OH  SING N N 8  
+A1LUA CZ  CE2 SING Y N 9  
+A1LUA CE2 O3  SING N N 10 
+A1LUA CE2 CD2 DOUB Y N 11 
+A1LUA CA  C   SING N N 12 
+A1LUA C   OXT SING N N 13 
+A1LUA C   O   DOUB N N 14 
+A1LUA CG  CD2 SING Y N 15 
+A1LUA N   H   SING N N 16 
+A1LUA N   H2  SING N N 17 
+A1LUA CA  HA  SING N N 18 
+A1LUA CB  HB2 SING N N 19 
+A1LUA CB  HB3 SING N N 20 
+A1LUA CD1 HD1 SING N N 21 
+A1LUA O1  H7  SING N N 22 
+A1LUA OH  HH  SING N N 23 
+A1LUA O3  H9  SING N N 24 
+A1LUA CD2 HD2 SING N N 25 
+A1LUA OXT HXT SING N N 26 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LUA InChI            InChI                1.06  "InChI=1S/C9H11NO5/c10-5(9(14)15)1-4-2-6(11)8(13)7(12)3-4/h2-3,5,11-13H,1,10H2,(H,14,15)/t5-/m0/s1" 
+A1LUA InChIKey         InChI                1.06  KQZQZOQFUQXPLW-YFKPBYRVSA-N                                                                         
+A1LUA SMILES_CANONICAL CACTVS               3.385 "N[C@@H](Cc1cc(O)c(O)c(O)c1)C(O)=O"                                                                 
+A1LUA SMILES           CACTVS               3.385 "N[CH](Cc1cc(O)c(O)c(O)c1)C(O)=O"                                                                   
+A1LUA SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "c1c(cc(c(c1O)O)O)CC(C(=O)O)N"                                                                      
+A1LUA SMILES           "OpenEye OEToolkits" 2.0.7 "c1c(cc(c(c1O)O)O)CC(C(=O)O)N"                                                                      
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+A1LUA "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-azanyl-3-[3,4,5-tris(oxidanyl)phenyl]propanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LUA "Create component"   2024-01-22 PDBE MGB ?                                                                    
+A1LUA "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+A1LUA "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+A1LUA "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

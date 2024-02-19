@@ -1,0 +1,132 @@
+data_ZFQ
+# 
+_chem_comp.id                                    ZFQ 
+_chem_comp.name                                  N-CARBOXY-PROLINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C6 H9 N O4" 
+_chem_comp.mon_nstd_parent_comp_id               PRO 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        159.140 
+_chem_comp.one_letter_code                       P 
+_chem_comp.three_letter_code                     ZFQ 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        3LQC 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZFQ OXT OXT O 0 1 N Y N N Y Y -2.494 0.598  1.722  2.801  0.722  0.340  OXT ZFQ 1  
+ZFQ C   C   C 0 1 N N N N Y Y -1.257 0.229  1.490  1.536  0.568  -0.081 C   ZFQ 2  
+ZFQ O   O   O 0 1 N N N N Y Y -0.446 -0.002 2.357  1.079  1.320  -0.909 O   ZFQ 3  
+ZFQ CA  CA  C 0 1 N N S N Y N -0.908 0.109  0.013  0.685  -0.542 0.479  CA  ZFQ 4  
+ZFQ CB  CB  C 0 1 N N N N N N -0.811 -1.365 -0.410 1.025  -1.885 -0.215 CB  ZFQ 5  
+ZFQ CG  CG  C 0 1 N N N N N N 0.634  -1.702 -0.140 -0.288 -2.685 -0.006 CG  ZFQ 6  
+ZFQ CD  CD  C 0 1 N N N N N N 1.402  -0.447 -0.512 -1.378 -1.598 -0.119 CD  ZFQ 7  
+ZFQ N   N   N 0 1 N N N Y Y N 0.416  0.621  -0.323 -0.737 -0.306 0.169  N   ZFQ 8  
+ZFQ C6  C6  C 0 1 N N N N N N 0.673  1.936  -0.453 -1.348 0.895  0.152  C6  ZFQ 9  
+ZFQ O3  O3  O 0 1 N N N N N N 1.362  2.193  -1.536 -2.658 0.980  -0.148 O3  ZFQ 10 
+ZFQ O4  O4  O 0 1 N N N N N N 0.319  2.789  0.331  -0.718 1.901  0.409  O4  ZFQ 11 
+ZFQ HXT HXT H 0 1 N Y N N Y Y -2.639 0.651  2.659  3.307  1.448  -0.048 HXT ZFQ 12 
+ZFQ HA  HA  H 0 1 N N N N Y N -1.679 0.612  -0.590 0.831  -0.625 1.556  HA  ZFQ 13 
+ZFQ HB2 HB2 H 0 1 N N N N N N -1.483 -1.994 0.193  1.226  -1.736 -1.276 HB2 ZFQ 14 
+ZFQ HB3 HB3 H 0 1 N N N N N N -1.053 -1.487 -1.476 1.864  -2.377 0.276  HB3 ZFQ 15 
+ZFQ HG2 HG2 H 0 1 N N N N N N 0.783  -1.947 0.922  -0.410 -3.436 -0.786 HG2 ZFQ 16 
+ZFQ HG3 HG3 H 0 1 N N N N N N 0.956  -2.551 -0.760 -0.305 -3.146 0.982  HG3 ZFQ 17 
+ZFQ HD2 HD2 H 0 1 N N N N N N 2.269  -0.305 0.150  -1.790 -1.590 -1.128 HD2 ZFQ 18 
+ZFQ HD3 HD3 H 0 1 N N N N N N 1.742  -0.489 -1.557 -2.169 -1.789 0.605  HD3 ZFQ 19 
+ZFQ H9  H9  H 0 1 N N N N N N 1.527  3.127  -1.593 -3.053 1.862  -0.147 H9  ZFQ 20 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZFQ OXT C   SING N N 1  
+ZFQ C   O   DOUB N N 2  
+ZFQ C   CA  SING N N 3  
+ZFQ CA  CB  SING N N 4  
+ZFQ CB  CG  SING N N 5  
+ZFQ CG  CD  SING N N 6  
+ZFQ CD  N   SING N N 7  
+ZFQ N   C6  SING N N 8  
+ZFQ C6  O3  SING N N 9  
+ZFQ C6  O4  DOUB N N 10 
+ZFQ CA  N   SING N N 11 
+ZFQ OXT HXT SING N N 12 
+ZFQ CA  HA  SING N N 13 
+ZFQ CB  HB2 SING N N 14 
+ZFQ CB  HB3 SING N N 15 
+ZFQ CG  HG2 SING N N 16 
+ZFQ CG  HG3 SING N N 17 
+ZFQ CD  HD2 SING N N 18 
+ZFQ CD  HD3 SING N N 19 
+ZFQ O3  H9  SING N N 20 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZFQ InChI            InChI                1.06  "InChI=1S/C6H9NO4/c8-5(9)4-2-1-3-7(4)6(10)11/h4H,1-3H2,(H,8,9)(H,10,11)/t4-/m0/s1" 
+ZFQ InChIKey         InChI                1.06  OAWXZFGKDDFTGS-BYPYZUCNSA-N                                                        
+ZFQ SMILES_CANONICAL CACTVS               3.385 "OC(=O)[C@@H]1CCCN1C(O)=O"                                                         
+ZFQ SMILES           CACTVS               3.385 "OC(=O)[CH]1CCCN1C(O)=O"                                                           
+ZFQ SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "C1CC(N(C1)C(=O)O)C(=O)O"                                                          
+ZFQ SMILES           "OpenEye OEToolkits" 2.0.7 "C1CC(N(C1)C(=O)O)C(=O)O"                                                          
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZFQ "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "pyrrolidine-1,2-dicarboxylic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZFQ "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZFQ "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZFQ "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZFQ "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

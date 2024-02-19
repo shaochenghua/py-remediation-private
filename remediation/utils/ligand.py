@@ -83,7 +83,12 @@ def get_ccd_path(ccd_id, cICommon):
 
     ccd_id = ccd_id.upper()
     ccd_root_path = cICommon.get_site_cc_cvs_path()
-    ccd_file = os.path.join(ccd_root_path, ccd_id[0], ccd_id, f"{ccd_id}.cif")
+
+    if len(ccd_id) == 3:
+        ccd_file = os.path.join(ccd_root_path, ccd_id[0], ccd_id, f"{ccd_id}.cif")
+
+    elif len(ccd_id) == 5:
+        ccd_file = os.path.join(ccd_root_path, ccd_id[3:], ccd_id, f"{ccd_id}.cif")
 
     return ccd_file
 

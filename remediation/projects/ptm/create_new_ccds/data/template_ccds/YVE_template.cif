@@ -1,0 +1,257 @@
+data_YVE
+_chem_comp.id                     YVE
+_chem_comp.name                   '2-(COENZYME A)-PROPANOIC ACID'
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      YVE
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 1M1D
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+YVE C1  C1  C 0 0 ? N ? N N N 6.136   3.897  -0.810 ? ? ? C1  YVE 1
+YVE C2  C2  C 0 0 ? N ? N N N 7.375   3.396  -0.122 ? ? ? C2  YVE 2
+YVE S1  S1  S 0 0 ? N ? N N N 7.004   2.571  1.463  ? ? ? S1  YVE 3
+YVE C3  C3  C 0 0 ? N ? N N N 6.559   0.905  0.907  ? ? ? C3  YVE 4
+YVE C4  C4  C 0 0 ? N ? N N N 7.762   0.041  0.556  ? ? ? C4  YVE 5
+YVE N1  N1  N 0 0 ? N ? N N N 7.377   -1.340 0.281  ? ? ? N1  YVE 6
+YVE C5  C5  C 0 0 ? N ? N N N 7.452   -2.369 1.140  ? ? ? C5  YVE 7
+YVE O1  O1  O 0 0 ? N ? N N N 7.875   -2.240 2.294  ? ? ? O1  YVE 8
+YVE C6  C6  C 0 0 ? N ? N N N 6.982   -3.719 0.644  ? ? ? C6  YVE 9
+YVE C7  C7  C 0 0 ? N ? N N N 5.483   -3.882 0.763  ? ? ? C7  YVE 10
+YVE N2  N2  N 0 0 ? N ? N N N 4.752   -2.944 -0.080 ? ? ? N2  YVE 11
+YVE C8  C8  C 0 0 ? N ? N N N 4.432   -3.172 -1.356 ? ? ? C8  YVE 12
+YVE O2  O2  O 0 0 ? N ? N N N 4.734   -4.193 -1.971 ? ? ? O2  YVE 13
+YVE C9  C9  C 0 0 ? N ? N N N 3.639   -2.079 -2.077 ? ? ? C9  YVE 14
+YVE O3  O3  O 0 0 ? N ? N N N 4.162   -0.808 -1.717 ? ? ? O3  YVE 15
+YVE C10 C10 C 0 0 ? N ? N N N 2.095   -2.110 -1.831 ? ? ? C10 YVE 16
+YVE C11 C11 C 0 0 ? N ? N N N 1.526   -3.452 -2.317 ? ? ? C11 YVE 17
+YVE C12 C12 C 0 0 ? N ? N N N 1.449   -0.983 -2.653 ? ? ? C12 YVE 18
+YVE C13 C13 C 0 0 ? N ? N N N 1.724   -1.929 -0.349 ? ? ? C13 YVE 19
+YVE O4  O4  O 0 0 ? N ? N N N 0.287   -1.858 -0.159 ? ? ? O4  YVE 20
+YVE P1  P1  P 0 0 ? N ? N N N -0.318  -1.634 1.283  ? ? ? P1  YVE 21
+YVE O5  O5  O 0 0 ? N ? N N N -0.128  -0.170 1.645  ? ? ? O5  YVE 22
+YVE O6  O6  O 0 0 ? N ? N N N 0.171   -2.575 2.314  ? ? ? O6  YVE 23
+YVE O7  O7  O 0 0 ? N ? N N N -1.885  -1.817 1.083  ? ? ? O7  YVE 24
+YVE P2  P2  P 0 0 ? N ? N N N -2.966  -2.811 1.701  ? ? ? P2  YVE 25
+YVE O8  O8  O 0 0 ? N ? N N N -2.345  -3.358 2.976  ? ? ? O8  YVE 26
+YVE O9  O9  O 0 0 ? N ? N N N -3.279  -3.861 0.705  ? ? ? O9  YVE 27
+YVE O10 O10 O 0 0 ? N ? N N N -4.205  -1.914 2.117  ? ? ? O10 YVE 28
+YVE C14 C14 C 0 0 ? N ? N N N -4.434  -0.584 1.601  ? ? ? C14 YVE 29
+YVE C15 C15 C 0 0 ? N ? N N N -5.892  -0.228 1.754  ? ? ? C15 YVE 30
+YVE O11 O11 O 0 0 ? N ? N N N -6.054  1.196  1.571  ? ? ? O11 YVE 31
+YVE C16 C16 C 0 0 ? N ? N N N -6.753  1.458  0.358  ? ? ? C16 YVE 32
+YVE C17 C17 C 0 0 ? N ? N N N -6.786  0.140  -0.415 ? ? ? C17 YVE 33
+YVE O12 O12 O 0 0 ? N ? N N N -7.923  0.073  -1.251 ? ? ? O12 YVE 34
+YVE C18 C18 C 0 0 ? N ? N N N -6.822  -0.875 0.731  ? ? ? C18 YVE 35
+YVE O13 O13 O 0 0 ? N ? N N N -8.122  -1.020 1.292  ? ? ? O13 YVE 36
+YVE P3  P3  P 0 0 ? N ? N N N -8.634  -2.368 1.935  ? ? ? P3  YVE 37
+YVE O14 O14 O 0 0 ? N ? N N N -10.022 -2.062 2.551  ? ? ? O14 YVE 38
+YVE O15 O15 O 0 0 ? N ? N N N -7.683  -2.688 3.115  ? ? ? O15 YVE 39
+YVE O16 O16 O 0 0 ? N ? N N N -8.703  -3.498 0.966  ? ? ? O16 YVE 40
+YVE N3  N3  N 0 0 ? N ? N N N -6.064  2.532  -0.358 ? ? ? N3  YVE 41
+YVE C19 C19 C 0 0 ? N ? N N N -4.717  2.629  -0.593 ? ? ? C19 YVE 42
+YVE N4  N4  N 0 0 ? N ? N N N -4.372  3.702  -1.264 ? ? ? N4  YVE 43
+YVE C20 C20 C 0 0 ? N ? N N N -5.575  4.356  -1.489 ? ? ? C20 YVE 44
+YVE C21 C21 C 0 0 ? N ? N N N -5.885  5.562  -2.154 ? ? ? C21 YVE 45
+YVE N5  N5  N 0 0 ? N ? N N N -4.972  6.343  -2.731 ? ? ? N5  YVE 46
+YVE N6  N6  N 0 0 ? N ? N N N -7.192  5.935  -2.202 ? ? ? N6  YVE 47
+YVE C22 C22 C 0 0 ? N ? N N N -8.107  5.145  -1.620 ? ? ? C22 YVE 48
+YVE N7  N7  N 0 0 ? N ? N N N -7.929  3.995  -0.970 ? ? ? N7  YVE 49
+YVE C23 C23 C 0 0 ? N ? N N N -6.628  3.645  -0.936 ? ? ? C23 YVE 50
+YVE C24 C24 C 0 0 ? N ? N N N 8.372   4.518  0.126  ? ? ? C24 YVE 51
+YVE O17 O17 O 0 0 ? N ? N N N 7.893   5.478  0.884  ? ? ? O17 YVE 52
+YVE O18 O18 O 0 0 ? N ? N N N 9.496   4.535  -0.325 ? ? ? O18 YVE 53
+YVE H1  H1  H 0 0 ? N ? N N N 6.386   4.419  -1.591 ? ? ? H1  YVE 54
+YVE H2  H2  H 0 0 ? N ? N N N 5.627   4.454  -0.197 ? ? ? H2  YVE 55
+YVE H3  H3  H 0 0 ? N ? N N N 5.592   3.141  -1.088 ? ? ? H3  YVE 56
+YVE H4  H4  H 0 0 ? N ? N N N 7.808   2.725  -0.703 ? ? ? H4  YVE 57
+YVE H5  H5  H 0 0 ? N ? N N N 5.978   0.981  0.118  ? ? ? H5  YVE 58
+YVE H6  H6  H 0 0 ? N ? N N N 6.043   0.463  1.618  ? ? ? H6  YVE 59
+YVE H7  H7  H 0 0 ? N ? N N N 8.403   0.066  1.295  ? ? ? H7  YVE 60
+YVE H8  H8  H 0 0 ? N ? N N N 8.201   0.413  -0.236 ? ? ? H8  YVE 61
+YVE H9  H9  H 0 0 ? N ? N N N 7.063   -1.516 -0.516 ? ? ? H9  YVE 62
+YVE H10 H10 H 0 0 ? N ? N N N 7.424   -4.416 1.164  ? ? ? H10 YVE 63
+YVE H11 H11 H 0 0 ? N ? N N N 7.247   -3.827 -0.287 ? ? ? H11 YVE 64
+YVE H12 H12 H 0 0 ? N ? N N N 5.221   -3.740 1.696  ? ? ? H12 YVE 65
+YVE H13 H13 H 0 0 ? N ? N N N 5.239   -4.799 0.521  ? ? ? H13 YVE 66
+YVE H14 H14 H 0 0 ? N ? N N N 4.517   -2.184 0.284  ? ? ? H14 YVE 67
+YVE H15 H15 H 0 0 ? N ? N N N 3.777   -2.194 -3.049 ? ? ? H15 YVE 68
+YVE H16 H16 H 0 0 ? N ? N N N 3.719   -0.169 -2.159 ? ? ? H16 YVE 69
+YVE H17 H17 H 0 0 ? N ? N N N 1.761   -4.156 -1.685 ? ? ? H17 YVE 70
+YVE H18 H18 H 0 0 ? N ? N N N 1.897   -3.665 -3.193 ? ? ? H18 YVE 71
+YVE H19 H19 H 0 0 ? N ? N N N 0.555   -3.394 -2.382 ? ? ? H19 YVE 72
+YVE H20 H20 H 0 0 ? N ? N N N 0.485   -1.121 -2.707 ? ? ? H20 YVE 73
+YVE H21 H21 H 0 0 ? N ? N N N 1.823   -0.979 -3.553 ? ? ? H21 YVE 74
+YVE H22 H22 H 0 0 ? N ? N N N 1.626   -0.125 -2.225 ? ? ? H22 YVE 75
+YVE H23 H23 H 0 0 ? N ? N N N 2.135   -1.110 -0.008 ? ? ? H23 YVE 76
+YVE H24 H24 H 0 0 ? N ? N N N 2.075   -2.680 0.170  ? ? ? H24 YVE 77
+YVE H25 H25 H 0 0 ? N ? N N N -0.147  -0.286 2.572  ? ? ? H25 YVE 78
+YVE H26 H26 H 0 0 ? N ? N N N -2.855  -2.438 4.285  ? ? ? H26 YVE 79
+YVE H27 H27 H 0 0 ? N ? N N N -4.184  -0.545 0.642  ? ? ? H27 YVE 80
+YVE H28 H28 H 0 0 ? N ? N N N -3.878  0.070  2.097  ? ? ? H28 YVE 81
+YVE H29 H29 H 0 0 ? N ? N N N -6.183  -0.475 2.667  ? ? ? H29 YVE 82
+YVE H30 H30 H 0 0 ? N ? N N N -7.704  1.745  0.569  ? ? ? H30 YVE 83
+YVE H31 H31 H 0 0 ? N ? N N N -5.954  0.031  -0.943 ? ? ? H31 YVE 84
+YVE H32 H32 H 0 0 ? N ? N N N -8.354  -0.647 -0.982 ? ? ? H32 YVE 85
+YVE H33 H33 H 0 0 ? N ? N N N -6.468  -1.746 0.432  ? ? ? H33 YVE 86
+YVE H34 H34 H 0 0 ? N ? N N N -10.189 -3.036 2.944  ? ? ? H34 YVE 87
+YVE H35 H35 H 0 0 ? N ? N N N -7.478  -2.190 3.651  ? ? ? H35 YVE 88
+YVE H36 H36 H 0 0 ? N ? N N N -4.098  1.984  -0.296 ? ? ? H36 YVE 89
+YVE H37 H37 H 0 0 ? N ? N N N -5.215  7.088  -3.134 ? ? ? H37 YVE 90
+YVE H38 H38 H 0 0 ? N ? N N N -4.121  6.115  -2.710 ? ? ? H38 YVE 91
+YVE H39 H39 H 0 0 ? N ? N N N -9.002  5.446  -1.679 ? ? ? H39 YVE 92
+YVE H40 H40 H 0 0 ? N ? N N N 8.541   6.077  0.932  ? ? ? H40 YVE 93
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+YVE C1  C2  SING N N 1
+YVE C2  S1  SING N N 2
+YVE S1  C3  SING N N 3
+YVE C3  C4  SING N N 4
+YVE C4  N1  SING N N 5
+YVE N1  C5  SING N N 6
+YVE C5  O1  DOUB N N 7
+YVE C5  C6  SING N N 8
+YVE C6  C7  SING N N 9
+YVE C7  N2  SING N N 10
+YVE N2  C8  SING N N 11
+YVE C8  O2  DOUB N N 12
+YVE C8  C9  SING N N 13
+YVE C9  O3  SING N N 14
+YVE C9  C10 SING N N 15
+YVE C10 C11 SING N N 16
+YVE C10 C12 SING N N 17
+YVE C10 C13 SING N N 18
+YVE C13 O4  SING N N 19
+YVE O4  P1  SING N N 20
+YVE P1  O5  SING N N 21
+YVE P1  O6  DOUB N N 22
+YVE P1  O7  SING N N 23
+YVE O7  P2  SING N N 24
+YVE P2  O8  SING N N 25
+YVE P2  O9  DOUB N N 26
+YVE P2  O10 SING N N 27
+YVE O10 C14 SING N N 28
+YVE C14 C15 SING N N 29
+YVE C15 O11 SING N N 30
+YVE O11 C16 SING N N 31
+YVE C16 C17 SING N N 32
+YVE C17 O12 SING N N 33
+YVE C17 C18 SING N N 34
+YVE C18 O13 SING N N 35
+YVE O13 P3  SING N N 36
+YVE P3  O14 SING N N 37
+YVE P3  O15 SING N N 38
+YVE P3  O16 DOUB N N 39
+YVE C16 N3  SING N N 40
+YVE N3  C19 SING Y N 41
+YVE C19 N4  DOUB Y N 42
+YVE N4  C20 SING Y N 43
+YVE C20 C21 DOUB Y N 44
+YVE C21 N5  SING N N 45
+YVE C21 N6  SING Y N 46
+YVE N6  C22 DOUB Y N 47
+YVE C22 N7  SING Y N 48
+YVE N7  C23 DOUB Y N 49
+YVE C2  C24 SING N N 50
+YVE C24 O17 SING N N 51
+YVE C24 O18 DOUB N N 52
+YVE C15 C18 SING N N 53
+YVE N3  C23 SING Y N 54
+YVE C20 C23 SING Y N 55
+YVE C1  H1  SING N N 56
+YVE C1  H2  SING N N 57
+YVE C1  H3  SING N N 58
+YVE C2  H4  SING N N 59
+YVE C3  H5  SING N N 60
+YVE C3  H6  SING N N 61
+YVE C4  H7  SING N N 62
+YVE C4  H8  SING N N 63
+YVE N1  H9  SING N N 64
+YVE C6  H10 SING N N 65
+YVE C6  H11 SING N N 66
+YVE C7  H12 SING N N 67
+YVE C7  H13 SING N N 68
+YVE N2  H14 SING N N 69
+YVE C9  H15 SING N N 70
+YVE O3  H16 SING N N 71
+YVE C11 H17 SING N N 72
+YVE C11 H18 SING N N 73
+YVE C11 H19 SING N N 74
+YVE C12 H20 SING N N 75
+YVE C12 H21 SING N N 76
+YVE C12 H22 SING N N 77
+YVE C13 H23 SING N N 78
+YVE C13 H24 SING N N 79
+YVE O5  H25 SING N N 80
+YVE O8  H26 SING N N 81
+YVE C14 H27 SING N N 82
+YVE C14 H28 SING N N 83
+YVE C15 H29 SING N N 84
+YVE C16 H30 SING N N 85
+YVE C17 H31 SING N N 86
+YVE O12 H32 SING N N 87
+YVE C18 H33 SING N N 88
+YVE O14 H34 SING N N 89
+YVE O15 H35 SING N N 90
+YVE C19 H36 SING N N 91
+YVE N5  H37 SING N N 92
+YVE N5  H38 SING N N 93
+YVE C22 H39 SING N N 94
+YVE O17 H40 SING N N 95
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+YVE "Create component"   2024-01-22 PDBE MGB ?
+YVE "Modify descriptor"  2024-01-22 PDBE MGB ?
+YVE "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+YVE "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

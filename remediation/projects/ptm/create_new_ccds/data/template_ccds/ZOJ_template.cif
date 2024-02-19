@@ -1,0 +1,114 @@
+data_ZOJ
+_chem_comp.id                     ZOJ
+_chem_comp.name                   '3-[N-(carboxymethyl)hydrazinecarbonyl]propanoic acid'
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      ZOJ
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 2C2Z
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZOJ N     N     N 0 0 ? N ? Y Y N -2.197 -1.354 1.741  ? ? ? N3    ZOJ 1
+ZOJ N6    N6    N 0 0 ? N ? Y N N -1.377 -0.542 0.969  ? ? ? N6    ZOJ 2
+ZOJ C7    C7    C 0 0 ? N ? N N N -2.010 0.603  0.283  ? ? ? C7    ZOJ 3
+ZOJ C8    C8    C 0 0 ? N ? N N N -2.308 0.379  -1.180 ? ? ? C8    ZOJ 4
+ZOJ O10   O10   O 0 0 ? N ? N N N -3.007 1.363  -1.687 ? ? ? O10   ZOJ 5
+ZOJ O9    O9    O 0 0 ? N ? N N N -1.948 -0.586 -1.809 ? ? ? O9    ZOJ 6
+ZOJ C     C     C 0 0 ? N ? Y N Y 0.008  -0.832 0.863  ? ? ? C4    ZOJ 7
+ZOJ O     O     O 0 0 ? N ? Y N Y 0.469  -1.780 1.467  ? ? ? O5    ZOJ 8
+ZOJ C11   C11   C 0 0 ? N ? N N N 0.897  0.032  -0.003 ? ? ? C11   ZOJ 9
+ZOJ C12   C12   C 0 0 ? N ? N N N 2.341  -0.411 -0.037 ? ? ? C12   ZOJ 10
+ZOJ C15   C15   C 0 0 ? N ? N N N 3.206  0.453  -0.908 ? ? ? C15   ZOJ 11
+ZOJ O16   O16   O 0 0 ? N ? N N N 3.515  1.598  -0.357 ? ? ? O16   ZOJ 12
+ZOJ O17   O17   O 0 0 ? N ? N N N 3.586  0.128  -2.017 ? ? ? O17   ZOJ 13
+ZOJ H     H     H 0 0 ? N ? Y Y N -1.844 -2.037 2.166  ? ? ? H3N1  ZOJ 14
+ZOJ H2    H2    H 0 0 ? Y ? Y Y N -3.056 -1.185 1.795  ? ? ? H3N2  ZOJ 15
+ZOJ H7C1  H7C1  H 0 0 ? N ? N N N -1.446 1.396  0.351  ? ? ? H7C1  ZOJ 16
+ZOJ H7C2  H7C2  H 0 0 ? N ? N N N -2.868 0.810  0.702  ? ? ? H7C2  ZOJ 17
+ZOJ H10   H10   H 0 0 ? N ? N N N -3.182 1.219  -2.527 ? ? ? H10   ZOJ 18
+ZOJ H111  H111  H 0 0 ? N ? N N N 0.857  0.952  0.326  ? ? ? H111  ZOJ 19
+ZOJ H112  H112  H 0 0 ? Y ? N N N 0.545  0.030  -0.915 ? ? ? H112  ZOJ 20
+ZOJ H121  H121  H 0 0 ? N ? N N N 2.391  -1.331 -0.364 ? ? ? H121  ZOJ 21
+ZOJ H122  H122  H 0 0 ? N ? N N N 2.706  -0.401 0.871  ? ? ? H122  ZOJ 22
+ZOJ H17   H17   H 0 0 ? N ? N N N 4.018  2.058  -0.936 ? ? ? H17   ZOJ 23
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZOJ N   N6   SING N N 1
+ZOJ N6  C7   SING N N 2
+ZOJ C7  C8   SING N N 3
+ZOJ C8  O10  SING N N 4
+ZOJ C8  O9   DOUB N N 5
+ZOJ N6  C    SING N N 6
+ZOJ C   O    DOUB N N 7
+ZOJ C   C11  SING N N 8
+ZOJ C11 C12  SING N N 9
+ZOJ C12 C15  SING N N 10
+ZOJ C15 O16  SING N N 11
+ZOJ C15 O17  DOUB N N 12
+ZOJ N   H    SING N N 13
+ZOJ N   H2   SING N N 14
+ZOJ C7  H7C1 SING N N 15
+ZOJ C7  H7C2 SING N N 16
+ZOJ O10 H10  SING N N 17
+ZOJ C11 H111 SING N N 18
+ZOJ C11 H112 SING N N 19
+ZOJ C12 H121 SING N N 20
+ZOJ C12 H122 SING N N 21
+ZOJ O16 H17  SING N N 22
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZOJ "Create component"   2024-01-22 PDBE MGB ?
+ZOJ "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZOJ "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZOJ "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

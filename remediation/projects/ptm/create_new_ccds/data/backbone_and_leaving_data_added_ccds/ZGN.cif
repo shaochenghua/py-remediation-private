@@ -1,0 +1,158 @@
+data_ZGN
+# 
+_chem_comp.id                                    ZGN 
+_chem_comp.name                                  "methyl (3S,4S)-4-amino-3-hydroxy-5-phenylpentanoate" 
+_chem_comp.type                                  "PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C12 H17 N O3" 
+_chem_comp.mon_nstd_parent_comp_id               PHE 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-02-08 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        223.268 
+_chem_comp.one_letter_code                       F 
+_chem_comp.three_letter_code                     ZGN 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7AGD 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZGN C1   C1   C 0 1 N N N N N N 5.741  0.311  -0.208 5.924  0.451  -0.322 C1   ZGN 1  
+ZGN OXT  OXT  O 0 1 N N N N Y Y 4.343  0.666  -0.066 4.614  0.393  -0.944 OXT  ZGN 2  
+ZGN C    C    C 0 1 N N N N Y Y 3.646  0.133  0.952  3.558  0.242  -0.129 C    ZGN 3  
+ZGN O    O    O 0 1 N N N N Y Y 4.110  -0.632 1.766  3.724  0.161  1.065  O    ZGN 4  
+ZGN CM   CM   C 0 1 N N N N Y N 2.215  0.614  0.944  2.166  0.174  -0.702 CM   ZGN 5  
+ZGN CH   CH   C 0 1 N N S N Y N 1.324  -0.090 -0.069 1.155  0.002  0.433  CH   ZGN 6  
+ZGN OH   OH   O 0 1 N N N N N N 1.702  0.297  -1.392 1.364  -1.261 1.069  OH   ZGN 7  
+ZGN CA   CA   C 0 1 N N S N Y N -0.156 0.228  0.141  -0.264 0.057  -0.136 CA   ZGN 8  
+ZGN N    N    N 0 1 N N N Y Y N -0.413 1.673  -0.005 -0.441 -1.021 -1.118 N    ZGN 9  
+ZGN CB   CB   C 0 1 N N N N N N -1.062 -0.610 -0.779 -1.276 -0.115 0.999  CB   ZGN 10 
+ZGN CG   CG   C 0 1 Y N N N N N -2.498 -0.695 -0.315 -2.672 0.062  0.459  CG   ZGN 11 
+ZGN CD1  CD1  C 0 1 Y N N N N N -3.499 0.051  -0.939 -3.371 -1.030 -0.020 CD1  ZGN 12 
+ZGN CE1  CE1  C 0 1 Y N N N N N -4.820 -0.030 -0.509 -4.652 -0.868 -0.515 CE1  ZGN 13 
+ZGN CZ   CZ   C 0 1 Y N N N N N -5.158 -0.853 0.548  -5.233 0.387  -0.531 CZ   ZGN 14 
+ZGN CE2  CE2  C 0 1 Y N N N N N -4.179 -1.598 1.178  -4.533 1.478  -0.051 CE2  ZGN 15 
+ZGN CD2  CD2  C 0 1 Y N N N N N -2.857 -1.521 0.750  -3.255 1.315  0.448  CD2  ZGN 16 
+ZGN H1   H1   H 0 1 N N N N N N 6.164  0.827  -1.083 5.963  1.295  0.366  H1   ZGN 17 
+ZGN H201 H201 H 0 0 N N N N N N 6.290  0.613  0.696  6.108  -0.473 0.226  H201 ZGN 18 
+ZGN H3   H3   H 0 1 N N N N N N 5.831  -0.777 -0.345 6.686  0.574  -1.092 H3   ZGN 19 
+ZGN HM1  HM1  H 0 1 N N N N Y N 1.792  0.453  1.946  1.951  1.095  -1.244 HM1  ZGN 20 
+ZGN HM2  HM2  H 0 1 N N N N Y N 2.214  1.690  0.715  2.095  -0.673 -1.384 HM2  ZGN 21 
+ZGN HC   HC   H 0 1 N N N N Y N 1.461  -1.175 0.048  1.286  0.802  1.161  HC   ZGN 22 
+ZGN HH   HH   H 0 1 N N N N N N 1.145  -0.144 -2.023 1.263  -2.020 0.479  HH   ZGN 23 
+ZGN HA   HA   H 0 1 N N N N Y N -0.403 -0.053 1.176  -0.424 1.020  -0.621 HA   ZGN 24 
+ZGN H    H    H 0 1 N N N Y Y N -1.386 1.855  0.137  0.171  -0.894 -1.909 H    ZGN 25 
+ZGN H2   H2   H 0 1 N Y N Y Y N 0.122  2.177  0.673  -0.299 -1.925 -0.692 H2   ZGN 26 
+ZGN HB2  HB2  H 0 1 N N N N N N -1.049 -0.159 -1.782 -1.176 -1.113 1.426  HB2  ZGN 27 
+ZGN HB3  HB3  H 0 1 N N N N N N -0.654 -1.630 -0.830 -1.087 0.631  1.770  HB3  ZGN 28 
+ZGN HD1  HD1  H 0 1 N N N N N N -3.245 0.699  -1.765 -2.917 -2.010 -0.007 HD1  ZGN 29 
+ZGN HE1  HE1  H 0 1 N N N N N N -5.584 0.552  -1.003 -5.198 -1.720 -0.890 HE1  ZGN 30 
+ZGN HZ   HZ   H 0 1 N N N N N N -6.184 -0.914 0.881  -6.233 0.514  -0.918 HZ   ZGN 31 
+ZGN HE2  HE2  H 0 1 N N N N N N -4.441 -2.242 2.005  -4.987 2.458  -0.064 HE2  ZGN 32 
+ZGN HD2  HD2  H 0 1 N N N N N N -2.100 -2.108 1.249  -2.710 2.167  0.826  HD2  ZGN 33 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZGN C1  OXT  SING N N 1  
+ZGN OXT C    SING N N 2  
+ZGN C   O    DOUB N N 3  
+ZGN C   CM   SING N N 4  
+ZGN CM  CH   SING N N 5  
+ZGN CH  OH   SING N N 6  
+ZGN CH  CA   SING N N 7  
+ZGN CA  N    SING N N 8  
+ZGN CA  CB   SING N N 9  
+ZGN CB  CG   SING N N 10 
+ZGN CG  CD1  DOUB Y N 11 
+ZGN CD1 CE1  SING Y N 12 
+ZGN CE1 CZ   DOUB Y N 13 
+ZGN CZ  CE2  SING Y N 14 
+ZGN CE2 CD2  DOUB Y N 15 
+ZGN CG  CD2  SING Y N 16 
+ZGN C1  H1   SING N N 17 
+ZGN C1  H201 SING N N 18 
+ZGN C1  H3   SING N N 19 
+ZGN CM  HM1  SING N N 20 
+ZGN CM  HM2  SING N N 21 
+ZGN CH  HC   SING N N 22 
+ZGN OH  HH   SING N N 23 
+ZGN CA  HA   SING N N 24 
+ZGN N   H    SING N N 25 
+ZGN N   H2   SING N N 26 
+ZGN CB  HB2  SING N N 27 
+ZGN CB  HB3  SING N N 28 
+ZGN CD1 HD1  SING N N 29 
+ZGN CE1 HE1  SING N N 30 
+ZGN CZ  HZ   SING N N 31 
+ZGN CE2 HE2  SING N N 32 
+ZGN CD2 HD2  SING N N 33 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZGN InChI            InChI                1.06  "InChI=1S/C12H17NO3/c1-16-12(15)8-11(14)10(13)7-9-5-3-2-4-6-9/h2-6,10-11,14H,7-8,13H2,1H3/t10-,11-/m0/s1" 
+ZGN InChIKey         InChI                1.06  MPVVGXNZMOJLQI-QWRGUYRKSA-N                                                                               
+ZGN SMILES_CANONICAL CACTVS               3.385 "COC(=O)C[C@H](O)[C@@H](N)Cc1ccccc1"                                                                      
+ZGN SMILES           CACTVS               3.385 "COC(=O)C[CH](O)[CH](N)Cc1ccccc1"                                                                         
+ZGN SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "COC(=O)CC(C(Cc1ccccc1)N)O"                                                                               
+ZGN SMILES           "OpenEye OEToolkits" 2.0.7 "COC(=O)CC(C(Cc1ccccc1)N)O"                                                                               
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZGN "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "methyl 4-azanyl-3-oxidanyl-5-phenyl-pentanoate" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZGN "Create component"   2024-02-08 PDBE MGB ?                                                                    
+ZGN "Modify descriptor"  2024-02-08 PDBE MGB ?                                                                    
+ZGN "Other modification" 2024-02-08 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZGN "Other modification" 2024-02-08 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

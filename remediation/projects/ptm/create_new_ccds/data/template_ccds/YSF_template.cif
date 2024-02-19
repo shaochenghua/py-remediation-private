@@ -1,0 +1,106 @@
+data_YSF
+_chem_comp.id                     YSF
+_chem_comp.name                   S-OXO-S-NITROSO-HOMOCYSTEINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      YSF
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 2CI1
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+YSF N   N   N 0 0 ? N ? Y Y N -1.667 0.012  -1.215 ? ? ? N   YSF 1
+YSF CA  CA  C 0 0 ? N ? Y N N -1.157 -0.574 0.027  ? ? ? CA  YSF 2
+YSF CB  CB  C 0 0 ? N ? N N N 0.283  -0.134 0.323  ? ? ? CB  YSF 3
+YSF CG  CG  C 0 0 ? N ? N N N 1.305  -0.627 -0.684 ? ? ? CG  YSF 4
+YSF SD  SD  S 0 0 ? N ? N N N 2.991  -0.311 -0.071 ? ? ? SD  YSF 5
+YSF O1  O1  O 0 0 ? N ? N N N 3.906  -0.948 -1.048 ? ? ? O1  YSF 6
+YSF N2  N2  N 0 0 ? N ? N N N 3.017  1.356  -0.253 ? ? ? N2  YSF 7
+YSF O2  O2  O 0 0 ? N ? N N N 3.352  2.095  0.723  ? ? ? O2  YSF 8
+YSF C   C   C 0 0 ? N ? Y N Y -2.070 -0.246 1.200  ? ? ? C   YSF 9
+YSF OXT OXT O 0 0 ? Y ? Y N Y -2.204 1.046  1.386  ? ? ? OXT YSF 10
+YSF O   O   O 0 0 ? N ? Y N Y -2.607 -1.092 1.880  ? ? ? O   YSF 11
+YSF H   H   H 0 0 ? N ? Y Y N -1.475 0.899  -1.244 ? ? ? H   YSF 12
+YSF H2  H2  H 0 0 ? Y ? Y Y N -1.277 -0.389 -1.930 ? ? ? H2  YSF 13
+YSF HA  HA  H 0 0 ? N ? Y N N -1.158 -1.553 -0.085 ? ? ? HA  YSF 14
+YSF HB2 HB2 H 0 0 ? N ? N N N 0.536  -0.463 1.212  ? ? ? HB2 YSF 15
+YSF HB3 HB3 H 0 0 ? N ? N N N 0.313  0.847  0.346  ? ? ? HB3 YSF 16
+YSF HG2 HG2 H 0 0 ? N ? N N N 1.168  -0.160 -1.536 ? ? ? HG2 YSF 17
+YSF HG3 HG3 H 0 0 ? N ? N N N 1.178  -1.589 -0.826 ? ? ? HG3 YSF 18
+YSF HXT HXT H 0 0 ? Y ? Y N Y -2.690 1.271  2.097  ? ? ? HXT YSF 19
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+YSF N   CA  SING N N 1
+YSF CA  CB  SING N N 2
+YSF CB  CG  SING N N 3
+YSF CG  SD  SING N N 4
+YSF SD  O1  DOUB N N 5
+YSF SD  N2  SING N N 6
+YSF N2  O2  DOUB N N 7
+YSF CA  C   SING N N 8
+YSF C   OXT SING N N 9
+YSF C   O   DOUB N N 10
+YSF N   H   SING N N 11
+YSF N   H2  SING N N 12
+YSF CA  HA  SING N N 13
+YSF CB  HB2 SING N N 14
+YSF CB  HB3 SING N N 15
+YSF CG  HG2 SING N N 16
+YSF CG  HG3 SING N N 17
+YSF OXT HXT SING N N 18
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+YSF "Create component"   2024-01-22 PDBE MGB ?
+YSF "Modify descriptor"  2024-01-22 PDBE MGB ?
+YSF "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+YSF "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

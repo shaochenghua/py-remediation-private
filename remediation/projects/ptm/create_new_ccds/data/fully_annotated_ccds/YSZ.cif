@@ -1,0 +1,164 @@
+data_YSZ
+# 
+_chem_comp.id                                    YSZ 
+_chem_comp.name                                  '5-(2-PYRIDYLDITHIO)PYRIDOXAMINE' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C13 H15 N3 O S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         '4-(aminomethyl)-2-methyl-5-[(pyridin-2-yldisulfanyl)methyl]pyridin-3-ol' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        293.408 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     YSZ 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YSZ C1  C1  C 0 1 N N N N N N -4.740 1.842  -0.419 4.634  2.473  0.190  C1  YSZ 1  
+YSZ C2  C2  C 0 1 Y N N N N N -3.447 1.219  0.013  3.458  1.561  -0.048 C2  YSZ 2  
+YSZ N1  N1  N 0 1 Y N N N N N -2.337 1.951  -0.061 2.293  2.075  -0.391 N1  YSZ 3  
+YSZ C3  C3  C 0 1 Y N N N N N -1.155 1.435  0.315  1.237  1.316  -0.610 C3  YSZ 4  
+YSZ C4  C4  C 0 1 Y N N N N N -1.006 0.135  0.796  1.313  -0.058 -0.486 C4  YSZ 5  
+YSZ C5  C5  C 0 1 N N N N N N 0.363  -0.368 1.195  0.098  -0.914 -0.739 C5  YSZ 6  
+YSZ S1  S1  S 0 1 N N N N N N 1.104  -1.510 -0.027 -0.736 -1.259 0.834  S1  YSZ 7  
+YSZ S2  S2  S 0 1 N Y N N N N 3.066  -1.601 0.504  -1.685 0.510  1.250  S2  YSZ 8  
+YSZ C6  C6  C 0 1 Y Y N N N N 3.951  -0.272 -0.272 -3.195 0.371  0.353  C6  YSZ 9  
+YSZ C7  C7  C 0 1 Y Y N N N N 4.668  -0.506 -1.454 -4.311 -0.192 0.964  C7  YSZ 10 
+YSZ C8  C8  C 0 1 Y Y N N N N 5.344  0.569  -2.021 -5.490 -0.295 0.248  C8  YSZ 11 
+YSZ C9  C9  C 0 1 Y Y N N N N 5.291  1.812  -1.415 -5.514 0.170  -1.060 C9  YSZ 12 
+YSZ C10 C10 C 0 1 Y Y N N N N 4.556  1.946  -0.249 -4.369 0.717  -1.605 C10 YSZ 13 
+YSZ N2  N2  N 0 1 Y Y N N N N 3.888  0.929  0.331  -3.259 0.808  -0.896 N2  YSZ 14 
+YSZ C11 C11 C 0 1 Y N N N N N -2.168 -0.668 0.884  2.518  -0.640 -0.127 C11 YSZ 15 
+YSZ C12 C12 C 0 1 N N N N N N -2.095 -2.103 1.400  2.641  -2.135 0.018  C12 YSZ 16 
+YSZ N3  N3  N 0 1 N N N N N N -1.518 -3.061 0.480  3.127  -2.711 -1.242 N3  YSZ 17 
+YSZ C13 C13 C 0 1 Y N N N N N -3.408 -0.106 0.486  3.613  0.190  0.091  C13 YSZ 18 
+YSZ O1  O1  O 0 1 N N N N N N -4.593 -0.798 0.527  4.817  -0.336 0.439  O1  YSZ 19 
+YSZ H1  H1  H 0 1 N N N N N N -4.557 2.874  -0.751 4.658  2.768  1.239  H1  YSZ 20 
+YSZ H2  H2  H 0 1 N N N N N N -5.168 1.260  -1.249 5.556  1.950  -0.062 H2  YSZ 21 
+YSZ H3  H3  H 0 1 N N N N N N -5.444 1.848  0.426  4.538  3.361  -0.435 H3  YSZ 22 
+YSZ H4  H4  H 0 1 N N N N N N -0.276 2.058  0.241  0.300  1.776  -0.890 H4  YSZ 23 
+YSZ H5  H5  H 0 1 N N N N N N 1.031  0.498  1.313  -0.585 -0.387 -1.406 H5  YSZ 24 
+YSZ H6  H6  H 0 1 N N N N N N 0.274  -0.896 2.156  0.405  -1.852 -1.201 H6  YSZ 25 
+YSZ H7  H7  H 0 1 N Y N N N N 4.694  -1.486 -1.908 -4.258 -0.544 1.984  H7  YSZ 26 
+YSZ H8  H8  H 0 1 N Y N N N N 5.909  0.434  -2.932 -6.372 -0.727 0.696  H8  YSZ 27 
+YSZ H9  H9  H 0 1 N Y N N N N 5.811  2.657  -1.841 -6.418 0.104  -1.646 H9  YSZ 28 
+YSZ H10 H10 H 0 1 N Y N N N N 4.516  2.918  0.221  -4.383 1.080  -2.622 H10 YSZ 29 
+YSZ H11 H11 H 0 1 N N N N N N -1.488 -2.104 2.317  3.344  -2.365 0.819  H11 YSZ 30 
+YSZ H12 H12 H 0 1 N N N N N N -3.118 -2.432 1.637  1.665  -2.557 0.258  H12 YSZ 31 
+YSZ H13 H13 H 0 1 N N N N N N -1.512 -3.967 0.902  4.000  -2.288 -1.520 H13 YSZ 32 
+YSZ H14 H14 H 0 1 N N N N N N -2.062 -3.087 -0.358 3.218  -3.713 -1.170 H14 YSZ 33 
+YSZ H15 H15 H 0 1 N N N N N N -5.297 -0.240 0.219  4.945  -0.426 1.393  H15 YSZ 34 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+YSZ C1  C2  SING N N 1  
+YSZ C2  N1  DOUB Y N 2  
+YSZ N1  C3  SING Y N 3  
+YSZ C3  C4  DOUB Y N 4  
+YSZ C4  C5  SING N N 5  
+YSZ C5  S1  SING N N 6  
+YSZ S1  S2  SING N N 7  
+YSZ S2  C6  SING N N 8  
+YSZ C6  C7  DOUB Y N 9  
+YSZ C7  C8  SING Y N 10 
+YSZ C8  C9  DOUB Y N 11 
+YSZ C9  C10 SING Y N 12 
+YSZ C10 N2  DOUB Y N 13 
+YSZ C4  C11 SING Y N 14 
+YSZ C11 C12 SING N N 15 
+YSZ C12 N3  SING N N 16 
+YSZ C11 C13 DOUB Y N 17 
+YSZ C13 O1  SING N N 18 
+YSZ C2  C13 SING Y N 19 
+YSZ C6  N2  SING Y N 20 
+YSZ C1  H1  SING N N 21 
+YSZ C1  H2  SING N N 22 
+YSZ C1  H3  SING N N 23 
+YSZ C3  H4  SING N N 24 
+YSZ C5  H5  SING N N 25 
+YSZ C5  H6  SING N N 26 
+YSZ C7  H7  SING N N 27 
+YSZ C8  H8  SING N N 28 
+YSZ C9  H9  SING N N 29 
+YSZ C10 H10 SING N N 30 
+YSZ C12 H11 SING N N 31 
+YSZ C12 H12 SING N N 32 
+YSZ N3  H13 SING N N 33 
+YSZ N3  H14 SING N N 34 
+YSZ O1  H15 SING N N 35 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YSZ InChI            InChI                1.06  'InChI=1S/C13H15N3OS2/c1-9-13(17)11(6-14)10(7-16-9)8-18-19-12-4-2-3-5-15-12/h2-5,7,17H,6,8,14H2,1H3' 
+YSZ InChIKey         InChI                1.06  GQLOJCKRKQPVHX-UHFFFAOYSA-N                                                                          
+YSZ SMILES_CANONICAL CACTVS               3.385 'Cc1ncc(CSSc2ccccn2)c(CN)c1O'                                                                        
+YSZ SMILES           CACTVS               3.385 'Cc1ncc(CSSc2ccccn2)c(CN)c1O'                                                                        
+YSZ SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'Cc1c(c(c(cn1)CSSc2ccccn2)CN)O'                                                                      
+YSZ SMILES           'OpenEye OEToolkits' 2.0.7 'Cc1c(c(c(cn1)CSSc2ccccn2)CN)O'                                                                      
+# 
+_pdbx_chem_comp_identifier.comp_id           YSZ 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '4-(aminomethyl)-2-methyl-5-[(pyridin-2-yldisulfanyl)methyl]pyridin-3-ol' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YSZ 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+YSZ 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+YSZ 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 1A2D.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      YSZ 
+_pdbx_chem_comp_synonyms.name         '4-(aminomethyl)-2-methyl-5-[(pyridin-2-yldisulfanyl)methyl]pyridin-3-ol' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

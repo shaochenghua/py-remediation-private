@@ -1,0 +1,158 @@
+data_ZSK
+# 
+_chem_comp.id                                    ZSK 
+_chem_comp.name                                  "3-{[5-(fluorosulfonyl)-2-methylbenzene-1-carbonyl]amino}-L-alanine" 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C11 H13 F N2 O5 S" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        304.295 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZSK 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6VBX 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZSK C1   C1   C 0 1 N N N N N N 1.740  -3.101 -0.328 -0.694 3.874  0.261  C1   ZSK 1  
+ZSK C2   C2   C 0 1 Y N N N N N 2.192  -1.656 -0.335 -1.368 2.532  0.142  C2   ZSK 2  
+ZSK C3   C3   C 0 1 Y N N N N N 1.419  -0.614 0.209  -0.603 1.376  -0.016 C3   ZSK 3  
+ZSK C4   C4   C 0 1 Y N N N N N 1.897  0.703  0.170  -1.235 0.136  -0.125 C4   ZSK 4  
+ZSK C5   C5   C 0 1 Y N N N N N 3.126  0.996  -0.413 -2.612 0.061  -0.075 C5   ZSK 5  
+ZSK C6   C6   C 0 1 Y N N N N N 3.894  -0.022 -0.957 -3.365 1.211  0.083  C6   ZSK 6  
+ZSK C7   C7   C 0 1 Y N N N N N 3.430  -1.327 -0.919 -2.744 2.442  0.196  C7   ZSK 7  
+ZSK S1   S1   S 0 1 N N N N N N 3.710  2.654  -0.457 -3.412 -1.503 -0.211 S1   ZSK 8  
+ZSK F1   F1   F 0 1 N N N N N N 3.055  3.541  0.622  -3.564 -2.092 1.280  F1   ZSK 9  
+ZSK O1   O1   O 0 1 N N N N N N 3.374  3.180  -1.736 -4.730 -1.240 -0.674 O1   ZSK 10 
+ZSK O2   O2   O 0 1 N N N N N N 5.111  2.606  -0.211 -2.506 -2.360 -0.891 O2   ZSK 11 
+ZSK C8   C8   C 0 1 N N N N N N 0.080  -0.892 0.855  0.872  1.464  -0.070 C8   ZSK 12 
+ZSK O3   O3   O 0 1 N N N N N N -0.013 -1.631 1.837  1.416  2.550  -0.088 O3   ZSK 13 
+ZSK N1   N1   N 0 1 N N N N N N -0.981 -0.297 0.292  1.614  0.338  -0.098 N1   ZSK 14 
+ZSK CB   CB   C 0 1 N N N N N N -2.336 -0.462 0.790  3.075  0.426  -0.151 CB   ZSK 15 
+ZSK CA   CA   C 0 1 N N S N Y N -3.342 0.444  0.074  3.670  -0.984 -0.174 CA   ZSK 16 
+ZSK N    N    N 0 1 N N N Y Y N -3.082 1.855  0.347  3.170  -1.745 0.978  N    ZSK 17 
+ZSK C    C    C 0 1 N N N N Y Y -4.773 0.066  0.438  5.173  -0.897 -0.105 C    ZSK 18 
+ZSK OXT  OXT  O 0 1 N Y N N Y Y -5.043 0.288  1.703  5.880  -0.616 -1.211 OXT  ZSK 19 
+ZSK O    O    O 0 1 N N N N Y Y -5.564 -0.388 -0.358 5.740  -1.079 0.946  O    ZSK 20 
+ZSK H1   H1   H 0 1 N N N N N N 1.166  -3.311 -1.243 -0.464 4.254  -0.735 H1   ZSK 21 
+ZSK H201 H201 H 0 0 N N N N N N 2.620  -3.760 -0.288 -1.358 4.571  0.771  H201 ZSK 22 
+ZSK H3   H3   H 0 1 N N N N N N 1.106  -3.282 0.552  0.229  3.768  0.831  H3   ZSK 23 
+ZSK H4   H4   H 0 1 N N N N N N 1.305  1.499  0.597  -0.649 -0.762 -0.248 H4   ZSK 24 
+ZSK H5   H5   H 0 1 N N N N N N 4.849  0.201  -1.408 -4.443 1.147  0.121  H5   ZSK 25 
+ZSK H6   H6   H 0 1 N N N N N N 4.034  -2.112 -1.349 -3.338 3.335  0.323  H6   ZSK 26 
+ZSK H7   H7   H 0 1 N N N N N N -0.833 0.287  -0.507 1.180  -0.529 -0.083 H7   ZSK 27 
+ZSK HB1  HB1  H 0 1 N N N N N N -2.640 -1.509 0.645  3.375  0.961  -1.052 HB1  ZSK 28 
+ZSK HB2  HB2  H 0 1 N N N N N N -2.348 -0.222 1.864  3.440  0.959  0.727  HB2  ZSK 29 
+ZSK HA   HA   H 0 1 N N N N Y N -3.222 0.276  -1.006 3.377  -1.487 -1.096 HA   ZSK 30 
+ZSK H    H    H 0 1 N N N Y Y N -3.755 2.417  -0.134 3.497  -2.700 0.951  H    ZSK 31 
+ZSK H2   H2   H 0 1 N Y N Y Y N -3.150 2.022  1.331  3.428  -1.299 1.846  H2   ZSK 32 
+ZSK HXT  HXT  H 0 1 N Y N N Y Y -5.942 0.038  1.884  6.842  -0.571 -1.117 HXT  ZSK 33 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZSK C1  C2   SING N N 1  
+ZSK C2  C3   DOUB Y N 2  
+ZSK C3  C4   SING Y N 3  
+ZSK C4  C5   DOUB Y N 4  
+ZSK C5  C6   SING Y N 5  
+ZSK C6  C7   DOUB Y N 6  
+ZSK C5  S1   SING N N 7  
+ZSK S1  F1   SING N N 8  
+ZSK S1  O1   DOUB N N 9  
+ZSK S1  O2   DOUB N N 10 
+ZSK C3  C8   SING N N 11 
+ZSK C8  O3   DOUB N N 12 
+ZSK C8  N1   SING N N 13 
+ZSK N1  CB   SING N N 14 
+ZSK CB  CA   SING N N 15 
+ZSK CA  N    SING N N 16 
+ZSK CA  C    SING N N 17 
+ZSK C   OXT  SING N N 18 
+ZSK C   O    DOUB N N 19 
+ZSK C2  C7   SING Y N 20 
+ZSK C1  H1   SING N N 21 
+ZSK C1  H201 SING N N 22 
+ZSK C1  H3   SING N N 23 
+ZSK C4  H4   SING N N 24 
+ZSK C6  H5   SING N N 25 
+ZSK C7  H6   SING N N 26 
+ZSK N1  H7   SING N N 27 
+ZSK CB  HB1  SING N N 28 
+ZSK CB  HB2  SING N N 29 
+ZSK CA  HA   SING N N 30 
+ZSK N   H    SING N N 31 
+ZSK N   H2   SING N N 32 
+ZSK OXT HXT  SING N N 33 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZSK InChI            InChI                1.06  "InChI=1S/C11H13FN2O5S/c1-6-2-3-7(20(12,18)19)4-8(6)10(15)14-5-9(13)11(16)17/h2-4,9H,5,13H2,1H3,(H,14,15)(H,16,17)/t9-/m0/s1" 
+ZSK InChIKey         InChI                1.06  PDYPTBAPQXBBEY-VIFPVBQESA-N                                                                                                   
+ZSK SMILES_CANONICAL CACTVS               3.385 "Cc1ccc(cc1C(=O)NC[C@H](N)C(O)=O)[S](F)(=O)=O"                                                                                
+ZSK SMILES           CACTVS               3.385 "Cc1ccc(cc1C(=O)NC[CH](N)C(O)=O)[S](F)(=O)=O"                                                                                 
+ZSK SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "Cc1ccc(cc1C(=O)NCC(C(=O)O)N)S(=O)(=O)F"                                                                                      
+ZSK SMILES           "OpenEye OEToolkits" 2.0.7 "Cc1ccc(cc1C(=O)NCC(C(=O)O)N)S(=O)(=O)F"                                                                                      
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZSK "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-azanyl-3-[(5-fluorosulfonyl-2-methyl-phenyl)carbonylamino]propanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZSK "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZSK "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZSK "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZSK "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

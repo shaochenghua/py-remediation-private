@@ -1,0 +1,172 @@
+data_ZRJ
+# 
+_chem_comp.id                                    ZRJ 
+_chem_comp.name                                  "tert-butyl (2S)-2-amino-2-(3,5-dimethoxyphenyl)acetate" 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C14 H21 N O4" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        267.321 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZRJ 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8GJV 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZRJ C2    C2    C 0 1 N N N N N N 1.926  3.095  -2.238 4.194  -1.605 -1.763 C2    ZRJ 1  
+ZRJ OD2   OD2   O 0 1 N N N N N N 2.860  2.040  -2.007 2.942  -1.968 -1.178 OD2   ZRJ 2  
+ZRJ CD2   CD2   C 0 1 Y N N N N N 2.476  0.990  -1.216 2.318  -1.026 -0.423 CD2   ZRJ 3  
+ZRJ CZ    CZ    C 0 1 Y N N N N N 3.275  0.685  -0.120 2.898  0.221  -0.250 CZ    ZRJ 4  
+ZRJ CD1   CD1   C 0 1 Y N N N N N 2.922  -0.385 0.695  2.258  1.180  0.520  CD1   ZRJ 5  
+ZRJ OD1   OD1   O 0 1 N N N N N N 3.721  -0.651 1.775  2.825  2.403  0.692  OD1   ZRJ 6  
+ZRJ C1    C1    C 0 1 N N N N N N 4.263  -1.964 1.913  4.081  2.632  0.050  C1    ZRJ 7  
+ZRJ CG1   CG1   C 0 1 Y N N N N N 1.784  -1.135 0.427  1.039  0.890  1.116  CG1   ZRJ 8  
+ZRJ CB    CB    C 0 1 Y N N N N N 0.983  -0.833 -0.678 0.462  -0.354 0.942  CB    ZRJ 9  
+ZRJ CG2   CG2   C 0 1 Y N N N N N 1.345  0.236  -1.502 1.095  -1.310 0.170  CG2   ZRJ 10 
+ZRJ CA    CA    C 0 1 N N S N Y N -0.261 -1.656 -0.988 -0.862 -0.667 1.590  CA    ZRJ 11 
+ZRJ N     N     N 0 1 N N N Y Y N -0.180 -2.258 -2.324 -0.841 -2.042 2.107  N     ZRJ 12 
+ZRJ C     C     C 0 1 N N N N Y Y -1.502 -0.780 -0.820 -1.964 -0.530 0.571  C     ZRJ 13 
+ZRJ O     O     O 0 1 N N N N Y Y -2.133 -0.347 -1.744 -2.418 -1.513 0.036  O     ZRJ 14 
+ZRJ OXT   OXT   O 0 1 N Y N N Y Y -1.754 -0.583 0.480  -2.442 0.685  0.259  OXT   ZRJ 15 
+ZRJ C11   C11   C 0 1 N N N N N N -2.880 0.226  1.013  -3.503 0.742  -0.730 C11   ZRJ 16 
+ZRJ C12   C12   C 0 1 N N N N N N -2.764 1.663  0.547  -4.708 -0.058 -0.231 C12   ZRJ 17 
+ZRJ C13   C13   C 0 1 N N N N N N -2.701 0.143  2.511  -3.915 2.198  -0.954 C13   ZRJ 18 
+ZRJ C14   C14   C 0 1 N N N N N N -4.198 -0.398 0.605  -3.005 0.145  -2.048 C14   ZRJ 19 
+ZRJ H22   H22   H 0 1 N N N N N N 2.384  3.855  -2.888 4.902  -1.345 -0.975 H22   ZRJ 20 
+ZRJ H23   H23   H 0 1 N N N N N N 1.028  2.689  -2.726 4.584  -2.445 -2.338 H23   ZRJ 21 
+ZRJ H21   H21   H 0 1 N N N N N N 1.646  3.554  -1.278 4.053  -0.748 -2.422 H21   ZRJ 22 
+ZRJ HZ1   HZ1   H 0 1 N N N N N N 4.157  1.270  0.095  3.848  0.445  -0.713 HZ1   ZRJ 23 
+ZRJ H12   H12   H 0 1 N N N N N N 4.877  -2.014 2.824  4.420  3.645  0.267  H12   ZRJ 24 
+ZRJ H13   H13   H 0 1 N N N N N N 3.443  -2.694 1.983  4.814  1.916  0.419  H13   ZRJ 25 
+ZRJ H11   H11   H 0 1 N N N N N N 4.887  -2.197 1.037  3.965  2.511  -1.028 H11   ZRJ 26 
+ZRJ H4    H4    H 0 1 N N N N N N 1.517  -1.956 1.076  0.540  1.636  1.716  H4    ZRJ 27 
+ZRJ HG21  HG21  H 0 0 N N N N N N 0.743  0.477  -2.365 0.641  -2.279 0.032  HG21  ZRJ 28 
+ZRJ HA    HA    H 0 1 N N N N Y N -0.321 -2.465 -0.245 -1.037 0.028  2.411  HA    ZRJ 29 
+ZRJ H2    H2    H 0 1 N Y N Y Y N -1.007 -2.791 -2.501 -1.694 -2.254 2.603  H2    ZRJ 30 
+ZRJ H     H     H 0 1 N N N Y Y N -0.096 -1.536 -3.010 -0.680 -2.705 1.364  H     ZRJ 31 
+ZRJ H1301 H1301 H 0 1 N N N N N N -3.604 2.248  0.949  -5.063 0.368  0.707  H1301 ZRJ 32 
+ZRJ H14   H14   H 0 1 N N N N N N -1.815 2.089  0.905  -5.505 -0.015 -0.974 H14   ZRJ 33 
+ZRJ H15   H15   H 0 1 N N N N N N -2.788 1.695  -0.552 -4.415 -1.095 -0.072 H15   ZRJ 34 
+ZRJ H16   H16   H 0 1 N N N N N N -3.496 0.718  3.008  -3.056 2.768  -1.309 H16   ZRJ 35 
+ZRJ H17   H17   H 0 1 N N N N N N -2.755 -0.909 2.829  -4.712 2.241  -1.696 H17   ZRJ 36 
+ZRJ H18   H18   H 0 1 N N N N N N -1.721 0.559  2.787  -4.270 2.624  -0.015 H18   ZRJ 37 
+ZRJ H19   H19   H 0 1 N N N N N N -5.028 0.205  1.002  -2.712 -0.893 -1.888 H19   ZRJ 38 
+ZRJ H20   H20   H 0 1 N N N N N N -4.263 -0.433 -0.493 -3.802 0.187  -2.790 H20   ZRJ 39 
+ZRJ H2101 H2101 H 0 1 N N N N N N -4.261 -1.419 1.009  -2.147 0.715  -2.403 H2101 ZRJ 40 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZRJ C2  OD2   SING N N 1  
+ZRJ OD2 CD2   SING N N 2  
+ZRJ CD2 CZ    DOUB Y N 3  
+ZRJ CZ  CD1   SING Y N 4  
+ZRJ CD1 OD1   SING N N 5  
+ZRJ OD1 C1    SING N N 6  
+ZRJ CD1 CG1   DOUB Y N 7  
+ZRJ CG1 CB    SING Y N 8  
+ZRJ CB  CG2   DOUB Y N 9  
+ZRJ CB  CA    SING N N 10 
+ZRJ CA  N     SING N N 11 
+ZRJ CA  C     SING N N 12 
+ZRJ C   O     DOUB N N 13 
+ZRJ C   OXT   SING N N 14 
+ZRJ OXT C11   SING N N 15 
+ZRJ C11 C12   SING N N 16 
+ZRJ C11 C13   SING N N 17 
+ZRJ C11 C14   SING N N 18 
+ZRJ CD2 CG2   SING Y N 19 
+ZRJ C2  H22   SING N N 20 
+ZRJ C2  H23   SING N N 21 
+ZRJ C2  H21   SING N N 22 
+ZRJ CZ  HZ1   SING N N 23 
+ZRJ C1  H12   SING N N 24 
+ZRJ C1  H13   SING N N 25 
+ZRJ C1  H11   SING N N 26 
+ZRJ CG1 H4    SING N N 27 
+ZRJ CG2 HG21  SING N N 28 
+ZRJ CA  HA    SING N N 29 
+ZRJ N   H2    SING N N 30 
+ZRJ N   H     SING N N 31 
+ZRJ C12 H1301 SING N N 32 
+ZRJ C12 H14   SING N N 33 
+ZRJ C12 H15   SING N N 34 
+ZRJ C13 H16   SING N N 35 
+ZRJ C13 H17   SING N N 36 
+ZRJ C13 H18   SING N N 37 
+ZRJ C14 H19   SING N N 38 
+ZRJ C14 H20   SING N N 39 
+ZRJ C14 H2101 SING N N 40 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZRJ InChI            InChI                1.06  "InChI=1S/C14H21NO4/c1-14(2,3)19-13(16)12(15)9-6-10(17-4)8-11(7-9)18-5/h6-8,12H,15H2,1-5H3/t12-/m0/s1" 
+ZRJ InChIKey         InChI                1.06  AWJOCNUVOGUIHD-LBPRGKRZSA-N                                                                            
+ZRJ SMILES_CANONICAL CACTVS               3.385 "COc1cc(OC)cc(c1)[C@H](N)C(=O)OC(C)(C)C"                                                               
+ZRJ SMILES           CACTVS               3.385 "COc1cc(OC)cc(c1)[CH](N)C(=O)OC(C)(C)C"                                                                
+ZRJ SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C)(C)OC(=O)C(c1cc(cc(c1)OC)OC)N"                                                                   
+ZRJ SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C)(C)OC(=O)C(c1cc(cc(c1)OC)OC)N"                                                                   
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZRJ "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "~{tert}-butyl 2-azanyl-2-(3,5-dimethoxyphenyl)ethanoate" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZRJ "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZRJ "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZRJ "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZRJ "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

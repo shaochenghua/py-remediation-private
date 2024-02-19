@@ -1,0 +1,107 @@
+data_YUE
+# 
+_chem_comp.id                                    YUE 
+_chem_comp.name                                  "THIOACETIC ACID" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C2 H4 O S" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        76.118 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     YUE 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6ZOO 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YUE C1 C1 C 0 1 N N N N N N -0.850 -0.448 0.042  -1.425 1.036  -0.000 C1 YUE 1 
+YUE C2 C2 C 0 1 N N N N N N 0.193  0.631  0.091  -0.451 -0.113 -0.000 C2 YUE 2 
+YUE S1 S1 S 0 1 N N N N N N 1.778  0.062  0.596  1.234  0.193  0.000  S1 YUE 3 
+YUE O1 O1 O 0 1 N N N N N N -0.034 1.794  -0.192 -0.860 -1.256 -0.000 O1 YUE 4 
+YUE H1 H1 H 0 1 N N N N N N -1.809 -0.017 -0.280 -0.876 1.978  -0.000 H1 YUE 5 
+YUE H2 H2 H 0 1 N N N N N N -0.539 -1.226 -0.671 -2.052 0.981  -0.890 H2 YUE 6 
+YUE H3 H3 H 0 1 N N N N N N -0.965 -0.892 1.042  -2.052 0.981  0.890  H3 YUE 7 
+YUE H4 H4 H 0 1 N N N N N N 2.482  1.154  0.558  1.723  -1.130 0.000  H4 YUE 8 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+YUE C1 C2 SING N N 1 
+YUE C2 S1 SING N N 2 
+YUE C2 O1 DOUB N N 3 
+YUE C1 H1 SING N N 4 
+YUE C1 H2 SING N N 5 
+YUE C1 H3 SING N N 6 
+YUE S1 H4 SING N N 7 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YUE InChI            InChI                1.06  "InChI=1S/C2H4OS/c1-2(3)4/h1H3,(H,3,4)" 
+YUE InChIKey         InChI                1.06  DUYAAUVXQSMXQP-UHFFFAOYSA-N             
+YUE SMILES_CANONICAL CACTVS               3.385 "CC(S)=O"                               
+YUE SMILES           CACTVS               3.385 "CC(S)=O"                               
+YUE SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(=O)S"                               
+YUE SMILES           "OpenEye OEToolkits" 2.0.7 "CC(=O)S"                               
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+YUE "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "ethanethioic S-acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YUE "Create component"   2024-01-22 PDBE MGB ?                                                                    
+YUE "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+YUE "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+YUE "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

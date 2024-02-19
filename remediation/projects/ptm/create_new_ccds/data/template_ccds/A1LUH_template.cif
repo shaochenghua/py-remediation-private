@@ -1,0 +1,128 @@
+data_A1LUH
+_chem_comp.id                     A1LUH
+_chem_comp.name                   N5-METHYL-ARGININE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ARG
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        R
+_chem_comp.three_letter_code      A1LUH
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+A1LUH C1   C1   C 0 0 ? N ? N N N -2.000 -2.167 0.866  ? ? ? C1   A1LUH 1
+A1LUH NE   NE   N 0 0 ? N ? N N N -1.906 -0.947 0.060  ? ? ? NE   A1LUH 2
+A1LUH CD   CD   C 0 0 ? N ? N N N -0.662 -0.780 -0.718 ? ? ? CD   A1LUH 3
+A1LUH CG   CG   C 0 0 ? N ? N N N 0.440  -0.070 0.061  ? ? ? CG   A1LUH 4
+A1LUH CB   CB   C 0 0 ? N ? N N N 1.672  0.218  -0.785 ? ? ? CB   A1LUH 5
+A1LUH CA   CA   C 0 0 ? N ? Y N N 2.639  1.239  -0.171 ? ? ? CA   A1LUH 6
+A1LUH N    N    N 0 0 ? N ? Y Y N 3.603  1.722  -1.161 ? ? ? N    A1LUH 7
+A1LUH C    C    C 0 0 ? N ? Y N Y 3.335  0.644  1.048  ? ? ? C    A1LUH 8
+A1LUH OXT  OXT  O 0 0 ? Y ? Y N Y 2.682  0.873  2.164  ? ? ? OXT  A1LUH 9
+A1LUH O    O    O 0 0 ? N ? Y N Y 4.375  0.027  0.983  ? ? ? O    A1LUH 10
+A1LUH CZ   CZ   C 0 0 ? N ? N N N -2.946 -0.042 -0.015 ? ? ? CZ   A1LUH 11
+A1LUH NH1  NH1  N 0 0 ? N ? N N N -4.179 -0.362 0.383  ? ? ? NH1  A1LUH 12
+A1LUH NH2  NH2  N 1 0 ? N ? N N N -2.750 1.215  -0.418 ? ? ? NH2  A1LUH 13
+A1LUH H1   H1   H 0 0 ? N ? N N N -1.110 -2.525 1.031  ? ? ? H1   A1LUH 14
+A1LUH H201 H201 H 0 0 ? N ? N N N -2.531 -2.829 0.390  ? ? ? H201 A1LUH 15
+A1LUH H3   H3   H 0 0 ? N ? N N N -2.425 -1.963 1.717  ? ? ? H3   A1LUH 16
+A1LUH HD2  HD2  H 0 0 ? N ? N N N -0.851 -0.277 -1.532 ? ? ? HD2  A1LUH 17
+A1LUH HD3  HD3  H 0 0 ? N ? N N N -0.335 -1.658 -0.991 ? ? ? HD3  A1LUH 18
+A1LUH HG2  HG2  H 0 0 ? N ? N N N 0.698  -0.628 0.826  ? ? ? HG2  A1LUH 19
+A1LUH HG3  HG3  H 0 0 ? N ? N N N 0.087  0.776  0.414  ? ? ? HG3  A1LUH 20
+A1LUH HB2  HB2  H 0 0 ? N ? N N N 1.382  0.551  -1.661 ? ? ? HB2  A1LUH 21
+A1LUH HB3  HB3  H 0 0 ? N ? N N N 2.156  -0.622 -0.933 ? ? ? HB3  A1LUH 22
+A1LUH HA   HA   H 0 0 ? N ? Y N N 2.112  2.016  0.130  ? ? ? HA   A1LUH 23
+A1LUH H    H    H 0 0 ? N ? Y Y N 4.150  2.340  -0.783 ? ? ? H    A1LUH 24
+A1LUH H2   H2   H 0 0 ? Y ? Y Y N 3.163  2.120  -1.849 ? ? ? H2   A1LUH 25
+A1LUH HXT  HXT  H 0 0 ? Y ? Y N Y 3.603  0.672  2.804  ? ? ? HXT  A1LUH 26
+A1LUH HH11 HH11 H 0 0 ? N ? N N N -4.825 0.242  0.367  ? ? ? HH11 A1LUH 27
+A1LUH HH12 HH12 H 0 0 ? N ? N N N -4.378 -1.182 0.638  ? ? ? HH12 A1LUH 28
+A1LUH HH21 HH21 H 0 0 ? N ? N N N -3.435 1.767  -0.518 ? ? ? HH21 A1LUH 29
+A1LUH HH22 HH22 H 0 0 ? N ? N N N -1.938 1.528  -0.551 ? ? ? HH22 A1LUH 30
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+A1LUH C1  NE   SING N N 1
+A1LUH NE  CD   SING N N 2
+A1LUH CD  CG   SING N N 3
+A1LUH CG  CB   SING N N 4
+A1LUH CB  CA   SING N N 5
+A1LUH CA  N    SING N N 6
+A1LUH CA  C    SING N N 7
+A1LUH C   OXT  SING N N 8
+A1LUH C   O    DOUB N N 9
+A1LUH NE  CZ   SING N N 10
+A1LUH CZ  NH1  SING N N 11
+A1LUH CZ  NH2  DOUB N N 12
+A1LUH C1  H1   SING N N 13
+A1LUH C1  H201 SING N N 14
+A1LUH C1  H3   SING N N 15
+A1LUH CD  HD2  SING N N 16
+A1LUH CD  HD3  SING N N 17
+A1LUH CG  HG2  SING N N 18
+A1LUH CG  HG3  SING N N 19
+A1LUH CB  HB2  SING N N 20
+A1LUH CB  HB3  SING N N 21
+A1LUH CA  HA   SING N N 22
+A1LUH N   H    SING N N 23
+A1LUH N   H2   SING N N 24
+A1LUH OXT HXT  SING N N 25
+A1LUH NH1 HH11 SING N N 26
+A1LUH NH1 HH12 SING N N 27
+A1LUH NH2 HH21 SING N N 28
+A1LUH NH2 HH22 SING N N 29
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+A1LUH "Create component"   2024-01-22 PDBE MGB ?
+A1LUH "Modify descriptor"  2024-01-22 PDBE MGB ?
+A1LUH "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+A1LUH "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

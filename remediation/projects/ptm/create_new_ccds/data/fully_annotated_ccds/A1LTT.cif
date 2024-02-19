@@ -1,0 +1,118 @@
+data_A1LTT
+# 
+_chem_comp.id                                    A1LTT 
+_chem_comp.name                                  N-FORMYL-GLYCINE 
+_chem_comp.type                                  'PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C3 H5 N O3' 
+_chem_comp.mon_nstd_parent_comp_id               GLY 
+_chem_comp.pdbx_synonyms                         '2-formamidoethanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        103.077 
+_chem_comp.one_letter_code                       G 
+_chem_comp.three_letter_code                     A1LTT 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LTT C1  C1  C 0 1 N N N N N N 1.730  0.477  0.120  -2.239 0.421  0.000  C1  A1LTT 1  
+A1LTT O1  O1  O 0 1 N N N N N N 1.718  0.964  -1.009 -2.681 -0.708 0.000  O1  A1LTT 2  
+A1LTT N   N   N 0 1 N N N Y Y N 0.849  -0.405 0.593  -0.907 0.624  0.000  N   A1LTT 3  
+A1LTT CA  CA  C 0 1 N N N N Y N -0.264 -0.916 -0.183 0.008  -0.521 -0.000 CA  A1LTT 4  
+A1LTT C   C   C 0 1 N N N N Y Y -1.363 0.097  -0.348 1.431  -0.026 -0.000 C   A1LTT 5  
+A1LTT OXT OXT O 0 1 N Y N N Y Y -1.881 0.455  0.799  2.447  -0.904 -0.000 OXT A1LTT 6  
+A1LTT O   O   O 0 1 N N N N Y Y -1.716 0.522  -1.420 1.658  1.160  0.000  O   A1LTT 7  
+A1LTT H1  H1  H 0 1 N N N N N N 2.521  0.790  0.785  -2.914 1.265  -0.004 H1  A1LTT 8  
+A1LTT H   H   H 0 1 N N N Y Y N 0.962  -0.731 1.532  -0.553 1.527  0.000  H   A1LTT 9  
+A1LTT HA2 HA2 H 0 1 N N N N Y N 0.103  -1.204 -1.179 -0.167 -1.126 0.890  HA2 A1LTT 10 
+A1LTT HA3 HA3 H 0 1 N N N N Y N -0.673 -1.801 0.327  -0.167 -1.125 -0.890 HA3 A1LTT 11 
+A1LTT HXT HXT H 0 1 N Y N N Y Y -2.569 1.093  0.651  3.342  -0.539 -0.000 HXT A1LTT 12 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LTT C1  O1  DOUB N N 1  
+A1LTT C1  N   SING N N 2  
+A1LTT N   CA  SING N N 3  
+A1LTT CA  C   SING N N 4  
+A1LTT C   OXT SING N N 5  
+A1LTT C   O   DOUB N N 6  
+A1LTT C1  H1  SING N N 7  
+A1LTT N   H   SING N N 8  
+A1LTT CA  HA2 SING N N 9  
+A1LTT CA  HA3 SING N N 10 
+A1LTT OXT HXT SING N N 11 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LTT InChI            InChI                1.06  'InChI=1S/C3H5NO3/c5-2-4-1-3(6)7/h2H,1H2,(H,4,5)(H,6,7)' 
+A1LTT InChIKey         InChI                1.06  UGJBHEZMOKVTIM-UHFFFAOYSA-N                              
+A1LTT SMILES_CANONICAL CACTVS               3.385 'OC(=O)CNC=O'                                            
+A1LTT SMILES           CACTVS               3.385 'OC(=O)CNC=O'                                            
+A1LTT SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(C(=O)O)NC=O'                                          
+A1LTT SMILES           'OpenEye OEToolkits' 2.0.7 'C(C(=O)O)NC=O'                                          
+# 
+_pdbx_chem_comp_identifier.comp_id           A1LTT 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-formamidoethanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LTT 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LTT 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LTT 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      A1LTT 
+_pdbx_chem_comp_synonyms.name         '2-formamidoethanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

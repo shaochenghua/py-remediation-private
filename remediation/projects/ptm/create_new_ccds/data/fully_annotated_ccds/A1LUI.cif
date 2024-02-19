@@ -1,0 +1,149 @@
+data_A1LUI
+# 
+_chem_comp.id                                    A1LUI 
+_chem_comp.name                                  N-METHYL-TYROSINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C10 H13 N O3' 
+_chem_comp.mon_nstd_parent_comp_id               TYR 
+_chem_comp.pdbx_synonyms                         '3-(4-hydroxyphenyl)-2-(methylamino)propanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        195.215 
+_chem_comp.one_letter_code                       Y 
+_chem_comp.three_letter_code                     A1LUI 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LUI C1  C1  C 0 1 N N N N N N -2.300 1.424  -1.729 1.766  2.247  1.068  C1  A1LUI 1  
+A1LUI N   N   N 0 1 N N N Y Y N -1.723 0.773  -0.546 1.442  1.413  -0.097 N   A1LUI 2  
+A1LUI CA  CA  C 0 1 N N S N Y N -1.428 -0.652 -0.714 1.611  -0.013 0.213  CA  A1LUI 3  
+A1LUI CB  CB  C 0 1 N N N N N N -0.549 -1.111 0.451  0.722  -0.845 -0.713 CB  A1LUI 4  
+A1LUI CG  CG  C 0 1 Y N N N N N 0.827  -0.456 0.472  -0.726 -0.544 -0.423 CG  A1LUI 5  
+A1LUI CD1 CD1 C 0 1 Y N N N N N 1.818  -0.834 -0.432 -1.368 0.475  -1.103 CD1 A1LUI 6  
+A1LUI CE1 CE1 C 0 1 Y N N N N N 3.074  -0.242 -0.418 -2.695 0.754  -0.839 CE1 A1LUI 7  
+A1LUI CZ  CZ  C 0 1 Y N N N N N 3.361  0.748  0.510  -3.384 0.010  0.108  CZ  A1LUI 8  
+A1LUI OH  OH  O 0 1 N N N N N N 4.594  1.334  0.528  -4.689 0.282  0.370  OH  A1LUI 9  
+A1LUI CE2 CE2 C 0 1 Y N N N N N 2.390  1.140  1.419  -2.737 -1.012 0.788  CE2 A1LUI 10 
+A1LUI CD2 CD2 C 0 1 Y N N N N N 1.138  0.541  1.396  -1.411 -1.290 0.517  CD2 A1LUI 11 
+A1LUI C   C   C 0 1 N N N N Y Y -2.683 -1.517 -0.792 3.053  -0.403 0.009  C   A1LUI 12 
+A1LUI OXT OXT O 0 1 N Y N N Y Y -3.491 -1.334 0.226  3.444  -1.668 0.234  OXT A1LUI 13 
+A1LUI O   O   O 0 1 N N N N Y Y -2.889 -2.285 -1.706 3.856  0.421  -0.356 O   A1LUI 14 
+A1LUI H1  H1  H 0 1 N N N N N N -2.487 2.486  -1.510 1.633  3.298  0.811  H1  A1LUI 15 
+A1LUI H2  H2  H 0 1 N Y N N N N -1.598 1.342  -2.572 1.106  1.988  1.895  H2  A1LUI 16 
+A1LUI H3  H3  H 0 1 N N N N N N -3.248 0.932  -1.992 2.802  2.074  1.362  H3  A1LUI 17 
+A1LUI H   H   H 0 1 N N N Y Y N -0.870 1.243  -0.317 0.508  1.602  -0.428 H   A1LUI 18 
+A1LUI HA  HA  H 0 1 N N N N Y N -0.859 -0.790 -1.645 1.328  -0.196 1.250  HA  A1LUI 19 
+A1LUI HB2 HB2 H 0 1 N N N N N N -1.064 -0.868 1.392  0.945  -0.597 -1.751 HB2 A1LUI 20 
+A1LUI HB3 HB3 H 0 1 N N N N N N -0.415 -2.200 0.377  0.913  -1.905 -0.544 HB3 A1LUI 21 
+A1LUI HD1 HD1 H 0 1 N N N N N N 1.605  -1.604 -1.159 -0.831 1.054  -1.840 HD1 A1LUI 22 
+A1LUI HE1 HE1 H 0 1 N N N N N N 3.826  -0.552 -1.128 -3.196 1.550  -1.369 HE1 A1LUI 23 
+A1LUI HH  HH  H 0 1 N N N N N N 4.625  1.986  1.218  -5.312 -0.212 -0.182 HH  A1LUI 24 
+A1LUI HE2 HE2 H 0 1 N N N N N N 2.608  1.910  2.144  -3.271 -1.592 1.526  HE2 A1LUI 25 
+A1LUI HD2 HD2 H 0 1 N N N N N N 0.389  0.854  2.109  -0.909 -2.089 1.043  HD2 A1LUI 26 
+A1LUI HXT HXT H 0 1 N Y N N Y Y -4.253 -1.894 0.131  4.378  -1.870 0.090  HXT A1LUI 27 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LUI C1  N   SING N N 1  
+A1LUI N   CA  SING N N 2  
+A1LUI CA  CB  SING N N 3  
+A1LUI CB  CG  SING N N 4  
+A1LUI CG  CD1 DOUB Y N 5  
+A1LUI CD1 CE1 SING Y N 6  
+A1LUI CE1 CZ  DOUB Y N 7  
+A1LUI CZ  OH  SING N N 8  
+A1LUI CZ  CE2 SING Y N 9  
+A1LUI CE2 CD2 DOUB Y N 10 
+A1LUI CA  C   SING N N 11 
+A1LUI C   OXT SING N N 12 
+A1LUI C   O   DOUB N N 13 
+A1LUI CG  CD2 SING Y N 14 
+A1LUI C1  H1  SING N N 15 
+A1LUI C1  H2  SING N N 16 
+A1LUI C1  H3  SING N N 17 
+A1LUI N   H   SING N N 18 
+A1LUI CA  HA  SING N N 19 
+A1LUI CB  HB2 SING N N 20 
+A1LUI CB  HB3 SING N N 21 
+A1LUI CD1 HD1 SING N N 22 
+A1LUI CE1 HE1 SING N N 23 
+A1LUI OH  HH  SING N N 24 
+A1LUI CE2 HE2 SING N N 25 
+A1LUI CD2 HD2 SING N N 26 
+A1LUI OXT HXT SING N N 27 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LUI InChI            InChI                1.06  'InChI=1S/C10H13NO3/c1-11-9(10(13)14)6-7-2-4-8(12)5-3-7/h2-5,9,11-12H,6H2,1H3,(H,13,14)/t9-/m0/s1' 
+A1LUI InChIKey         InChI                1.06  AXDLCFOOGCNDST-VIFPVBQESA-N                                                                        
+A1LUI SMILES_CANONICAL CACTVS               3.385 'CN[C@@H](Cc1ccc(O)cc1)C(O)=O'                                                                     
+A1LUI SMILES           CACTVS               3.385 'CN[CH](Cc1ccc(O)cc1)C(O)=O'                                                                       
+A1LUI SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CNC(Cc1ccc(cc1)O)C(=O)O'                                                                          
+A1LUI SMILES           'OpenEye OEToolkits' 2.0.7 'CNC(Cc1ccc(cc1)O)C(=O)O'                                                                          
+# 
+_pdbx_chem_comp_identifier.comp_id           A1LUI 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '3-(4-hydroxyphenyl)-2-(methylamino)propanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LUI 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUI 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUI 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      A1LUI 
+_pdbx_chem_comp_synonyms.name         '3-(4-hydroxyphenyl)-2-(methylamino)propanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

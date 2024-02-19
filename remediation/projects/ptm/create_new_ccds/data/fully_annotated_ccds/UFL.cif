@@ -1,0 +1,144 @@
+data_UFL
+# 
+_chem_comp.id                                    UFL 
+_chem_comp.name                                  '({[(4S)-4-amino-4-carboxybutyl]amino}methylidene)azanium' 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C6 H14 N3 O2' 
+_chem_comp.mon_nstd_parent_comp_id               ARG 
+_chem_comp.pdbx_synonyms                         '[(4-azanyl-5-oxidanyl-5-oxidanylidene-pentyl)amino]methylideneazanium' 
+_chem_comp.pdbx_formal_charge                    1 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        160.194 
+_chem_comp.one_letter_code                       R 
+_chem_comp.three_letter_code                     UFL 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+UFL N    N    N 0 1 N N N Y Y N 3.043  -1.008 0.478  1.858  1.795  0.180  N    UFL 1  
+UFL CA   CA   C 0 1 N N S N Y N 2.229  0.002  -0.202 1.855  0.357  0.478  CA   UFL 2  
+UFL CB   CB   C 0 1 N N N N N N 0.802  0.065  0.361  0.681  -0.310 -0.241 CB   UFL 3  
+UFL CG   CG   C 0 1 N N N N N N -0.019 -1.195 0.128  -0.635 0.224  0.328  CG   UFL 4  
+UFL CD   CD   C 0 1 N N N N N N -1.484 -1.001 0.493  -1.810 -0.443 -0.391 CD   UFL 5  
+UFL NE   NE   N 0 1 N N N N N N -2.204 -0.193 -0.485 -3.070 0.068  0.154  NE   UFL 6  
+UFL CZ   CZ   C 0 1 N N N N N N -3.464 0.168  -0.390 -4.264 -0.388 -0.338 CZ   UFL 7  
+UFL NH1  NH1  N 1 1 N N N N N N -4.109 0.895  -1.271 -5.377 0.064  0.143  NH1  UFL 8  
+UFL C    C    C 0 1 N N N N Y Y 2.891  1.371  -0.138 3.148  -0.257 0.005  C    UFL 9  
+UFL OXT  OXT  O 0 1 N N N N Y Y 3.094  1.774  1.094  3.554  -1.434 0.505  OXT  UFL 10 
+UFL O    O    O 0 1 N N N N Y Y 3.193  2.009  -1.123 3.818  0.311  -0.824 O    UFL 11 
+UFL H    H    H 0 1 N N N Y Y N 3.962  -1.017 0.083  1.950  1.959  -0.811 H    UFL 12 
+UFL H2   H2   H 0 1 N N N Y Y N 3.101  -0.789 1.452  1.030  2.242  0.545  H2   UFL 13 
+UFL HA   HA   H 0 1 N N N N Y N 2.150  -0.278 -1.263 1.755  0.209  1.553  HA   UFL 14 
+UFL HB2  HB2  H 0 1 N N N N N N 0.867  0.238  1.445  0.733  -0.087 -1.306 HB2  UFL 15 
+UFL HB3  HB3  H 0 1 N N N N N N 0.281  0.909  -0.115 0.729  -1.389 -0.093 HB3  UFL 16 
+UFL HG2  HG2  H 0 1 N N N N N N 0.048  -1.470 -0.935 -0.687 0.001  1.394  HG2  UFL 17 
+UFL HG3  HG3  H 0 1 N N N N N N 0.395  -2.007 0.744  -0.684 1.303  0.180  HG3  UFL 18 
+UFL HD2  HD2  H 0 1 N N N N N N -1.965 -1.988 0.557  -1.758 -0.220 -1.456 HD2  UFL 19 
+UFL HD3  HD3  H 0 1 N N N N N N -1.540 -0.502 1.472  -1.761 -1.522 -0.242 HD3  UFL 20 
+UFL HE   HE   H 0 1 N N N N N N -1.698 0.111  -1.293 -3.059 0.730  0.864  HE   UFL 21 
+UFL H11  H11  H 0 1 N Y N N N N -4.011 -0.159 0.482  -4.277 -1.124 -1.128 H11  UFL 22 
+UFL HH11 HH11 H 0 0 N N N N N N -5.071 1.125  -1.121 -5.365 0.725  0.853  HH11 UFL 23 
+UFL HH12 HH12 H 0 0 N N N N N N -3.639 1.219  -2.092 -6.222 -0.259 -0.206 HH12 UFL 24 
+UFL HXT  HXT  H 0 1 N N N N Y Y 3.507  2.629  1.084  4.390  -1.788 0.171  HXT  UFL 25 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+UFL N   CA   SING N N 1  
+UFL CA  CB   SING N N 2  
+UFL CB  CG   SING N N 3  
+UFL CG  CD   SING N N 4  
+UFL CD  NE   SING N N 5  
+UFL NE  CZ   SING N N 6  
+UFL CZ  NH1  DOUB N N 7  
+UFL CA  C    SING N N 8  
+UFL C   OXT  SING N N 9  
+UFL C   O    DOUB N N 10 
+UFL N   H    SING N N 11 
+UFL N   H2   SING N N 12 
+UFL CA  HA   SING N N 13 
+UFL CB  HB2  SING N N 14 
+UFL CB  HB3  SING N N 15 
+UFL CG  HG2  SING N N 16 
+UFL CG  HG3  SING N N 17 
+UFL CD  HD2  SING N N 18 
+UFL CD  HD3  SING N N 19 
+UFL NE  HE   SING N N 20 
+UFL CZ  H11  SING N N 21 
+UFL NH1 HH11 SING N N 22 
+UFL NH1 HH12 SING N N 23 
+UFL OXT HXT  SING N N 24 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+UFL InChI            InChI                1.06  'InChI=1S/C6H13N3O2/c7-4-9-3-1-2-5(8)6(10)11/h4-5H,1-3,8H2,(H2,7,9)(H,10,11)/p+1/t5-/m0/s1' 
+UFL InChIKey         InChI                1.06  NYSVAXMPMBUVHF-YFKPBYRVSA-O                                                                 
+UFL SMILES_CANONICAL CACTVS               3.385 'N[C@@H](CCCNC=[NH2+])C(O)=O'                                                               
+UFL SMILES           CACTVS               3.385 'N[CH](CCCNC=[NH2+])C(O)=O'                                                                 
+UFL SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(CC(C(=O)O)N)CNC=[NH2+]'                                                                  
+UFL SMILES           'OpenEye OEToolkits' 2.0.7 'C(CC(C(=O)O)N)CNC=[NH2+]'                                                                  
+# 
+_pdbx_chem_comp_identifier.comp_id           UFL 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '[(4-azanyl-5-oxidanyl-5-oxidanylidene-pentyl)amino]methylideneazanium' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+UFL 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+UFL 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+UFL 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 2AAF.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      UFL 
+_pdbx_chem_comp_synonyms.name         '[(4-azanyl-5-oxidanyl-5-oxidanylidene-pentyl)amino]methylideneazanium' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

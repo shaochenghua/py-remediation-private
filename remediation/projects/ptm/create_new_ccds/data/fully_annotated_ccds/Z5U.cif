@@ -1,0 +1,142 @@
+data_Z5U
+# 
+_chem_comp.id                                    Z5U 
+_chem_comp.name                                  'O-ACETYL-GLUTAMIC ACID' 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C7 H11 N O5' 
+_chem_comp.mon_nstd_parent_comp_id               GLU 
+_chem_comp.pdbx_synonyms                         '5-acetyloxy-2-azanyl-5-oxidanylidene-pentanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        189.166 
+_chem_comp.one_letter_code                       E 
+_chem_comp.three_letter_code                     Z5U 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+Z5U C1   C1   C 0 1 N N N N N N 3.351  1.743  -1.274 5.058  -0.512 0.270  C1   Z5U 1  
+Z5U C2   C2   C 0 1 N N N N N N 3.247  0.378  -0.687 3.696  0.071  -0.007 C2   Z5U 2  
+Z5U O1   O1   O 0 1 N N N N N N 4.126  -0.446 -0.700 3.598  1.151  -0.539 O1   Z5U 3  
+Z5U OE1  OE1  O 0 1 N N N N N N 2.012  0.181  -0.126 2.590  -0.612 0.339  OE1  Z5U 4  
+Z5U CD   CD   C 0 1 N N N N N N 1.537  -0.955 0.514  1.406  -0.036 0.064  CD   Z5U 5  
+Z5U OE2  OE2  O 0 1 N N N N N N 2.174  -1.953 0.666  1.371  1.047  -0.470 OE2  Z5U 6  
+Z5U CG   CG   C 0 1 N N N N N N 0.123  -0.762 0.986  0.123  -0.741 0.423  CG   Z5U 7  
+Z5U CB   CB   C 0 1 N N N N N N -0.872 -0.515 -0.144 -1.068 0.124  0.005  CB   Z5U 8  
+Z5U CA   CA   C 0 1 N N S N Y N -2.339 -0.719 0.256  -2.370 -0.592 0.369  CA   Z5U 9  
+Z5U N    N    N 0 1 N N N Y Y N -3.200 -0.799 -0.925 -2.489 -1.825 -0.421 N    Z5U 10 
+Z5U C    C    C 0 1 N N N N Y Y -2.794 0.383  1.206  -3.540 0.310  0.071  C    Z5U 11 
+Z5U OXT  OXT  O 0 1 N Y N N Y Y -2.605 0.071  2.467  -3.874 1.283  0.933  OXT  Z5U 12 
+Z5U O    O    O 0 1 N N N N Y Y -3.272 1.430  0.829  -4.177 0.158  -0.944 O    Z5U 13 
+Z5U H1   H1   H 0 1 N N N N N N 4.349  1.877  -1.717 5.826  0.179  -0.077 H1   Z5U 14 
+Z5U H201 H201 H 0 0 N N N N N N 2.584  1.866  -2.053 5.173  -0.674 1.342  H201 Z5U 15 
+Z5U H3   H3   H 0 1 N N N N N N 3.196  2.494  -0.485 5.161  -1.462 -0.254 H3   Z5U 16 
+Z5U HG2  HG2  H 0 1 N N N N N N -0.188 -1.666 1.531  0.077  -1.698 -0.097 HG2  Z5U 17 
+Z5U HG3  HG3  H 0 1 N N N N N N 0.099  0.103  1.666  0.090  -0.910 1.499  HG3  Z5U 18 
+Z5U HB2  HB2  H 0 1 N N N N N N -0.750 0.522  -0.491 -1.022 1.081  0.525  HB2  Z5U 19 
+Z5U HB3  HB3  H 0 1 N N N N N N -0.639 -1.207 -0.967 -1.035 0.293  -1.071 HB3  Z5U 20 
+Z5U HA   HA   H 0 1 N N N N Y N -2.404 -1.674 0.798  -2.364 -0.841 1.431  HA   Z5U 21 
+Z5U H    H    H 0 1 N N N Y Y N -4.149 -0.932 -0.638 -2.497 -1.621 -1.410 H    Z5U 22 
+Z5U H2   H2   H 0 1 N Y N Y Y N -3.126 0.049  -1.449 -1.751 -2.474 -0.192 H2   Z5U 23 
+Z5U HXT  HXT  H 0 1 N Y N N Y Y -2.899 0.787  3.018  -4.631 1.837  0.699  HXT  Z5U 24 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+Z5U C1  C2   SING N N 1  
+Z5U C2  O1   DOUB N N 2  
+Z5U C2  OE1  SING N N 3  
+Z5U OE1 CD   SING N N 4  
+Z5U CD  OE2  DOUB N N 5  
+Z5U CD  CG   SING N N 6  
+Z5U CG  CB   SING N N 7  
+Z5U CB  CA   SING N N 8  
+Z5U CA  N    SING N N 9  
+Z5U CA  C    SING N N 10 
+Z5U C   OXT  SING N N 11 
+Z5U C   O    DOUB N N 12 
+Z5U C1  H1   SING N N 13 
+Z5U C1  H201 SING N N 14 
+Z5U C1  H3   SING N N 15 
+Z5U CG  HG2  SING N N 16 
+Z5U CG  HG3  SING N N 17 
+Z5U CB  HB2  SING N N 18 
+Z5U CB  HB3  SING N N 19 
+Z5U CA  HA   SING N N 20 
+Z5U N   H    SING N N 21 
+Z5U N   H2   SING N N 22 
+Z5U OXT HXT  SING N N 23 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+Z5U InChI            InChI                1.06  'InChI=1S/C7H11NO5/c1-4(9)13-6(10)3-2-5(8)7(11)12/h5H,2-3,8H2,1H3,(H,11,12)/t5-/m0/s1' 
+Z5U InChIKey         InChI                1.06  FBCSEFYXPQJLFW-YFKPBYRVSA-N                                                            
+Z5U SMILES_CANONICAL CACTVS               3.385 'CC(=O)OC(=O)CC[C@H](N)C(O)=O'                                                         
+Z5U SMILES           CACTVS               3.385 'CC(=O)OC(=O)CC[CH](N)C(O)=O'                                                          
+Z5U SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CC(=O)OC(=O)CCC(C(=O)O)N'                                                             
+Z5U SMILES           'OpenEye OEToolkits' 2.0.7 'CC(=O)OC(=O)CCC(C(=O)O)N'                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           Z5U 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '5-acetyloxy-2-azanyl-5-oxidanylidene-pentanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+Z5U 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+Z5U 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+Z5U 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 4EU6.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      Z5U 
+_pdbx_chem_comp_synonyms.name         '5-acetyloxy-2-azanyl-5-oxidanylidene-pentanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

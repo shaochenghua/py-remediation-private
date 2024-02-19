@@ -1,0 +1,143 @@
+data_ZSH
+# 
+_chem_comp.id                                    ZSH 
+_chem_comp.name                                  3,3-DIMETHYL-METHIONINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C7 H15 N O2 S" 
+_chem_comp.mon_nstd_parent_comp_id               MET 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        177.264 
+_chem_comp.one_letter_code                       M 
+_chem_comp.three_letter_code                     ZSH 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZSH CE  CE  C 0 1 N N N N N N 3.447  0.737  0.961  4.132  -0.441 0.451  CE  ZSH 1  
+ZSH SD  SD  S 0 1 N N N N N N 1.810  0.144  1.410  2.700  0.374  -0.309 SD  ZSH 2  
+ZSH CG  CG  C 0 1 N N N N N N 1.147  -0.270 -0.218 1.293  -0.425 0.510  CG  ZSH 3  
+ZSH CB  CB  C 0 1 N N N N N N -0.328 -0.719 -0.250 -0.012 0.162  -0.030 CB  ZSH 4  
+ZSH C4  C4  C 0 1 N N N N N N -0.658 -0.987 -1.726 -0.048 1.666  0.247  C4  ZSH 5  
+ZSH C5  C5  C 0 1 N N N N N N -0.447 -2.060 0.490  -0.095 -0.081 -1.538 C5  ZSH 6  
+ZSH CA  CA  C 0 1 N N S N Y N -1.335 0.299  0.373  -1.199 -0.512 0.661  CA  ZSH 7  
+ZSH N   N   N 0 1 N N N Y Y N -2.724 -0.175 0.299  -1.165 -1.956 0.395  N   ZSH 8  
+ZSH C   C   C 0 1 N N N N Y Y -1.207 1.710  -0.203 -2.485 0.066  0.129  C   ZSH 9  
+ZSH OXT OXT O 0 1 N Y N N Y Y -0.379 2.465  0.481  -2.931 1.246  0.588  OXT ZSH 10 
+ZSH O   O   O 0 1 N N N N Y Y -1.810 2.079  -1.186 -3.115 -0.532 -0.711 O   ZSH 11 
+ZSH HE1 HE1 H 0 1 N N N N N N 3.991  1.036  1.869  4.120  -0.267 1.527  HE1 ZSH 12 
+ZSH HE2 HE2 H 0 1 N N N N N N 4.000  -0.065 0.449  4.086  -1.512 0.255  HE2 ZSH 13 
+ZSH HE3 HE3 H 0 1 N N N N N N 3.352  1.603  0.289  5.049  -0.033 0.027  HE3 ZSH 14 
+ZSH HG2 HG2 H 0 1 N N N N N N 1.242  0.620  -0.857 1.319  -1.497 0.313  HG2 ZSH 15 
+ZSH HG3 HG3 H 0 1 N N N N N N 1.757  -1.086 -0.633 1.352  -0.252 1.585  HG3 ZSH 16 
+ZSH H6  H6  H 0 1 N N N N N N -1.705 -1.313 -1.815 0.798  2.147  -0.246 H6  ZSH 17 
+ZSH H7  H7  H 0 1 N N N N N N -0.511 -0.065 -2.308 -0.978 2.085  -0.138 H7  ZSH 18 
+ZSH H8  H8  H 0 1 N N N N N N 0.005  -1.775 -2.113 0.011  1.840  1.321  H8  ZSH 19 
+ZSH H9  H9  H 0 1 N N N N N N -1.495 -2.395 0.477  -0.070 -1.153 -1.736 H9  ZSH 20 
+ZSH H10 H10 H 0 1 N N N N N N 0.184  -2.811 -0.008 -1.025 0.337  -1.923 H10 ZSH 21 
+ZSH H11 H11 H 0 1 N N N N N N -0.116 -1.935 1.531  0.750  0.399  -2.031 H11 ZSH 22 
+ZSH HA  HA  H 0 1 N N N N Y N -1.074 0.373  1.439  -1.140 -0.339 1.735  HA  ZSH 23 
+ZSH H   H   H 0 1 N N N Y Y N -3.331 0.506  0.708  -1.901 -2.433 0.893  H   ZSH 24 
+ZSH H2  H2  H 0 1 N Y N Y Y N -2.978 -0.316 -0.658 -1.219 -2.143 -0.595 H2  ZSH 25 
+ZSH HXT HXT H 0 1 N Y N N Y Y -0.335 3.327  0.084  -3.760 1.577  0.216  HXT ZSH 26 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZSH CE  SD  SING N N 1  
+ZSH SD  CG  SING N N 2  
+ZSH CG  CB  SING N N 3  
+ZSH CB  C4  SING N N 4  
+ZSH CB  C5  SING N N 5  
+ZSH CB  CA  SING N N 6  
+ZSH CA  N   SING N N 7  
+ZSH CA  C   SING N N 8  
+ZSH C   OXT SING N N 9  
+ZSH C   O   DOUB N N 10 
+ZSH CE  HE1 SING N N 11 
+ZSH CE  HE2 SING N N 12 
+ZSH CE  HE3 SING N N 13 
+ZSH CG  HG2 SING N N 14 
+ZSH CG  HG3 SING N N 15 
+ZSH C4  H6  SING N N 16 
+ZSH C4  H7  SING N N 17 
+ZSH C4  H8  SING N N 18 
+ZSH C5  H9  SING N N 19 
+ZSH C5  H10 SING N N 20 
+ZSH C5  H11 SING N N 21 
+ZSH CA  HA  SING N N 22 
+ZSH N   H   SING N N 23 
+ZSH N   H2  SING N N 24 
+ZSH OXT HXT SING N N 25 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZSH InChI            InChI                1.06  "InChI=1S/C7H15NO2S/c1-7(2,4-11-3)5(8)6(9)10/h5H,4,8H2,1-3H3,(H,9,10)/t5-/m1/s1" 
+ZSH InChIKey         InChI                1.06  RNSHKKUEVWCMDF-RXMQYKEDSA-N                                                      
+ZSH SMILES_CANONICAL CACTVS               3.385 "CSCC(C)(C)[C@H](N)C(O)=O"                                                       
+ZSH SMILES           CACTVS               3.385 "CSCC(C)(C)[CH](N)C(O)=O"                                                        
+ZSH SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C)(CSC)C(C(=O)O)N"                                                           
+ZSH SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C)(CSC)C(C(=O)O)N"                                                           
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZSH "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-azanyl-3,3-dimethyl-4-methylsulfanyl-butanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZSH "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZSH "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZSH "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZSH "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

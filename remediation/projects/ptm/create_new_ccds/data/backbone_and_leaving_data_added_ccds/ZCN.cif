@@ -1,0 +1,160 @@
+data_ZCN
+# 
+_chem_comp.id                                    ZCN 
+_chem_comp.name                                  N-BENZOYL-LEUCINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C13 H17 N O3" 
+_chem_comp.mon_nstd_parent_comp_id               LEU 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        235.279 
+_chem_comp.one_letter_code                       L 
+_chem_comp.three_letter_code                     ZCN 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5DZK 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZCN CD1  CD1  C 0 1 N N N N N N -3.043 -1.569 0.836  -3.325 2.940  -0.627 CD1  ZCN 1  
+ZCN CG   CG   C 0 1 N N N N N N -2.486 -0.155 0.905  -2.434 1.925  0.092  CG   ZCN 2  
+ZCN CD2  CD2  C 0 1 N N N N N N -3.414 0.741  1.710  -2.788 1.898  1.580  CD2  ZCN 3  
+ZCN CB   CB   C 0 1 N N N N N N -2.245 0.424  -0.488 -2.655 0.536  -0.510 CB   ZCN 4  
+ZCN CA   CA   C 0 1 N N S N Y N -1.063 -0.174 -1.257 -1.667 -0.453 0.112  CA   ZCN 5  
+ZCN N    N    N 0 1 N N N Y Y N 0.213  0.067  -0.595 -0.299 -0.066 -0.244 N    ZCN 6  
+ZCN C6   C6   C 0 1 N N N N N N 1.337  -0.630 -0.839 0.731  -0.431 0.544  C6   ZCN 7  
+ZCN O1   O1   O 0 1 N N N N N N 1.381  -1.558 -1.647 0.526  -1.082 1.550  O1   ZCN 8  
+ZCN C7   C7   C 0 1 Y N N N N N 2.571  -0.222 -0.086 2.111  -0.040 0.185  C7   ZCN 9  
+ZCN C8   C8   C 0 1 Y N N N N N 3.015  1.098  -0.094 3.181  -0.417 0.999  C8   ZCN 10 
+ZCN C9   C9   C 0 1 Y N N N N N 4.158  1.458  0.608  4.466  -0.049 0.658  C9   ZCN 11 
+ZCN C10  C10  C 0 1 Y N N N N N 4.864  0.508  1.323  4.696  0.691  -0.488 C10  ZCN 12 
+ZCN C11  C11  C 0 1 Y N N N N N 4.429  -0.805 1.337  3.640  1.068  -1.299 C11  ZCN 13 
+ZCN C12  C12  C 0 1 Y N N N N N 3.288  -1.171 0.637  2.351  0.702  -0.973 C12  ZCN 14 
+ZCN C    C    C 0 1 N N N N Y Y -1.038 0.372  -2.682 -1.948 -1.839 -0.409 C    ZCN 15 
+ZCN OXT  OXT  O 0 1 N Y N N Y Y -1.747 -0.360 -3.503 -3.147 -2.404 -0.199 OXT  ZCN 16 
+ZCN O    O    O 0 1 N N N N Y Y -0.433 1.370  -3.000 -1.094 -2.442 -1.015 O    ZCN 17 
+ZCN HD11 HD11 H 0 0 N N N N N N -2.361 -2.204 0.251  -3.233 3.912  -0.142 HD11 ZCN 18 
+ZCN HD12 HD12 H 0 0 N N N N N N -3.140 -1.975 1.854  -3.014 3.023  -1.669 HD12 ZCN 19 
+ZCN HD13 HD13 H 0 0 N N N N N N -4.031 -1.551 0.353  -4.362 2.609  -0.582 HD13 ZCN 20 
+ZCN HG   HG   H 0 1 N N N N N N -1.518 -0.197 1.426  -1.388 2.210  -0.028 HG   ZCN 21 
+ZCN HD21 HD21 H 0 0 N N N N N N -2.998 1.758  1.751  -3.834 1.613  1.699  HD21 ZCN 22 
+ZCN HD22 HD22 H 0 0 N N N N N N -4.404 0.769  1.231  -2.154 1.175  2.092  HD22 ZCN 23 
+ZCN HD23 HD23 H 0 0 N N N N N N -3.512 0.344  2.731  -2.631 2.888  2.009  HD23 ZCN 24 
+ZCN HB2  HB2  H 0 1 N N N N N N -3.155 0.261  -1.085 -3.674 0.209  -0.304 HB2  ZCN 25 
+ZCN HB3  HB3  H 0 1 N N N N N N -2.067 1.504  -0.380 -2.498 0.577  -1.588 HB3  ZCN 26 
+ZCN HA   HA   H 0 1 N N N N Y N -1.224 -1.260 -1.320 -1.777 -0.443 1.196  HA   ZCN 27 
+ZCN H    H    H 0 1 N N N Y Y N 0.255  0.799  0.085  -0.136 0.453  -1.047 H    ZCN 28 
+ZCN H12  H12  H 0 1 N N N N N N 2.468  1.846  -0.649 3.002  -0.994 1.894  H12  ZCN 29 
+ZCN H13  H13  H 0 1 N N N N N N 4.497  2.483  0.595  5.294  -0.340 1.287  H13  ZCN 30 
+ZCN H14  H14  H 0 1 N N N N N N 5.752  0.790  1.869  5.704  0.977  -0.750 H14  ZCN 31 
+ZCN H15  H15  H 0 1 N N N N N N 4.979  -1.548 1.895  3.826  1.646  -2.193 H15  ZCN 32 
+ZCN H16  H16  H 0 1 N N N N N N 2.954  -2.198 0.653  1.528  0.993  -1.609 H16  ZCN 33 
+ZCN HXT  HXT  H 0 1 N Y N N Y Y -1.709 0.015  -4.375 -3.281 -3.295 -0.552 HXT  ZCN 34 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZCN CD1 CG   SING N N 1  
+ZCN CG  CD2  SING N N 2  
+ZCN CG  CB   SING N N 3  
+ZCN CB  CA   SING N N 4  
+ZCN CA  N    SING N N 5  
+ZCN N   C6   SING N N 6  
+ZCN C6  O1   DOUB N N 7  
+ZCN C6  C7   SING N N 8  
+ZCN C7  C8   DOUB Y N 9  
+ZCN C8  C9   SING Y N 10 
+ZCN C9  C10  DOUB Y N 11 
+ZCN C10 C11  SING Y N 12 
+ZCN C11 C12  DOUB Y N 13 
+ZCN CA  C    SING N N 14 
+ZCN C   OXT  SING N N 15 
+ZCN C   O    DOUB N N 16 
+ZCN C7  C12  SING Y N 17 
+ZCN CD1 HD11 SING N N 18 
+ZCN CD1 HD12 SING N N 19 
+ZCN CD1 HD13 SING N N 20 
+ZCN CG  HG   SING N N 21 
+ZCN CD2 HD21 SING N N 22 
+ZCN CD2 HD22 SING N N 23 
+ZCN CD2 HD23 SING N N 24 
+ZCN CB  HB2  SING N N 25 
+ZCN CB  HB3  SING N N 26 
+ZCN CA  HA   SING N N 27 
+ZCN N   H    SING N N 28 
+ZCN C8  H12  SING N N 29 
+ZCN C9  H13  SING N N 30 
+ZCN C10 H14  SING N N 31 
+ZCN C11 H15  SING N N 32 
+ZCN C12 H16  SING N N 33 
+ZCN OXT HXT  SING N N 34 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZCN InChI            InChI                1.06  "InChI=1S/C13H17NO3/c1-9(2)8-11(13(16)17)14-12(15)10-6-4-3-5-7-10/h3-7,9,11H,8H2,1-2H3,(H,14,15)(H,16,17)/t11-/m0/s1" 
+ZCN InChIKey         InChI                1.06  POLGZPYHEPOBFG-NSHDSACASA-N                                                                                           
+ZCN SMILES_CANONICAL CACTVS               3.385 "CC(C)C[C@H](NC(=O)c1ccccc1)C(O)=O"                                                                                   
+ZCN SMILES           CACTVS               3.385 "CC(C)C[CH](NC(=O)c1ccccc1)C(O)=O"                                                                                    
+ZCN SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C)CC(C(=O)O)NC(=O)c1ccccc1"                                                                                       
+ZCN SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C)CC(C(=O)O)NC(=O)c1ccccc1"                                                                                       
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZCN "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-benzamido-4-methyl-pentanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZCN "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZCN "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZCN "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZCN "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

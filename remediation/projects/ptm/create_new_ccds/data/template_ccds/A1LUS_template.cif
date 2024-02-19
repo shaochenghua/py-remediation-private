@@ -1,0 +1,107 @@
+data_A1LUS
+_chem_comp.id                     A1LUS
+_chem_comp.name                   (3R,4R)-3,4-DIHYDROXY-PROLINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id PRO
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        P
+_chem_comp.three_letter_code      A1LUS
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+A1LUS O1  O1  O 0 0 ? N ? N N N -2.065 1.305  1.301  ? ? ? O1  A1LUS 1
+A1LUS CG  CG  C 0 0 ? N ? N N N -1.428 0.591  0.262  ? ? ? CG  A1LUS 2
+A1LUS CD  CD  C 0 0 ? N ? N N N -1.556 -0.907 0.490  ? ? ? CD  A1LUS 3
+A1LUS N   N   N 0 0 ? N ? Y Y N -0.312 -1.486 -0.044 ? ? ? N   A1LUS 4
+A1LUS CA  CA  C 0 0 ? N ? Y N N 0.637  -0.427 -0.431 ? ? ? CA  A1LUS 5
+A1LUS CB  CB  C 0 0 ? N ? N N N 0.087  0.825  0.255  ? ? ? CB  A1LUS 6
+A1LUS O2  O2  O 0 0 ? N ? N N N 0.457  1.958  -0.509 ? ? ? O2  A1LUS 7
+A1LUS C   C   C 0 0 ? N ? Y N Y 2.054  -0.764 0.012  ? ? ? C   A1LUS 8
+A1LUS OXT OXT O 0 0 ? Y ? Y N Y 2.966  -0.310 -0.823 ? ? ? OXT A1LUS 9
+A1LUS O   O   O 0 0 ? N ? Y N Y 2.315  -1.379 1.023  ? ? ? O   A1LUS 10
+A1LUS H1  H1  H 0 0 ? N ? N N N -1.462 1.855  1.612  ? ? ? H1  A1LUS 11
+A1LUS HG2 HG2 H 0 0 ? N ? N N N -1.810 0.848  -0.603 ? ? ? HG2 A1LUS 12
+A1LUS HD2 HD2 H 0 0 ? N ? N N N -1.644 -1.112 1.447  ? ? ? HD2 A1LUS 13
+A1LUS HD3 HD3 H 0 0 ? N ? N N N -2.334 -1.271 0.013  ? ? ? HD3 A1LUS 14
+A1LUS H   H   H 0 0 ? Y ? Y Y N -0.515 -2.050 -0.709 ? ? ? H   A1LUS 15
+A1LUS HA  HA  H 0 0 ? N ? Y N N 0.613  -0.310 -1.414 ? ? ? HA  A1LUS 16
+A1LUS HB2 HB2 H 0 0 ? N ? N N N 0.428  0.904  1.174  ? ? ? HB2 A1LUS 17
+A1LUS H8  H8  H 0 0 ? N ? N N N 0.166  2.618  -0.328 ? ? ? H8  A1LUS 18
+A1LUS HXT HXT H 0 0 ? Y ? Y N Y 3.728  -0.125 -0.148 ? ? ? HXT A1LUS 19
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+A1LUS O1  CG  SING N N 1
+A1LUS CG  CD  SING N N 2
+A1LUS CD  N   SING N N 3
+A1LUS N   CA  SING N N 4
+A1LUS CA  CB  SING N N 5
+A1LUS CB  O2  SING N N 6
+A1LUS CA  C   SING N N 7
+A1LUS C   OXT SING N N 8
+A1LUS C   O   DOUB N N 9
+A1LUS CG  CB  SING N N 10
+A1LUS O1  H1  SING N N 11
+A1LUS CG  HG2 SING N N 12
+A1LUS CD  HD2 SING N N 13
+A1LUS CD  HD3 SING N N 14
+A1LUS N   H   SING N N 15
+A1LUS CA  HA  SING N N 16
+A1LUS CB  HB2 SING N N 17
+A1LUS O2  H8  SING N N 18
+A1LUS OXT HXT SING N N 19
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+A1LUS "Create component"   2024-01-22 PDBE MGB ?
+A1LUS "Modify descriptor"  2024-01-22 PDBE MGB ?
+A1LUS "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+A1LUS "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

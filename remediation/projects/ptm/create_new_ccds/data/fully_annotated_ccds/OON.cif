@@ -1,0 +1,156 @@
+data_OON
+# 
+_chem_comp.id                                    OON 
+_chem_comp.name                                  'DICYCLOPENTYL DISULFIDE' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C10 H18 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         '(cyclopentyldisulfanyl)cyclopentane' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        202.380 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     OON 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+OON C1  C1  C 0 1 N N N N N N -3.749 1.430  0.991  -3.962 1.084  -0.577 C1  OON 1  
+OON C2  C2  C 0 1 N N N N N N -4.113 0.061  0.473  -4.284 -0.408 -0.801 C2  OON 2  
+OON C3  C3  C 0 1 N N N N N N -2.879 -0.825 0.632  -2.962 -1.174 -0.620 C3  OON 3  
+OON C4  C4  C 0 1 N N N N N N -1.730 0.157  0.819  -1.883 -0.121 -0.292 C4  OON 4  
+OON C5  C5  C 0 1 N N N N N N -2.346 1.322  1.579  -2.681 1.071  0.293  C5  OON 5  
+OON S1  S1  S 0 1 N N N N N N -0.329 -0.596 1.739  -0.716 -0.768 0.936  S1  OON 6  
+OON S2  S2  S 0 1 N Y N N N N 0.541  -1.706 0.276  0.768  0.646  0.952  S2  OON 7  
+OON C6  C6  C 0 1 N Y N N N N 1.753  -0.502 -0.402 1.844  0.124  -0.412 C6  OON 8  
+OON C7  C7  C 0 1 N Y N N N N 2.975  -0.361 0.495  2.889  1.214  -0.706 C7  OON 9  
+OON C8  C8  C 0 1 N Y N N N N 4.090  0.091  -0.447 4.273  0.573  -0.473 C8  OON 10 
+OON C9  C9  C 0 1 N Y N N N N 3.626  -0.189 -1.855 4.024  -0.945 -0.656 C9  OON 11 
+OON C10 C10 C 0 1 N Y N N N N 2.314  -0.957 -1.741 2.630  -1.142 -0.010 C10 OON 12 
+OON H1  H1  H 0 1 N N N N N N -3.759 2.161  0.169  -3.772 1.580  -1.529 H1  OON 13 
+OON H2  H2  H 0 1 N N N N N N -4.462 1.742  1.768  -4.778 1.575  -0.047 H2  OON 14 
+OON H3  H3  H 0 1 N N N N N N -4.951 -0.352 1.055  -5.015 -0.746 -0.067 H3  OON 15 
+OON H4  H4  H 0 1 N N N N N N -4.398 0.123  -0.588 -4.668 -0.560 -1.809 H4  OON 16 
+OON H5  H5  H 0 1 N N N N N N -2.980 -1.479 1.511  -3.051 -1.885 0.202  H5  OON 17 
+OON H6  H6  H 0 1 N N N N N N -2.723 -1.440 -0.266 -2.705 -1.698 -1.540 H6  OON 18 
+OON H7  H7  H 0 1 N N N N N N -1.338 0.489  -0.154 -1.357 0.180  -1.198 H7  OON 19 
+OON H8  H8  H 0 1 N N N N N N -2.387 1.110  2.658  -2.125 2.001  0.177  H8  OON 20 
+OON H9  H9  H 0 1 N N N N N N -1.776 2.247  1.409  -2.927 0.894  1.340  H9  OON 21 
+OON H10 H10 H 0 1 N Y N N N N 1.230  0.460  -0.504 1.248  -0.073 -1.303 H10 OON 22 
+OON H11 H11 H 0 1 N Y N N N N 2.798  0.391  1.278  2.800  1.547  -1.740 H11 OON 23 
+OON H12 H12 H 0 1 N Y N N N N 3.227  -1.324 0.963  2.750  2.057  -0.029 H12 OON 24 
+OON H13 H13 H 0 1 N Y N N N N 4.278  1.167  -0.319 4.989  0.934  -1.212 H13 OON 25 
+OON H14 H14 H 0 1 N Y N N N N 5.012  -0.470 -0.236 4.626  0.783  0.536  H14 OON 26 
+OON H15 H15 H 0 1 N Y N N N N 3.466  0.755  -2.396 4.001  -1.208 -1.713 H15 OON 27 
+OON H16 H16 H 0 1 N Y N N N N 4.374  -0.795 -2.387 4.780  -1.526 -0.128 H16 OON 28 
+OON H17 H17 H 0 1 N Y N N N N 1.632  -0.695 -2.563 2.717  -1.209 1.074  H17 OON 29 
+OON H18 H18 H 0 1 N Y N N N N 2.492  -2.043 -1.745 2.147  -2.033 -0.411 H18 OON 30 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+OON C1  C2  SING N N 1  
+OON C2  C3  SING N N 2  
+OON C3  C4  SING N N 3  
+OON C4  C5  SING N N 4  
+OON C4  S1  SING N N 5  
+OON S1  S2  SING N N 6  
+OON S2  C6  SING N N 7  
+OON C6  C7  SING N N 8  
+OON C7  C8  SING N N 9  
+OON C8  C9  SING N N 10 
+OON C9  C10 SING N N 11 
+OON C1  C5  SING N N 12 
+OON C6  C10 SING N N 13 
+OON C1  H1  SING N N 14 
+OON C1  H2  SING N N 15 
+OON C2  H3  SING N N 16 
+OON C2  H4  SING N N 17 
+OON C3  H5  SING N N 18 
+OON C3  H6  SING N N 19 
+OON C4  H7  SING N N 20 
+OON C5  H8  SING N N 21 
+OON C5  H9  SING N N 22 
+OON C6  H10 SING N N 23 
+OON C7  H11 SING N N 24 
+OON C7  H12 SING N N 25 
+OON C8  H13 SING N N 26 
+OON C8  H14 SING N N 27 
+OON C9  H15 SING N N 28 
+OON C9  H16 SING N N 29 
+OON C10 H17 SING N N 30 
+OON C10 H18 SING N N 31 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+OON InChI            InChI                1.06  'InChI=1S/C10H18S2/c1-2-6-9(5-1)11-12-10-7-3-4-8-10/h9-10H,1-8H2' 
+OON InChIKey         InChI                1.06  QEJZCKJXVYGWMY-UHFFFAOYSA-N                                       
+OON SMILES_CANONICAL CACTVS               3.385 'C1CCC(C1)SSC2CCCC2'                                              
+OON SMILES           CACTVS               3.385 'C1CCC(C1)SSC2CCCC2'                                              
+OON SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C1CCC(C1)SSC2CCCC2'                                              
+OON SMILES           'OpenEye OEToolkits' 2.0.7 'C1CCC(C1)SSC2CCCC2'                                              
+# 
+_pdbx_chem_comp_identifier.comp_id           OON 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '(cyclopentyldisulfanyl)cyclopentane' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+OON 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+OON 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+OON 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 1A3V.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      OON 
+_pdbx_chem_comp_synonyms.name         '(cyclopentyldisulfanyl)cyclopentane' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

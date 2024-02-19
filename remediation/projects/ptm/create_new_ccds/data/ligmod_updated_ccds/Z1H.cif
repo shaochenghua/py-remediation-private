@@ -1,0 +1,130 @@
+data_Z1H
+# 
+_chem_comp.id                                    Z1H 
+_chem_comp.name                                  2-BROMOACETANILIDE 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C8 H8 Br N O" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        214.059 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     Z1H 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        2PQT 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+Z1H BR1 BR1 BR 0 0 N N N N N N 3.661  -2.240 0.024  -3.042 0.196  -0.116 BR1 Z1H 1  
+Z1H C1  C1  C  0 1 N N N N N N 3.427  -0.319 -0.071 -1.607 -1.082 0.303  C1  Z1H 2  
+Z1H C2  C2  C  0 1 N N N N N N 2.070  0.080  0.446  -0.271 -0.398 0.172  C2  Z1H 3  
+Z1H O1  O1  O  0 1 N N N N N N 1.953  0.665  1.517  -0.216 0.770  -0.151 O1  Z1H 4  
+Z1H N1  N1  N  0 1 N N N N N N 1.026  -0.264 -0.349 0.864  -1.084 0.413  N1  Z1H 5  
+Z1H C3  C3  C  0 1 Y N N N N N -0.356 -0.016 -0.169 2.107  -0.479 0.198  C3  Z1H 6  
+Z1H C4  C4  C  0 1 Y N N N N N -1.264 -1.046 -0.386 2.274  0.876  0.451  C4  Z1H 7  
+Z1H C5  C5  C  0 1 Y N N N N N -2.624 -0.818 -0.219 3.502  1.471  0.238  C5  Z1H 8  
+Z1H C6  C6  C  0 1 Y N N N N N -3.084 0.431  0.152  4.564  0.719  -0.229 C6  Z1H 9  
+Z1H C7  C7  C  0 1 Y N N N N N -2.184 1.457  0.360  4.401  -0.631 -0.483 C7  Z1H 10 
+Z1H C8  C8  C  0 1 Y N N N N N -0.822 1.242  0.197  3.177  -1.233 -0.265 C8  Z1H 11 
+Z1H H1  H1  H  0 1 N N N N N N 4.203  0.169  0.537  -1.731 -1.445 1.324  H1  Z1H 12 
+Z1H H2  H2  H  0 1 N N N N N N 3.524  0.005  -1.118 -1.656 -1.922 -0.389 H2  Z1H 13 
+Z1H H3  H3  H  0 1 N N N N N N 1.267  -0.764 -1.181 0.819  -1.998 0.736  H3  Z1H 14 
+Z1H H4  H4  H  0 1 N N N N N N -0.912 -2.023 -0.684 1.444  1.464  0.815  H4  Z1H 15 
+Z1H H5  H5  H  0 1 N N N N N N -3.327 -1.622 -0.380 3.633  2.525  0.435  H5  Z1H 16 
+Z1H H6  H6  H  0 1 N N N N N N -4.143 0.604  0.279  5.523  1.186  -0.395 H6  Z1H 17 
+Z1H H7  H7  H  0 1 N N N N N N -2.542 2.433  0.651  5.232  -1.215 -0.848 H7  Z1H 18 
+Z1H H8  H8  H  0 1 N N N N N N -0.125 2.052  0.354  3.052  -2.288 -0.459 H8  Z1H 19 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+Z1H BR1 C1 SING N N 1  
+Z1H C1  C2 SING N N 2  
+Z1H C2  O1 DOUB N N 3  
+Z1H C2  N1 SING N N 4  
+Z1H N1  C3 SING N N 5  
+Z1H C3  C4 DOUB Y N 6  
+Z1H C4  C5 SING Y N 7  
+Z1H C5  C6 DOUB Y N 8  
+Z1H C6  C7 SING Y N 9  
+Z1H C7  C8 DOUB Y N 10 
+Z1H C3  C8 SING Y N 11 
+Z1H C1  H1 SING N N 12 
+Z1H C1  H2 SING N N 13 
+Z1H N1  H3 SING N N 14 
+Z1H C4  H4 SING N N 15 
+Z1H C5  H5 SING N N 16 
+Z1H C6  H6 SING N N 17 
+Z1H C7  H7 SING N N 18 
+Z1H C8  H8 SING N N 19 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+Z1H InChI            InChI                1.06  "InChI=1S/C8H8BrNO/c9-6-8(11)10-7-4-2-1-3-5-7/h1-5H,6H2,(H,10,11)" 
+Z1H InChIKey         InChI                1.06  DCPLOIFDMMEBQZ-UHFFFAOYSA-N                                        
+Z1H SMILES_CANONICAL CACTVS               3.385 "BrCC(=O)Nc1ccccc1"                                                
+Z1H SMILES           CACTVS               3.385 "BrCC(=O)Nc1ccccc1"                                                
+Z1H SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "c1ccc(cc1)NC(=O)CBr"                                              
+Z1H SMILES           "OpenEye OEToolkits" 2.0.7 "c1ccc(cc1)NC(=O)CBr"                                              
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+Z1H "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-bromanyl-~{N}-phenyl-ethanamide" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+Z1H "Create component"   2024-01-22 PDBE MGB ?                                                                    
+Z1H "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+Z1H "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+Z1H "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

@@ -1,0 +1,128 @@
+data_ZDI
+_chem_comp.id                     ZDI
+_chem_comp.name                   N-BENZOYL-PROLINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id PRO
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        P
+_chem_comp.three_letter_code      ZDI
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 4PLU
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZDI OXT OXT O 0 0 ? Y ? Y N Y -2.670 -2.489 0.373  ? ? ? OXT ZDI 1
+ZDI C   C   C 0 0 ? N ? Y N Y -2.111 -1.495 -0.273 ? ? ? C   ZDI 2
+ZDI O   O   O 0 0 ? N ? Y N Y -1.638 -1.589 -1.381 ? ? ? O   ZDI 3
+ZDI CA  CA  C 0 0 ? N ? Y N N -2.100 -0.177 0.491  ? ? ? CA  ZDI 4
+ZDI CB  CB  C 0 0 ? N ? N N N -2.936 0.891  -0.233 ? ? ? CB  ZDI 5
+ZDI CG  CG  C 0 0 ? N ? N N N -1.932 1.581  -1.126 ? ? ? CG  ZDI 6
+ZDI CD  CD  C 0 0 ? N ? N N N -0.651 1.625  -0.315 ? ? ? CD  ZDI 7
+ZDI N   N   N 0 0 ? N ? Y Y N -0.775 0.443  0.561  ? ? ? N   ZDI 8
+ZDI C6  C6  C 0 0 ? N ? N N N 0.170  -0.087 1.361  ? ? ? C6  ZDI 9
+ZDI O3  O3  O 0 0 ? N ? N N N -0.076 -0.371 2.531  ? ? ? O3  ZDI 10
+ZDI C7  C7  C 0 0 ? N ? N N N 1.552  -0.320 0.805  ? ? ? C7  ZDI 11
+ZDI C8  C8  C 0 0 ? N ? N N N 2.668  -0.050 1.592  ? ? ? C8  ZDI 12
+ZDI C9  C9  C 0 0 ? N ? N N N 3.944  -0.265 1.090  ? ? ? C9  ZDI 13
+ZDI C10 C10 C 0 0 ? N ? N N N 4.115  -0.754 -0.192 ? ? ? C10 ZDI 14
+ZDI C11 C11 C 0 0 ? N ? N N N 3.010  -1.029 -0.977 ? ? ? C11 ZDI 15
+ZDI C12 C12 C 0 0 ? N ? N N N 1.730  -0.817 -0.483 ? ? ? C12 ZDI 16
+ZDI HXT HXT H 0 0 ? Y ? Y N Y -2.964 -2.215 1.144  ? ? ? HXT ZDI 17
+ZDI HA  HA  H 0 0 ? N ? Y N N -2.460 -0.319 1.401  ? ? ? HA  ZDI 18
+ZDI HB2 HB2 H 0 0 ? N ? N N N -3.664 0.490  -0.766 ? ? ? HB2 ZDI 19
+ZDI HB3 HB3 H 0 0 ? N ? N N N -3.327 1.527  0.411  ? ? ? HB3 ZDI 20
+ZDI HG2 HG2 H 0 0 ? N ? N N N -2.232 2.491  -1.353 ? ? ? HG2 ZDI 21
+ZDI HG3 HG3 H 0 0 ? N ? N N N -1.798 1.074  -1.960 ? ? ? HG3 ZDI 22
+ZDI HD2 HD2 H 0 0 ? N ? N N N -0.592 2.454  0.213  ? ? ? HD2 ZDI 23
+ZDI HD3 HD3 H 0 0 ? N ? N N N 0.140  1.558  -0.896 ? ? ? HD3 ZDI 24
+ZDI H9  H9  H 0 0 ? N ? N N N 2.559  0.285  2.466  ? ? ? H9  ZDI 25
+ZDI H10 H10 H 0 0 ? N ? N N N 4.697  -0.077 1.626  ? ? ? H10 ZDI 26
+ZDI H11 H11 H 0 0 ? N ? N N N 4.984  -0.900 -0.531 ? ? ? H11 ZDI 27
+ZDI H12 H12 H 0 0 ? N ? N N N 3.126  -1.363 -1.852 ? ? ? H12 ZDI 28
+ZDI H13 H13 H 0 0 ? N ? N N N 0.983  -1.006 -1.023 ? ? ? H13 ZDI 29
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZDI OXT C   SING N N 1
+ZDI C   O   DOUB N N 2
+ZDI C   CA  SING N N 3
+ZDI CA  CB  SING N N 4
+ZDI CB  CG  SING N N 5
+ZDI CG  CD  SING N N 6
+ZDI CD  N   SING N N 7
+ZDI N   C6  SING N N 8
+ZDI C6  O3  DOUB N N 9
+ZDI C6  C7  SING N N 10
+ZDI C7  C8  DOUB Y N 11
+ZDI C8  C9  SING Y N 12
+ZDI C9  C10 DOUB Y N 13
+ZDI C10 C11 SING Y N 14
+ZDI C11 C12 DOUB Y N 15
+ZDI CA  N   SING N N 16
+ZDI C7  C12 SING Y N 17
+ZDI OXT HXT SING N N 18
+ZDI CA  HA  SING N N 19
+ZDI CB  HB2 SING N N 20
+ZDI CB  HB3 SING N N 21
+ZDI CG  HG2 SING N N 22
+ZDI CG  HG3 SING N N 23
+ZDI CD  HD2 SING N N 24
+ZDI CD  HD3 SING N N 25
+ZDI C8  H9  SING N N 26
+ZDI C9  H10 SING N N 27
+ZDI C10 H11 SING N N 28
+ZDI C11 H12 SING N N 29
+ZDI C12 H13 SING N N 30
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZDI "Create component"   2024-01-22 PDBE MGB ?
+ZDI "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZDI "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZDI "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

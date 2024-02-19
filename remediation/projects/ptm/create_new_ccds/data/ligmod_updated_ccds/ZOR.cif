@@ -1,0 +1,135 @@
+data_ZOR
+# 
+_chem_comp.id                                    ZOR 
+_chem_comp.name                                  1,2,3,4-tetrahydroquinoline 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C9 H11 N" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        133.190 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZOR 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        2C2Z 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZOR C1  C1  C 0 1 N N N N N N -2.191 0.300  0.469  -2.367 0.655  -0.406 C1  ZOR 1  
+ZOR C2  C2  C 0 1 N N N N N N -2.064 -1.085 -0.120 -2.368 -0.697 0.320  C2  ZOR 2  
+ZOR N1  N1  N 0 1 N N N N N N -0.687 -1.555 -0.063 -1.123 -1.394 -0.028 N1  ZOR 3  
+ZOR C3  C3  C 0 1 Y N N N N N 0.416  -0.708 -0.057 0.080  -0.680 -0.012 C3  ZOR 4  
+ZOR C4  C4  C 0 1 Y N N N N N 1.716  -1.247 -0.002 1.282  -1.377 -0.058 C4  ZOR 5  
+ZOR C5  C5  C 0 1 Y N N N N N 2.810  -0.404 0.007  2.480  -0.690 -0.046 C5  ZOR 6  
+ZOR C6  C6  C 0 1 Y N N N N N 2.643  0.968  -0.032 2.482  0.691  0.011  C6  ZOR 7  
+ZOR C7  C7  C 0 1 Y N N N N N 1.369  1.504  -0.081 1.289  1.386  0.059  C7  ZOR 8  
+ZOR C8  C8  C 0 1 Y N N N N N 0.236  0.691  -0.092 0.083  0.705  0.050  C8  ZOR 9  
+ZOR C9  C9  C 0 1 N N N N N N -1.173 1.247  -0.147 -1.199 1.493  0.112  C9  ZOR 10 
+ZOR H1  H1  H 0 1 N N N N N N -3.204 0.683  0.274  -2.254 0.494  -1.478 H1  ZOR 11 
+ZOR H2  H2  H 0 1 N N N N N N -2.022 0.247  1.555  -3.305 1.175  -0.210 H2  ZOR 12 
+ZOR H3  H3  H 0 1 N N N N N N -2.703 -1.777 0.448  -2.413 -0.538 1.397  H3  ZOR 13 
+ZOR H4  H4  H 0 1 N N N N N N -2.392 -1.060 -1.170 -3.225 -1.288 -0.003 H4  ZOR 14 
+ZOR H5  H5  H 0 1 N N N N N N -0.619 -2.098 0.774  -1.134 -2.335 -0.266 H5  ZOR 15 
+ZOR H6  H6  H 0 1 N N N N N N 1.857  -2.317 0.033  1.279  -2.456 -0.102 H6  ZOR 16 
+ZOR H7  H7  H 0 1 N N N N N N 3.806  -0.821 0.045  3.414  -1.232 -0.081 H7  ZOR 17 
+ZOR H8  H8  H 0 1 N N N N N N 3.505  1.619  -0.024 3.419  1.228  0.019  H8  ZOR 18 
+ZOR H9  H9  H 0 1 N N N N N N 1.249  2.577  -0.111 1.297  2.465  0.103  H9  ZOR 19 
+ZOR H10 H10 H 0 1 N N N N N N -1.199 2.200  0.402  -1.100 2.390  -0.498 H10 ZOR 20 
+ZOR H11 H11 H 0 1 N N N N N N -1.444 1.422  -1.199 -1.393 1.783  1.145  H11 ZOR 21 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZOR C1 C2  SING N N 1  
+ZOR C2 N1  SING N N 2  
+ZOR N1 C3  SING N N 3  
+ZOR C3 C4  DOUB Y N 4  
+ZOR C4 C5  SING Y N 5  
+ZOR C5 C6  DOUB Y N 6  
+ZOR C6 C7  SING Y N 7  
+ZOR C7 C8  DOUB Y N 8  
+ZOR C8 C9  SING N N 9  
+ZOR C1 C9  SING N N 10 
+ZOR C3 C8  SING Y N 11 
+ZOR C1 H1  SING N N 12 
+ZOR C1 H2  SING N N 13 
+ZOR C2 H3  SING N N 14 
+ZOR C2 H4  SING N N 15 
+ZOR N1 H5  SING N N 16 
+ZOR C4 H6  SING N N 17 
+ZOR C5 H7  SING N N 18 
+ZOR C6 H8  SING N N 19 
+ZOR C7 H9  SING N N 20 
+ZOR C9 H10 SING N N 21 
+ZOR C9 H11 SING N N 22 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZOR InChI            InChI                1.06  "InChI=1S/C9H11N/c1-2-6-9-8(4-1)5-3-7-10-9/h1-2,4,6,10H,3,5,7H2" 
+ZOR InChIKey         InChI                1.06  LBUJPTNKIBCYBY-UHFFFAOYSA-N                                      
+ZOR SMILES_CANONICAL CACTVS               3.385 C1CNc2ccccc2C1                                                   
+ZOR SMILES           CACTVS               3.385 C1CNc2ccccc2C1                                                   
+ZOR SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "c1ccc2c(c1)CCCN2"                                               
+ZOR SMILES           "OpenEye OEToolkits" 2.0.7 "c1ccc2c(c1)CCCN2"                                               
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZOR "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 1,2,3,4-tetrahydroquinoline 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZOR "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZOR "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZOR "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZOR "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

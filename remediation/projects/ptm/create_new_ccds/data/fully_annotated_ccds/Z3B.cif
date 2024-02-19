@@ -1,0 +1,191 @@
+data_Z3B
+# 
+_chem_comp.id                                    Z3B 
+_chem_comp.name                                  '(2S)-2-({[(1R)-1-amino-3-phenylpropyl](hydroxy)phosphoryl}methyl)-4-methylpentanoic acid' 
+_chem_comp.type                                  'PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C16 H26 N O4 P' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         '2-[[(1-azanyl-3-phenyl-propyl)-oxidanyl-phosphoryl]methyl]-4-methyl-pentanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        327.356 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     Z3B 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+Z3B C1  C1  C 0 1 N N N N N N -5.166 0.202  1.132  -3.411 -2.649 -0.867 C1  Z3B 1  
+Z3B C2  C2  C 0 1 N N N N N N -4.703 0.245  -0.318 -4.190 -1.827 0.162  C2  Z3B 2  
+Z3B C3  C3  C 0 1 N N N N N N -5.315 1.438  -1.035 -4.651 -2.738 1.301  C3  Z3B 3  
+Z3B C4  C4  C 0 1 N N N N N N -3.170 0.272  -0.430 -3.289 -0.725 0.722  C4  Z3B 4  
+Z3B C5  C5  C 0 1 N N S N Y N -2.450 -1.026 -0.042 -2.930 0.258  -0.394 C5  Z3B 5  
+Z3B C6  C6  C 0 1 N N N N Y N -0.950 -0.795 0.176  -1.930 1.288  0.135  C6  Z3B 6  
+Z3B P1  P1  P 0 1 N N N N Y N -0.508 -0.073 1.786  -0.277 0.527  0.250  P1  Z3B 7  
+Z3B O1  O1  O 0 1 N N N N N N -0.633 1.470  1.620  -0.298 -0.636 1.364  O1  Z3B 8  
+Z3B O2  O2  O 0 1 N N N N N N -1.339 -0.613 2.899  0.091  -0.053 -1.061 O2  Z3B 9  
+Z3B CA  CA  C 0 1 N N R N Y N 1.270  -0.384 2.099  0.945  1.796  0.718  CA  Z3B 10 
+Z3B N   N   N 0 1 N N N Y Y N 1.493  -1.764 2.564  0.579  2.371  2.020  N   Z3B 11 
+Z3B C8  C8  C 0 1 N N N N N N 2.102  -0.068 0.865  2.332  1.157  0.815  C8  Z3B 12 
+Z3B C9  C9  C 0 1 N N N N N N 3.596  0.034  1.144  2.713  0.558  -0.541 C9  Z3B 13 
+Z3B C10 C10 C 0 1 Y N N N N N 4.414  0.483  -0.044 4.079  -0.071 -0.446 C10 Z3B 14 
+Z3B C11 C11 C 0 1 Y N N N N N 5.008  1.746  -0.072 4.205  -1.399 -0.084 C11 Z3B 15 
+Z3B C12 C12 C 0 1 Y N N N N N 5.761  2.154  -1.169 5.458  -1.976 0.004  C12 Z3B 16 
+Z3B C13 C13 C 0 1 Y N N N N N 5.930  1.309  -2.250 6.585  -1.225 -0.272 C13 Z3B 17 
+Z3B C14 C14 C 0 1 Y N N N N N 5.349  0.056  -2.238 6.460  0.103  -0.635 C14 Z3B 18 
+Z3B C15 C15 C 0 1 Y N N N N N 4.595  -0.356 -1.143 5.206  0.679  -0.726 C15 Z3B 19 
+Z3B C   C   C 0 1 N N N N Y Y -2.680 -2.100 -1.094 -4.176 0.963  -0.863 C   Z3B 20 
+Z3B OXT OXT O 0 1 N Y N N Y Y -3.335 -3.154 -0.663 -4.332 1.257  -2.163 OXT Z3B 21 
+Z3B O   O   O 0 1 N N N N Y Y -2.293 -1.999 -2.238 -5.036 1.263  -0.068 O   Z3B 22 
+Z3B H1  H1  H 0 1 N N N N N N -4.715 -0.666 1.636  -2.542 -3.100 -0.388 H1  Z3B 23 
+Z3B H26 H26 H 0 1 N N N N N N -4.856 1.125  1.643  -4.053 -3.434 -1.266 H26 Z3B 24 
+Z3B H3  H3  H 0 1 N N N N N N -6.262 0.116  1.164  -3.083 -2.000 -1.678 H3  Z3B 25 
+Z3B H4  H4  H 0 1 N N N N N N -5.060 -0.669 -0.815 -5.060 -1.376 -0.317 H4  Z3B 26 
+Z3B H5  H5  H 0 1 N N N N N N -4.971 1.455  -2.080 -3.781 -3.188 1.780  H5  Z3B 27 
+Z3B H6  H6  H 0 1 N N N N N N -6.412 1.357  -1.011 -5.206 -2.152 2.033  H6  Z3B 28 
+Z3B H7  H7  H 0 1 N N N N N N -5.005 2.366  -0.532 -5.293 -3.523 0.901  H7  Z3B 29 
+Z3B H8  H8  H 0 1 N N N N N N -2.912 0.502  -1.474 -3.814 -0.195 1.517  H8  Z3B 30 
+Z3B H9  H9  H 0 1 N N N N N N -2.798 1.073  0.225  -2.378 -1.169 1.122  H9  Z3B 31 
+Z3B H10 H10 H 0 1 N N N N Y N -2.879 -1.380 0.907  -2.485 -0.286 -1.227 H10 Z3B 32 
+Z3B H11 H11 H 0 1 N N N N Y N -0.439 -1.765 0.085  -1.891 2.139  -0.544 H11 Z3B 33 
+Z3B H12 H12 H 0 1 N N N N Y N -0.591 -0.116 -0.612 -2.244 1.625  1.123  H12 Z3B 34 
+Z3B H13 H13 H 0 1 N N N N N N -1.233 1.812  2.273  -0.532 -0.327 2.250  H13 Z3B 35 
+Z3B HA  HA  H 0 1 N N N N Y N 1.551  0.317  2.899  0.959  2.583  -0.036 HA  Z3B 36 
+Z3B H2  H2  H 0 1 N Y N Y Y N 2.469  -1.908 2.727  -0.304 2.855  1.966  H2  Z3B 37 
+Z3B H   H   H 0 1 N N N Y Y N 0.987  -1.915 3.413  0.559  1.661  2.736  H   Z3B 38 
+Z3B H17 H17 H 0 1 N N N N N N 1.941  -0.865 0.124  3.063  1.916  1.095  H17 Z3B 39 
+Z3B H18 H18 H 0 1 N N N N N N 1.759  0.892  0.452  2.318  0.370  1.569  H18 Z3B 40 
+Z3B H19 H19 H 0 1 N N N N N N 3.747  0.756  1.960  1.982  -0.201 -0.821 H19 Z3B 41 
+Z3B H20 H20 H 0 1 N N N N N N 3.957  -0.956 1.458  2.727  1.345  -1.295 H20 Z3B 42 
+Z3B H21 H21 H 0 1 N N N N N N 4.882  2.414  0.767  3.324  -1.986 0.132  H21 Z3B 43 
+Z3B H22 H22 H 0 1 N N N N N N 6.215  3.134  -1.176 5.556  -3.013 0.287  H22 Z3B 44 
+Z3B H23 H23 H 0 1 N N N N N N 6.514  1.627  -3.101 7.564  -1.675 -0.203 H23 Z3B 45 
+Z3B H24 H24 H 0 1 N N N N N N 5.480  -0.606 -3.081 7.340  0.690  -0.850 H24 Z3B 46 
+Z3B H25 H25 H 0 1 N N N N N N 4.145  -1.338 -1.145 5.108  1.715  -1.014 H25 Z3B 47 
+Z3B HXT HXT H 0 1 N Y N N Y Y -3.438 -3.776 -1.374 -5.148 1.710  -2.416 HXT Z3B 48 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+Z3B C1  C2  SING N N 1  
+Z3B C2  C3  SING N N 2  
+Z3B C2  C4  SING N N 3  
+Z3B C4  C5  SING N N 4  
+Z3B C5  C6  SING N N 5  
+Z3B C6  P1  SING N N 6  
+Z3B P1  O1  SING N N 7  
+Z3B P1  O2  DOUB N N 8  
+Z3B P1  CA  SING N N 9  
+Z3B CA  N   SING N N 10 
+Z3B CA  C8  SING N N 11 
+Z3B C8  C9  SING N N 12 
+Z3B C9  C10 SING N N 13 
+Z3B C10 C11 DOUB Y N 14 
+Z3B C11 C12 SING Y N 15 
+Z3B C12 C13 DOUB Y N 16 
+Z3B C13 C14 SING Y N 17 
+Z3B C14 C15 DOUB Y N 18 
+Z3B C5  C   SING N N 19 
+Z3B C   OXT SING N N 20 
+Z3B C   O   DOUB N N 21 
+Z3B C10 C15 SING Y N 22 
+Z3B C1  H1  SING N N 23 
+Z3B C1  H26 SING N N 24 
+Z3B C1  H3  SING N N 25 
+Z3B C2  H4  SING N N 26 
+Z3B C3  H5  SING N N 27 
+Z3B C3  H6  SING N N 28 
+Z3B C3  H7  SING N N 29 
+Z3B C4  H8  SING N N 30 
+Z3B C4  H9  SING N N 31 
+Z3B C5  H10 SING N N 32 
+Z3B C6  H11 SING N N 33 
+Z3B C6  H12 SING N N 34 
+Z3B O1  H13 SING N N 35 
+Z3B CA  HA  SING N N 36 
+Z3B N   H2  SING N N 37 
+Z3B N   H   SING N N 38 
+Z3B C8  H17 SING N N 39 
+Z3B C8  H18 SING N N 40 
+Z3B C9  H19 SING N N 41 
+Z3B C9  H20 SING N N 42 
+Z3B C11 H21 SING N N 43 
+Z3B C12 H22 SING N N 44 
+Z3B C13 H23 SING N N 45 
+Z3B C14 H24 SING N N 46 
+Z3B C15 H25 SING N N 47 
+Z3B OXT HXT SING N N 48 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+Z3B InChI            InChI                1.06  'InChI=1S/C16H26NO4P/c1-12(2)10-14(16(18)19)11-22(20,21)15(17)9-8-13-6-4-3-5-7-13/h3-7,12,14-15H,8-11,17H2,1-2H3,(H,18,19)(H,20,21)/t14-,15-/m1/s1' 
+Z3B InChIKey         InChI                1.06  NZXLYBZSLDXCGM-HUUCEWRRSA-N                                                                                                                         
+Z3B SMILES_CANONICAL CACTVS               3.385 'CC(C)C[C@H](C[P](O)(=O)[C@@H](N)CCc1ccccc1)C(O)=O'                                                                                                 
+Z3B SMILES           CACTVS               3.385 'CC(C)C[CH](C[P](O)(=O)[CH](N)CCc1ccccc1)C(O)=O'                                                                                                    
+Z3B SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CC(C)CC(CP(=O)(C(CCc1ccccc1)N)O)C(=O)O'                                                                                                            
+Z3B SMILES           'OpenEye OEToolkits' 2.0.7 'CC(C)CC(CP(=O)(C(CCc1ccccc1)N)O)C(=O)O'                                                                                                            
+# 
+_pdbx_chem_comp_identifier.comp_id           Z3B 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-[[(1-azanyl-3-phenyl-propyl)-oxidanyl-phosphoryl]methyl]-4-methyl-pentanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+Z3B 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+Z3B 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+Z3B 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 4Z7I.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      Z3B 
+_pdbx_chem_comp_synonyms.name         '2-[[(1-azanyl-3-phenyl-propyl)-oxidanyl-phosphoryl]methyl]-4-methyl-pentanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

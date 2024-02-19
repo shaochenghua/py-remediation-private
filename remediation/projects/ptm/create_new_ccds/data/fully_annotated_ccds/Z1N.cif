@@ -1,0 +1,134 @@
+data_Z1N
+# 
+_chem_comp.id                                    Z1N 
+_chem_comp.name                                  O-METHYLSULFONYL-SERINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C4 H9 N O5 S' 
+_chem_comp.mon_nstd_parent_comp_id               SER 
+_chem_comp.pdbx_synonyms                         '2-azanyl-3-methylsulfonyloxy-propanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        183.183 
+_chem_comp.one_letter_code                       S 
+_chem_comp.three_letter_code                     Z1N 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+Z1N C1   C1   C 0 1 N N N N N N 3.167  -1.575 0.565  -2.351 1.738  -0.424 C1   Z1N 1  
+Z1N S1   S1   S 0 1 N N N N N N 2.263  -0.263 -0.267 -2.137 0.016  0.107  S1   Z1N 2  
+Z1N O1   O1   O 0 1 N N N N N N 2.128  -0.580 -1.642 -1.895 -0.048 1.506  O1   Z1N 3  
+Z1N O2   O2   O 0 1 N N N N N N 2.805  0.993  0.102  -3.109 -0.819 -0.507 O2   Z1N 4  
+Z1N OG   OG   O 0 1 N N N N N N 0.830  -0.358 0.375  -0.820 -0.414 -0.522 OG   Z1N 5  
+Z1N CB   CB   C 0 1 N N N N N N -0.185 0.548  -0.080 0.336  0.121  0.126  CB   Z1N 6  
+Z1N CA   CA   C 0 1 N N S N Y N -1.496 0.301  0.667  1.596  -0.375 -0.587 CA   Z1N 7  
+Z1N N    N    N 0 1 N N N Y Y N -1.994 -1.055 0.440  1.704  -1.832 -0.433 N    Z1N 8  
+Z1N C    C    C 0 1 N N N N Y Y -2.523 1.354  0.276  2.808  0.285  0.018  C    Z1N 9  
+Z1N OXT  OXT  O 0 1 N Y N N Y Y -2.917 1.235  -0.971 3.139  1.536  -0.339 OXT  Z1N 10 
+Z1N O    O    O 0 1 N N N N Y Y -2.925 2.203  1.040  3.482  -0.311 0.824  O    Z1N 11 
+Z1N H1   H1   H 0 1 N N N N N N 3.272  -1.329 1.632  -1.514 2.336  -0.064 H1   Z1N 12 
+Z1N H201 H201 H 0 0 N N N N N N 2.618  -2.522 0.459  -2.387 1.781  -1.512 H201 Z1N 13 
+Z1N H3   H3   H 0 1 N N N N N N 4.164  -1.677 0.113  -3.281 2.131  -0.014 H3   Z1N 14 
+Z1N HB2  HB2  H 0 1 N N N N N N 0.145  1.582  0.100  0.302  1.210  0.088  HB2  Z1N 15 
+Z1N HB3  HB3  H 0 1 N N N N N N -0.348 0.398  -1.157 0.354  -0.206 1.165  HB3  Z1N 16 
+Z1N HA   HA   H 0 1 N N N N Y N -1.292 0.419  1.741  1.536  -0.125 -1.646 HA   Z1N 17 
+Z1N H    H    H 0 1 N N N Y Y N -2.850 -1.184 0.941  2.492  -2.193 -0.949 H    Z1N 18 
+Z1N H2   H2   H 0 1 N Y N Y Y N -2.156 -1.191 -0.537 1.760  -2.089 0.541  H2   Z1N 19 
+Z1N HXT  HXT  H 0 1 N Y N N Y Y -3.555 1.911  -1.168 3.925  1.917  0.075  HXT  Z1N 20 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+Z1N C1  S1   SING N N 1  
+Z1N S1  O1   DOUB N N 2  
+Z1N S1  O2   DOUB N N 3  
+Z1N S1  OG   SING N N 4  
+Z1N OG  CB   SING N N 5  
+Z1N CB  CA   SING N N 6  
+Z1N CA  N    SING N N 7  
+Z1N CA  C    SING N N 8  
+Z1N C   OXT  SING N N 9  
+Z1N C   O    DOUB N N 10 
+Z1N C1  H1   SING N N 11 
+Z1N C1  H201 SING N N 12 
+Z1N C1  H3   SING N N 13 
+Z1N CB  HB2  SING N N 14 
+Z1N CB  HB3  SING N N 15 
+Z1N CA  HA   SING N N 16 
+Z1N N   H    SING N N 17 
+Z1N N   H2   SING N N 18 
+Z1N OXT HXT  SING N N 19 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+Z1N InChI            InChI                1.06  'InChI=1S/C4H9NO5S/c1-11(8,9)10-2-3(5)4(6)7/h3H,2,5H2,1H3,(H,6,7)/t3-/m0/s1' 
+Z1N InChIKey         InChI                1.06  AENHMONETDCAGQ-VKHMYHEASA-N                                                  
+Z1N SMILES_CANONICAL CACTVS               3.385 'C[S](=O)(=O)OC[C@H](N)C(O)=O'                                               
+Z1N SMILES           CACTVS               3.385 'C[S](=O)(=O)OC[CH](N)C(O)=O'                                                
+Z1N SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CS(=O)(=O)OCC(C(=O)O)N'                                                     
+Z1N SMILES           'OpenEye OEToolkits' 2.0.7 'CS(=O)(=O)OCC(C(=O)O)N'                                                     
+# 
+_pdbx_chem_comp_identifier.comp_id           Z1N 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-azanyl-3-methylsulfonyloxy-propanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+Z1N 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+Z1N 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+Z1N 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 5EHX.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      Z1N 
+_pdbx_chem_comp_synonyms.name         '2-azanyl-3-methylsulfonyloxy-propanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

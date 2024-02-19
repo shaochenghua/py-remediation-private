@@ -1,0 +1,129 @@
+data_JDI
+# 
+_chem_comp.id                                    JDI 
+_chem_comp.name                                  2-SELANYLBENZAMIDE 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C7 H7 N O Se' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         2-selanylbenzamide 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        200.097 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     JDI 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+JDI N1  N1  N  0 1 N N N N N N 2.661  -0.415 -0.256 -1.365 2.849  0.002  N1  JDI 1  
+JDI C1  C1  C  0 1 N N N N N N 1.822  0.313  0.470  -0.522 1.798  -0.000 C1  JDI 2  
+JDI O1  O1  O  0 1 N N N N N N 2.227  1.126  1.315  0.679  1.982  -0.003 O1  JDI 3  
+JDI C2  C2  C  0 1 Y N N N N N 0.358  0.092  0.263  -1.059 0.420  0.001  C2  JDI 4  
+JDI C3  C3  C  0 1 Y N N N N N -0.182 -1.168 0.523  -2.438 0.205  0.004  C3  JDI 5  
+JDI C4  C4  C  0 1 Y N N N N N -1.533 -1.412 0.340  -2.932 -1.083 0.004  C4  JDI 6  
+JDI C5  C5  C  0 1 Y N N N N N -2.367 -0.401 -0.117 -2.065 -2.160 0.002  C5  JDI 7  
+JDI C6  C6  C  0 1 Y N N N N N -1.857 0.857  -0.391 -0.696 -1.954 -0.001 C6  JDI 8  
+JDI C7  C7  C  0 1 Y N N N N N -0.495 1.132  -0.212 -0.189 -0.672 -0.007 C7  JDI 9  
+JDI SE1 SE1 SE 0 0 N N N N N N 0.161  2.873  -0.602 1.750  -0.382 -0.020 SE1 JDI 10 
+JDI H1  H1  H  0 1 N N N N N N 3.648  -0.316 -0.129 -1.013 3.753  0.001  H1  JDI 11 
+JDI H2  H2  H  0 1 N N N N N N 2.306  -1.063 -0.930 -2.324 2.702  -0.000 H2  JDI 12 
+JDI H3  H3  H  0 1 N N N N N N 0.461  -1.963 0.871  -3.117 1.045  0.006  H3  JDI 13 
+JDI H4  H4  H  0 1 N N N N N N -1.938 -2.390 0.553  -3.999 -1.250 0.007  H4  JDI 14 
+JDI H5  H5  H  0 1 N N N N N N -3.420 -0.597 -0.260 -2.457 -3.167 0.003  H5  JDI 15 
+JDI H6  H6  H  0 1 N N N N N N -2.517 1.635  -0.747 -0.024 -2.799 -0.002 H6  JDI 16 
+JDI H7  H7  H  0 1 N Y N N N N 1.597  2.922  -0.342 2.054  -0.341 1.510  H7  JDI 17 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+JDI N1  C1  SING N N 1  
+JDI C1  O1  DOUB N N 2  
+JDI C1  C2  SING N N 3  
+JDI C2  C3  DOUB Y N 4  
+JDI C3  C4  SING Y N 5  
+JDI C4  C5  DOUB Y N 6  
+JDI C5  C6  SING Y N 7  
+JDI C6  C7  DOUB Y N 8  
+JDI C7  SE1 SING N N 9  
+JDI C2  C7  SING Y N 10 
+JDI N1  H1  SING N N 11 
+JDI N1  H2  SING N N 12 
+JDI C3  H3  SING N N 13 
+JDI C4  H4  SING N N 14 
+JDI C5  H5  SING N N 15 
+JDI C6  H6  SING N N 16 
+JDI SE1 H7  SING N N 17 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+JDI InChI            InChI                1.06  'InChI=1S/C7H7NOSe/c8-7(9)5-3-1-2-4-6(5)10/h1-4,10H,(H2,8,9)' 
+JDI InChIKey         InChI                1.06  JUIGSQLMEKILIZ-UHFFFAOYSA-N                                   
+JDI SMILES_CANONICAL CACTVS               3.385 'NC(=O)c1ccccc1[SeH]'                                         
+JDI SMILES           CACTVS               3.385 'NC(=O)c1ccccc1[SeH]'                                         
+JDI SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'c1ccc(c(c1)C(=O)N)[SeH]'                                     
+JDI SMILES           'OpenEye OEToolkits' 2.0.7 'c1ccc(c(c1)C(=O)N)[SeH]'                                     
+# 
+_pdbx_chem_comp_identifier.comp_id           JDI 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        2-selanylbenzamide 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+JDI 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+JDI 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+JDI 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 4QDU.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      JDI 
+_pdbx_chem_comp_synonyms.name         2-selanylbenzamide 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

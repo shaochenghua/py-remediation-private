@@ -1,0 +1,83 @@
+data_YU9
+_chem_comp.id                     YU9
+_chem_comp.name                   TETRAZOLE
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      YU9
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 1WVP
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+YU9 N1 N1 N 0 0 ? N ? N N N -0.313 0.656  0.062  ? ? ? N1 YU9 1
+YU9 C1 C1 C 0 0 ? N ? N N N -0.452 -0.657 -0.049 ? ? ? C1 YU9 2
+YU9 N2 N2 N 0 0 ? N ? N N N 0.746  -1.215 -0.120 ? ? ? N2 YU9 3
+YU9 N3 N3 N 0 0 ? N ? N N N 1.632  -0.223 -0.052 ? ? ? N3 YU9 4
+YU9 N4 N4 N 0 0 ? N ? N N N 0.999  0.939  0.061  ? ? ? N4 YU9 5
+YU9 H1 H1 H 0 0 ? N ? N N N -0.942 1.280  0.129  ? ? ? H1 YU9 6
+YU9 H2 H2 H 0 0 ? N ? N N N -1.277 -1.118 -0.073 ? ? ? H2 YU9 7
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+YU9 N1 C1 SING Y N 1
+YU9 C1 N2 DOUB Y N 2
+YU9 N2 N3 SING Y N 3
+YU9 N3 N4 DOUB Y N 4
+YU9 N1 N4 SING Y N 5
+YU9 N1 H1 SING N N 6
+YU9 C1 H2 SING N N 7
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+YU9 "Create component"   2024-01-22 PDBE MGB ?
+YU9 "Modify descriptor"  2024-01-22 PDBE MGB ?
+YU9 "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+YU9 "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

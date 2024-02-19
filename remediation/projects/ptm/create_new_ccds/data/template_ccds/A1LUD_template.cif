@@ -1,0 +1,116 @@
+data_A1LUD
+_chem_comp.id                     A1LUD
+_chem_comp.name                   S-METHYL-METHIONINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id MET
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        M
+_chem_comp.three_letter_code      A1LUD
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+A1LUD CE  CE  C 0 0 ? N ? N N N -3.168 -1.011 0.768  ? ? ? CE  A1LUD 1
+A1LUD SD  SD  S 1 0 ? N ? N N N -2.109 -0.177 -0.403 ? ? ? SD  A1LUD 2
+A1LUD C2  C2  C 0 0 ? N ? N N N -2.285 1.517  0.137  ? ? ? C2  A1LUD 3
+A1LUD CG  CG  C 0 0 ? N ? N N N -0.474 -0.591 0.228  ? ? ? CG  A1LUD 4
+A1LUD CB  CB  C 0 0 ? N ? N N N 0.650  0.064  -0.553 ? ? ? CB  A1LUD 5
+A1LUD CA  CA  C 0 0 ? N ? Y N N 2.026  -0.583 -0.342 ? ? ? CA  A1LUD 6
+A1LUD N   N   N 0 0 ? N ? Y Y N 2.491  -0.448 1.040  ? ? ? N   A1LUD 7
+A1LUD C   C   C 0 0 ? N ? Y N Y 3.041  -0.010 -1.320 ? ? ? C   A1LUD 8
+A1LUD OXT OXT O 0 0 ? Y ? Y N Y 3.293  1.259  -1.096 ? ? ? OXT A1LUD 9
+A1LUD O   O   O 0 0 ? N ? Y N Y 3.553  -0.662 -2.203 ? ? ? O   A1LUD 10
+A1LUD HE1 HE1 H 0 0 ? N ? N N N -2.713 -1.094 1.614  ? ? ? HE1 A1LUD 11
+A1LUD HE2 HE2 H 0 0 ? N ? N N N -3.387 -1.889 0.438  ? ? ? HE2 A1LUD 12
+A1LUD HE3 HE3 H 0 0 ? N ? N N N -3.978 -0.505 0.890  ? ? ? HE3 A1LUD 13
+A1LUD H4  H4  H 0 0 ? N ? N N N -1.757 1.660  0.929  ? ? ? H4  A1LUD 14
+A1LUD H5  H5  H 0 0 ? N ? N N N -3.210 1.700  0.332  ? ? ? H5  A1LUD 15
+A1LUD H6  H6  H 0 0 ? N ? N N N -1.982 2.111  -0.559 ? ? ? H6  A1LUD 16
+A1LUD HG2 HG2 H 0 0 ? N ? N N N -0.353 -1.564 0.197  ? ? ? HG2 A1LUD 17
+A1LUD HG3 HG3 H 0 0 ? N ? N N N -0.410 -0.311 1.166  ? ? ? HG3 A1LUD 18
+A1LUD HB2 HB2 H 0 0 ? N ? N N N 0.704  1.008  -0.292 ? ? ? HB2 A1LUD 19
+A1LUD HB3 HB3 H 0 0 ? N ? N N N 0.429  0.028  -1.508 ? ? ? HB3 A1LUD 20
+A1LUD HA  HA  H 0 0 ? N ? Y N N 1.940  -1.546 -0.533 ? ? ? HA  A1LUD 21
+A1LUD H   H   H 0 0 ? N ? Y Y N 2.357  0.401  1.335  ? ? ? H   A1LUD 22
+A1LUD H2  H2  H 0 0 ? Y ? Y Y N 2.031  -1.015 1.580  ? ? ? H2  A1LUD 23
+A1LUD HXT HXT H 0 0 ? Y ? Y N Y 3.831  1.569  -1.796 ? ? ? HXT A1LUD 24
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+A1LUD CE  SD  SING N N 1
+A1LUD SD  C2  SING N N 2
+A1LUD SD  CG  SING N N 3
+A1LUD CG  CB  SING N N 4
+A1LUD CB  CA  SING N N 5
+A1LUD CA  N   SING N N 6
+A1LUD CA  C   SING N N 7
+A1LUD C   OXT SING N N 8
+A1LUD C   O   DOUB N N 9
+A1LUD CE  HE1 SING N N 10
+A1LUD CE  HE2 SING N N 11
+A1LUD CE  HE3 SING N N 12
+A1LUD C2  H4  SING N N 13
+A1LUD C2  H5  SING N N 14
+A1LUD C2  H6  SING N N 15
+A1LUD CG  HG2 SING N N 16
+A1LUD CG  HG3 SING N N 17
+A1LUD CB  HB2 SING N N 18
+A1LUD CB  HB3 SING N N 19
+A1LUD CA  HA  SING N N 20
+A1LUD N   H   SING N N 21
+A1LUD N   H2  SING N N 22
+A1LUD OXT HXT SING N N 23
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+A1LUD "Create component"   2024-01-22 PDBE MGB ?
+A1LUD "Modify descriptor"  2024-01-22 PDBE MGB ?
+A1LUD "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+A1LUD "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

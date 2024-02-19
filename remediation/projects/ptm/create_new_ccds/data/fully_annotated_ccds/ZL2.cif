@@ -1,0 +1,126 @@
+data_ZL2
+# 
+_chem_comp.id                                    ZL2 
+_chem_comp.name                                  S-HYDROXYSULFANYL-CYSTEINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C3 H7 N O3 S2' 
+_chem_comp.mon_nstd_parent_comp_id               CYS 
+_chem_comp.pdbx_synonyms                         '2-azanyl-3-(oxidanyldisulfanyl)propanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        169.223 
+_chem_comp.one_letter_code                       C 
+_chem_comp.three_letter_code                     ZL2 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZL2 N   N   N 0 1 N N N Y Y N -1.271 -0.444 0.837  0.466  1.049  0.933  N   ZL2 1  
+ZL2 CA  CA  C 0 1 N N R N Y N -0.790 0.740  0.123  1.157  -0.175 0.506  CA  ZL2 2  
+ZL2 CB  CB  C 0 1 N N N N N N 0.714  0.664  -0.136 0.318  -0.890 -0.555 CB  ZL2 3  
+ZL2 SG  SG  S 0 1 N N N N N N 1.695  0.552  1.387  -1.300 -1.321 0.142  SG  ZL2 4  
+ZL2 S2  S2  S 0 1 N N N N N N 2.112  -1.432 1.566  -2.215 0.502  0.344  S2  ZL2 5  
+ZL2 O1  O1  O 0 1 N N N N N N 3.418  -1.779 0.609  -2.817 0.738  -1.033 O1  ZL2 6  
+ZL2 C   C   C 0 1 N N N N Y Y -1.540 0.953  -1.184 2.501  0.183  -0.073 C   ZL2 7  
+ZL2 OXT OXT O 0 1 N Y N N Y Y -1.481 -0.093 -1.976 3.464  -0.748 -0.160 OXT ZL2 8  
+ZL2 O   O   O 0 1 N N N N Y Y -2.122 1.980  -1.454 2.712  1.307  -0.461 O   ZL2 9  
+ZL2 H   H   H 0 1 N N N Y Y N -2.256 -0.364 0.991  0.969  1.505  1.680  H   ZL2 10 
+ZL2 H2  H2  H 0 1 N Y N Y Y N -1.084 -1.261 0.291  0.327  1.676  0.155  H2  ZL2 11 
+ZL2 HA  HA  H 0 1 N N N N Y N -0.971 1.621  0.756  1.295  -0.833 1.364  HA  ZL2 12 
+ZL2 HB2 HB2 H 0 1 N N N N N N 0.919  -0.225 -0.750 0.180  -0.233 -1.413 HB2 ZL2 13 
+ZL2 HB3 HB3 H 0 1 N N N N N N 1.021  1.567  -0.684 0.831  -1.799 -0.872 HB3 ZL2 14 
+ZL2 H6  H6  H 0 1 N N N N N N 3.627  -2.703 0.681  -3.297 1.573  -1.116 H6  ZL2 15 
+ZL2 HXT HXT H 0 1 N Y N N Y Y -1.960 0.088  -2.776 4.310  -0.472 -0.538 HXT ZL2 16 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZL2 N   CA  SING N N 1  
+ZL2 CA  CB  SING N N 2  
+ZL2 CB  SG  SING N N 3  
+ZL2 SG  S2  SING N N 4  
+ZL2 S2  O1  SING N N 5  
+ZL2 CA  C   SING N N 6  
+ZL2 C   OXT SING N N 7  
+ZL2 C   O   DOUB N N 8  
+ZL2 N   H   SING N N 9  
+ZL2 N   H2  SING N N 10 
+ZL2 CA  HA  SING N N 11 
+ZL2 CB  HB2 SING N N 12 
+ZL2 CB  HB3 SING N N 13 
+ZL2 O1  H6  SING N N 14 
+ZL2 OXT HXT SING N N 15 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZL2 InChI            InChI                1.06  'InChI=1S/C3H7NO3S2/c4-2(3(5)6)1-8-9-7/h2,7H,1,4H2,(H,5,6)/t2-/m0/s1' 
+ZL2 InChIKey         InChI                1.06  ZAGFRONMPLEGKZ-REOHCLBHSA-N                                           
+ZL2 SMILES_CANONICAL CACTVS               3.385 'N[C@@H](CSSO)C(O)=O'                                                 
+ZL2 SMILES           CACTVS               3.385 'N[CH](CSSO)C(O)=O'                                                   
+ZL2 SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(C(C(=O)O)N)SSO'                                                    
+ZL2 SMILES           'OpenEye OEToolkits' 2.0.7 'C(C(C(=O)O)N)SSO'                                                    
+# 
+_pdbx_chem_comp_identifier.comp_id           ZL2 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-azanyl-3-(oxidanyldisulfanyl)propanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZL2 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZL2 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZL2 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 5TCK.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      ZL2 
+_pdbx_chem_comp_synonyms.name         '2-azanyl-3-(oxidanyldisulfanyl)propanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

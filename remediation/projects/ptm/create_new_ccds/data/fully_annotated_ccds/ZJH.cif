@@ -1,0 +1,237 @@
+data_ZJH
+# 
+_chem_comp.id                                    ZJH 
+_chem_comp.name                                  '(2S)-2-amino-4-({[(2S,3R,4R,5S)-5-(6-amino-9H-purin-9-yl)-3,4-dihydroxyoxolan-2-yl]methyl}({5-[(carboxymethyl)amino]pentyl})amino)butanoic acid' 
+_chem_comp.type                                  'PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C21 H34 N8 O7' 
+_chem_comp.mon_nstd_parent_comp_id               GLY 
+_chem_comp.pdbx_synonyms                         '4-[[5-(6-aminopurin-9-yl)-3,4-bis(oxidanyl)oxolan-2-yl]methyl-[5-(2-hydroxy-2-oxoethylamino)pentyl]amino]-2-azanyl-butanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        510.544 
+_chem_comp.one_letter_code                       G 
+_chem_comp.three_letter_code                     ZJH 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZJH N1  N1  N 0 1 N N N N N N 2.358  3.866  -2.298 -0.678  5.799  -0.225 N1  ZJH 1  
+ZJH C1  C1  C 0 1 N N S N N N 1.237  3.750  -1.363 -0.558  4.839  0.881  C1  ZJH 2  
+ZJH C2  C2  C 0 1 N N N N N N 1.734  3.562  0.077  -0.047  3.502  0.341  C2  ZJH 3  
+ZJH C3  C3  C 0 1 N N N N N N 0.717  2.950  1.030  -1.100  2.891  -0.586 C3  ZJH 4  
+ZJH N2  N2  N 0 1 N N N N N N 0.330  1.552  0.690  -0.667  1.551  -1.003 N2  ZJH 5  
+ZJH C4  C4  C 0 1 N N N N N N 1.322  0.528  1.125  -1.784  0.793  -1.583 C4  ZJH 6  
+ZJH C5  C5  C 0 1 N N N N N N 1.411  -0.664 0.187  -2.829  0.517  -0.500 C5  ZJH 7  
+ZJH C6  C6  C 0 1 N N N N N N 2.295  -1.789 0.709  -3.993  -0.273 -1.104 C6  ZJH 8  
+ZJH C7  C7  C 0 1 N N N N N N 3.787  -1.485 0.631  -5.038  -0.548 -0.021 C7  ZJH 9  
+ZJH C8  C8  C 0 1 N N N N N N 4.653  -2.703 0.887  -6.201  -1.338 -0.624 C8  ZJH 10 
+ZJH N   N   N 0 1 N N N Y Y N 6.077  -2.358 0.989  -7.205  -1.603 0.415  N   ZJH 11 
+ZJH CA  CA  C 0 1 N N N N Y N 6.733  -2.036 -0.278 -8.339  -2.361 -0.129 CA  ZJH 12 
+ZJH C   C   C 0 1 N N N N Y Y 8.224  -1.881 -0.125 -9.345  -2.613 0.964  C   ZJH 13 
+ZJH OXT OXT O 0 1 N Y N N Y Y 8.740  -1.110 -1.047 -10.472 -3.293 0.696  OXT ZJH 14 
+ZJH O   O   O 0 1 N N N N Y Y 8.871  -2.419 0.756  -9.139  -2.203 2.082  O   ZJH 15 
+ZJH C11 C11 C 0 1 N N N N N N -1.053 1.218  1.092  0.459   1.630  -1.944 C11 ZJH 16 
+ZJH C12 C12 C 0 1 N N S N N N -2.109 1.704  0.119  1.136   0.262  -2.045 C12 ZJH 17 
+ZJH O3  O3  O 0 1 N N N N N N -3.401 1.256  0.583  1.672   -0.130 -0.763 O3  ZJH 18 
+ZJH C13 C13 C 0 1 N N S N N N -3.992 0.367  -0.360 2.675   -1.127 -1.058 C13 ZJH 19 
+ZJH C14 C14 C 0 1 N N R N N N -2.866 -0.068 -1.299 3.400   -0.597 -2.315 C14 ZJH 20 
+ZJH O4  O4  O 0 1 N N N N N N -2.158 -1.193 -0.819 4.571   0.134  -1.947 O4  ZJH 21 
+ZJH C15 C15 C 0 1 N N R N N N -1.987 1.187  -1.315 2.364   0.338  -2.980 C15 ZJH 22 
+ZJH O5  O5  O 0 1 N N N N N N -2.481 2.146  -2.242 2.029   -0.134 -4.286 O5  ZJH 23 
+ZJH N4  N4  N 0 1 Y N N N N N -4.637 -0.737 0.355  3.615   -1.251 0.058  N4  ZJH 24 
+ZJH C16 C16 C 0 1 Y N N N N N -4.395 -1.203 1.624  3.887   -0.297 0.994  C16 ZJH 25 
+ZJH N5  N5  N 0 1 Y N N N N N -5.149 -2.219 1.967  4.770   -0.742 1.840  N5  ZJH 26 
+ZJH C17 C17 C 0 1 Y N N N N N -5.938 -2.443 0.848  5.121   -2.007 1.502  C17 ZJH 27 
+ZJH C18 C18 C 0 1 Y N N N N N -6.948 -3.391 0.577  6.004   -2.962 2.032  C18 ZJH 28 
+ZJH N6  N6  N 0 1 N N N N N N -7.342 -4.320 1.448  6.755   -2.683 3.159  N6  ZJH 29 
+ZJH N7  N7  N 0 1 Y N N N N N -7.542 -3.345 -0.646 6.101   -4.140 1.424  N7  ZJH 30 
+ZJH C19 C19 C 0 1 Y N N N N N -7.141 -2.409 -1.520 5.387   -4.416 0.348  C19 ZJH 31 
+ZJH N8  N8  N 0 1 Y N N N N N -6.206 -1.470 -1.372 4.548   -3.552 -0.183 N8  ZJH 32 
+ZJH C20 C20 C 0 1 Y N N N N N -5.632 -1.537 -0.154 4.380   -2.350 0.358  C20 ZJH 33 
+ZJH C21 C21 C 0 1 N N N N N N 0.304  4.952  -1.468 0.412   5.370  1.905  C21 ZJH 34 
+ZJH O6  O6  O 0 1 N N N N N N -0.965 4.622  -1.408 0.390   4.894  3.160  O6  ZJH 35 
+ZJH O7  O7  O 0 1 N N N N N N 0.706  6.088  -1.591 1.208   6.225  1.597  O7  ZJH 36 
+ZJH H1  H1  H 0 1 N N N N N N 2.007  3.987  -3.226 0.213   5.942  -0.678 H1  ZJH 37 
+ZJH H2  H2  H 0 1 N N N N N N 2.920  4.655  -2.048 -1.378  5.502  -0.887 H2  ZJH 38 
+ZJH H3  H3  H 0 1 N N N N N N 0.656  2.855  -1.630 -1.534  4.695  1.344  H3  ZJH 39 
+ZJH H4  H4  H 0 1 N N N N N N 2.616  2.906  0.051  0.877   3.663  -0.214 H4  ZJH 40 
+ZJH H5  H5  H 0 1 N N N N N N 2.022  4.548  0.471  0.142   2.823  1.172  H5  ZJH 41 
+ZJH H6  H6  H 0 1 N N N N N N 1.147  2.953  2.043  -2.051  2.817  -0.058 H6  ZJH 42 
+ZJH H7  H7  H 0 1 N N N N N N -0.189 3.573  1.015  -1.221  3.524  -1.466 H7  ZJH 43 
+ZJH H8  H8  H 0 1 N N N N N N 2.312  1.003  1.179  -2.238  1.372  -2.387 H8  ZJH 44 
+ZJH H9  H9  H 0 1 N N N N N N 1.034  0.166  2.123  -1.414  -0.153 -1.980 H9  ZJH 45 
+ZJH H10 H10 H 0 1 N N N N N N 0.397  -1.062 0.034  -2.375  -0.063 0.304  H10 ZJH 46 
+ZJH H11 H11 H 0 1 N N N N N N 1.819  -0.319 -0.775 -3.199  1.462  -0.103 H11 ZJH 47 
+ZJH H12 H12 H 0 1 N N N N N N 2.034  -1.976 1.761  -4.446  0.307  -1.908 H12 ZJH 48 
+ZJH H13 H13 H 0 1 N N N N N N 2.094  -2.693 0.115  -3.623  -1.218 -1.501 H13 ZJH 49 
+ZJH H14 H14 H 0 1 N N N N N N 4.014  -1.098 -0.373 -4.584  -1.128 0.783  H14 ZJH 50 
+ZJH H15 H15 H 0 1 N N N N N N 4.029  -0.719 1.382  -5.407  0.397  0.377  H15 ZJH 51 
+ZJH H16 H16 H 0 1 N N N N N N 4.334  -3.173 1.829  -6.655  -0.758 -1.428 H16 ZJH 52 
+ZJH H17 H17 H 0 1 N N N N N N 4.519  -3.414 0.058  -5.831  -2.283 -1.022 H17 ZJH 53 
+ZJH H   H   H 0 1 N N N Y Y N 6.160  -1.564 1.591  -6.793  -2.083 1.201  H   ZJH 54 
+ZJH HA2 HA2 H 0 1 N N N N Y N 6.533  -2.845 -0.996 -8.808  -1.788 -0.930 HA2 ZJH 55 
+ZJH HA3 HA3 H 0 1 N N N N Y N 6.317  -1.093 -0.663 -7.984  -3.313 -0.523 HA3 ZJH 56 
+ZJH HXT HXT H 0 1 N Y N N Y Y 9.679  -1.043 -0.916 -11.087 -3.429 1.429  HXT ZJH 57 
+ZJH H22 H22 H 0 1 N N N N N N -1.135 0.124  1.175  0.092   1.928  -2.926 H22 ZJH 58 
+ZJH H23 H23 H 0 1 N N N N N N -1.249 1.676  2.073  1.179   2.366  -1.587 H23 ZJH 59 
+ZJH H24 H24 H 0 1 N N N N N N -2.086 2.804  0.096  0.429   -0.485 -2.405 H24 ZJH 60 
+ZJH H25 H25 H 0 1 N N N N N N -4.748 0.904  -0.952 2.205   -2.088 -1.268 H25 ZJH 61 
+ZJH H26 H26 H 0 1 N N N N N N -3.272 -0.249 -2.305 3.658   -1.419 -2.982 H26 ZJH 62 
+ZJH H27 H27 H 0 1 N N N N N N -1.472 -1.423 -1.435 5.065   0.490  -2.698 H27 ZJH 63 
+ZJH H28 H28 H 0 1 N N N N N N -0.944 0.914  -1.531 2.746   1.358  -3.027 H28 ZJH 64 
+ZJH H29 H29 H 0 1 N N N N N N -1.921 2.913  -2.234 2.764   -0.109 -4.914 H29 ZJH 65 
+ZJH H30 H30 H 0 1 N N N N N N -3.652 -0.772 2.279  3.435   0.683  1.028  H30 ZJH 66 
+ZJH H31 H31 H 0 1 N N N N N N -8.064 -4.878 1.038  6.676   -1.819 3.594  H31 ZJH 67 
+ZJH H32 H32 H 0 1 N N N N N N -6.566 -4.903 1.687  7.362   -3.351 3.516  H32 ZJH 68 
+ZJH H33 H33 H 0 1 N N N N N N -7.645 -2.417 -2.475 5.497   -5.385 -0.115 H33 ZJH 69 
+ZJH H34 H34 H 0 1 N N N N N N -1.500 5.404  -1.476 1.031   5.266  3.781  H34 ZJH 70 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZJH N1  C1  SING N N 1  
+ZJH C1  C2  SING N N 2  
+ZJH C2  C3  SING N N 3  
+ZJH C3  N2  SING N N 4  
+ZJH N2  C4  SING N N 5  
+ZJH C4  C5  SING N N 6  
+ZJH C5  C6  SING N N 7  
+ZJH C6  C7  SING N N 8  
+ZJH C7  C8  SING N N 9  
+ZJH C8  N   SING N N 10 
+ZJH N   CA  SING N N 11 
+ZJH CA  C   SING N N 12 
+ZJH C   OXT SING N N 13 
+ZJH C   O   DOUB N N 14 
+ZJH N2  C11 SING N N 15 
+ZJH C11 C12 SING N N 16 
+ZJH C12 O3  SING N N 17 
+ZJH O3  C13 SING N N 18 
+ZJH C13 C14 SING N N 19 
+ZJH C14 O4  SING N N 20 
+ZJH C14 C15 SING N N 21 
+ZJH C15 O5  SING N N 22 
+ZJH C13 N4  SING N N 23 
+ZJH N4  C16 SING Y N 24 
+ZJH C16 N5  DOUB Y N 25 
+ZJH N5  C17 SING Y N 26 
+ZJH C17 C18 DOUB Y N 27 
+ZJH C18 N6  SING N N 28 
+ZJH C18 N7  SING Y N 29 
+ZJH N7  C19 DOUB Y N 30 
+ZJH C19 N8  SING Y N 31 
+ZJH N8  C20 DOUB Y N 32 
+ZJH C1  C21 SING N N 33 
+ZJH C21 O6  SING N N 34 
+ZJH C21 O7  DOUB N N 35 
+ZJH C12 C15 SING N N 36 
+ZJH N4  C20 SING Y N 37 
+ZJH C17 C20 SING Y N 38 
+ZJH N1  H1  SING N N 39 
+ZJH N1  H2  SING N N 40 
+ZJH C1  H3  SING N N 41 
+ZJH C2  H4  SING N N 42 
+ZJH C2  H5  SING N N 43 
+ZJH C3  H6  SING N N 44 
+ZJH C3  H7  SING N N 45 
+ZJH C4  H8  SING N N 46 
+ZJH C4  H9  SING N N 47 
+ZJH C5  H10 SING N N 48 
+ZJH C5  H11 SING N N 49 
+ZJH C6  H12 SING N N 50 
+ZJH C6  H13 SING N N 51 
+ZJH C7  H14 SING N N 52 
+ZJH C7  H15 SING N N 53 
+ZJH C8  H16 SING N N 54 
+ZJH C8  H17 SING N N 55 
+ZJH N   H   SING N N 56 
+ZJH CA  HA2 SING N N 57 
+ZJH CA  HA3 SING N N 58 
+ZJH OXT HXT SING N N 59 
+ZJH C11 H22 SING N N 60 
+ZJH C11 H23 SING N N 61 
+ZJH C12 H24 SING N N 62 
+ZJH C13 H25 SING N N 63 
+ZJH C14 H26 SING N N 64 
+ZJH O4  H27 SING N N 65 
+ZJH C15 H28 SING N N 66 
+ZJH O5  H29 SING N N 67 
+ZJH C16 H30 SING N N 68 
+ZJH N6  H31 SING N N 69 
+ZJH N6  H32 SING N N 70 
+ZJH C19 H33 SING N N 71 
+ZJH O6  H34 SING N N 72 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZJH InChI            InChI                1.06  'InChI=1S/C21H34N8O7/c22-12(21(34)35)4-7-28(6-3-1-2-5-24-8-14(30)31)9-13-16(32)17(33)20(36-13)29-11-27-15-18(23)25-10-26-19(15)29/h10-13,16-17,20,24,32-33H,1-9,22H2,(H,30,31)(H,34,35)(H2,23,25,26)/t12-,13-,16-,17+,20-/m0/s1' 
+ZJH InChIKey         InChI                1.06  ADDXITIDBVBOHD-FXDMSUAQSA-N                                                                                                                                                                                                      
+ZJH SMILES_CANONICAL CACTVS               3.385 'N[C@@H](CCN(CCCCCNCC(O)=O)C[C@@H]1O[C@@H]([C@H](O)[C@H]1O)n2cnc3c(N)ncnc23)C(O)=O'                                                                                                                                              
+ZJH SMILES           CACTVS               3.385 'N[CH](CCN(CCCCCNCC(O)=O)C[CH]1O[CH]([CH](O)[CH]1O)n2cnc3c(N)ncnc23)C(O)=O'                                                                                                                                                      
+ZJH SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'c1nc(c2c(n1)n(cn2)C3C(C(C(O3)CN(CCCCCNCC(=O)O)CCC(C(=O)O)N)O)O)N'                                                                                                                                                               
+ZJH SMILES           'OpenEye OEToolkits' 2.0.7 'c1nc(c2c(n1)n(cn2)C3C(C(C(O3)CN(CCCCCNCC(=O)O)CCC(C(=O)O)N)O)O)N'                                                                                                                                                               
+# 
+_pdbx_chem_comp_identifier.comp_id           ZJH 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '4-[[5-(6-aminopurin-9-yl)-3,4-bis(oxidanyl)oxolan-2-yl]methyl-[5-(2-hydroxy-2-oxoethylamino)pentyl]amino]-2-azanyl-butanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZJH 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZJH 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZJH 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 6PVB.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      ZJH 
+_pdbx_chem_comp_synonyms.name         '4-[[5-(6-aminopurin-9-yl)-3,4-bis(oxidanyl)oxolan-2-yl]methyl-[5-(2-hydroxy-2-oxoethylamino)pentyl]amino]-2-azanyl-butanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

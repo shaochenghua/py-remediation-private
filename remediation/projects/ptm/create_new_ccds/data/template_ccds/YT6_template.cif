@@ -1,0 +1,109 @@
+data_YT6
+_chem_comp.id                     YT6
+_chem_comp.name                   3,6-DIMETHYLCATECHOL
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      YT6
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 6ZO3
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+YT6 C1  C1  C 0 0 ? N ? N N N 2.944  -0.146 -0.006 ? ? ? C1  YT6 1
+YT6 C2  C2  C 0 0 ? N ? N N N 1.441  -0.237 -0.063 ? ? ? C2  YT6 2
+YT6 C3  C3  C 0 0 ? N ? N N N 0.804  -1.439 -0.382 ? ? ? C3  YT6 3
+YT6 C4  C4  C 0 0 ? N ? N N N -0.599 -1.522 -0.435 ? ? ? C4  YT6 4
+YT6 C5  C5  C 0 0 ? N ? N N N -1.394 -0.404 -0.171 ? ? ? C5  YT6 5
+YT6 C6  C6  C 0 0 ? N ? N N N -2.897 -0.488 -0.226 ? ? ? C6  YT6 6
+YT6 C7  C7  C 0 0 ? N ? N N N -0.755 0.806  0.151  ? ? ? C7  YT6 7
+YT6 O1  O1  O 0 0 ? N ? N N N -1.483 1.925  0.418  ? ? ? O1  YT6 8
+YT6 C8  C8  C 0 0 ? N ? N N N 0.644  0.890  0.204  ? ? ? C8  YT6 9
+YT6 O2  O2  O 0 0 ? N ? N N N 1.244  2.076  0.518  ? ? ? O2  YT6 10
+YT6 H1  H1  H 0 0 ? N ? N N N 3.247  0.596  -0.556 ? ? ? H1  YT6 11
+YT6 H2  H2  H 0 0 ? N ? N N N 3.336  -0.972 -0.337 ? ? ? H2  YT6 12
+YT6 H3  H3  H 0 0 ? N ? N N N 3.227  -0.002 0.913  ? ? ? H3  YT6 13
+YT6 H4  H4  H 0 0 ? N ? N N N 1.325  -2.205 -0.565 ? ? ? H4  YT6 14
+YT6 H5  H5  H 0 0 ? N ? N N N -1.012 -2.343 -0.653 ? ? ? H5  YT6 15
+YT6 H6  H6  H 0 0 ? N ? N N N -3.245 0.239  -0.769 ? ? ? H6  YT6 16
+YT6 H7  H7  H 0 0 ? N ? N N N -3.261 -0.420 0.673  ? ? ? H7  YT6 17
+YT6 H8  H8  H 0 0 ? N ? N N N -3.165 -1.337 -0.617 ? ? ? H8  YT6 18
+YT6 H9  H9  H 0 0 ? N ? N N N -0.928 2.630  0.206  ? ? ? H9  YT6 19
+YT6 H10 H10 H 0 0 ? N ? N N N 0.686  2.617  0.887  ? ? ? H10 YT6 20
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+YT6 C1 C2  SING N N 1
+YT6 C2 C3  DOUB Y N 2
+YT6 C3 C4  SING Y N 3
+YT6 C4 C5  DOUB Y N 4
+YT6 C5 C6  SING N N 5
+YT6 C5 C7  SING Y N 6
+YT6 C7 O1  SING N N 7
+YT6 C7 C8  DOUB Y N 8
+YT6 C8 O2  SING N N 9
+YT6 C2 C8  SING Y N 10
+YT6 C1 H1  SING N N 11
+YT6 C1 H2  SING N N 12
+YT6 C1 H3  SING N N 13
+YT6 C3 H4  SING N N 14
+YT6 C4 H5  SING N N 15
+YT6 C6 H6  SING N N 16
+YT6 C6 H7  SING N N 17
+YT6 C6 H8  SING N N 18
+YT6 O1 H9  SING N N 19
+YT6 O2 H10 SING N N 20
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+YT6 "Create component"   2024-01-22 PDBE MGB ?
+YT6 "Modify descriptor"  2024-01-22 PDBE MGB ?
+YT6 "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+YT6 "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

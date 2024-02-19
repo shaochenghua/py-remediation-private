@@ -1,0 +1,121 @@
+data_ZRF
+_chem_comp.id                     ZRF
+_chem_comp.name                   '2-[(4E)-2-[(1S)-1-aminoethyl]-4-(hydroxymethylidene)-5-oxo-4,5-dihydro-1H-imidazol-1-yl]acetic acid'
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id '"ALA, SER, GLY"'
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ASG
+_chem_comp.three_letter_code      ZRF
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 1GKM
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZRF CB   CB   C 0 0 ? N ? N N N -0.467 2.844  0.379  ? ? ? CB   ZRF 1
+ZRF CA1  CA1  C 0 0 ? N ? Y N N 0.022  1.848  -0.660 ? ? ? CA   ZRF 2
+ZRF N1   N1   N 0 0 ? N ? Y Y N -1.047 1.596  -1.651 ? ? ? N    ZRF 3
+ZRF C1   C1   C 0 0 ? N ? Y N N 0.515  0.568  -0.045 ? ? ? C1   ZRF 4
+ZRF N2   N2   N 0 0 ? N ? Y N N 1.803  0.281  -0.017 ? ? ? N2   ZRF 5
+ZRF CA2  CA2  C 0 0 ? N ? Y N N 1.924  -0.971 0.609  ? ? ? CA2  ZRF 6
+ZRF CB2  CB2  C 0 0 ? N ? N N N 3.237  -1.627 0.814  ? ? ? CB2  ZRF 7
+ZRF O1   O1   O 0 0 ? N ? N N N 3.253  -2.797 1.407  ? ? ? O1   ZRF 8
+ZRF C2   C2   C 0 0 ? N ? Y N N 0.565  -1.428 0.973  ? ? ? C2   ZRF 9
+ZRF O2   O2   O 0 0 ? N ? Y N N 0.198  -2.451 1.529  ? ? ? O2   ZRF 10
+ZRF N3   N3   N 0 0 ? N ? Y N N -0.264 -0.413 0.537  ? ? ? N3   ZRF 11
+ZRF CA3  CA3  C 0 0 ? N ? Y N N -1.704 -0.461 0.700  ? ? ? CA3  ZRF 12
+ZRF C3   C3   C 0 0 ? N ? Y N Y -2.356 -1.372 -0.311 ? ? ? C    ZRF 13
+ZRF OXT  OXT  O 0 0 ? Y ? Y N Y -2.283 -0.875 -1.521 ? ? ? OXT  ZRF 14
+ZRF O3   O3   O 0 0 ? N ? Y N Y -2.874 -2.422 -0.019 ? ? ? O    ZRF 15
+ZRF HB1  HB1  H 0 0 ? N ? N N N 0.036  2.740  1.200  ? ? ? HB1  ZRF 16
+ZRF HB2  HB2  H 0 0 ? N ? N N N -1.406 2.694  0.557  ? ? ? HB2  ZRF 17
+ZRF HB3  HB3  H 0 0 ? N ? N N N -0.345 3.743  0.041  ? ? ? HB3  ZRF 18
+ZRF HA1  HA1  H 0 0 ? N ? Y N N 0.767  2.285  -1.138 ? ? ? HCA  ZRF 19
+ZRF H    H    H 0 0 ? N ? Y Y N -0.728 1.057  -2.312 ? ? ? H    ZRF 20
+ZRF H2   H2   H 0 0 ? Y ? Y Y N -1.302 2.382  -2.031 ? ? ? H2   ZRF 21
+ZRF HB21 HB21 H 0 0 ? N ? N N N 4.047  -1.236 0.537  ? ? ? HB21 ZRF 22
+ZRF H8   H8   H 0 0 ? N ? N N N 4.169  -3.019 1.406  ? ? ? H8   ZRF 23
+ZRF HA31 HA31 H 0 0 ? N ? Y N N -2.074 0.438  0.607  ? ? ? HA31 ZRF 24
+ZRF HA32 HA32 H 0 0 ? N ? Y N N -1.915 -0.779 1.599  ? ? ? HA32 ZRF 25
+ZRF HXT  HXT  H 0 0 ? Y ? Y N Y -2.172 -1.738 -2.144 ? ? ? HXT  ZRF 26
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZRF CB  CA1  SING N N 1
+ZRF CA1 N1   SING N N 2
+ZRF CA1 C1   SING N N 3
+ZRF C1  N2   DOUB N N 4
+ZRF N2  CA2  SING N N 5
+ZRF CA2 CB2  DOUB N N 6
+ZRF CB2 O1   SING N N 7
+ZRF CA2 C2   SING N N 8
+ZRF C2  O2   DOUB N N 9
+ZRF C2  N3   SING N N 10
+ZRF N3  CA3  SING N N 11
+ZRF CA3 C3   SING N N 12
+ZRF C3  OXT  SING N N 13
+ZRF C3  O3   DOUB N N 14
+ZRF C1  N3   SING N N 15
+ZRF CB  HB1  SING N N 16
+ZRF CB  HB2  SING N N 17
+ZRF CB  HB3  SING N N 18
+ZRF CA1 HA1  SING N N 19
+ZRF N1  H    SING N N 20
+ZRF N1  H2   SING N N 21
+ZRF CB2 HB21 SING N N 22
+ZRF O1  H8   SING N N 23
+ZRF CA3 HA31 SING N N 24
+ZRF CA3 HA32 SING N N 25
+ZRF OXT HXT  SING N N 26
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZRF "Create component"   2024-01-22 PDBE MGB ?
+ZRF "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZRF "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZRF "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

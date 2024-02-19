@@ -1,0 +1,128 @@
+data_ZKX
+_chem_comp.id                     ZKX
+_chem_comp.name                   N-METHYL-ARGININE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ARG
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        R
+_chem_comp.three_letter_code      ZKX
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 7AZ7
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZKX C1   C1   C 0 0 ? N ? N N N -3.937 1.195  0.642  ? ? ? C1   ZKX 1
+ZKX N    N    N 0 0 ? N ? Y Y N -2.642 0.516  0.785  ? ? ? N    ZKX 2
+ZKX CA   CA   C 0 0 ? N ? Y N N -2.345 -0.474 -0.256 ? ? ? CA   ZKX 3
+ZKX CB   CB   C 0 0 ? N ? N N N -0.878 -0.919 -0.152 ? ? ? CB   ZKX 4
+ZKX CG   CG   C 0 0 ? N ? N N N 0.122  0.217  -0.308 ? ? ? CG   ZKX 5
+ZKX CD   CD   C 0 0 ? N ? N N N 1.550  -0.294 -0.442 ? ? ? CD   ZKX 6
+ZKX NE   NE   N 0 0 ? N ? N N N 2.559  0.761  -0.283 ? ? ? NE   ZKX 7
+ZKX CZ   CZ   C 0 0 ? N ? N N N 3.889  0.601  -0.259 ? ? ? CZ   ZKX 8
+ZKX NH1  NH1  N 0 0 ? N ? N N N 4.675  1.659  -0.101 ? ? ? NH1  ZKX 9
+ZKX NH2  NH2  N 1 0 ? N ? N N N 4.441  -0.599 -0.393 ? ? ? NH2  ZKX 10
+ZKX C    C    C 0 0 ? N ? Y N Y -3.255 -1.697 -0.206 ? ? ? C    ZKX 11
+ZKX OXT  OXT  O 0 0 ? Y ? Y N Y -3.278 -2.339 -1.350 ? ? ? OXT  ZKX 12
+ZKX O    O    O 0 0 ? N ? Y N Y -3.875 -2.026 0.782  ? ? ? O    ZKX 13
+ZKX H1   H1   H 0 0 ? N ? N N N -3.952 1.996  1.186  ? ? ? H1   ZKX 14
+ZKX H2   H2   H 0 0 ? N ? N N N -4.652 0.609  0.930  ? ? ? H2   ZKX 15
+ZKX H3   H3   H 0 0 ? N ? N N N -4.083 1.443  -0.282 ? ? ? H3   ZKX 16
+ZKX H    H    H 0 0 ? N ? Y Y N -2.625 0.096  1.591  ? ? ? H    ZKX 17
+ZKX HA   HA   H 0 0 ? N ? Y N N -2.460 -0.049 -1.137 ? ? ? HA   ZKX 18
+ZKX HB2  HB2  H 0 0 ? N ? N N N -0.703 -1.591 -0.844 ? ? ? HB2  ZKX 19
+ZKX HB3  HB3  H 0 0 ? N ? N N N -0.739 -1.345 0.721  ? ? ? HB3  ZKX 20
+ZKX HG2  HG2  H 0 0 ? N ? N N N 0.066  0.809  0.474  ? ? ? HG2  ZKX 21
+ZKX HG3  HG3  H 0 0 ? N ? N N N -0.106 0.744  -1.105 ? ? ? HG3  ZKX 22
+ZKX HD2  HD2  H 0 0 ? N ? N N N 1.656  -0.708 -1.323 ? ? ? HD2  ZKX 23
+ZKX HD3  HD3  H 0 0 ? N ? N N N 1.702  -0.987 0.233  ? ? ? HD3  ZKX 24
+ZKX HE   HE   H 0 0 ? N ? N N N 2.258  1.575  -0.196 ? ? ? HE   ZKX 25
+ZKX HH11 HH11 H 0 0 ? N ? N N N 5.554  1.561  -0.085 ? ? ? HH11 ZKX 26
+ZKX HH12 HH12 H 0 0 ? N ? N N N 4.330  2.468  -0.012 ? ? ? HH12 ZKX 27
+ZKX HH21 HH21 H 0 0 ? N ? N N N 5.322  -0.686 -0.372 ? ? ? HH21 ZKX 28
+ZKX HH22 HH22 H 0 0 ? N ? N N N 3.952  -1.324 -0.505 ? ? ? HH22 ZKX 29
+ZKX HXT  HXT  H 0 0 ? Y ? Y N Y -3.984 -2.580 -1.828 ? ? ? HXT  ZKX 30
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZKX C1  N    SING N N 1
+ZKX N   CA   SING N N 2
+ZKX CA  CB   SING N N 3
+ZKX CB  CG   SING N N 4
+ZKX CG  CD   SING N N 5
+ZKX CD  NE   SING N N 6
+ZKX NE  CZ   SING N N 7
+ZKX CZ  NH1  SING N N 8
+ZKX CZ  NH2  DOUB N N 9
+ZKX CA  C    SING N N 10
+ZKX C   OXT  SING N N 11
+ZKX C   O    DOUB N N 12
+ZKX C1  H1   SING N N 13
+ZKX C1  H2   SING N N 14
+ZKX C1  H3   SING N N 15
+ZKX N   H    SING N N 16
+ZKX CA  HA   SING N N 17
+ZKX CB  HB2  SING N N 18
+ZKX CB  HB3  SING N N 19
+ZKX CG  HG2  SING N N 20
+ZKX CG  HG3  SING N N 21
+ZKX CD  HD2  SING N N 22
+ZKX CD  HD3  SING N N 23
+ZKX NE  HE   SING N N 24
+ZKX NH1 HH11 SING N N 25
+ZKX NH1 HH12 SING N N 26
+ZKX NH2 HH21 SING N N 27
+ZKX NH2 HH22 SING N N 28
+ZKX OXT HXT  SING N N 29
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZKX "Create component"   2024-01-22 PDBE MGB ?
+ZKX "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZKX "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZKX "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

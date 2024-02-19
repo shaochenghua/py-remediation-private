@@ -1,0 +1,114 @@
+data_A1LUB
+_chem_comp.id                     A1LUB
+_chem_comp.name                   N,N,N-TRIMETHYL-ALANINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ALA
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        A
+_chem_comp.three_letter_code      A1LUB
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+A1LUB CB  CB  C 0 0 ? N ? N N N 0.848  -1.836 0.573  ? ? ? CB  A1LUB 1
+A1LUB CA  CA  C 0 0 ? N ? Y N N 0.824  -0.333 0.284  ? ? ? CA  A1LUB 2
+A1LUB C   C   C 0 0 ? N ? Y N Y 1.796  -0.075 -0.862 ? ? ? C   A1LUB 3
+A1LUB OXT OXT O 0 0 ? Y ? Y N Y 2.605  0.931  -0.620 ? ? ? OXT A1LUB 4
+A1LUB O   O   O 0 0 ? N ? Y N Y 1.801  -0.736 -1.878 ? ? ? O   A1LUB 5
+A1LUB N   N   N 1 0 ? N ? Y Y N -0.568 0.283  0.016  ? ? ? N   A1LUB 6
+A1LUB C4  C4  C 0 0 ? N ? N N N -1.305 -0.275 -1.169 ? ? ? C4  A1LUB 7
+A1LUB C5  C5  C 0 0 ? N ? N N N -1.456 0.070  1.215  ? ? ? C5  A1LUB 8
+A1LUB C6  C6  C 0 0 ? N ? N N N -0.467 1.775  -0.188 ? ? ? C6  A1LUB 9
+A1LUB HB1 HB1 H 0 0 ? N ? N N N 0.378  -2.022 1.403  ? ? ? HB1 A1LUB 10
+A1LUB HB2 HB2 H 0 0 ? N ? N N N 1.768  -2.139 0.658  ? ? ? HB2 A1LUB 11
+A1LUB HB3 HB3 H 0 0 ? N ? N N N 0.421  -2.320 -0.153 ? ? ? HB3 A1LUB 12
+A1LUB HA  HA  H 0 0 ? N ? Y N N 1.194  0.126  1.080  ? ? ? HA  A1LUB 13
+A1LUB HXT HXT H 0 0 ? Y ? Y N Y 3.135  1.014  -1.353 ? ? ? HXT A1LUB 14
+A1LUB H6  H6  H 0 0 ? N ? N N N -2.177 0.152  -1.237 ? ? ? H6  A1LUB 15
+A1LUB H7  H7  H 0 0 ? N ? N N N -1.426 -1.233 -1.057 ? ? ? H7  A1LUB 16
+A1LUB H8  H8  H 0 0 ? N ? N N N -0.801 -0.102 -1.981 ? ? ? H8  A1LUB 17
+A1LUB H9  H9  H 0 0 ? N ? N N N -0.995 0.374  2.016  ? ? ? H9  A1LUB 18
+A1LUB H10 H10 H 0 0 ? N ? N N N -1.669 -0.875 1.302  ? ? ? H10 A1LUB 19
+A1LUB H11 H11 H 0 0 ? N ? N N N -2.284 0.571  1.107  ? ? ? H11 A1LUB 20
+A1LUB H12 H12 H 0 0 ? N ? N N N -1.356 2.171  -0.177 ? ? ? H12 A1LUB 21
+A1LUB H13 H13 H 0 0 ? N ? N N N -0.051 1.963  -1.047 ? ? ? H13 A1LUB 22
+A1LUB H14 H14 H 0 0 ? N ? N N N 0.070  2.163  0.524  ? ? ? H14 A1LUB 23
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+A1LUB CB  CA  SING N N 1
+A1LUB CA  C   SING N N 2
+A1LUB C   OXT SING N N 3
+A1LUB C   O   DOUB N N 4
+A1LUB CA  N   SING N N 5
+A1LUB N   C4  SING N N 6
+A1LUB N   C5  SING N N 7
+A1LUB N   C6  SING N N 8
+A1LUB CB  HB1 SING N N 9
+A1LUB CB  HB2 SING N N 10
+A1LUB CB  HB3 SING N N 11
+A1LUB CA  HA  SING N N 12
+A1LUB OXT HXT SING N N 13
+A1LUB C4  H6  SING N N 14
+A1LUB C4  H7  SING N N 15
+A1LUB C4  H8  SING N N 16
+A1LUB C5  H9  SING N N 17
+A1LUB C5  H10 SING N N 18
+A1LUB C5  H11 SING N N 19
+A1LUB C6  H12 SING N N 20
+A1LUB C6  H13 SING N N 21
+A1LUB C6  H14 SING N N 22
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+A1LUB "Create component"   2024-01-22 PDBE MGB ?
+A1LUB "Modify descriptor"  2024-01-22 PDBE MGB ?
+A1LUB "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+A1LUB "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

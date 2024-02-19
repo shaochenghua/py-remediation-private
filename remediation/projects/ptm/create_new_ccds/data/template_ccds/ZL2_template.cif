@@ -1,0 +1,100 @@
+data_ZL2
+_chem_comp.id                     ZL2
+_chem_comp.name                   S-HYDROXYSULFANYL-CYSTEINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id CYS
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        C
+_chem_comp.three_letter_code      ZL2
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 5TCK
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZL2 N   N   N 0 0 ? N ? Y Y N -1.271 -0.444 0.837  ? ? ? N   ZL2 1
+ZL2 CA  CA  C 0 0 ? N ? Y N N -0.790 0.740  0.123  ? ? ? CA  ZL2 2
+ZL2 CB  CB  C 0 0 ? N ? N N N 0.714  0.664  -0.136 ? ? ? CB  ZL2 3
+ZL2 SG  SG  S 0 0 ? N ? N N N 1.695  0.552  1.387  ? ? ? SG  ZL2 4
+ZL2 S2  S2  S 0 0 ? N ? N N N 2.112  -1.432 1.566  ? ? ? S2  ZL2 5
+ZL2 O1  O1  O 0 0 ? N ? N N N 3.418  -1.779 0.609  ? ? ? O1  ZL2 6
+ZL2 C   C   C 0 0 ? N ? Y N Y -1.540 0.953  -1.184 ? ? ? C   ZL2 7
+ZL2 OXT OXT O 0 0 ? Y ? Y N Y -1.481 -0.093 -1.976 ? ? ? OXT ZL2 8
+ZL2 O   O   O 0 0 ? N ? Y N Y -2.122 1.980  -1.454 ? ? ? O   ZL2 9
+ZL2 H   H   H 0 0 ? N ? Y Y N -1.132 -1.183 0.330  ? ? ? H   ZL2 10
+ZL2 H2  H2  H 0 0 ? Y ? Y Y N -0.809 -0.542 1.612  ? ? ? H2  ZL2 11
+ZL2 HA  HA  H 0 0 ? N ? Y N N -0.955 1.526  0.694  ? ? ? HA  ZL2 12
+ZL2 HB2 HB2 H 0 0 ? N ? N N N 0.990  1.462  -0.633 ? ? ? HB2 ZL2 13
+ZL2 HB3 HB3 H 0 0 ? N ? N N N 0.900  -0.122 -0.691 ? ? ? HB3 ZL2 14
+ZL2 H6  H6  H 0 0 ? N ? N N N 3.603  -2.638 0.688  ? ? ? H6  ZL2 15
+ZL2 HXT HXT H 0 0 ? Y ? Y N Y -2.456 0.061  -2.469 ? ? ? HXT ZL2 16
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZL2 N   CA  SING N N 1
+ZL2 CA  CB  SING N N 2
+ZL2 CB  SG  SING N N 3
+ZL2 SG  S2  SING N N 4
+ZL2 S2  O1  SING N N 5
+ZL2 CA  C   SING N N 6
+ZL2 C   OXT SING N N 7
+ZL2 C   O   DOUB N N 8
+ZL2 N   H   SING N N 9
+ZL2 N   H2  SING N N 10
+ZL2 CA  HA  SING N N 11
+ZL2 CB  HB2 SING N N 12
+ZL2 CB  HB3 SING N N 13
+ZL2 O1  H6  SING N N 14
+ZL2 OXT HXT SING N N 15
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZL2 "Create component"   2024-01-22 PDBE MGB ?
+ZL2 "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZL2 "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZL2 "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

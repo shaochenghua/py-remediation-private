@@ -1,0 +1,190 @@
+data_A1LUM
+# 
+_chem_comp.id                                    A1LUM 
+_chem_comp.name                                  '(5R,9R)-N6-(BETA-LYSYL)-5-HYDROXY-LYSINE' 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C12 H28 N4 O4' 
+_chem_comp.mon_nstd_parent_comp_id               LYS 
+_chem_comp.pdbx_synonyms                         '[6-azaniumyl-1-[[5-azanyl-2,6-bis(oxidanyl)-6-oxidanylidene-hexyl]amino]-1-oxidanylidene-hexan-3-yl]azanium' 
+_chem_comp.pdbx_formal_charge                    2 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        292.375 
+_chem_comp.one_letter_code                       K 
+_chem_comp.three_letter_code                     A1LUM 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LUM N   N   N 0 1 N N N Y Y N -6.238 -0.405 0.470  5.794  -0.961 1.439  N   A1LUM 1  
+A1LUM CA  CA  C 0 1 N N S N Y N -5.585 -0.926 -0.735 5.655  -0.613 0.018  CA  A1LUM 2  
+A1LUM CB  CB  C 0 1 N N N N N N -4.187 -1.485 -0.437 4.422  0.273  -0.171 CB  A1LUM 3  
+A1LUM CG  CG  C 0 1 N N N N N N -3.199 -0.518 0.217  3.163  -0.523 0.177  CG  A1LUM 4  
+A1LUM CD  CD  C 0 1 N N S N N N -2.790 0.649  -0.659 1.930  0.363  -0.012 CD  A1LUM 5  
+A1LUM O1  O1  O 0 1 N N N N N N -2.160 0.202  -1.854 1.968  1.439  0.928  O1  A1LUM 6  
+A1LUM CE  CE  C 0 1 N N N N N N -1.873 1.588  0.098  0.665  -0.467 0.214  CE  A1LUM 7  
+A1LUM NZ  NZ  N 0 1 N N N N N N -0.538 1.057  0.334  -0.515 0.349  -0.083 NZ  A1LUM 8  
+A1LUM C6  C6  C 0 1 N N N N N N 0.375  1.652  1.116  -1.748 -0.178 0.047  C6  A1LUM 9  
+A1LUM O2  O2  O 0 1 N N N N N N 0.148  2.718  1.700  -1.882 -1.327 0.410  O2  A1LUM 10 
+A1LUM C7  C7  C 0 1 N N N N N N 1.718  0.959  1.259  -2.962 0.662  -0.258 C7  A1LUM 11 
+A1LUM C8  C8  C 0 1 N N R N N N 2.711  1.286  0.134  -4.227 -0.169 -0.032 C8  A1LUM 12 
+A1LUM N3  N3  N 1 1 N N N N N N 2.316  0.544  -1.118 -4.266 -1.274 -0.998 N3  A1LUM 13 
+A1LUM C9  C9  C 0 1 N N N N N N 4.156  0.998  0.508  -5.459 0.718  -0.221 C9  A1LUM 14 
+A1LUM C10 C10 C 0 1 N N N N N N 4.519  -0.475 0.708  -6.719 -0.079 0.126  C10 A1LUM 15 
+A1LUM C11 C11 C 0 1 N N N N N N 5.929  -0.642 1.190  -7.951 0.807  -0.063 C11 A1LUM 16 
+A1LUM N4  N4  N 1 1 N N N N N N 6.919  -0.459 0.125  -9.160 0.042  0.271  N4  A1LUM 17 
+A1LUM C   C   C 0 1 N N N N Y Y -6.414 -2.001 -1.429 6.883  0.130  -0.440 C   A1LUM 18 
+A1LUM OXT OXT O 0 1 N Y N N Y Y -6.094 -2.130 -2.696 7.176  0.201  -1.748 OXT A1LUM 19 
+A1LUM O   O   O 0 1 N N N N Y Y -7.265 -2.660 -0.873 7.604  0.663  0.370  O   A1LUM 20 
+A1LUM H   H   H 0 1 N N N Y Y N -7.143 -0.052 0.233  5.902  -0.133 2.005  H   A1LUM 21 
+A1LUM H2  H2  H 0 1 N Y N Y Y N -6.333 -1.140 1.142  5.013  -1.516 1.754  H2  A1LUM 22 
+A1LUM HA  HA  H 0 1 N N N N Y N -5.461 -0.095 -1.445 5.541  -1.524 -0.569 HA  A1LUM 23 
+A1LUM HB2 HB2 H 0 1 N N N N N N -4.307 -2.348 0.235  4.495  1.142  0.484  HB2 A1LUM 24 
+A1LUM HB3 HB3 H 0 1 N N N N N N -3.749 -1.819 -1.389 4.368  0.604  -1.208 HB3 A1LUM 25 
+A1LUM HG2 HG2 H 0 1 N N N N N N -3.664 -0.116 1.129  3.090  -1.391 -0.478 HG2 A1LUM 26 
+A1LUM HG3 HG3 H 0 1 N N N N N N -2.293 -1.081 0.485  3.217  -0.854 1.214  HG3 A1LUM 27 
+A1LUM HD2 HD2 H 0 1 N N N N N N -3.701 1.207  -0.922 1.924  0.766  -1.025 HD2 A1LUM 28 
+A1LUM H9  H9  H 0 1 N N N N N N -1.915 0.952  -2.383 1.976  1.154  1.852  H9  A1LUM 29 
+A1LUM HE2 HE2 H 0 1 N N N N N N -1.777 2.518  -0.482 0.680  -1.338 -0.442 HE2 A1LUM 30 
+A1LUM HE3 HE3 H 0 1 N N N N N N -2.334 1.809  1.072  0.627  -0.796 1.253  HE3 A1LUM 31 
+A1LUM HZ1 HZ1 H 0 1 N N N N N N -0.287 0.198  -0.113 -0.408 1.268  -0.373 HZ1 A1LUM 32 
+A1LUM H13 H13 H 0 1 N N N N N N 2.166  1.266  2.216  -2.976 1.532  0.398  H13 A1LUM 33 
+A1LUM H14 H14 H 0 1 N N N N N N 1.548  -0.128 1.265  -2.924 0.991  -1.297 H14 A1LUM 34 
+A1LUM H15 H15 H 0 1 N N N N N N 2.630  2.363  -0.075 -4.221 -0.571 0.981  H15 A1LUM 35 
+A1LUM H16 H16 H 0 1 N N N N N N 2.963  0.757  -1.850 -4.272 -0.902 -1.936 H16 A1LUM 36 
+A1LUM H17 H17 H 0 1 N N N N N N 2.327  -0.440 -0.940 -3.453 -1.859 -0.874 H17 A1LUM 37 
+A1LUM H18 H18 H 0 1 N N N N N N 1.396  0.823  -1.394 -5.100 -1.822 -0.849 H18 A1LUM 38 
+A1LUM H19 H19 H 0 1 N N N N N N 4.796  1.396  -0.293 -5.387 1.586  0.434  H19 A1LUM 39 
+A1LUM H20 H20 H 0 1 N N N N N N 4.372  1.528  1.447  -5.514 1.048  -1.258 H20 A1LUM 40 
+A1LUM H21 H21 H 0 1 N N N N N N 3.835  -0.912 1.450  -6.792 -0.947 -0.529 H21 A1LUM 41 
+A1LUM H22 H22 H 0 1 N N N N N N 4.406  -1.003 -0.251 -6.665 -0.410 1.163  H22 A1LUM 42 
+A1LUM H23 H23 H 0 1 N N N N N N 6.121  0.100  1.979  -7.878 1.676  0.592  H23 A1LUM 43 
+A1LUM H24 H24 H 0 1 N N N N N N 6.041  -1.655 1.604  -8.005 1.138  -1.100 H24 A1LUM 44 
+A1LUM H25 H25 H 0 1 N N N N N N 7.838  -0.581 0.499  -9.228 -0.761 -0.336 H25 A1LUM 45 
+A1LUM H26 H26 H 0 1 N N N N N N 6.761  -1.133 -0.596 -9.110 -0.264 1.231  H26 A1LUM 46 
+A1LUM H27 H27 H 0 1 N N N N N N 6.833  0.462  -0.255 -9.973 0.627  0.146  H27 A1LUM 47 
+A1LUM HXT HXT H 0 1 N Y N N Y Y -6.629 -2.809 -3.091 7.974  0.688  -1.994 HXT A1LUM 48 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LUM N   CA  SING N N 1  
+A1LUM CA  CB  SING N N 2  
+A1LUM CB  CG  SING N N 3  
+A1LUM CG  CD  SING N N 4  
+A1LUM CD  O1  SING N N 5  
+A1LUM CD  CE  SING N N 6  
+A1LUM CE  NZ  SING N N 7  
+A1LUM NZ  C6  SING N N 8  
+A1LUM C6  O2  DOUB N N 9  
+A1LUM C6  C7  SING N N 10 
+A1LUM C7  C8  SING N N 11 
+A1LUM C8  N3  SING N N 12 
+A1LUM C8  C9  SING N N 13 
+A1LUM C9  C10 SING N N 14 
+A1LUM C10 C11 SING N N 15 
+A1LUM C11 N4  SING N N 16 
+A1LUM CA  C   SING N N 17 
+A1LUM C   OXT SING N N 18 
+A1LUM C   O   DOUB N N 19 
+A1LUM N   H   SING N N 20 
+A1LUM N   H2  SING N N 21 
+A1LUM CA  HA  SING N N 22 
+A1LUM CB  HB2 SING N N 23 
+A1LUM CB  HB3 SING N N 24 
+A1LUM CG  HG2 SING N N 25 
+A1LUM CG  HG3 SING N N 26 
+A1LUM CD  HD2 SING N N 27 
+A1LUM O1  H9  SING N N 28 
+A1LUM CE  HE2 SING N N 29 
+A1LUM CE  HE3 SING N N 30 
+A1LUM NZ  HZ1 SING N N 31 
+A1LUM C7  H13 SING N N 32 
+A1LUM C7  H14 SING N N 33 
+A1LUM C8  H15 SING N N 34 
+A1LUM N3  H16 SING N N 35 
+A1LUM N3  H17 SING N N 36 
+A1LUM N3  H18 SING N N 37 
+A1LUM C9  H19 SING N N 38 
+A1LUM C9  H20 SING N N 39 
+A1LUM C10 H21 SING N N 40 
+A1LUM C10 H22 SING N N 41 
+A1LUM C11 H23 SING N N 42 
+A1LUM C11 H24 SING N N 43 
+A1LUM N4  H25 SING N N 44 
+A1LUM N4  H26 SING N N 45 
+A1LUM N4  H27 SING N N 46 
+A1LUM OXT HXT SING N N 47 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LUM InChI            InChI                1.06  'InChI=1S/C12H26N4O4/c13-5-1-2-8(14)6-11(18)16-7-9(17)3-4-10(15)12(19)20/h8-10,17H,1-7,13-15H2,(H,16,18)(H,19,20)/p+2/t8-,9+,10+/m1/s1' 
+A1LUM InChIKey         InChI                1.06  NTQPGRQTDGBHHO-UTLUCORTSA-P                                                                                                             
+A1LUM SMILES_CANONICAL CACTVS               3.385 'N[C@@H](CC[C@H](O)CNC(=O)C[C@H]([NH3+])CCC[NH3+])C(O)=O'                                                                               
+A1LUM SMILES           CACTVS               3.385 'N[CH](CC[CH](O)CNC(=O)C[CH]([NH3+])CCC[NH3+])C(O)=O'                                                                                   
+A1LUM SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(CC(CC(=O)NCC(CCC(C(=O)O)N)O)[NH3+])C[NH3+]'                                                                                          
+A1LUM SMILES           'OpenEye OEToolkits' 2.0.7 'C(CC(CC(=O)NCC(CCC(C(=O)O)N)O)[NH3+])C[NH3+]'                                                                                          
+# 
+_pdbx_chem_comp_identifier.comp_id           A1LUM 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '[6-azaniumyl-1-[[5-azanyl-2,6-bis(oxidanyl)-6-oxidanylidene-hexyl]amino]-1-oxidanylidene-hexan-3-yl]azanium' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LUM 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUM 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUM 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      A1LUM 
+_pdbx_chem_comp_synonyms.name         '[6-azaniumyl-1-[[5-azanyl-2,6-bis(oxidanyl)-6-oxidanylidene-hexyl]amino]-1-oxidanylidene-hexan-3-yl]azanium' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

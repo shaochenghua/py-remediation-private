@@ -1,0 +1,142 @@
+data_ZGH
+# 
+_chem_comp.id                                    ZGH 
+_chem_comp.name                                  N-FORMYL-NORLEUCINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C7 H13 N O3' 
+_chem_comp.mon_nstd_parent_comp_id               LEU 
+_chem_comp.pdbx_synonyms                         '2-formamidohexanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        159.183 
+_chem_comp.one_letter_code                       L 
+_chem_comp.three_letter_code                     ZGH 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZGH CE  CE  C 0 1 N N N N N N -2.704 0.670  -2.234 4.490  0.395  -0.143 CE  ZGH 1  
+ZGH CD  CD  C 0 1 N N N N N N -2.203 0.644  -0.807 3.325  -0.537 0.198  CD  ZGH 2  
+ZGH CG  CG  C 0 1 N N N N N N -0.737 0.265  -0.674 2.004  0.142  -0.168 CG  ZGH 3  
+ZGH CB  CB  C 0 1 N N N N N N -0.279 0.121  0.770  0.840  -0.790 0.172  CB  ZGH 4  
+ZGH CA  CA  C 0 1 N N S N Y N 1.236  -0.093 0.923  -0.481 -0.111 -0.194 CA  ZGH 5  
+ZGH N   N   N 0 1 N N N Y Y N 1.670  -1.310 0.262  -0.673 1.072  0.649  N   ZGH 6  
+ZGH C6  C6  C 0 1 N N N N N N 2.942  -1.569 -0.046 -1.446 2.089  0.218  C6  ZGH 7  
+ZGH O1  O1  O 0 1 N N N N N N 3.905  -0.839 0.182  -1.983 2.024  -0.867 O1  ZGH 8  
+ZGH C   C   C 0 1 N N N N Y Y 1.618  -0.111 2.400  -1.620 -1.074 0.026  C   ZGH 9  
+ZGH OXT OXT O 0 1 N Y N N Y Y 1.921  1.083  2.845  -1.655 -2.236 -0.645 OXT ZGH 10 
+ZGH O   O   O 0 1 N N N N Y Y 1.629  -1.116 3.071  -2.500 -0.800 0.807  O   ZGH 11 
+ZGH HE2 HE2 H 0 1 N N N N N N -3.767 0.951  -2.245 4.389  1.323  0.421  HE2 ZGH 12 
+ZGH HE3 HE3 H 0 1 N N N N N N -2.125 1.405  -2.813 5.431  -0.089 0.119  HE3 ZGH 13 
+ZGH H3  H3  H 0 1 N N N N N N -2.584 -0.327 -2.683 4.478  0.615  -1.210 H3  ZGH 14 
+ZGH HD2 HD2 H 0 1 N N N N N N -2.342 1.645  -0.373 3.425  -1.465 -0.366 HD2 ZGH 15 
+ZGH HD3 HD3 H 0 1 N N N N N N -2.802 -0.087 -0.243 3.336  -0.757 1.265  HD3 ZGH 16 
+ZGH HG2 HG2 H 0 1 N N N N N N -0.577 -0.694 -1.188 1.904  1.070  0.395  HG2 ZGH 17 
+ZGH HG3 HG3 H 0 1 N N N N N N -0.130 1.045  -1.156 1.993  0.363  -1.236 HG3 ZGH 18 
+ZGH HB2 HB2 H 0 1 N N N N N N -0.557 1.036  1.315  0.940  -1.717 -0.391 HB2 ZGH 19 
+ZGH HB3 HB3 H 0 1 N N N N N N -0.798 -0.742 1.214  0.851  -1.010 1.240  HB3 ZGH 20 
+ZGH HA  HA  H 0 1 N N N N Y N 1.743  0.764  0.455  -0.457 0.190  -1.242 HA  ZGH 21 
+ZGH H   H   H 0 1 N N N Y Y N 0.978  -1.992 0.024  -0.243 1.124  1.517  H   ZGH 22 
+ZGH H12 H12 H 0 1 N N N N N N 3.145  -2.507 -0.542 -1.587 2.961  0.839  H12 ZGH 23 
+ZGH HXT HXT H 0 1 N Y N N Y Y 2.147  1.030  3.766  -2.405 -2.821 -0.470 HXT ZGH 24 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZGH CE  CD  SING N N 1  
+ZGH CD  CG  SING N N 2  
+ZGH CG  CB  SING N N 3  
+ZGH CB  CA  SING N N 4  
+ZGH CA  N   SING N N 5  
+ZGH N   C6  SING N N 6  
+ZGH C6  O1  DOUB N N 7  
+ZGH CA  C   SING N N 8  
+ZGH C   OXT SING N N 9  
+ZGH C   O   DOUB N N 10 
+ZGH CE  HE2 SING N N 11 
+ZGH CE  HE3 SING N N 12 
+ZGH CE  H3  SING N N 13 
+ZGH CD  HD2 SING N N 14 
+ZGH CD  HD3 SING N N 15 
+ZGH CG  HG2 SING N N 16 
+ZGH CG  HG3 SING N N 17 
+ZGH CB  HB2 SING N N 18 
+ZGH CB  HB3 SING N N 19 
+ZGH CA  HA  SING N N 20 
+ZGH N   H   SING N N 21 
+ZGH C6  H12 SING N N 22 
+ZGH OXT HXT SING N N 23 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZGH InChI            InChI                1.06  'InChI=1S/C7H13NO3/c1-2-3-4-6(7(10)11)8-5-9/h5-6H,2-4H2,1H3,(H,8,9)(H,10,11)/t6-/m0/s1' 
+ZGH InChIKey         InChI                1.06  IRIJLKLYPXLQSQ-LURJTMIESA-N                                                             
+ZGH SMILES_CANONICAL CACTVS               3.385 'CCCC[C@H](NC=O)C(O)=O'                                                                 
+ZGH SMILES           CACTVS               3.385 'CCCC[CH](NC=O)C(O)=O'                                                                  
+ZGH SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CCCCC(C(=O)O)NC=O'                                                                     
+ZGH SMILES           'OpenEye OEToolkits' 2.0.7 'CCCCC(C(=O)O)NC=O'                                                                     
+# 
+_pdbx_chem_comp_identifier.comp_id           ZGH 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-formamidohexanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZGH 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZGH 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZGH 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 1R1L.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      ZGH 
+_pdbx_chem_comp_synonyms.name         '2-formamidohexanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
