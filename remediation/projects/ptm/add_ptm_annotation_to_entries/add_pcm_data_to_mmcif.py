@@ -22,7 +22,7 @@ import sys
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
 # Local import
-sys.path.append("../../../")
+sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.pcm import (
     gen_pdbx_modification_feature,

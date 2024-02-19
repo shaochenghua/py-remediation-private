@@ -67,7 +67,7 @@ import pandas as pd
 # from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
 # Local import
-sys.path.append("../../../")
+sys.path.append("../../../../")
 from remediation.utils.ligand import get_ccd_path
 from remediation.utils.mmcif import mmcifHandling
 

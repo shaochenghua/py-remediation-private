@@ -65,7 +65,7 @@ import sys
 from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
 # Local import
-sys.path.append("../../../")
+sys.path.append("../../../../")
 from add_pcm_data_to_mmcif import ProteinModificationUtility
 
 query_get_non_rel_entries = """
