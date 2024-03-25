@@ -389,10 +389,8 @@ def gen_non_std_link_pcm_record(sc_rec, pcm_category):
             "modified_residue_id": ".",
             "ref_pcm_id": ".",
             "ref_comp_id": ".",
-            "type": "?",
+            "type": "None",
             "category": pcm_category,
-            "biological_function": "?",
-            "biological_function_details": "?",
         }
     ]
 
@@ -476,8 +474,6 @@ def gen_ace_nh2_pcm_record(sc_rec, pcm_defs, cap_id):
             "ref_comp_id": pcm_def["comp_id"],
             "type": pcm_def["type"],
             "category": pcm_def["category"],
-            "biological_function": "?",
-            "biological_function_details": "?",
         }
 
         pdbx_mod_feat_recs.append(pdbx_mod_feat_rec)
@@ -552,8 +548,6 @@ def gen_linked_pcm_records(sc_rec, pcm_defs):
             "ref_comp_id": pcm_def["comp_id"],
             "type": pcm_def["type"],
             "category": pcm_def["category"],
-            "biological_function": "?",
-            "biological_function_details": "?",
         }
 
         pdbx_mod_feat_recs.append(pdbx_mod_feat_rec)
@@ -640,8 +634,6 @@ def gen_single_ccd_pcm_records(sc_rec, pcm_defs):
                 "ref_comp_id": pcm_def["comp_id"],
                 "type": pcm_def["type"],
                 "category": pcm_def["category"],
-                "biological_function": "?",
-                "biological_function_details": "?",
             }
 
             pdbx_mod_feat_recs.append(pdbx_mod_feat_rec)
@@ -687,10 +679,8 @@ def gen_dummy_pcm_records(sc_rec):
             "modified_residue_id": ".",
             "ref_pcm_id": ".",
             "ref_comp_id": ".",
-            "type": "?",
+            "type": "None",
             "category": "PCM INCORRECTLY HANDLED OR CCD MISSING PCM OR BACKBONE DATA",
-            "biological_function": "?",
-            "biological_function_details": "?",
         }
     ]
 
@@ -1070,8 +1060,6 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
         "ref_comp_id",
         "type",
         "category",
-        "biological_function",
-        "biological_function_details",
     ]
 
     # Reformat to mmcifHandling format
