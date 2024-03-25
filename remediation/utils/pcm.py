@@ -2,17 +2,6 @@
 
 To do
 #####
-Should pdbx_entry_details be completely filled with blank values or not?
-    - I've got the code for both but remove one
-
-- Check that the usage of . and ? is correct
-    - For disulfs type I've set it to ? but this should be considered
-    - Need to think about whether the value of type is ? or . if it is empty in the CCD.
-    - ? would probably be easier to implement but . is more accurate
-    - For filling in chem_ref_ui it would be hard to specify . vs ?
-    - So for the unfilled items in CCD, e.g. PCM type ? would probably be better
-
-- Test more examples of succinamide
 
 We should have a check to think about what happens if the backbone data isn't added
 straight away. e.g. for capping residues
@@ -24,16 +13,6 @@ straight away. e.g. for capping residues
 
 Issues that might not need fixing
 #################################
-
-- In some cases of succinamide rings, adds a non-standard linkage record
-    - If SNN backbone link is between non-terminal atoms
-    - E.g. 4CUO has 1 non-standard link
-    - I don't think this needs to be fixed
-
-For microheterogeneity, its printing all of them out, not just main one
-    - We think this is the best approach
-    - Additional rules can be added to remove the partial occupancy rows but this seems
-      unnecessary and is inconsistent with struct_conn handling
 
 - One issue with the current handling is that it does not annotate PCMs which are in
 the polypeptide sequence but have no coodinates.
@@ -246,13 +225,6 @@ def gen_has_protein_modification(mmcif_obj):
         mmcif_obj.set_item("pdbx_entry_details", "has_protein_modification", has_pcm)
     else:
         entry_id = mmcif_obj.get_cat_item_value("entry", "id")
-
-        # !!!!!DECIDE IF THIS SHOULD BE USED OR NOT!!!!
-        # entry_details_dict = {
-        #     "items": ["entry_id", "has_protein_modification"],
-        #     "values": [[entry_id, has_pcm]],
-        # }
-
         entry_details_dict = {
             "items": [
                 "entry_id",
@@ -371,9 +343,11 @@ def gen_non_std_link_pcm_record(sc_rec, pcm_category):
             "label_comp_id": sc_rec["ptnr1_label_comp_id"],
             "label_asym_id": sc_rec["ptnr1_label_asym_id"],
             "label_seq_id": sc_rec["ptnr1_label_seq_id"],
+            "label_alt_id": sc_rec["pdbx_ptnr1_label_alt_id"],
             "modified_residue_label_comp_id": sc_rec["ptnr2_label_comp_id"],
             "modified_residue_label_asym_id": sc_rec["ptnr2_label_asym_id"],
             "modified_residue_label_seq_id": sc_rec["ptnr2_label_seq_id"],
+            "modified_residue_label_alt_id": sc_rec["pdbx_ptnr2_label_alt_id"],
             "auth_comp_id": sc_rec["ptnr1_auth_comp_id"],
             "auth_asym_id": sc_rec["ptnr1_auth_asym_id"],
             "auth_seq_id": sc_rec["ptnr1_auth_seq_id"],
@@ -448,6 +422,7 @@ def gen_ace_nh2_pcm_record(sc_rec, pcm_defs, cap_id):
             "label_comp_id": sc_rec[f"{cap_res_ptnr}_label_comp_id"],
             "label_asym_id": sc_rec[f"{cap_res_ptnr}_label_asym_id"],
             "label_seq_id": sc_rec[f"{cap_res_ptnr}_label_seq_id"],
+            "label_alt_id": sc_rec[f"pdbx_{cap_res_ptnr}_label_alt_id"],
             "modified_residue_label_comp_id": sc_rec[
                 f"{capped_res_ptnr}_label_comp_id"
             ],
@@ -455,6 +430,9 @@ def gen_ace_nh2_pcm_record(sc_rec, pcm_defs, cap_id):
                 f"{capped_res_ptnr}_label_asym_id"
             ],
             "modified_residue_label_seq_id": sc_rec[f"{capped_res_ptnr}_label_seq_id"],
+            "modified_residue_label_alt_id": sc_rec[
+                f"pdbx_{capped_res_ptnr}_label_alt_id"
+            ],
             "auth_comp_id": sc_rec[f"{cap_res_ptnr}_auth_comp_id"],
             "auth_asym_id": sc_rec[f"{cap_res_ptnr}_auth_asym_id"],
             "auth_seq_id": sc_rec[f"{cap_res_ptnr}_auth_seq_id"],
@@ -528,9 +506,11 @@ def gen_linked_pcm_records(sc_rec, pcm_defs):
             "label_comp_id": sc_rec[f"{linked_mod}_label_comp_id"],
             "label_asym_id": sc_rec[f"{linked_mod}_label_asym_id"],
             "label_seq_id": sc_rec[f"{linked_mod}_label_seq_id"],
+            "label_alt_id": sc_rec[f"pdbx_{linked_mod}_label_alt_id"],
             "modified_residue_label_comp_id": sc_rec[f"{mod_res}_label_comp_id"],
             "modified_residue_label_asym_id": sc_rec[f"{mod_res}_label_asym_id"],
             "modified_residue_label_seq_id": sc_rec[f"{mod_res}_label_seq_id"],
+            "modified_residue_label_alt_id": sc_rec[f"pdbx_{mod_res}_label_alt_id"],
             "auth_comp_id": sc_rec[f"{linked_mod}_auth_comp_id"],
             "auth_asym_id": sc_rec[f"{linked_mod}_auth_asym_id"],
             "auth_seq_id": sc_rec[f"{linked_mod}_auth_seq_id"],
@@ -614,9 +594,11 @@ def gen_single_ccd_pcm_records(sc_rec, pcm_defs):
                 "label_comp_id": sc_rec[f"{ptnr}_label_comp_id"],
                 "label_asym_id": sc_rec[f"{ptnr}_label_asym_id"],
                 "label_seq_id": sc_rec[f"{ptnr}_label_seq_id"],
+                "label_alt_id": sc_rec[f"pdbx_{ptnr}_label_alt_id"],
                 "modified_residue_label_comp_id": ".",
                 "modified_residue_label_asym_id": ".",
                 "modified_residue_label_seq_id": ".",
+                "modified_residue_label_alt_id": ".",
                 "auth_comp_id": sc_rec[f"{ptnr}_auth_comp_id"],
                 "auth_asym_id": sc_rec[f"{ptnr}_auth_asym_id"],
                 "auth_seq_id": sc_rec[f"{ptnr}_auth_seq_id"],
@@ -661,9 +643,11 @@ def gen_dummy_pcm_records(sc_rec):
             "label_comp_id": sc_rec["ptnr1_label_comp_id"],
             "label_asym_id": sc_rec["ptnr1_label_asym_id"],
             "label_seq_id": sc_rec["ptnr1_label_seq_id"],
+            "label_alt_id": sc_rec["pdbx_ptnr1_label_alt_id"],
             "modified_residue_label_comp_id": sc_rec["ptnr2_label_comp_id"],
             "modified_residue_label_asym_id": sc_rec["ptnr2_label_asym_id"],
             "modified_residue_label_seq_id": sc_rec["ptnr2_label_seq_id"],
+            "modified_residue_label_alt_id": sc_rec["pdbx_ptnr2_label_alt_id"],
             "auth_comp_id": sc_rec["ptnr1_auth_comp_id"],
             "auth_asym_id": sc_rec["ptnr1_auth_asym_id"],
             "auth_seq_id": sc_rec["ptnr1_auth_seq_id"],
@@ -944,14 +928,18 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows):
 
     # Track which ptnr should contain PCM data
     pcm_ptnrs = []
+    res_ptnr = ""
+    direct_links = ["Disulfide bridge", "Isopeptide bond", "Non-standard linkage"]
 
     # If one is in peptide and the other not just keep info for linked one
     if pcm_link_type == "linked":
         # Identify modified residue and linked mod
         if (sc_rec["ptnr1_in_pep"] == "Y") and (sc_rec["ptnr2_in_pep"] == "N"):
             pcm_ptnrs.append("ptnr2")
+            res_ptnr = "ptnr1"
         elif (sc_rec["ptnr1_in_pep"] == "N") and (sc_rec["ptnr2_in_pep"] == "Y"):
             pcm_ptnrs.append("ptnr1")
+            res_ptnr = "ptnr2"
 
     # If both CCDs are in peptide keep only the non-std ones and add two rows
     if pcm_link_type == "single_ccd_pcm":
@@ -961,26 +949,48 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows):
         if sc_rec["ptnr2_label_comp_id"] not in std_amino_acids_ACE_NH2:
             pcm_ptnrs.append("ptnr2")
 
-    # For each ptnr that should have a pdbx_mod_feat row, check if
+    # For each ptnr that should have a pdbx_mod_feat row try to find a match
+    # If no match, add to list of missing PCMs
     missing_pcm_rows = []
     for ptnr in pcm_ptnrs:
         match_found = False
 
-        # Check is ptnr in pdbx_mod_feat_rows
+        # Check if ptnr in pdbx_mod_feat_rows (excl. direct links)
         for row in pdbx_mod_feat_rows:
             if (
                 sc_rec[f"{ptnr}_label_comp_id"] == row["label_comp_id"]
                 and sc_rec[f"{ptnr}_label_asym_id"] == row["label_asym_id"]
                 and sc_rec[f"{ptnr}_label_seq_id"] == row["label_seq_id"]
+                and row["category"] not in direct_links
             ):
                 match_found = True
 
-        if not match_found:
-            missing_pcm_row = [
-                sc_rec[f"{ptnr}_label_comp_id"],
-                sc_rec[f"{ptnr}_label_asym_id"],
-                sc_rec[f"{ptnr}_label_seq_id"],
-            ]
+        if (not match_found) & (pcm_link_type == 'linked'):
+            missing_pcm_row = {
+                "Comp_id": sc_rec[f"{ptnr}_label_comp_id"],
+                "Modified_residue_id": sc_rec[f"{res_ptnr}_label_comp_id"],
+                "Type": "Missing data",
+                "Category": "Missing data",
+                "Position": "Missing data",
+                "Polypeptide_position": "Missing data",
+                "Comp_id_linking_atom": sc_rec[f"{ptnr}_label_atom_id"],
+                "Modified_residue_id_linking_atom": sc_rec[f"{res_ptnr}_label_atom_id"],
+            }
+
+            missing_pcm_rows.append(missing_pcm_row)
+
+        elif (not match_found) & (pcm_link_type == 'single_ccd_pcm'):
+            missing_pcm_row = {
+                "Comp_id": sc_rec[f"{ptnr}_label_comp_id"],
+                "Modified_residue_id": "Missing data",
+                "Type": "Missing data",
+                "Category": "Missing data",
+                "Position": "Missing data",
+                "Polypeptide_position": "Missing data",
+                "Comp_id_linking_atom": ".",
+                "Modified_residue_id_linking_atom": ".",
+            }
+
             missing_pcm_rows.append(missing_pcm_row)
 
     return missing_pcm_rows
@@ -1025,6 +1035,7 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
             pcm_category_order.get(d["category"], float("inf")),
             d["label_asym_id"],
             d["label_seq_id"],
+            d["label_alt_id"],
             d["ref_comp_id"],
             d["ref_pcm_id"],
         ),
@@ -1040,9 +1051,11 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
         "label_comp_id",
         "label_asym_id",
         "label_seq_id",
+        "label_alt_id",
         "modified_residue_label_comp_id",
         "modified_residue_label_asym_id",
         "modified_residue_label_seq_id",
+        "modified_residue_label_alt_id",
         "auth_comp_id",
         "auth_asym_id",
         "auth_seq_id",

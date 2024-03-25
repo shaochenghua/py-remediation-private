@@ -133,15 +133,17 @@ def run(release_week, update_non_rel=False):
         entry_missing_pcm_data = pcm.run()
 
         if entry_missing_pcm_data is not None:
-            entry_missing_pcm_data = [[dep_id] + row for row in entry_missing_pcm_data]
+            entry_missing_pcm_data = [
+                {"Dep_ID": dep_id,  **row} for row in entry_missing_pcm_data
+            ]
             missing_pcm_data += entry_missing_pcm_data
 
     # Write missing data to csv
     if len(missing_pcm_data) != 0:
         with open(output_missing_data_path, "w", newline="") as file:
-            writer = csv.writer(file)
-            col_names = ["Dep_ID", "Comp_ID", "Asym_ID", "Seq_ID"]
-            writer.writerow(col_names)
+            col_names = missing_pcm_data[0].keys()
+            writer = csv.DictWriter(file, fieldnames=col_names)
+            writer.writeheader()
             writer.writerows(missing_pcm_data)
 
 
