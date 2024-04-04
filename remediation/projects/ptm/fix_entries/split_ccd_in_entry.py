@@ -1,165 +1,119 @@
-"""
-This is a very rough plan of the structure of the split remediation code
+"""Runs all the CCD splitting processes for one entry
 
-It should be organised similar to the add_backbone_annotation_to_all_non_ccd_files
-except it should exclude PRDs, which will be handled with a separate ( but similar)
-script.
+TODO:
+Instead of running the replace for all rows of the summary file, it needs to be changed
+to go through only the rows where the entry ID is mentioned.
 
-It should have a run function which:
-    - Reads ccds_to_split csv
-    - Reads split_map csv
-    - For each row in ccds_to_split csv find all entries that contain the CCDs to split
-    - For each entry then run a subfunction that performs the whole remediation of
-      that entry
-
-Subfunction for entry-level remediation:
-    - Read the CCDs affected and save data required for remediation
-    - Perform checks on the mmCIF to determine how remediation needs to occur
-        - (E.g. if CCD has any standalone ligands that need to be accounted for)
-    - Have a function for the update of each category, that way we can reorder them or
-      alter how they run without impacting the other categories
-    - Go through pseudocode and create separate functions for each of the
-      categories
-
+At the moment everything is hardcoded
 
 """
 
-
+import os
 import pandas as pd
+import shutil
 import sys
+
+from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
+from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
 # Local import
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
+from remediation.utils.parse import mmcif_category_to_df, get_polypeptide_asym_ids
+from remediation.utils.pcm_remediation import run_split
 
 
-def split_ccd_in_entry(
-    mmcif_obj,
-    df_atom_mapping,
-    split_data,
-):
-    """Split CCD into two CCDs and reflect change in all mmCIF items
+def run():
+    """Run splitting function on D_1292127598 with inputs hardcoded for now"""
 
-    AT THE MOMENT THIS JUST HANDLES IF 1 CCD IN SEQ AND OTHER NOT IN SEQ
+    cI = ConfigInfo(getSiteId())
+    cICommon = ConfigInfoAppCommon(getSiteId())
 
-    mmcif_obj is modified in place.
+    input_dir_path = "data/test_datasets"
+    os.chdir(input_dir_path)
 
-    Args:
-        mmcif_obj (obj): mmcifHandling obj containing parsed mmCIF data
-        df_atom_mapping (pd.DataFrame): DF containing atom mapping between CCDs
-        split_data (dict): Information about CCD split
+    # Load annotation pack and other env variables
+    annot_pack_path = cI.get("SITE_ANNOT_TOOLS_PATH")
+    site_pack_path = cI.get("SITE_PACKAGES_PATH")
+    pdb2glycan_path = f"{site_pack_path}/pdb2glycan/bin/PDB2Glycan"
+    cc_path = cICommon.get_site_cc_cvs_path()
+    prd_path = cICommon.get_site_prd_cvs_path()
 
-    Returns:
-        None
+    # Set env variables
+    os.environ["RCSBROOT"] = annot_pack_path
+    os.environ["COMP_PATH"] = cc_path
+    os.environ["PRD_PATH"] = prd_path
+    os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
-    """
+    # Copy entry to output path
+    mmcif_path = "D_1292127598_model_P1.cif.V19m"
+    output_path = f"{mmcif_path}.new"
+    shutil.copy2(mmcif_path, output_path)
 
-    # First update atom_site
-    update_atom_site(mmcif_obj, df_atom_mapping, split_data)
+    # Read mmCIF
+    mmcif_obj = mmcifHandling("")
+    mmcif_obj.set_input_mmcif(output_path)
+    mmcif_obj.parse_mmcif()
 
-
-def update_atom_site(mmcif_obj, df_atom_mapping, split_data):
-    atom_site_dict = mmcif_obj.get_category_list_of_dictionaries("atom_site", False)
-
-    df_atom_site = pd.DataFrame(atom_site_dict)
-
-    df_atom_site_filtered = df_atom_site[
-        df_atom_site["label_comp_id"] == split_data["ccd_id_to_split"]
-    ]
-
-    atom_id_map = df_atom_mapping.set_index(['merged_ccd_id', 'merged_atom_id']).to_dict()["split_ccd_id", 'split_atom_id']
-    print(atom_id_map)
-
-    # Set session path as this folder
-
-    # Get mapping
-    # GenMappingFile mapping.cif generate-mapping.log generate-mapping.clog
-
-    # UpdateEntry cif_file cif_file update.log update.clog -mapping mapping.cif
-
-    # Find all instances that are in polypeptide sequences
-    # Get a list of their seq and chain IDs
-
-    # For loop through each  element in this list
-
-    # For first CCD mapping
-    # If CCD is in peptide sequence then rename and keep in place
-    # also keep chain ID the same
-
-    # Else move rows to region just before HOH section
-    # Replace chain number with ? - This will be completed using OneDep tools
-    # If not possible then try to create function to do this
-
-    # For second
-    # If CCD is in peptide sequence then rename and keep in place
-    # also keep chain ID the same
-    # For all rows incl. and after these with the same chain ID, add 1 to seq ID
-
-    # Else
-    # Move rows to region just before HOH section
-    # Replace chain number with ? -
-
-    # Re-make atom numbering in atom site and chain numbering
-    # This is done in using TransMoD processes
-
-    # Update values in df['label_comp_id'] based on the mapping
-    df_atom_site_filtered['label_comp_id'] = df_atom_site_filtered.apply(
-        lambda row: atom_id_map.get((row['label_comp_id'], row['label_atom_id']),
-                                    row['label_comp_id']), axis=1)
-
-
-    print(df_atom_site_filtered)
-
-
-def convert_to_bool(value):
-    """Convert a string value to a boolean.
-
-    Args:
-        value (str): The string value to convert. Should be 'Y' or 'N'.
-
-    Returns:
-        bool: True if the input value is 'Y', False otherwise.
-
-    """
-
-    return value == "Y"
-
-
-def test_run():
-    """Test function to run splitting function on D_1292127598 with inputs hardcoded"""
-
-    # Hard code dep_id
-    dep_id = "D_1292127598"
-
-    # Read mmcif input file
-
-    # Read mapping file into DF
-    df_atom_map = pd.read_csv("data/test_datasets/split_mapping.csv", dtype=str)
+    # Get polypeptide asym IDs, dep_id and atom_site
+    polypep_asym_ids = get_polypeptide_asym_ids(mmcif_obj)
+    dep_id = mmcif_obj.get_cat_item_value("struct", "entry_id")
+    df_atom_site = mmcif_category_to_df(mmcif_obj, "atom_site")
 
     # Read split dataset file into DF
-    df_to_split = pd.read_csv("data/test_datasets/ccds_to_split.csv", dtype=str)
-
-    # Parse df_to_split
-    df_to_split["in_seq_1"] = df_to_split["in_seq_1"].map(convert_to_bool)
-    df_to_split["in_seq_2"] = df_to_split["in_seq_2"].map(convert_to_bool)
+    df_to_split = pd.read_csv(f"ccds_to_split.csv", dtype=str)
 
     for index, row in df_to_split.iterrows():
-        # Parse mmCIF file
-        mmcif_obj = mmcifHandling(depID=dep_id)
-        mmcif_obj.set_input_mmcif("data/test_datasets/D_1292127598_model_P1.cif.V19m")
-        mmcif_obj.parse_mmcif()
 
-        # Filter atom_map
-        df_atom_map_filtered = df_atom_map[
-            df_atom_map["merged_ccd_id"] == row["ccd_id_to_split"]
+        # Assign mapping template
+        map_cif_file = (
+            f"{row['ccd_id_to_split']}"
+            f"_to_{row['ccd_id_split_1']}_"
+            f"{row['ccd_id_split_2']}"
+            f"_mapping.cif"
+        )
+
+        # Obtain resid_details
+        atom_site_rows = df_atom_site[
+            df_atom_site["label_comp_id"] == row["ccd_id_to_split"]
         ]
 
-        split_ccd_in_entry(
-            mmcif_obj,
-            df_atom_map,
-            dict(row),
+        atom_site_rows = atom_site_rows[
+            atom_site_rows["label_asym_id"].isin(polypep_asym_ids)
+        ]
+
+        resid_details_rows = atom_site_rows.apply(
+            lambda r: "_".join(
+                r[
+                    [
+                        "auth_asym_id",
+                        "label_comp_id",
+                        "auth_seq_id",
+                        "pdbx_PDB_ins_code",
+                    ]
+                ]
+            ),
+            axis=1,
         )
+
+        # If no instances to split skip
+        if len(resid_details_rows) == 0:
+            continue
+
+        resid_details_list = sorted(list(set(resid_details_rows.to_list())))
+        resid_details_list = [s.replace("?", "") for s in resid_details_list]
+
+        # Run split for each instance of residue to split
+        for resid_details in resid_details_list:
+            run_split(
+                annot_pack_path,
+                dep_id,
+                output_path,
+                output_path,
+                resid_details,
+                map_cif_file,
+            )
 
 
 if __name__ == "__main__":
-    test_run()
+    run()
