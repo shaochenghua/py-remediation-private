@@ -100,6 +100,7 @@ def run():
         ccd_path = f"data/input_ccds/{ccd_id}.cif"
         ccd_obj = mmcifHandling("")
         ccd_obj.set_input_mmcif(ccd_path)
+        ccd_obj.parse_mmcif()
 
         # Find PCM rows to add to CCD
         df_ccd_pcm_rows = df_ann[df_ann["comp_id"] == ccd_id]
