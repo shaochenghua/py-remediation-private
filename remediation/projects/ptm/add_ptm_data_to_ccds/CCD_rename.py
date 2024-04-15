@@ -149,7 +149,7 @@ def update_audit_synonym(cif, ccd_id):
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
-        comp_id (str): CCD ID.
+        ccd_id (str): CCD ID.
 
     Returns:
         None
@@ -159,8 +159,9 @@ def update_audit_synonym(cif, ccd_id):
     date = datetime.today().strftime('%Y-%m-%d')
 
     # Dictionary used to add data to category
-    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site'],
-                  'values': [[ccd_id, 'Modify synonyms', date, 'PDBE']]}
+    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site',
+                            'annotator', 'details'],
+                  'values': [[ccd_id, 'Modify synonyms', date, 'PDBE', 'MGB', '?']]}
 
     # Add record to pdbx_chem_comp_audit
     cif.add_data_to_category({'pdbx_chem_comp_audit': audit_dict})
@@ -173,7 +174,7 @@ def update_audit_name(cif, ccd_id):
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
-        comp_id (str): CCD ID.
+        ccd_id (str): CCD ID.
 
     Returns:
         None
@@ -183,8 +184,9 @@ def update_audit_name(cif, ccd_id):
     date = datetime.today().strftime('%Y-%m-%d')
 
     # Dictionary used to add data to category
-    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site'],
-                  'values': [[ccd_id, 'Modify name', date, 'PDBE']]}
+    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site',
+                            'annotator', 'details'],
+                  'values': [[ccd_id, 'Modify name', date, 'PDBE', 'MGB', '?']]}
 
     # Add record to pdbx_chem_comp_audit
     cif.add_data_to_category({'pdbx_chem_comp_audit': audit_dict})
