@@ -1,1 +1,302 @@
-# Placeholder file
+"""Updates CCD name and synonyms.
+
+Processing steps:
+- Reads CSV file containing CCD IDs, names and synonyms to be modified.
+- For each CCD in this file:
+    - Reads the CCD file
+    - Updates CCD name in chem_comp.name
+    - Update audit record
+    - Update synonyms
+        - Add old name to synonyms in pdbx_chem_comp_synonyms if needed
+        - Remove synonym from pdbx_chem_comp_synonyms if required
+        - if pdbx_chem_comp_synonyms is modified
+            - Update audit record
+            - Update list of synonyms in chem_comp.pdbx_synonyms
+            - Update order number in pdbx_chem_comp_synonyms
+    - Save CCD file in new directory
+"""
+
+from wwpdb.scripts import mmCIF_handling
+import pandas as pd
+from datetime import datetime
+
+
+def open_ccd(path):
+    """Opens CCD CIF file.
+
+    Args:
+        path (str): Path to CCD CIF file.
+
+    Returns:
+        cif (mmCIF_handling.mmcifHandling): CCD CIF object.
+    """
+
+    cif = mmCIF_handling.mmcifHandling('')
+
+    cif.set_input_mmcif(path)
+
+    cif.parse_mmcif()
+
+    return cif
+
+
+def add_synonym(cif, synonym, comp_id):
+    """Adds synonym to pdbx_chem_comp_synonyms category.
+
+    Args:
+        cif (mmCIF_handling.mmcifHandling): CIF object where synonym will be added.
+        synonym (str): Synonym to be added.
+        comp_id (str): CCD ID.
+
+    Returns:
+        None
+    """
+
+    # Get synonyms in CIF file
+    cat = cif.get_category_list_of_dictionaries('pdbx_chem_comp_synonyms')
+
+    # Dictionary used to add data to category
+    synonym_dict = {'items': ['ordinal', 'comp_id', 'name', 'provenance', 'type'],
+                    'values': [['1', comp_id, synonym, 'PDB', '']]}
+
+    if cat == []:  # if no synonyms in file, add new category.
+
+        cif.add_new_category('pdbx_chem_comp_synonyms', synonym_dict)
+
+    else:  # Add synonyms to present category.
+
+        cif.add_data_to_category({'pdbx_chem_comp_synonyms': synonym_dict})
+
+
+def delete_synonym(cif, synonym):
+    """Removes synonym from pdbx_chem_comp_synonyms category.
+
+    Args:
+        cif (mmCIF_handling.mmcifHandling): CCD CIF object from where the synonym will deleted.
+       synonym (str): Synonym to be removed.
+
+    Returns:
+        None
+    """
+    # Get list of synonyms in pdbx_chem_comp_synonyms category.
+    names = cif.get_cat_item_values('pdbx_chem_comp_synonyms', 'name')
+
+    # Get index of synonym to be removed in list of synonyms.
+    try:
+
+        index = names.index(synonym)  # Get index inb list
+
+        if len(names) == 1:  # Remove whole category if only one synonym present
+
+            cif.remove_category('pdbx_chem_comp_synonyms')
+
+        else:  # Remove synonym based in index
+
+            cif.remove_row('pdbx_chem_comp_synonyms', row=index)
+
+    except:  # Rise exception if synonym not found.
+
+        print('Synonym to be removed can not be found in pdbx_chem_comp_synonym.')
+
+
+def update_synonyms(cif):
+    """Updates list of synonyms in chem_comp.pdbx_synonyms.
+
+    Synonyms in the list must be separated by semicolon and space.
+
+    Args:
+       cif (mmCIF_handling.mmcifHandling): CCD CIF object where synonyms will be updated.
+
+    Returns:
+       None
+    """
+
+    # Get list of synonyms in pdbx_chem_comp_synonyms
+    names = cif.get_cat_item_values('pdbx_chem_comp_synonyms', 'name')
+
+    # String with synonyms list
+    synonyms = ""
+
+    # Add synonyms to string
+    if len(names) == 1:  # Only one synonyms
+
+        synonyms = names[0]
+
+    elif names == []:  # No synonyms
+
+        synonyms = '?'
+
+    else:  # Multiple synonyms
+
+        for index, synonym in enumerate(names):
+
+            if index == 0:
+
+                synonyms += synonym
+
+            else:
+
+                synonyms += '; {}'.format(synonym)  # Add semicolon for additional synonyms.
+
+    # Add synonyms to chem_comp.pdbx_synonyms
+    cif.set_item('chem_comp', 'pdbx_synonyms', synonyms)
+
+
+def update_audit_synonym(cif, ccd_id):
+    """Updates pdbx_chem_comp_audit record.
+
+    Updates pdbx_chem_comp_audit record if synonyms list were modified.
+
+    Args:
+        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
+        comp_id (str): CCD ID.
+
+    Returns:
+        None
+    """
+
+    # Get current date.
+    date = datetime.today().strftime('%Y-%m-%d')
+
+    # Dictionary used to add data to category
+    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site'],
+                  'values': [[ccd_id, 'Modify synonyms', date, 'PDBE']]}
+
+    # Add record to pdbx_chem_comp_audit
+    cif.add_data_to_category({'pdbx_chem_comp_audit': audit_dict})
+
+
+def update_audit_name(cif, ccd_id):
+    """Updates pdbx_chem_comp_audit record.
+
+    Updates pdbx_chem_comp_audit record if CCD name was modified.
+
+    Args:
+        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
+        comp_id (str): CCD ID.
+
+    Returns:
+        None
+    """
+
+    # Get current date.
+    date = datetime.today().strftime('%Y-%m-%d')
+
+    # Dictionary used to add data to category
+    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site'],
+                  'values': [[ccd_id, 'Modify name', date, 'PDBE']]}
+
+    # Add record to pdbx_chem_comp_audit
+    cif.add_data_to_category({'pdbx_chem_comp_audit': audit_dict})
+
+
+def update_synonym_number(cif):
+    """Updates synonyms order number in pdbx_chem_comp_synonyms.
+
+    Updates order number after modifications has been done to pdbx_chem_comp_synonyms.
+
+    Args:
+        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
+
+    Returns:
+        None
+    """
+    # List of order number
+    numbers = cif.get_cat_item_values('pdbx_chem_comp_synonyms', 'ordinal')
+
+    # Update numbering only when synonyms in the list
+    if len(numbers) != 0:
+
+        for index in range(len(numbers)):
+            cif.set_item('pdbx_chem_comp_synonyms', 'ordinal', str(index + 1), row_index=index)
+
+
+def main(ccd_csv_path, ccd_input_path, ccd_output_path):
+    """Updates CCD names and synonyms.
+
+    Updates order number after modifications has been done to pdbx_chem_comp_synonyms.
+
+    Args:
+        ccd_csv_path (str): Path to CSV file with information about CCD that needs modification
+                            and the modification needed. Such file must have the following headers:
+                            ccd_id, old_name, new_name, move_old_name_to_synonyms_loop, synonym_to_remove_from_synonyms_loop
+
+        ccd_input_path (str): Path to folder containing CCD CIF files to be modified.
+        ccd_output_path (str): Path to folder where modified files will be saved.
+
+    Returns:
+        None
+    """
+
+    # Open CSV file to Pandas data frame.
+    df = pd.read_csv(ccd_csv_path)
+
+    for index in range(len(df.index)):
+
+        # open CCD CIF file
+        row = df.iloc[index]
+
+        ccd_id = row['ccd_id']
+
+        path = '{}/{}.cif'.format(ccd_input_path, ccd_id)
+
+        cif = open_ccd(path)
+
+        # Update name
+        old_name = cif.get_cat_item_value('chem_comp', 'name', row=0)
+
+        new_name = row['new_name']
+
+        cif.set_item('chem_comp', 'name', new_name)
+
+        # Update audit
+        update_audit_name(cif, ccd_id)
+
+        # Modify Synonym
+
+        synonym_modified = False  # Track if synonym list in the file is modified
+
+        # Add old name to synonyms
+        if row['move_old_name_to_synonyms_loop'] == 'Y':
+            add_synonym(cif, old_name, ccd_id)
+
+            synonym_modified = True
+
+        # Remove synonym indicated in synonym_to_remove_from_synonyms_loop
+        synonym = row['synonym_to_remove_from_synonyms_loop']
+
+        if type(synonym) == str:
+            delete_synonym(cif, synonym)
+
+            synonym_modified = True
+
+        # Update synonyms list and audit record if synonym list was modified.
+        if synonym_modified:
+            # Update synonyms
+            update_synonyms(cif)
+
+            # Update audit
+            update_audit_synonym(cif, ccd_id)
+
+            # Update synonym number order
+            update_synonym_number(cif)
+
+        # Write new file
+        output_file = f'{ccd_output_path}/{ccd_id}_v2.cif'
+        cif.set_output_mmcif(output_file)
+        cif.write_mmcif()
+
+    print('Done!')
+
+
+#############################################################
+if __name__ == '__main__':
+    # Inputs path
+    ccd_input_path = './CCDs'
+
+    ccd_csv_path = './ccds_with_names_to_update.csv'
+
+    # Outputs path
+    ccd_output_path = './CCDs_out'
+
+    main(ccd_csv_path, ccd_input_path, ccd_output_path)
