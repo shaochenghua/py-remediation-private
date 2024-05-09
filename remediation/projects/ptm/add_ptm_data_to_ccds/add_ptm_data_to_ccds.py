@@ -78,14 +78,12 @@ def run():
     # Get site OneDep config info
     # cICommon = ConfigInfoAppCommon()
 
-    pcm_ann_csv_path = "data/pcm_ccd_data.csv"
-    pcm_no_flag_ann_csv_path = "data/ccds_to_set_pcm_flag_to_no.csv"
+    pcm_ann_csv_path = "data/input_datasets/pcm_ccd_data.csv"
+    pcm_no_flag_ann_csv_path = "data/input_datasets/ccds_to_set_pcm_flag_to_no.csv"
     output_path = "data/output_ccds"
 
-    # Read PCM dataset
+    # Read PCM datasets
     df_ann = pd.read_csv(pcm_ann_csv_path, keep_default_na=False)
-
-    # Read CCDs
     df_set_flag_to_no = pd.read_csv(pcm_no_flag_ann_csv_path, keep_default_na=False)
 
     # Find CCDs affected

@@ -1034,10 +1034,10 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
         key=lambda d: (
             pcm_category_order.get(d["category"], float("inf")),
             d["label_asym_id"],
-            d["label_seq_id"],
+            int(d["label_seq_id"]) if d["label_seq_id"].isdigit() else 0,
             d["label_alt_id"],
             d["ref_comp_id"],
-            d["ref_pcm_id"],
+            int(d["ref_pcm_id"]) if d["ref_pcm_id"].isdigit() else 0,
         ),
     )
 

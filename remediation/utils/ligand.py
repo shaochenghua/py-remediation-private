@@ -12,7 +12,7 @@ from wwpdb.io.locator.PathInfo import PathInfo
 from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
 from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
-# All the amino acids CCD IDs that occur naturally in polypeptides
+# All the amino acids CCD IDs that occur naturally in polypeptides (incl. D-amino acids)
 std_amino_acids = [
         "ALA",
         "ARG",
@@ -36,9 +36,29 @@ std_amino_acids = [
         "TRP",
         "TYR",
         "VAL",
+        "DAL",
+        "DAR",
+        "DSG",
+        "DAS",
+        "DCY",
+        "DGN",
+        "DGL",
+        "DHI",
+        "DIL",
+        "DLE",
+        "DLY",
+        "MED",
+        "DPN",
+        "DPR",
+        "DSN",
+        "DTH",
+        "DTR",
+        "DTY",
+        "DVA",
     ]
 
-# All the amino acids CCD IDs + ACE/NH2 that occur naturally in polypeptides
+# All amino acids CCD IDs + ACE/NH2 that occur naturally in polypeptides
+# (incl. D-amino acids)
 std_amino_acids_ACE_NH2 = [
         "ACE",
         "ALA",
@@ -64,6 +84,25 @@ std_amino_acids_ACE_NH2 = [
         "TRP",
         "TYR",
         "VAL",
+        "DAL",
+        "DAR",
+        "DSG",
+        "DAS",
+        "DCY",
+        "DGN",
+        "DGL",
+        "DHI",
+        "DIL",
+        "DLE",
+        "DLY",
+        "MED",
+        "DPN",
+        "DPR",
+        "DSN",
+        "DTH",
+        "DTR",
+        "DTY",
+        "DVA",
     ]
 
 
@@ -84,7 +123,7 @@ def get_ccd_path(ccd_id, cICommon):
     ccd_id = ccd_id.upper()
     ccd_root_path = cICommon.get_site_cc_cvs_path()
 
-    if len(ccd_id) == 3:
+    if len(ccd_id) <= 3:
         ccd_file = os.path.join(ccd_root_path, ccd_id[0], ccd_id, f"{ccd_id}.cif")
 
     elif len(ccd_id) == 5:
