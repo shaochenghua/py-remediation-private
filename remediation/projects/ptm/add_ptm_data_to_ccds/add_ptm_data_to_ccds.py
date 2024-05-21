@@ -153,7 +153,7 @@ def add_audit_row(ccd_obj):
     pdbx_chem_comp_pcm = {
         "pdbx_chem_comp_audit": {
             "items": keys,
-            "values": [[ccd_id, "Modify PCM", audit_date, "PDBE", "MGB", "?"]]
+            "values": [[ccd_id, "Modify pcm", audit_date, "PDBE", "MGB", "?"]]
         }
     }
 
