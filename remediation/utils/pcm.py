@@ -61,6 +61,13 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
 
     """
 
+    database_2 = mmcif_obj.get_category_list_of_dictionaries("database_2", False)
+    entry_id = ""
+    for row in database_2:
+        if row["database_id"] == "PDB":
+            entry_id = row["database_code"]
+
+
     pcm_link_list = gen_pcm_link_list(mmcif_obj)
     ccd_list = gen_pcm_ccd_list(pcm_link_list)
     ccd_list += std_amino_acids
@@ -153,7 +160,7 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
 
         # Find all CCDs that describe a PCM but are not in pdbx_mod_feat_rows
         ccd_missing_pcm_defs_in_row = find_ccds_missing_pcm_defs(
-            link, pcm_link_type, pdbx_mod_feat_rows
+            link, pcm_link_type, pdbx_mod_feat_rows, entry_id
         )
 
         for missing_def in ccd_missing_pcm_defs_in_row:
@@ -911,7 +918,7 @@ def check_ace_nh2_pcm(sc_rec, cap_id, is_bb_link):
         return False
 
 
-def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows):
+def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows, entry_id):
     """Find all CCDs that should describe a PCM but did not contain PCM data to do this
 
     Args:
@@ -919,6 +926,7 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows):
         pcm_link_type (str): what type of PCM does the link describe
         pdbx_mod_feat_rows (list): list of all the rows to be added to
             pdbx_modification_feature based on the struct_conn record
+        entry_id (str): entry id
 
     Returns:
         list: List of dicts describing all the CCDs that are missing PCM definitions
@@ -969,12 +977,13 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows):
             missing_pcm_row = {
                 "Comp_id": sc_rec[f"{ptnr}_label_comp_id"],
                 "Modified_residue_id": sc_rec[f"{res_ptnr}_label_comp_id"],
-                "Type": "Missing data",
-                "Category": "Missing data",
-                "Position": "Missing data",
-                "Polypeptide_position": "Missing data",
+                "Type": "missing",
+                "Category": "missing",
+                "Position": "missing",
+                "Polypeptide_position": "missing",
                 "Comp_id_linking_atom": sc_rec[f"{ptnr}_label_atom_id"],
                 "Modified_residue_id_linking_atom": sc_rec[f"{res_ptnr}_label_atom_id"],
+                "First_instance_model_db_code": entry_id,
             }
 
             missing_pcm_rows.append(missing_pcm_row)
@@ -982,13 +991,14 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows):
         elif (not match_found) & (pcm_link_type == 'single_ccd_pcm'):
             missing_pcm_row = {
                 "Comp_id": sc_rec[f"{ptnr}_label_comp_id"],
-                "Modified_residue_id": "Missing data",
-                "Type": "Missing data",
-                "Category": "Missing data",
-                "Position": "Missing data",
-                "Polypeptide_position": "Missing data",
+                "Modified_residue_id": "missing",
+                "Type": "missing",
+                "Category": "missing",
+                "Position": "missing",
+                "Polypeptide_position": "missing",
                 "Comp_id_linking_atom": ".",
                 "Modified_residue_id_linking_atom": ".",
+                "First_instance_model_db_code": entry_id,
             }
 
             missing_pcm_rows.append(missing_pcm_row)
@@ -1034,10 +1044,10 @@ def reformat_pdbx_mod_feat(pdbx_mod_feat_list_dicts):
         key=lambda d: (
             pcm_category_order.get(d["category"], float("inf")),
             d["label_asym_id"],
-            d["label_seq_id"],
+            int(d["label_seq_id"]) if d["label_seq_id"].isdigit() else 0,
             d["label_alt_id"],
             d["ref_comp_id"],
-            d["ref_pcm_id"],
+            int(d["ref_pcm_id"]) if d["ref_pcm_id"].isdigit() else 0,
         ),
     )
 
