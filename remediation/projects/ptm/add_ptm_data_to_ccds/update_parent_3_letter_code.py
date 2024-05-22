@@ -58,25 +58,21 @@ def check_old_parent_in_cif(cif, old_parent):
     ccd_id = chem_comp['id']
 
     # Parent in Cif file
-    cif_parent = chem_comp['mon_nstd_parent_comp_id'] .upper()
-
+    cif_parent = chem_comp['mon_nstd_parent_comp_id']
 
     # Check if old parent matches the Cif file
-
-    old_parent = old_parent.upper()
-
-    if old_parent in ('', '?', 'None', 'UNK', 'NONE'):
+    if old_parent in ('', '?', 'None', 'UNK'):
 
         if cif_parent != '':
 
-            print(f'\nMismatch - CCD {ccd_id}, old parent: {old_parent} different on CIF file: {cif_parent}\n')
+            print(f'Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n')
             return False
 
     else:
 
         if old_parent != cif_parent:
 
-            print(f'\nMismatch - CCD {ccd_id}, old parent: {old_parent}, different on CIF file: {cif_parent}\n')
+            print(f'Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n')
             return False
 
     return True
@@ -203,10 +199,10 @@ def check_output(output_file_path, new_parent):
     # check if parent in cif file is the same as in the CSV file
     if new_parent != cif_parent:
 
-        print('ERROR - ', ccd_id, 'not updated correctly.')
+        print('ERROR - ', ccd_id)
 
     # Log output
-    print(f'{ccd_id} - Expected CCD: {new_parent}   - CCD on CIF file output: {cif_parent}')
+    print(f'{ccd_id} - New: {new_parent}   - CIF: {cif_parent}')
 
 
 def main(ccd_csv_path, ccd_input_path, ccd_output_path):
@@ -234,25 +230,19 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path):
         # open CCD CIF file
         row = df.iloc[index]
 
-        ccd_id = row['ccd_id']
+        ccd_id = row['CCD_id']
 
         path = '{}/{}.cif'.format(ccd_input_path, ccd_id)
 
         cif = open_ccd(path)
 
         # check if old name matches the one in the cif file
-        old_parent = row['Old parent']
-
-        if not check_old_parent_in_cif(cif, old_parent):
+        if not check_old_parent_in_cif(cif, row['Old parent']):
 
             continue    # The CCD is not processed if they do not match
 
         # add new parent
         new_parent = row['New parent']
-
-        if new_parent != 'None':
-
-            new_parent = new_parent.upper()
 
         update_parent(cif, new_parent)
 
@@ -274,11 +264,11 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path):
 
 if __name__ == '__main__':
     # Inputs path
-    ccd_input_path = './Three_letter_CCD'
+    ccd_input_path = './CCDs'
 
     ccd_csv_path = './ccds_with_parents_to_update.csv'
 
     # Outputs path
-    ccd_output_path = './Three_letter_CCD_out'
+    ccd_output_path = './CCDs_out'
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path)

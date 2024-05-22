@@ -66,14 +66,14 @@ def check_current_parent_in_cif(cif, current_parent):
 
         if cif_one_letter_parent != '':
 
-            print(f'\nMismatch - CCD {ccd_id}, old parent on CSV file ({current_parent}) is different on CIF file ({cif_one_letter_parent})\n')
+            print(f'Mismatch - CCD {ccd_id}, old parent: {current_parent}, in CIF file: {cif_one_letter_parent}\n')
             return False
 
     else:
 
         if current_parent != cif_one_letter_parent:
 
-            print(f'\nMismatch - CCD {ccd_id}, old parenton CSV file ({current_parent}) is different on CIF file ({cif_one_letter_parent})\n')
+            print(f'Mismatch - CCD {ccd_id}, old parent: {current_parent}, in CIF file: {cif_one_letter_parent}\n')
             return False
 
     return True
@@ -183,7 +183,7 @@ def check_three_letter_parent(cif):
     # check if current 3-letter code matches the one obtained from one-letter code.
     if three_letter_code != current_three_letter:
 
-        print(f'Mismatch - CCD {ccd_id}, 3-Letter parent from one letter parent ({three_letter_code}) is different on CIF file ({current_three_letter})\n')
+        print(f'Mismatch - CCD {ccd_id}, From one letter parent: {three_letter_code}, in CIF file: {current_three_letter}\n')
         return False
 
     return True
