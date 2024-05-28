@@ -95,7 +95,10 @@ def three_to_single_letter(three_letter_parent):
     three_to_one = {'ALA': 'A', 'VAL': 'V', 'ILE': 'I', 'LEU': 'L', 'MET': 'M', 'PHE': 'F',
                     'TYR': 'Y', 'TRP': 'W', 'SER': 'S', 'THR': 'T', 'ASN': 'N', 'GLN': 'Q',
                     'CYS': 'C', 'GLY': 'G', 'PRO': 'P', 'ARG': 'R', 'HIS': 'H', 'LYS': 'K',
-                    'ASP': 'D', 'GLU': 'E'}
+                    'ASP': 'D', 'GLU': 'E', 'DAL': 'A', 'DVA': 'V', 'DIL': 'I', 'DLE': 'L',
+                    'MED': 'M', 'DPN': 'F', 'DTY': 'Y', 'DTR': 'W', 'DSN': 'S', 'DTH': 'T',
+                    'DSG': 'N', 'DGN': 'Q', 'DCY': 'C', 'DPR': 'P', 'DAR': 'R', 'DHI': 'H',
+                    'DLY': 'K', 'DAS': 'D', 'DGL': 'E'}
 
     # Parent name in single letter code
     single_letter_parent = ''

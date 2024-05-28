@@ -239,7 +239,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path):
         # open CCD CIF file
         row = df.iloc[index]
 
-        ccd_id = row['CCD_id']
+        ccd_id = row['ccd_id']
 
         path = '{}/{}.cif'.format(ccd_input_path, ccd_id)
 
@@ -278,11 +278,11 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path):
 
 if __name__ == '__main__':
     # Inputs path
-    ccd_input_path = './CCDs_task2'
+    ccd_input_path = './One_letter_CCD'
 
     ccd_csv_path = './ccds_with_one_letter_codes_to_update.csv'
 
     # Outputs path
-    ccd_output_path = './CCDs_task2_out'
+    ccd_output_path = './One_letter_CCD_out'
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path)
