@@ -79,7 +79,7 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
     for ccd_id in ccd_list:
         # When PCM data is added to CCDs in archive, use this instead
         # ccd_path = get_ccd_path(ccd_id, cICommon)
-        ccd_path = f"{ccd_id}.cif"
+        ccd_path = f"../add_pcm_data_to_ccds/data/output_ccds/{ccd_id}.cif"
         ccd_obj = mmcifHandling("")
         ccd_obj.set_input_mmcif(ccd_path)
         ccd_pdbx_pcm = ccd_obj.get_cat_item_value("chem_comp", "pdbx_pcm")

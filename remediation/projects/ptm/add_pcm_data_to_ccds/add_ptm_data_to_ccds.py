@@ -48,15 +48,6 @@ Logic
     - Add item _chem_comp.pdbx_pcm = 'N'
     - Write CCD file to data/output_ccds
 
-To do
-#####
-
-Make a script that parses and cleans the input data. This should be done before the data
-enters the py-remediation repo
-
-We might have to filter the data from pcm_ccd_data.csv to remove any rows that should
-not be annotated in CCD file. E.g. if it is incorrectly split
-
 """
 
 from datetime import datetime
@@ -64,7 +55,7 @@ import sys
 
 import pandas as pd
 
-# from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
+from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
 # Local import
 sys.path.append("../../../../")
@@ -76,9 +67,9 @@ def run():
     """Runs main function of standalone script"""
 
     # Get site OneDep config info
-    # cICommon = ConfigInfoAppCommon()
+    cICommon = ConfigInfoAppCommon()
 
-    pcm_ann_csv_path = "data/input_datasets/pcm_ccd_data.csv"
+    pcm_ann_csv_path = "data/input_datasets/full_pcm_annotation.csv"
     pcm_no_flag_ann_csv_path = "data/input_datasets/ccds_to_set_pcm_flag_to_no.csv"
     output_path = "data/output_ccds"
 
@@ -94,8 +85,7 @@ def run():
         print(f"Running for {ccd_id}")
 
         # Get from CVS when running live, currently testing locally
-        # ccd_path = get_ccd_path(ccd_id, cICommon)
-        ccd_path = f"data/input_ccds/{ccd_id}.cif"
+        ccd_path = get_ccd_path(ccd_id, cICommon)
         ccd_obj = mmcifHandling("")
         ccd_obj.set_input_mmcif(ccd_path)
         ccd_obj.parse_mmcif()
@@ -124,8 +114,7 @@ def run():
         print(f"Running for {ccd_id}")
 
         # Get from CVS when running live, currently testing locally
-        # ccd_path = get_ccd_path(ccd_id, cICommon)
-        ccd_path = f"data/input_ccds/{ccd_id}.cif"
+        ccd_path = get_ccd_path(ccd_id, cICommon)
         ccd_obj = mmcifHandling("")
         ccd_obj.set_input_mmcif(ccd_path)
 
@@ -153,7 +142,7 @@ def add_audit_row(ccd_obj):
     pdbx_chem_comp_pcm = {
         "pdbx_chem_comp_audit": {
             "items": keys,
-            "values": [[ccd_id, "Modify pcm", audit_date, "PDBE", "MGB", "?"]]
+            "values": [[ccd_id, "Modify PCM", audit_date, "PDBE", "MGB", "?"]]
         }
     }
 

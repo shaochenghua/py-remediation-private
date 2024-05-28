@@ -40,6 +40,9 @@ Logic
 To do
 #####
 
+For testing, the standard peptide CCDs (incl. D-amino acids) need to be in the CCD
+folder
+
 Make sure that the script works for entries where site is blank
 
 Make sure all the struct_conn symmetry items are in results
@@ -62,71 +65,32 @@ import csv
 import pandas as pd
 import sys
 
-from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
-
 # Local import
 sys.path.append("../../../../")
+from remediation.utils.site import select_sites
 from add_pcm_data_to_mmcif import ProteinModificationUtility
 
-query_get_non_rel_entries = """
-SELECT
-    a.structure_id as dep_id,
-    UPPER(a.status_code) as status_code,
-    a.process_site
-FROM
-    da_internal.rcsb_status a
-"""
 
-
-def run(release_week, update_non_rel=False):
+def run(release_week, run_site):
     """Run main functionality of standalone script"""
 
     output_mmcif_dir = "data/output_mmcifs"
     output_missing_data_path = "data/output_missing_data/output_missing_data.csv"
 
     # Not sure how to handle site information, so left for now
-    site_ids = []
-
-    status_to_include = [
-        "REL",
-        "AUTH",
-        "HOLD",
-        "HPUB",
-        "REFI",
-        "WAIT",
-        "POLC",
-        "PROC",
-        "REPL",
-    ]
-
-    # Obtain non-REL entry IDs
-    sql_entry_results = []
-    if update_non_rel:
-        sql_entry_results = WfDbApi().runSelectSQL(query_get_non_rel_entries)
-
-    df_non_rel_entries = pd.DataFrame(
-        sql_entry_results,
-        columns=["structure_id", "status_code", "process_site"],
-    )
-
-    # Filter based on status
-    df_non_rel_entries = df_non_rel_entries[
-        df_non_rel_entries["status_code"].isin(status_to_include)
-    ]
+    site_ids = select_sites(run_site)
 
     # Obtain REL entry IDs to re-release this week
-    df_rel_entries = pd.read_csv("data/all_REL_entries_containing_PCMs.csv")
-    df_rel_entries = df_rel_entries[df_rel_entries["process_site"].isin(site_ids)]
-    df_rel_entries = df_rel_entries[df_rel_entries["release_week"] == release_week]
+    df_entries = pd.read_csv("data/entries_affected_by_ptm_remediation.csv", dtype=str)
+    df_entries = df_entries[df_entries["process_site"].isin(site_ids)]
+    df_entries = df_entries[df_entries["week_number"] == release_week]
 
-    entries_to_ann = (
-        df_non_rel_entries["dep_id"].unique().tolist()
-        + df_rel_entries["dep_id"].unique().tolist()
-    )
+    entries_to_ann = df_entries["dep_id"].unique().tolist()
 
     # Run PCM annotation for each entry
     missing_pcm_data = []
     for dep_id in entries_to_ann:
+        print(f"Updating: {dep_id}")
         pcm = ProteinModificationUtility(dep_id)
         pcm.set_mmcif_path_to_latest_model()
         pcm.set_output_path(f"{output_mmcif_dir}/{dep_id}_with_PCM.cif")
@@ -151,16 +115,17 @@ if __name__ == "__main__":
     cmd_parser = argparse.ArgumentParser()
 
     cmd_parser.add_argument(
-        "--release_week",
-        help="Which week of the release rollout is it?",
+        "--week",
+        required=True,
+        help="Which week of the PTM rollout is it?",
     )
 
     cmd_parser.add_argument(
-        "--update_non_rel",
-        action="store_true",
-        help="Update unreleased entries",
+        "--site",
+        required=True,
+        help="Site at which the remediation script is being run",
     )
 
     cmd_args = cmd_parser.parse_args()
 
-    run(release_week=cmd_args.release_week, update_non_rel=cmd_args.update_non_rel)
+    run(release_week=cmd_args.week, run_site=cmd_args.site)
