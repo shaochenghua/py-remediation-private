@@ -49,6 +49,15 @@ os.environ["PDB2GLYCAN"] = pdb2glycan_path
         ligand (e.g. LYS + MYR -> MYK)
       - Try an example where it is two residues in a peptide sequence (e.g. BOC + ALA)
 
+    - For the mapping CIF item, _pdbx_match_header.comp_file
+        - use cICommon.get_site_cc_cvs_path() or the util get_ccd_path
+          to get the correct path that will vary for each site
+        - The correct path for PDBe is e.g.:
+            /nfs/public/services/onedep_gpfs/data/production/reference/components/ligand-dict-v3M/MYK/MYK.cif
+        - The correct path for RCSB is e.g.:
+            /wwpdb_da/da_top/reference/components/ligand-dict-v3/M/MYK/MYK.cif
+        - The correct path for PDBj is:
+            - Not sure
 
 
 
