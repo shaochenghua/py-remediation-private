@@ -40,13 +40,13 @@ Logic
     - Convert PCM_ANN_DF_ONE_CCD into mmcif category
     - Add category to end of CCD file
     - Add item _chem_comp.pdbx_pcm = 'Y'
-    - Write CCD file to data/output_ccds
+    - Write CCD file to data/updated_ccd_files
 
 6. For each ccd_id in ccd_pcm_flag_no_list:
     - Copy CCD to local data/input_ccds
     - Read CCD as mmcif object
     - Add item _chem_comp.pdbx_pcm = 'N'
-    - Write CCD file to data/output_ccds
+    - Write CCD file to data/updated_ccd_files
 
 """
 
@@ -71,7 +71,7 @@ def run():
 
     pcm_ann_csv_path = "data/input_datasets/full_pcm_annotation.csv"
     pcm_no_flag_ann_csv_path = "data/input_datasets/ccds_to_set_pcm_flag_to_no.csv"
-    output_path = "data/output_ccds"
+    output_path = "data/updated_ccd_files"
 
     # Read PCM datasets
     df_ann = pd.read_csv(pcm_ann_csv_path, keep_default_na=False)

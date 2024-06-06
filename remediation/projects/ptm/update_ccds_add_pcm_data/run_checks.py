@@ -405,7 +405,7 @@ def run():
     """
 
     os.chdir("data/check_output_files")
-    new_files_dir = "../output_ccds/"
+    new_files_dir = "../updated_ccd_files/"
     files_list = sorted(os.listdir(new_files_dir))
 
     # Run dict and chemrefui checks for all CCD files
