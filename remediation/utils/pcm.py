@@ -67,7 +67,6 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
         if row["database_id"] == "PDB":
             entry_id = row["database_code"]
 
-
     pcm_link_list = gen_pcm_link_list(mmcif_obj)
     ccd_list = gen_pcm_ccd_list(pcm_link_list)
     ccd_list += std_amino_acids
@@ -963,6 +962,13 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows, entry_
     for ptnr in pcm_ptnrs:
         match_found = False
 
+        # Ignore UNL and UNX linked modifications
+        if (
+            sc_rec[f"{ptnr}_label_comp_id"] in ["UNL", "UNX"]
+            and pcm_link_type == "linked"
+        ):
+            continue
+
         # Check if ptnr in pdbx_mod_feat_rows (excl. direct links)
         for row in pdbx_mod_feat_rows:
             if (
@@ -973,7 +979,7 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows, entry_
             ):
                 match_found = True
 
-        if (not match_found) & (pcm_link_type == 'linked'):
+        if (not match_found) & (pcm_link_type == "linked"):
             missing_pcm_row = {
                 "Comp_id": sc_rec[f"{ptnr}_label_comp_id"],
                 "Modified_residue_id": sc_rec[f"{res_ptnr}_label_comp_id"],
@@ -988,7 +994,7 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows, entry_
 
             missing_pcm_rows.append(missing_pcm_row)
 
-        elif (not match_found) & (pcm_link_type == 'single_ccd_pcm'):
+        elif (not match_found) & (pcm_link_type == "single_ccd_pcm"):
             missing_pcm_row = {
                 "Comp_id": sc_rec[f"{ptnr}_label_comp_id"],
                 "Modified_residue_id": "missing",
