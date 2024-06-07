@@ -963,7 +963,7 @@ def find_ccds_missing_pcm_defs(sc_rec, pcm_link_type, pdbx_mod_feat_rows, entry_
         match_found = False
 
         # Ignore UNL and UNX linked modifications
-        if sc_rec[f"{ptnr}_label_comp_id"] in ["UNL", "UNX", "UNK"]:
+        if sc_rec[f"{ptnr}_label_comp_id"] in ["UNL", "UNX", "UNK", "ASX", "GLX"]:
             continue
 
         # Check if ptnr in pdbx_mod_feat_rows (excl. direct links)
