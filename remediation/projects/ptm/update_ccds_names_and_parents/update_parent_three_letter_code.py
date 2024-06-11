@@ -14,28 +14,13 @@ Processing steps:
     - Save CCD file in new directory
 """
 
-from wwpdb.scripts import mmCIF_handling
-import pandas as pd
 from datetime import datetime
+import pandas as pd
+import sys
 
-
-def open_ccd(path):
-    """Opens CCD CIF file.
-
-    Args:
-        path (str): Path to CCD CIF file.
-
-    Returns:
-        cif (mmCIF_handling.mmcifHandling): CCD CIF object.
-    """
-
-    cif = mmCIF_handling.mmcifHandling('')
-
-    cif.set_input_mmcif(path)
-
-    cif.parse_mmcif()
-
-    return cif
+# Local import
+sys.path.append("../../../../")
+from remediation.utils.ligand import read_ccd
 
 
 def check_old_parent_in_cif(cif, old_parent):
@@ -53,26 +38,25 @@ def check_old_parent_in_cif(cif, old_parent):
     """
 
     # Get chem_comp in CIF file
-    chem_comp = cif.get_category_list_of_dictionaries('chem_comp')[0]
-
-    ccd_id = chem_comp['id']
+    chem_comp = cif.get_category_list_of_dictionaries("chem_comp")[0]
+    ccd_id = chem_comp["id"]
 
     # Parent in Cif file
-    cif_parent = chem_comp['mon_nstd_parent_comp_id']
+    cif_parent = chem_comp["mon_nstd_parent_comp_id"]
 
     # Check if old parent matches the Cif file
-    if old_parent in ('', '?', 'None', 'UNK'):
-
-        if cif_parent != '':
-
-            print(f'Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n')
+    if old_parent in ("", "?", "None", "UNK"):
+        if cif_parent != "":
+            print(
+                f"Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n"
+            )
             return False
 
     else:
-
         if old_parent != cif_parent:
-
-            print(f'Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n')
+            print(
+                f"Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n"
+            )
             return False
 
     return True
@@ -92,27 +76,59 @@ def three_to_single_letter(three_letter_parent):
     """
 
     # Dictionary that maps 3-letter codes to single letter codes.
-    three_to_one = {'ALA': 'A', 'VAL': 'V', 'ILE': 'I', 'LEU': 'L', 'MET': 'M', 'PHE': 'F',
-                    'TYR': 'Y', 'TRP': 'W', 'SER': 'S', 'THR': 'T', 'ASN': 'N', 'GLN': 'Q',
-                    'CYS': 'C', 'GLY': 'G', 'PRO': 'P', 'ARG': 'R', 'HIS': 'H', 'LYS': 'K',
-                    'ASP': 'D', 'GLU': 'E', 'DAL': 'A', 'DVA': 'V', 'DIL': 'I', 'DLE': 'L',
-                    'MED': 'M', 'DPN': 'F', 'DTY': 'Y', 'DTR': 'W', 'DSN': 'S', 'DTH': 'T',
-                    'DSG': 'N', 'DGN': 'Q', 'DCY': 'C', 'DPR': 'P', 'DAR': 'R', 'DHI': 'H',
-                    'DLY': 'K', 'DAS': 'D', 'DGL': 'E'}
+    three_to_one = {
+        "ALA": "A",
+        "VAL": "V",
+        "ILE": "I",
+        "LEU": "L",
+        "MET": "M",
+        "PHE": "F",
+        "TYR": "Y",
+        "TRP": "W",
+        "SER": "S",
+        "THR": "T",
+        "ASN": "N",
+        "GLN": "Q",
+        "CYS": "C",
+        "GLY": "G",
+        "PRO": "P",
+        "ARG": "R",
+        "HIS": "H",
+        "LYS": "K",
+        "ASP": "D",
+        "GLU": "E",
+        "DAL": "A",
+        "DVA": "V",
+        "DIL": "I",
+        "DLE": "L",
+        "MED": "M",
+        "DPN": "F",
+        "DTY": "Y",
+        "DTR": "W",
+        "DSN": "S",
+        "DTH": "T",
+        "DSG": "N",
+        "DGN": "Q",
+        "DCY": "C",
+        "DPR": "P",
+        "DAR": "R",
+        "DHI": "H",
+        "DLY": "K",
+        "DAS": "D",
+        "DGL": "E",
+    }
 
     # Parent name in single letter code
-    single_letter_parent = ''
+    single_letter_parent = ""
 
-    # split parent name for each amino acid
-    three_letter_list = three_letter_parent.split(',')
+    # Split parent name for each amino acid
+    three_letter_list = three_letter_parent.split(",")
 
     for code in three_letter_list:
+        code = code.strip()  # remove white space on amino acid code
 
-        code = code.strip()     # remove white apace on amino acid code
-
-        if code in ('None', 'UNK', '?'):
-
-            one_letter = '?'
+        if code in ("None", "UNK", "?"):
+            one_letter = "?"
 
         else:
             one_letter = three_to_one[code]
@@ -136,18 +152,16 @@ def update_parent(cif, new_parent):
         None
     """
 
-    # convert new parent to ? if not known.
-    if new_parent in ('None', 'UNK', ''):
-
-        new_parent = '?'
+    # Convert new parent to ? if not known.
+    if new_parent in ("None", "UNK", ""):
+        new_parent = "?"
 
     # Get single letter parent.
     single_letter_parent = three_to_single_letter(new_parent)
 
     # Update cif file
-    cif.set_item('chem_comp', 'mon_nstd_parent_comp_id', new_parent)
-
-    cif.set_item('chem_comp', 'one_letter_code', single_letter_parent)
+    cif.set_item("chem_comp", "mon_nstd_parent_comp_id", new_parent)
+    cif.set_item("chem_comp", "one_letter_code", single_letter_parent)
 
 
 def update_audit_parent(cif, ccd_id):
@@ -164,15 +178,26 @@ def update_audit_parent(cif, ccd_id):
     """
 
     # Get current date.
-    date = datetime.today().strftime('%Y-%m-%d')
+    date = datetime.today().strftime("%Y-%m-%d")
 
     # Dictionary used to add data to category
-    audit_dict = {'items': ['comp_id', 'action_type', 'date', 'processing_site',
-                            'annotator', 'details'],
-                  'values': [[ccd_id, 'Modify parent residue', date, 'PDBE', 'MGB', '?']]}
+    audit_dict = {
+        "items": [
+            "comp_id",
+            "action_type",
+            "date",
+            "processing_site",
+            "annotator",
+            "details",
+        ],
+        "values": [
+            [ccd_id, "Modify parent residue", date, "PDBE", "MGB", "PTM remediation"]
+        ],
+    }
 
     # Add record to pdbx_chem_comp_audit
-    cif.add_data_to_category({'pdbx_chem_comp_audit': audit_dict})
+    cif.add_data_to_category({"pdbx_chem_comp_audit": audit_dict})
+
 
 def check_output(output_file_path, new_parent):
     """Check if output CIF file was updated correctly.
@@ -185,27 +210,23 @@ def check_output(output_file_path, new_parent):
         None
     """
 
-    new_cif = open_ccd(output_file_path)
+    new_cif = read_ccd(output_file_path)
 
     # Information in CIF file
-    ccd_id = new_cif.get_cat_item_value('chem_comp', 'id', row=0)
-    cif_parent = new_cif.get_cat_item_value('chem_comp', 'mon_nstd_parent_comp_id', row=0)
+    ccd_id = new_cif.get_cat_item_value("chem_comp", "id", row=0)
+    cif_parent = new_cif.get_cat_item_value(
+        "chem_comp", "mon_nstd_parent_comp_id", row=0
+    )
 
+    if new_parent in ("None", "?", "UNK"):
+        new_parent = ""
 
-    if new_parent in ('None', '?', 'UNK'):
-
-        new_parent = ''
-
-    # check if parent in cif file is the same as in the CSV file
+    # Check if parent in cif file is the same as in the CSV file
     if new_parent != cif_parent:
-
-        print('ERROR - ', ccd_id)
-
-    # Log output
-    print(f'{ccd_id} - New: {new_parent}   - CIF: {cif_parent}')
+        print("ERROR - ", ccd_id)
 
 
-def main(ccd_csv_path, ccd_input_path, ccd_output_path):
+def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
     """Updates CCD parent.
 
     Updates CCD parent with new value provided in CSV file.
@@ -217,58 +238,71 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path):
 
         ccd_input_path (str): Path to folder containing CCD CIF files to be modified.
         ccd_output_path (str): Path to folder where modified files will be saved.
+        summary_output_path (str): Path to folder where output summary will be saved.
 
     Returns:
         None
+
     """
 
     # Open CSV file to Pandas data frame.
-    df = pd.read_csv(ccd_csv_path, dtype=str, keep_default_na=False, na_values=['_'])
+    df = pd.read_csv(ccd_csv_path, dtype=str, keep_default_na=False, na_values=["_"])
 
-    for index in range(len(df.index)):
+    # Open output summary CSV file
+    df_summary = pd.read_csv(summary_output_path, dtype=str, keep_default_na=False)
 
-        # open CCD CIF file
-        row = df.iloc[index]
+    for _, row in df.iterrows():
 
-        ccd_id = row['CCD_id']
+        # Open CCD CIF file
+        ccd_id = row["ccd_id"]
 
-        path = '{}/{}.cif'.format(ccd_input_path, ccd_id)
+        print(f"Running parent 3-letter code update for {ccd_id}")
 
-        cif = open_ccd(path)
+        path = "{}/{}.cif".format(ccd_input_path, ccd_id)
 
-        # check if old name matches the one in the cif file
-        if not check_old_parent_in_cif(cif, row['Old parent']):
+        cif = read_ccd(path)
 
-            continue    # The CCD is not processed if they do not match
+        # Check if old name matches the one in the cif file
+        if not check_old_parent_in_cif(cif, row["Old parent"]):
+            print(
+                "Warning there is a mismatch in the current 3 letter code "
+                "between input CSV and current CCD value"
+            )
 
-        # add new parent
-        new_parent = row['New parent']
-
+        # Add new parent
+        new_parent = row["New parent"]
         update_parent(cif, new_parent)
-
         update_audit_parent(cif, ccd_id)
 
-
         # Write new file
-        output_file = f'{ccd_output_path}/{ccd_id}_v2.cif'
-
+        output_file = f"{ccd_output_path}/{ccd_id}.cif"
         cif.set_output_mmcif(output_file)
-
         cif.write_mmcif()
 
         # Check that output is correct
         check_output(output_file, new_parent)
 
+        # Update summary dataset
+        df_summary.loc[
+            df_summary["ccd_id"] == ccd_id, "parent_three_letter_code_updated"
+        ] = "Y"
 
-#############################################################
+        df_summary.loc[
+            df_summary["ccd_id"] == ccd_id, "parent_one_letter_code_updated"
+        ] = "Y"
 
-if __name__ == '__main__':
+    # Write output summary
+    df_summary.to_csv(summary_output_path, index=False)
+
+
+if __name__ == "__main__":
     # Inputs path
-    ccd_input_path = './CCDs'
-
-    ccd_csv_path = './ccds_with_parents_to_update.csv'
+    ccd_input_path = "data/updated_ccd_files"
+    ccd_csv_path = "data/input_datasets/ccds_with_parents_to_update.csv"
+    output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     # Outputs path
-    ccd_output_path = './CCDs_out'
+    ccd_output_path = "data/updated_ccd_files"
+    output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
-    main(ccd_csv_path, ccd_input_path, ccd_output_path)
+    main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)
