@@ -1,11 +1,7 @@
-"""A placeholder for adding all the PCM data to CCDs
+"""Add PCM data to all CCDs that require it
 
-It must run the following:
-    - Add _pdbx_chem_comp_pcm
-        - Based on dataset of all PCM annotations
-    - Add _chem_comp.pdbx_pcm
-        - Set to Y if any rows in _pdbx_chem_comp_pcm
-        - Set to N if CCD is listed in ccds_to_set_pcm_flag_to_no.csv
+Copies the CCD from the local CVS before updating and writing CCD locally in
+data/updated_ccd_files
 
 Definitions
 ###########
@@ -15,7 +11,7 @@ PCM_ANN_CSV
   - By this stage the data should not need much reformatting
 
 CCDS_WITH_PCM_FLAG_SET_TO_NO
-  - CSV
+  - CSV containing list of all CCDs where _chem_comp.pdbx_pcm should be set to 'N'
 
 PCM_ANN_DF
   - PCM_ANN_CSV converted into Pandas DF
@@ -77,12 +73,15 @@ def run():
     df_ann = pd.read_csv(pcm_ann_csv_path, keep_default_na=False)
     df_set_flag_to_no = pd.read_csv(pcm_no_flag_ann_csv_path, keep_default_na=False)
 
+    # Drop reviewed column of df_ann
+    df_ann = df_ann.drop(columns=['reviewed'])
+
     # Find CCDs affected
     ccds_with_pcm = df_ann["comp_id"].unique().tolist()
     ccds_set_flag_to_no = df_set_flag_to_no["comp_id"]
 
     for ccd_id in ccds_with_pcm:
-        print(f"Running for {ccd_id}")
+        print(f"Running CCD update for {ccd_id}")
 
         # Get from CVS when running live, currently testing locally
         ccd_path = get_ccd_path(ccd_id, cICommon)
@@ -111,7 +110,7 @@ def run():
             ccd_obj.write_mmcif()
 
     for ccd_id in ccds_set_flag_to_no:
-        print(f"Running for {ccd_id}")
+        print(f"Running CCD update for {ccd_id}")
 
         # Get from CVS when running live, currently testing locally
         ccd_path = get_ccd_path(ccd_id, cICommon)
