@@ -74,7 +74,7 @@ def run():
     df_set_flag_to_no = pd.read_csv(pcm_no_flag_ann_csv_path, keep_default_na=False)
 
     # Drop reviewed column of df_ann
-    df_ann = df_ann.drop(columns=['reviewed'])
+    df_ann = df_ann.drop(columns=["reviewed"])
 
     # Find CCDs affected
     ccds_with_pcm = df_ann["comp_id"].unique().tolist()
@@ -141,7 +141,9 @@ def add_audit_row(ccd_obj):
     pdbx_chem_comp_pcm = {
         "pdbx_chem_comp_audit": {
             "items": keys,
-            "values": [[ccd_id, "Modify PCM", audit_date, "PDBE", "MGB", "?"]]
+            "values": [
+                [ccd_id, "Modify PCM", audit_date, "PDBE", "MGB", "PTM remediation"]
+            ],
         }
     }
 
