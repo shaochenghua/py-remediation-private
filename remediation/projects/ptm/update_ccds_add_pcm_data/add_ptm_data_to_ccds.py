@@ -78,7 +78,10 @@ def run():
 
     # Find CCDs affected
     ccds_with_pcm = df_ann["comp_id"].unique().tolist()
-    ccds_set_flag_to_no = df_set_flag_to_no["comp_id"]
+    ccds_set_flag_to_no = df_set_flag_to_no["comp_id"].unique().tolist()
+
+    # Store summary data as list
+    summary_2d_list = []
 
     for ccd_id in ccds_with_pcm:
         print(f"Running CCD update for {ccd_id}")
@@ -109,6 +112,9 @@ def run():
             ccd_obj.set_output_mmcif(f"{output_path}/{ccd_id}.cif")
             ccd_obj.write_mmcif()
 
+            # Add to summary dataset
+            summary_2d_list.append([ccd_id, "Y", "Y"])
+
     for ccd_id in ccds_set_flag_to_no:
         print(f"Running CCD update for {ccd_id}")
 
@@ -122,6 +128,14 @@ def run():
 
         ccd_obj.set_output_mmcif(f"{output_path}/{ccd_id}.cif")
         ccd_obj.write_mmcif()
+
+        # Add to summary dataset
+        summary_2d_list.append([ccd_id, "N", "N"])
+
+    df_summary = pd.DataFrame(
+        summary_2d_list, columns=["ccd_id", "pcm_data_added", "pdbx_pcm_value"]
+    )
+    df_summary.to_csv("data/output_summaries/add_pcm_data_summary.csv", index=False)
 
 
 def add_audit_row(ccd_obj):
