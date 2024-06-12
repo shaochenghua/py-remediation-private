@@ -959,7 +959,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 1,73H,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C9,SG,?,?,6AFL,Yes
 1,73N,?,None,Non-standard residue,Amino-acid side chain and backbone,N-terminal,?,?,?,?,5LRK,Yes
 1,73O,TYR,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,5LRG,Yes
-1,73P,?,None,Non-standard residue,Amino-acid side chain and backbone,N-terminal,?,?,?,?,5LRJ,Yes
+1,73P,LYS,None,Non-standard residue,Amino-acid side chain and backbone,N-terminal,?,?,?,?,5LRJ,Yes
 1,73V,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C2,SG,?,?,2DC6,Yes
 1,74C,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C,SG,?,?,8PVM,Yes
 2,74C,LYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C,NZ,?,?,8PVM,Yes
@@ -1347,6 +1347,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 2,A1AJD,ALA,,,Amino-acid backbone,,CER,CA,?,?,8VJP,unreviewed
 1,A1AJE,ALA,,,Amino-acid side chain,Any position,NDO,CB,?,?,8VJP,unreviewed
 2,A1AJE,HIS,,,Amino-acid side chain,Any position,SDQ,NE2,?,?,8VJP,unreviewed
+1,A1AOL,CYS,,,Amino-acid side chain,Any position,C15,SG,?,?,9BFY,unreviewed and missing from link review dataset
 1,A1D64,CYS,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,,Yes
 1,A1G,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,5JM4,Yes
 1,A1H0F,ASP,,,Amino-acid side chain,Any position,C3,OD2,?,?,8RH3,unreviewed
@@ -1548,9 +1549,10 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 3,ADP,GLY,None,Covalent chemical modification,Amino-acid backbone,,O1A,CA,?,?,8XAY,unreviewed and missing from link review dataset
 4,ADP,GLY,None,Covalent chemical modification,Amino-acid backbone,,PB,CA,?,?,8X15,unreviewed
 5,ADP,HIS,None,Covalent chemical modification,Amino-acid side chain,Any position,O2',CE1,?,?,8X15,unreviewed
-6,ADP,ILE,None,Covalent chemical modification,Amino-acid backbone,,N6,O,?,?,8XAX,unreviewed and missing from link review dataset
-7,ADP,MET,None,Covalent chemical modification,Amino-acid side chain,Any position,N6,CE,?,?,8I9U,unreviewed
-8,ADP,VAL,None,Covalent chemical modification,Amino-acid backbone,,N7,O,?,?,8VAS,unreviewed
+6,ADP,ILE,None,Covalent chemical modification,Amino-acid backbone,,C2,O,?,?,8JON,unreviewed and missing from link review dataset
+7,ADP,ILE,None,Covalent chemical modification,Amino-acid backbone,,N6,O,?,?,8XAX,unreviewed and missing from link review dataset
+8,ADP,MET,None,Covalent chemical modification,Amino-acid side chain,Any position,N6,CE,?,?,8I9U,unreviewed
+9,ADP,VAL,None,Covalent chemical modification,Amino-acid backbone,,N7,O,?,?,8VAS,unreviewed
 1,ADT,HIS,None,Covalent chemical modification,Amino-acid side chain,Any position,C9',NE2,?,?,8RSA,unreviewed
 1,AEM,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C1,SG,?,?,1GMY,Yes
 1,AEN,HIS,None,Covalent chemical modification,Amino-acid side chain,Any position,C1',NE2,?,?,1RAR,unreviewed
@@ -1747,7 +1749,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 1,AZ1,?,None,Non-standard residue,Amino-acid side chain and backbone,Any position,?,?,?,?,5IZF,Yes
 1,AZE,LYS,None,Lipid/lipid-like,Amino-acid side chain,Any position,C15,NZ,?,?,2G7B,Yes
 1,AZH,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,2XO2,Yes
-1,AZK,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,2AHP,Yes
+1,AZK,LYS,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,2AHP,Yes
 1,AZM,HIS,None,Covalent chemical modification,Amino-acid side chain,Any position,O2,NE2,?,?,5NEK,Yes
 1,AZP,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,CBM,SG,?,?,2A5I,Yes
 1,AZR,SER,None,Covalent chemical modification,Amino-acid side chain,Any position,C20,OG,?,?,1FR6,Yes
@@ -4640,7 +4642,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 2,PRO,SER,Prolylation,Amino acid,Amino-acid side chain,Any position,C,OG,?,?,5YP3,Yes
 1,PRQ,?,None,Non-standard residue,Amino-acid side chain and backbone,Any position,?,?,?,?,2VE6,Yes
 1,PRR,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,7KME,Yes
-1,PRS,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,1SAV,Yes
+1,PRS,PRO,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,1SAV,Yes
 1,PRV,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,2X4Q,Yes
 1,PRW,?,None,Non-standard residue,Amino-acid side chain and backbone,Any position,?,?,?,?,2X4T,Yes
 1,PS5,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,S1,SG,?,?,1QXN,Yes
@@ -4896,6 +4898,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 2,R7U,PHE,None,Covalent chemical modification,Amino-acid side chain,Any position,CL2,CE2,?,?,2CFW,Yes
 1,R8F,LYS,,,Amino-acid side chain,Any position,C09,NZ,?,?,8BP6,unreviewed
 1,R8H,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C,SG,?,?,7AEH,Yes
+1,R8L,THR,,,Amino-acid backbone,,C7,N,?,?,8W6Z,unreviewed and missing from link review dataset
 1,R99,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C2,SG,?,?,1EWL,Yes
 1,RAM,02V,None,Carbohydrate,Amino-acid side chain,Any position,O1,C24,?,?,3S04,Yes
 1,RB6,SER,None,Covalent chemical modification,Amino-acid side chain,Any position,C,OG,?,?,4DKI,Yes
@@ -4912,7 +4915,6 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 1,RED,LYS,None,Lipid/lipid-like,Amino-acid side chain,Any position,C1,NZ,?,?,1DXM,Yes
 1,RER,OMY,None,Carbohydrate,Amino-acid side chain,Any position,C1,ODE,?,?,1GAC,Yes
 1,RET,LYS,Retinoylation,Lipid/lipid-like,Amino-acid side chain,Any position,C15,NZ,PTM-0388,?,1BRD,Yes
-2,RET,LYS,Retinoylation,Lipid/lipid-like,Amino-acid side chain,Any position,C15,CE,?,?,1CWQ,Yes
 1,REV,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C03,SG,?,?,4PE4,Yes
 1,REZ,SER,None,Covalent chemical modification,Amino-acid side chain,Any position,C,OG,?,?,2J9P,Yes
 1,RF6,CYS,None,Crosslinker,Amino-acid side chain,Any position,C,SG,?,?,8BR9,Yes
@@ -5286,7 +5288,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 1,TGA,CYS,None,Carbohydrate,Amino-acid side chain,Any position,S15,SG,?,?,2Y5Y,Yes
 1,TH5,THR,Acetylation,Named protein modification,Amino-acid side chain,Any position,?,?,PTM-0233,?,2VZK,Yes
 1,TH6,THR,Hydroxylation,Named protein modification,Amino-acid side chain,Any position,?,?,?,?,2WW7,Yes
-1,THC,?,None,Non-standard residue,Amino-acid side chain and backbone,Any position,?,?,?,?,1MPA,Yes
+1,THC,THR,None,Non-standard residue,Amino-acid side chain and backbone,Any position,?,?,?,?,1MPA,Yes
 1,THJ,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,S2,SG,?,?,1CQD,Yes
 1,THO,THR,Deoxidation,Named protein modification,Amino-acid backbone,C-terminal,?,?,?,?,1SOC,Yes
 1,TIG,?,None,Non-standard residue,Amino-acid side chain and backbone,Any position,?,?,?,?,3O3E,Yes
@@ -5751,6 +5753,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 1,W5N,HIS,,,Amino-acid side chain,Any position,C13,NE2,?,?,8OXG,unreviewed
 1,W6X,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C01,SG,?,?,6ZAM,Yes
 1,W6Z,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C01,SG,?,?,6ZAM,Yes
+1,W9N,CYS,,,Amino-acid side chain,Any position,C37,SG,?,?,8U8X,unreviewed and missing from link review dataset
 1,WCJ,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C38,SG,?,?,8STG,Yes
 1,WCR,"GLY, TYR, GLY",None,Chromophore/chromophore-like,Amino-acid side chain and backbone,Any position,?,?,?,?,3ST3,Yes
 1,WE0,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C36,SG,?,?,5MMV,Yes
@@ -5848,6 +5851,7 @@ pcm_id,comp_id,modified_residue_id,type,category,position,polypeptide_position,c
 1,XAG,SER,None,Covalent chemical modification,Amino-acid side chain,Any position,P05,OG,?,?,7KW0,Yes
 1,XAY,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C15,SG,?,?,7KXI,Yes
 1,XBP,THR,None,Carbohydrate,Amino-acid side chain,Any position,O2P,OG1,?,?,1RSC,unreviewed
+1,XBW,SER,,,Amino-acid side chain,Any position,C7,OG,?,?,8P8F,unreviewed and missing from link review dataset
 1,XC0,?,None,Non-standard residue,Amino-acid side chain,Any position,?,?,?,?,,Yes
 1,XC4,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C10,SG,?,?,7KYU,Yes
 1,XCK,CYS,None,Covalent chemical modification,Amino-acid side chain,Any position,C19,SG,?,?,8F46,Yes
