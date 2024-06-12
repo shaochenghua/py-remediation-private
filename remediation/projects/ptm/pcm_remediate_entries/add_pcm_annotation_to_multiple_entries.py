@@ -2,8 +2,6 @@
 
 This includes the annotation of REL and non-REL entries.
 
-
-
 Args:
     --update_non_rel: Run annotation process on all non-REL entries
     --release_week (int): Which week of the release rollout is it?
@@ -77,11 +75,12 @@ def run(release_week, run_site):
     output_mmcif_dir = "data/output_mmcifs"
     output_missing_data_path = "data/output_missing_data/output_missing_data.csv"
 
-    # Not sure how to handle site information, so left for now
     site_ids = select_sites(run_site)
 
-    # Obtain REL entry IDs to re-release this week
-    df_entries = pd.read_csv("data/entries_affected_by_ptm_remediation.csv", dtype=str)
+    # Obtain entry IDs to re-release this week
+    df_entries = pd.read_csv(
+        "data/ptm_remedation_list_of_affected_entries.csv", dtype=str
+    )
     df_entries = df_entries[df_entries["process_site"].isin(site_ids)]
     df_entries = df_entries[df_entries["week_number"] == release_week]
 
@@ -98,7 +97,7 @@ def run(release_week, run_site):
 
         if entry_missing_pcm_data is not None:
             entry_missing_pcm_data = [
-                {"Dep_ID": dep_id,  **row} for row in entry_missing_pcm_data
+                {"Dep_ID": dep_id, **row} for row in entry_missing_pcm_data
             ]
             missing_pcm_data += entry_missing_pcm_data
 
