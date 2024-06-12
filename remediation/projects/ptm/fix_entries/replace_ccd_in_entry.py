@@ -9,6 +9,21 @@ When 'standalone' CCDs are replaced, this refers to CCDs that have no struct_con
 records.
 
 TODO:
+
+CRITICAL in the line that defines the inst_id format:
+inst_id_rows = atom_site_rows.apply(
+            lambda r: f"1_"
+            f"{r['auth_asym_id']}_"
+            f"{r['label_comp_id']}_"
+            f"{r['auth_seq_id']}_"
+            f"{r['pdbx_PDB_ins_code']}",
+            axis=1,
+        )
+THE 1_ AT THE START ABSOLUTELY MUST BE CHANGED SO THAT IT IS THE TRUE VALUE AND NOT JUST
+1 ALWAYS. THIS VALUE MUST BE TAKEN FROM _atom_site.pdbx_PDB_model_num. ALSO IT IS
+ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE FIRST.
+
+
 Instead of running the replace for all rows of the summary file, it needs to be changed
 to go through only the rows where the entry ID is mentioned.
     - This will be done by reading the spreadsheet of all entries affected and for the
