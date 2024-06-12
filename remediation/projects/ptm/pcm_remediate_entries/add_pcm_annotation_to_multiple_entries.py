@@ -38,6 +38,9 @@ Logic
 To do
 #####
 
+At the moment the pcm.py code points to the local folder storing the updated CCDs
+    - During release, it needs to point to the local CVS path
+
 For testing, the standard peptide CCDs (incl. D-amino acids) need to be in the CCD
 folder
 
