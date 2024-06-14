@@ -55,7 +55,7 @@ def run(release_week):
     ]
 
     # Filter by week number
-    df_entries = df_entries[df_entries["wecreate_list_of_pcm_entries_to_re_rel.pyek_number"] == release_week]
+    df_entries = df_entries[df_entries["week_number"] == release_week]
 
     # Filter by site dep_ids
     df_entries = df_entries[df_entries["dep_id"].isin(set(site_dep_ids))]
