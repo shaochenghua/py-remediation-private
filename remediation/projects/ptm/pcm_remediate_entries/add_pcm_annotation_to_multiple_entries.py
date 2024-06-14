@@ -2,15 +2,13 @@
 
 Args:
     --week (int): Which week of the release rollout is it?
-    --site_id (str): Which site is this being run at (PDBE, RCSB or PDBJ)
 
 Logic
 #####
 
-1. Get site ID the script is run from
-2. Get list of all possible process_site values for this site
+1. Get all dep_ids
 3. Read dataset containing list of all REL entries that need PCM annotation
-4. Filter dataset by release_week process_site to include only values for that site
+4. Filter dataset by week/batch and site dep_ids
 5. Make unique list of REL entries to run process on
 6. Create empty list for missing_data_output
 7. For DepID in DepID_LIST:
@@ -38,13 +36,14 @@ import os
 import pandas as pd
 import sys
 
+from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
+
 # Local import
 sys.path.append("../../../../")
-from remediation.utils.site import select_sites
 from add_pcm_data_to_mmcif import ProteinModificationUtility
 
 
-def run(release_batch, release_week, run_site):
+def run(release_batch, release_week):
     """Run main functionality of standalone script"""
 
     # Set output paths
@@ -52,7 +51,15 @@ def run(release_batch, release_week, run_site):
     output_missing_data_path = "data/output_missing_data/output_missing_data.csv"
     output_failed_entries_path = "data/output_missing_data/failed_entries_data.csv"
 
-    site_ids = select_sites(run_site)
+    # Get list of all dep_ids in site
+    query_get_all_site_dep_ids = """
+    SELECT Structure_ID
+    FROM da_internal.database_2 d
+    Where database_id = 'WWPDB'
+    """
+
+    site_dep_ids = WfDbApi().runSelectSQL(query_get_all_site_dep_ids)
+    site_dep_ids = [item for sublist in site_dep_ids for item in sublist]
 
     # Obtain entry IDs to run PCM generation on
     df_entries = pd.read_csv(
@@ -61,14 +68,15 @@ def run(release_batch, release_week, run_site):
         keep_default_na=False,
     )
 
-    # Filter by wwPDB site, release batch and week
-    df_entries = df_entries[df_entries["process_site"].isin(site_ids)]
-
+    # Filter by batch/week
     if release_batch:
         df_entries = df_entries[df_entries["batch_number"] == release_batch]
 
     if release_week:
         df_entries = df_entries[df_entries["week_number"] == release_week]
+
+    # Filter by site dep_ids
+    df_entries = df_entries[df_entries["dep_id"].isin(set(site_dep_ids))]
 
     entries_to_ann = df_entries["dep_id"].unique().tolist()
 
@@ -94,38 +102,31 @@ def run(release_batch, release_week, run_site):
     for dep_id in entries_to_ann:
         print(f"Updating: {dep_id}")
 
-        try:
-            pcm = ProteinModificationUtility(dep_id)
-            pcm.set_mmcif_path_to_latest_model()
-            pcm.set_output_path(f"{output_mmcif_dir}/{dep_id}_with_PCM.cif")
-            missing_pcm_data = pcm.run()
+        pcm = ProteinModificationUtility(dep_id)
 
-            if missing_pcm_data is not None:
-                missing_pcm_data = [
-                    {"Dep_ID": dep_id, **row} for row in missing_pcm_data
-                ]
-
-                with open(output_missing_data_path, "a", newline="") as file:
-                    col_names = missing_pcm_data[0].keys()
-                    writer = csv.DictWriter(file, fieldnames=col_names)
-                    writer.writerows(missing_pcm_data)
-
-        except AttributeError:
+        if not pcm.check_latest_model_exists():
             print(f"Failed to update: {dep_id}")
 
             with open(output_failed_entries_path, "a") as file:
                 file.write(f"{dep_id}\n")
 
+            continue
+
+        pcm.set_mmcif_path_to_latest_model()
+        pcm.set_output_path(f"{output_mmcif_dir}/{dep_id}_with_PCM.cif")
+        missing_pcm_data = pcm.run()
+
+        if missing_pcm_data is not None:
+            missing_pcm_data = [{"Dep_ID": dep_id, **row} for row in missing_pcm_data]
+
+            with open(output_missing_data_path, "a", newline="") as file:
+                col_names = missing_pcm_data[0].keys()
+                writer = csv.DictWriter(file, fieldnames=col_names)
+                writer.writerows(missing_pcm_data)
+
 
 if __name__ == "__main__":
     cmd_parser = argparse.ArgumentParser()
-
-    cmd_parser.add_argument(
-        "--site",
-        required=True,
-        help="Site at which the remediation script is being run",
-        choices=["PDBE", "RCSB", "PDBJ"],
-    )
 
     cmd_parser.add_argument(
         "--batch",
@@ -147,6 +148,4 @@ if __name__ == "__main__":
     if cmd_args.week is False and cmd_args.batch is False:
         cmd_parser.error("At least one of --week or --batch must be specified")
 
-    run(
-        release_batch=cmd_args.batch, release_week=cmd_args.week, run_site=cmd_args.site
-    )
+    run(release_batch=cmd_args.batch, release_week=cmd_args.week)

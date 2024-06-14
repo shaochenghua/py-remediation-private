@@ -17,6 +17,7 @@ Logic
 
 """
 
+import os
 import sys
 
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
@@ -44,6 +45,17 @@ class ProteinModificationUtility:
         """Set mmCIF location as relative path"""
 
         self._mmcif_path = mmcif_path
+
+    def check_latest_model_exists(self):
+        """Set mmCIF location as latest mmCIF file path"""
+
+        path = self._mmcif_obj.get_latest_model()
+
+        if os.path.exists(path):
+            return True
+
+        else:
+            return False
 
     def set_mmcif_path_to_latest_model(self):
         """Set mmCIF location as latest mmCIF file path"""
