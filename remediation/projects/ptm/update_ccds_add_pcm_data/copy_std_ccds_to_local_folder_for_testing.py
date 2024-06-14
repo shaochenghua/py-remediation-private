@@ -24,7 +24,9 @@ def run():
     # Get site OneDep config info
     cICommon = ConfigInfoAppCommon()
 
-    for ccd_id in std_amino_acids:
+    amino_acids_to_copy = std_amino_acids + ["UNL", "UNX", "UNK", "ASX", "GLX"]
+
+    for ccd_id in amino_acids_to_copy:
         ccd_path = get_ccd_path(ccd_id, cICommon)
         shutil.copy2(ccd_path, f"data/updated_ccd_files/{ccd_id}.cif")
 
