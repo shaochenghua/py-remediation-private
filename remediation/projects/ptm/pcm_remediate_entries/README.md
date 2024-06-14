@@ -28,8 +28,9 @@ following steps:
 
 `python add_ptm_data_to_ccds.py`
 
-4. (Optional) Run dict/chemrefui checks on the CCDs containing PCM data
+4. (Optional) Create a list of all CCDs updated and run dict/chemrefui checks on the CCDs containing PCM data
 
+`python create_lists_to_cvs_commit.py`
 `python run_checks`
 
 Note: At this stage the CCD updating is incomplete and so some warnings will flag. 
