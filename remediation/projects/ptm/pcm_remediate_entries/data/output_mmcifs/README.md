@@ -1,0 +1,1 @@
+Folder to store the updated mmCIF files
