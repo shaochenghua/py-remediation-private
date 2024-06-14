@@ -6,6 +6,10 @@ to go through only the rows where the entry ID is mentioned.
 
 At the moment everything is hardcoded
 
+BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASES THE
+ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
+THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
+
 """
 
 import os
