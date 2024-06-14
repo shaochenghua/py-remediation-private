@@ -212,7 +212,6 @@ def check_ccd_pcm_category(ccd_path):  # noqa
         "Citrullination": "Named protein modification",
         "Crotonylation": "Named protein modification",
         "Cyanation": "Named protein modification",
-        "D-amino acid": "Named protein modification",
         "Deamidation": "Named protein modification",
         "Decarboxylation": "Named protein modification",
         "Dehydroamino acid": "Named protein modification",
