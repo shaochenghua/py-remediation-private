@@ -62,6 +62,10 @@ def run(release_week):
 
     dep_ids_to_re_rel = df_entries["dep_id"].unique().tolist()
 
+    print(
+        f"Creating re-release list, contains {len(dep_ids_to_re_rel)} PDB entries."
+    )
+
     with open(output_path, "w") as file:
         for dep_id in dep_ids_to_re_rel:
             file.write(f"{dep_id}\n")

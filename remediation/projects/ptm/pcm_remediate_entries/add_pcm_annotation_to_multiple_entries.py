@@ -98,6 +98,8 @@ def run(release_batch, release_week):
             writer = csv.DictWriter(file, fieldnames=col_names)
             writer.writeheader()
 
+    print(f"Starting remediation on {len(entries_to_ann)} PDB entries.")
+
     # Run PCM annotation for each entry
     for dep_id in entries_to_ann:
         print(f"Updating: {dep_id}")
