@@ -1,37 +1,4 @@
-"""Functions to generate pdbx_modification_feature and has_protein_modification
-
-To do
-#####
-
-We should have a check to think about what happens if the backbone data isn't added
-straight away. e.g. for capping residues
-    - I.e. Check if the link is between two residues where:
-        - They're neighbours
-        - They're on the N-/C-terminus
-        - The link is between 1 terminal atom but not the other
-        - The CCD-where the atom is not a terminal atom-is a terminal residue
-
-Issues that might not need fixing
-#################################
-
-- One issue with the current handling is that it does not annotate PCMs which are in
-the polypeptide sequence but have no coodinates.
-    - E.g. ACE and DAS in 8F0Z
-    - This should only affect single CCD modifications
-
-At the moment, if the single-CCD modification has more than one possible parent, it just
-adds the rows that match the parent in the first row of pdbx_chem_comp_pcm. This is
-because we don't properly handle CCDs where there can be more than one parent.
-    - It would be possible to include multiple parents, but it might introduce bugs
-    - The best way would be to compare the ID sequence with the sequence in
-    _entity_poly.pdbx_seq_one_letter_code_can
-    - The logic would be: get PCM seq_id and match it to the position in this item
-    - There would have to be an exception for when the one letter code is X
-    - There would have to be code to handle chromophores, which would be a challenge
-    - Other approaches using pdbx_struct_mod_residue/struct_ref_seq_dif would not work
-    because there is too much missing data in these categories (e.g. D-amino acids)
-
-"""
+"""Functions to generate pdbx_modification_feature and has_protein_modification"""
 
 import sys
 
