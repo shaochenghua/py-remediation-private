@@ -1,4 +1,12 @@
-"""Functions to generate pdbx_modification_feature and has_protein_modification"""
+"""Functions to generate pdbx_modification_feature and has_protein_modification
+
+To do
+#####
+
+At the moment the pcm.py code points to the local folder storing the updated CCDs and
+not the CVS ligand-dict-v3 
+
+"""
 
 import sys
 
