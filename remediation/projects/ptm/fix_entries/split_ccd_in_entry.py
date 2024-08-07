@@ -10,6 +10,15 @@ BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASE
 ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
 THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
 
+- At the end of the splitting, run other annotation pack tools including:
+    - struct_conn generation
+    - solvent update
+    - distant solvent update
+    - na features calculation (likely not needed as it's not affecting nucleic acids)
+    - secondary structure calculation
+- Information for how to run all of these can be found here:
+    -https://rcsbpdb.atlassian.net/wiki/spaces/wwpdbproject/pages/2322628643/Running+Annotation+Processes+From+Command+Line
+
 """
 
 import os

@@ -4,7 +4,7 @@ To do
 #####
 
 At the moment the pcm.py code points to the local folder storing the updated CCDs and
-not the CVS ligand-dict-v3 
+not the CVS ligand-dict-v3
 
 """
 

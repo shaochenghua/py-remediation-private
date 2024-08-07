@@ -37,6 +37,16 @@ to go through only the rows where the entry ID is mentioned.
     - Changing it doesn't seem to affect the results but I'm sure it does something
     - It can't be blank but it can be anything, including 1, 2, X etc.
 
+- At the end of the replacing, maybe we need to run other annotation pack tools including:
+    - struct_conn generation
+    - solvent update
+    - distant solvent update
+    - na features calculation (likely not needed as it's not affecting nucleic acids)
+    - secondary structure calculation
+- Information for how to run all of these can be found here:
+    -https://rcsbpdb.atlassian.net/wiki/spaces/wwpdbproject/pages/2322628643/Running+Annotation+Processes+From+Command+Line
+
+
 """
 
 import os
