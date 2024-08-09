@@ -1,4 +1,4 @@
-"""Runs all the CCD merging processes for one entry
+"""Runs CCD merging for one entry/CCD ID combination
 
 TODO now:
 
@@ -71,6 +71,17 @@ Avoid using global variables.
 
 TODO Later:
 
+- At the moment this just works for merging a non-polymer CCD with a polypeptide CCD
+    - It does not yet work for merging two polypeptide CCDs
+      (e.g the case of BOC + VAL - 7AGC)
+    - We can get it to work for N/C-terminal residues that need merging
+    - To do this we need to add the following processes
+        - A check to identify if the merge is between two peptide residues
+        - If it is, then run the command to split the terminal residue from the peptide
+          sequence
+        - Next generate the temporary mapping files
+        - Then run the merge command as usual
+
 - At the end of the merging, run other annotation pack tools including:
     - struct_conn generation
     - solvent update
@@ -79,10 +90,6 @@ TODO Later:
     - secondary structure calculation
 - Information for how to run all of these can be found here:
     -https://rcsbpdb.atlassian.net/wiki/spaces/wwpdbproject/pages/2322628643/Running+Annotation+Processes+From+Command+Line
-
-- At the moment this just works for merging a non-polymer CCD with a polypeptide CCD
-    - It does not yet work for merging two polypeptide CCDs
-      (e.g the case of BOC + VAL - 7AGC)
 
 - At the moment the code might not work if there are multiple alt_ids. This is very rare
   so hard to test, but it would be good to warn the user about this so we can at least
