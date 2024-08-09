@@ -33,7 +33,7 @@ from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.parse import mmcif_category_to_df, get_polypeptide_asym_ids
-from remediation.utils.pcm_remediation import run_split
+from remediation.utils.ann_pack import run_split
 
 
 def run():

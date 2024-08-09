@@ -66,7 +66,7 @@ from remediation.utils.parse import (
     get_nonpoly_asym_ids,
     replace_mmcif_category_with_df,
 )
-from remediation.utils.pcm_remediation import run_replace
+from remediation.utils.ann_pack import run_replace
 
 
 def filter_atom_site_rows(
