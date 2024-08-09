@@ -1,4 +1,4 @@
-"""Functions to fix unstandardised PCM data in PDB entries
+"""Functions to run processes
 
 TODO:
 
