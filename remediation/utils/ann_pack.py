@@ -1,4 +1,4 @@
-"""Functions to run processes
+"""Functions to run annotation pack tools
 
 TODO:
 
@@ -116,48 +116,11 @@ def run_merge(
         None
     """
 
-    get_combine_coord_cmd = (
-        f"{annot_pack_path}/bin/GetCombineCoord "
-        f"-input {input_entry_path} "
-        f"-output_orig {resid_details}.orig.cif "
-        f"-output_merge {resid_details}.merge.cif "
-        f"-output_comp {resid_details}.comp.cif "
-        f"-group {resid_details} "
-        f"-log merge_{dep_id}_{resid_details}_GetCombineCoord_1.log "
-        f">& merge_{dep_id}_{resid_details}_GetCombineCoord_2.log"
-    )
+    # Here put the generic code to run merging from merge_ccd_in_entry.py
 
-    os.system(get_combine_coord_cmd)
+    # Then run SeqMod to update struct_ref_seq_dif and other categories
 
-    gen_mapping_cmd = (
-        f"{annot_pack_path}/bin/GenMappingFile "
-        f"-orig_cif {resid_details}.orig.cif "
-        f"-merge_cif {resid_details}.merge.cif "
-        f"-comp_cif {resid_details}.comp.cif "
-        f"-chopper_cif {mapping_template} "
-        f"-output {resid_details}.mapping.cif "
-        f"-option merge "
-        f"-log merge_{dep_id}_{resid_details}_GenMappingFile_1.log "
-        f">& merge_{dep_id}_{resid_details}_GenMappingFile_2.log"
-    )
-
-    os.system(gen_mapping_cmd)
-
-    update_entry_cmd = (
-        f"{annot_pack_path}/bin/UpdateEntry "
-        f"-input {input_entry_path} "
-        f"-output {output_entry_path} "
-        f"-mapping {resid_details}.mapping.cif "
-        f"-merge_polymer_residue "
-        f"-log merge_{dep_id}_{resid_details}_UpdateEntry_1.log "
-        f">& merge_{dep_id}_{resid_details}_UpdateEntry_2.log"
-    )
-
-    os.system(update_entry_cmd)
-
-    # Here run SeqMod to update struct_ref_seq_dif and other categories
-
-    # Here maybe run AnnMod tools to update other categories
+    # Then maybe run AnnMod tools to update other categories
 
 
 def run_replace(
