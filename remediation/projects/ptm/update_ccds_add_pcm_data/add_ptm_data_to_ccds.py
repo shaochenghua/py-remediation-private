@@ -78,7 +78,9 @@ def run():
 
     # Find CCDs affected
     ccds_with_pcm = df_ann["comp_id"].unique().tolist()
-    ccds_set_flag_to_no = df_set_flag_to_no["comp_id"].unique().tolist()
+    ccds_set_flag_to_no = (
+        df_set_flag_to_no["ccds_to_set_ptm_flag_to_no"].unique().tolist()
+    )
 
     # Store summary data as list
     summary_2d_list = []
