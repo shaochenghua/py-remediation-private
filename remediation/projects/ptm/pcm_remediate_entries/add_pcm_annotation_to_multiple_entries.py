@@ -1,7 +1,9 @@
 """Initiates the PCM annotation of all entries
 
 Args:
+    --batch (int): Which batch of the PTM rollout is it?
     --week (int): Which week of the release rollout is it?
+    --unrel_only: If set, run only on all unreleased site entries (excl. OBS and WDRN)
 
 Logic
 #####
@@ -43,7 +45,7 @@ sys.path.append("../../../../")
 from add_pcm_data_to_mmcif import ProteinModificationUtility
 
 
-def run(release_batch, release_week):
+def run(release_batch, release_week, unrel_only):
     """Run main functionality of standalone script"""
 
     # Set output paths
@@ -51,34 +53,54 @@ def run(release_batch, release_week):
     output_missing_data_path = "data/output_missing_data/output_missing_data.csv"
     output_failed_entries_path = "data/output_missing_data/failed_entries_data.csv"
 
+    unrel_status_to_keep = [
+        "AUCO",
+        "AUTH",
+        "HOLD",
+        "HPUB",
+        "POLC",
+        "PROC",
+        "REFI",
+        "REPL",
+        "WAIT",
+    ]
+
     # Get list of all dep_ids in site
-    query_get_all_site_dep_ids = """
-    SELECT Structure_ID
-    FROM da_internal.database_2 d
-    Where database_id = 'WWPDB'
+    query_get_all_site_depositions = """
+    SELECT Structure_ID, pdb_id, status_code
+    FROM da_internal.rcsb_status
     """
 
-    site_dep_ids = WfDbApi().runSelectSQL(query_get_all_site_dep_ids)
-    site_dep_ids = [item for sublist in site_dep_ids for item in sublist]
+    site_dep_ids_and_status = WfDbApi().runSelectSQL(query_get_all_site_depositions)
 
-    # Obtain entry IDs to run PCM generation on
-    df_entries = pd.read_csv(
-        "data/ptm_remediation_list_of_affected_entries.csv",
-        dtype=str,
-        keep_default_na=False,
-    )
+    if unrel_only:
+        entries_to_ann = [
+            sublist[0]
+            for sublist in site_dep_ids_and_status
+            if (sublist[1] and sublist[2] in unrel_status_to_keep)
+        ]
 
-    # Filter by batch/week
-    if release_batch:
-        df_entries = df_entries[df_entries["batch_number"] == release_batch]
+    else:
+        site_dep_ids = [sublist[0] for sublist in site_dep_ids_and_status]
 
-    if release_week:
-        df_entries = df_entries[df_entries["week_number"] == release_week]
+        # Obtain entry IDs to run PCM generation on
+        df_entries = pd.read_csv(
+            "data/ptm_remediation_list_of_affected_entries.csv",
+            dtype=str,
+            keep_default_na=False,
+        )
 
-    # Filter by site dep_ids
-    df_entries = df_entries[df_entries["dep_id"].isin(set(site_dep_ids))]
+        # Filter by batch/week
+        if release_batch:
+            df_entries = df_entries[df_entries["batch_number"] == release_batch]
 
-    entries_to_ann = df_entries["dep_id"].unique().tolist()
+        if release_week:
+            df_entries = df_entries[df_entries["week_number"] == release_week]
+
+        # Filter by site dep_ids
+        df_entries = df_entries[df_entries["dep_id"].isin(set(site_dep_ids))]
+
+        entries_to_ann = df_entries["dep_id"].unique().tolist()
 
     # Create missing data output file if it does not exist
     if not os.path.isfile(output_missing_data_path):
@@ -144,10 +166,27 @@ if __name__ == "__main__":
         help="Which week of the PTM rollout is it?",
     )
 
+    cmd_parser.add_argument(
+        "--unrel_only",
+        default=False,
+        help="Run only on all unreleased entries at site (excl. OBS and WDRN)",
+        action="store_true",
+    )
+
     cmd_args = cmd_parser.parse_args()
 
-    # Either week or batch must be set
-    if cmd_args.week is False and cmd_args.batch is False:
-        cmd_parser.error("At least one of --week or --batch must be specified")
+    # Either week, batch or unrel_only must be set
+    if (
+        cmd_args.week is False
+        and cmd_args.batch is False
+        and cmd_args.unrel_only is False
+    ):
+        cmd_parser.error(
+            "At least one of --week, --batch or --unrel_only must be specified"
+        )
 
-    run(release_batch=cmd_args.batch, release_week=cmd_args.week)
+    run(
+        release_batch=cmd_args.batch,
+        release_week=cmd_args.week,
+        unrel_only=cmd_args.unrel_only,
+    )

@@ -52,6 +52,13 @@ it by the release week, for example:
 
 `python add_pcm_annotation_to_multiple_entries.py --week 1`
 
+#### Testing scripts on unreleased PDB entries
+
+To test the scripts on unreleased PDB entries, run the above steps but replace `step 6` 
+with the following command:
+
+`python add_pcm_annotation_to_multiple_entries.py --unrel_only`
+
 #### Explanation of steps
 
 To run the PCM generation, the script needs access to the CCDs of the standard amino acids
