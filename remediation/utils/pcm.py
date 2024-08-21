@@ -428,7 +428,7 @@ def gen_ace_nh2_pcm_record(sc_rec, pcm_defs, cap_id):
             "modified_residue_symmetry": sc_rec[f"{capped_res_ptnr}_symmetry"],
             "comp_id_linking_atom": ".",
             "modified_residue_id_linking_atom": ".",
-            "modified_residue_id": pcm_def["modified_residue_id"],
+            "modified_residue_id": sc_rec[f"{capped_res_ptnr}_label_comp_id"],
             "ref_pcm_id": pcm_def["pcm_id"],
             "ref_comp_id": pcm_def["comp_id"],
             "type": pcm_def["type"],
