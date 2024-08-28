@@ -6,7 +6,7 @@ The input of the script is:
 - CCD ID to remove from polypeptide sequences
 
 The output of the script is:
-- CIF output file where for all instances of the CCD, it is added to the polymer
+- CIF output file where for all instances of the CCD, it is removed from the polymer
 
 Logic:
 
@@ -52,6 +52,11 @@ Structure of split_arg_str:
 
 - Multiple -split args are required, similar to the merge script
 
+Example Entries:
+
+Entry ID - CCD ID - Details
+1DGI - MYR - MYR needs to be removed from polypeptide sequence (N-terminal)
+8DL7 - SQI - SQI needs to be removed from polypeptide sequence (C-terminal)
 
 TODO now:
 

@@ -53,6 +53,12 @@ If it is C-term:
 
 - Multiple -group args are required, similar to the merge script
 
+Example Entries:
+
+Entry ID - CCD ID - Terminus Details
+1BHQ - ACE - N-terminal - ACE needs to be added to both chains (N-terminal)
+4TKY - NH2 - C-terminal - NH2 needs to be added to entity 2 (C-terminal)
+
 TODO now:
 
 
