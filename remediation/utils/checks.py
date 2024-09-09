@@ -70,7 +70,7 @@ class misc_checker:
     def __init__(self, file_path):
         self.file_path = file_path
         self.file_name = self._get_file_name()
-        self.depID = self.file_name[:-14]
+        self.depID = self.file_name[:12]
         self.siteId = getSiteId()
         self.cI = ConfigInfo(self.siteId)
         self.cICommon = ConfigInfoAppCommon()
