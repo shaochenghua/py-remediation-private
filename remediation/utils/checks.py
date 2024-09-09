@@ -160,8 +160,8 @@ def check_ccd_pcm_category(ccd_path):  # noqa
         - Linked modifications must have linking atom values
         - Linked modifications must have modified residue ID values
         - PCM type should not be None unless the PCM category allows this
-        - PCM category must be populated
-        - Type and category items must not mismatch
+        - PCM category must be populated for all rows
+        - PCM Type and category items must not mismatch
           (e.g. Phosphorylation and Lipid/lipid-like mismatch)
         - modified_residue_id item must not be empty when the CCD has a parent
         - CCDs that have PCMs handled as linked cannot also describe PCMs handled as
@@ -281,6 +281,7 @@ def check_ccd_pcm_category(ccd_path):  # noqa
         "Tert-butyloxycarbonylation": "Named protein modification",
         "Thyroxine": "Named protein modification",
         "Triiodothyronine": "Named protein modification",
+        "Triphosphorylation": "Named protein modification",
         "12-Hydroxyfarnesylation": "Lipid/lipid-like",
         "12-Oxomyristoylation": "Lipid/lipid-like",
         "12R-Hydroxymyristoylation": "Lipid/lipid-like",
@@ -351,11 +352,15 @@ def check_ccd_pcm_category(ccd_path):  # noqa
         "D-tryptophanylation": "Amino acid",
         "D-tyrosination": "Amino acid",
         "D-valylation": "Amino acid",
+        "N-Glycosylation": "Carbohydrate",
+        "S-Glycosylation": "Carbohydrate",
+        "O-Glycosylation": "Carbohydrate",
+        "C-Mannosylation": "Carbohydrate",
     }
 
     categories_that_allow_none_type = [
         "Chromophore/chromophore-like",
-        "Nucleotide monophosphate"
+        "Nucleotide monophosphate",
         "Heme/heme-like",
         "Carbohydrate",
         "Crosslinker",
@@ -418,7 +423,7 @@ def check_ccd_pcm_category(ccd_path):  # noqa
         handling_in_chem_comp_pcm = []
 
         for row in chem_comp_pcm:
-            if 'category' not in row:
+            if "category" not in row:
                 pcm_missing_category_value.append(int(row["pcm_id"]))
                 continue
 
@@ -517,8 +522,7 @@ def check_ccd_pcm_category(ccd_path):  # noqa
             f"pdbx_chem_comp_pcm describes a PCM category that is always linked to the "
             f"polypeptide sequence but this row has the 'linking_atom' items empty. "
             f"This PCM should either be re-categorised or the 'linking_atom' items "
-            f"populated."
-            "\n\n"
+            f"populated.\n\n"
         )
 
     if linked_pcm_missing_modified_residue_id:
