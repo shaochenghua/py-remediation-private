@@ -106,10 +106,10 @@ def find_struct_conn_rows(cif, link_list):
 
 
 def remove_rows(cif, category, row_indices):
-    """Removes rows in category based on row indeces.
+    """Removes rows in category based on row indices.
 
     Args:
-        cif (mmcifHandling): mmCif file where atom pailr will be search.
+        cif (mmcifHandling): mmCif file where atom pair will be searched.
         category (str): Category name.
         row_indices (list): Sorted list of row indices to be removed (from low to high).
 
@@ -216,14 +216,16 @@ def update_entry(cif, link_list, output_path):  # script 2
 
     log = ''
 
-    # Get row indeces where link is found
+    # Get row indices where link is found
     rows = find_struct_conn_rows(cif, link_list)
 
     # get struct_conn category row dictionaries
     cat = cif.get_category_list_of_dictionaries('struct_conn')
 
+    # Keep track if any link was removed
+    links_removed = False
+
     # check how many links need to be removed from total in struct_conn
-    
     if len(rows) == 0:
 
         log += 'No links removed'
@@ -235,14 +237,21 @@ def update_entry(cif, link_list, output_path):  # script 2
             
         log += 'struct_conn category removed - '
 
+        links_removed = True
+
     else:
 
         remove_rows(cif, 'struct_conn', rows)  # remove only partial number of links
 
         log += '{} links removed from struct_conn - '.format(len(rows))
 
+        links_removed = True
+
     # Add skip loop if needed
-    log += add_skip_loop(cif)
+
+    if links_removed:
+
+        log += add_skip_loop(cif)
 
     cif.set_output_mmcif(output_path)
 
