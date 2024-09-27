@@ -212,6 +212,37 @@ def update_synonym_number(cif):
                 "pdbx_chem_comp_synonyms", "ordinal", str(index + 1), row_index=index
             )
 
+def check_old_name_in_cif(cif, old_name):
+    """Checks whether old name matches the name in CIF file.
+
+    Checks whether CCD old name provided in the CSV file matches the name in CIF file chem_comp
+    category. Returns True if both values are the same
+
+    Args:
+        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
+        old_name (str): Old name defined in the CSV file.
+
+    Returns:
+        Bool: Returns True if old name matches the name in CIF file, otherwise it returns False.
+    """
+
+    # Get chem_comp in CIF file
+    chem_comp = cif.get_category_list_of_dictionaries("chem_comp")[0]
+    ccd_id = chem_comp["id"]
+
+    # Old name in Cif file
+    cif_name = chem_comp["name"]
+
+    # Check if old parent matches the Cif file
+    if old_name != cif_name:
+
+        print(
+            f"Mismatch - CCD {ccd_id}, old name: {old_name}, in CIF file: {cif_name}\n"
+        )
+        return False
+
+    return True
+
 
 def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
     """Updates CCD names and synonyms.
@@ -249,6 +280,15 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
         # Update name
         old_name = cif.get_cat_item_value("chem_comp", "name", row=0)
         new_name = row["new_name"]
+
+        # Check if old name matches the one in the cif file
+        if not check_old_name_in_cif(cif, old_name):
+            print(
+                "Warning there is a mismatch in the current CCD name "
+                "between input CSV and current CCD value"
+            )
+
+        # Update chem_com name with new value
         cif.set_item("chem_comp", "name", new_name)
 
         # Update audit
@@ -265,7 +305,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
         # Remove synonym indicated in synonym_to_remove_from_synonyms_loop
         synonym = row["synonym_to_remove_from_synonyms_loop"]
 
-        if type(synonym) == str:
+        if synonym != '':
             delete_synonym(cif, synonym)
             synonym_modified = True
 
@@ -297,7 +337,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 if __name__ == "__main__":
     # Inputs path
     ccd_input_path = "data/updated_ccd_files"
-    ccd_csv_path = "data/input_datasets/ccds_with_names_to_update.csv"
+    ccd_csv_path = "data/input_datasets/ccds_with_names_to_update_TEST.csv"
 
     # Outputs path
     ccd_output_path = "data/updated_ccd_files"
