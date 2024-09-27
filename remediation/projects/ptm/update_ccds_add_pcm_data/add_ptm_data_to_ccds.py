@@ -108,6 +108,7 @@ def run():
         if len(df_ccd_pcm_rows) != 0:
             ccd_obj.add_new_category("pdbx_chem_comp_pcm", pdbx_chem_comp_pcm)
             ccd_obj.set_item("chem_comp", "pdbx_pcm", "Y")
+            update_modified_date_item(ccd_obj)
             add_audit_row(ccd_obj)
 
             # Write output
@@ -126,6 +127,7 @@ def run():
         ccd_obj.set_input_mmcif(ccd_path)
 
         ccd_obj.set_item("chem_comp", "pdbx_pcm", "N")
+        update_modified_date_item(ccd_obj)
         add_audit_row(ccd_obj)
 
         ccd_obj.set_output_mmcif(f"{output_path}/{ccd_id}.cif")
@@ -138,6 +140,20 @@ def run():
         summary_2d_list, columns=["ccd_id", "pcm_data_added", "pdbx_pcm_value"]
     )
     df_summary.to_csv("data/output_summaries/add_pcm_data_summary.csv", index=False)
+
+
+def update_modified_date_item(ccd_obj):
+    """Add PCM row to audit data
+
+    ccd_obj is modified in place to update chem_comp.pdbx_modified_date.
+
+    Args:
+        ccd_obj (obj): mmcifHandling obj containing parsed CCD data
+
+    """
+
+    modified_date = str(datetime.today().strftime("%Y-%m-%d"))
+    ccd_obj.set_item("chem_comp", "pdbx_modified_date", modified_date)
 
 
 def add_audit_row(ccd_obj):
