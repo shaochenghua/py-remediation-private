@@ -107,5 +107,4 @@ def copy_ccd_files_to_cvs_local(list_to_copy_file, ccd_dir_path):
     for ccd_id in ccd_ids_to_update:
         updated_file_path = f"{ccd_dir_path}/{ccd_id}.cif"
         ccd_cvs_path = get_ccd_path(ccd_id, cICommon)
-        # shutil.copy2(updated_file_path, ccd_cvs_path)
-        print(updated_file_path, ccd_cvs_path)
+        shutil.copy2(updated_file_path, ccd_cvs_path)
