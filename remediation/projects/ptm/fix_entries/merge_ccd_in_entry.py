@@ -102,63 +102,216 @@ import pandas as pd
 from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 import os
-import re
+import sys
+
+# Local import
+sys.path.append("../../../../")
+from remediation.utils.ligand import get_ccd_path
 
 
-def find_links(link_series, pdb_cif):
-    """Finds links with CCDs that need merging.
+def merge_columns(df, from_column, to_column):
+    """Merge two columns with similar column name into one.
 
-    Function that looks in strct_conn category for links where CCDs need merging.
-    It returns a list of link dictionaries.
+        name     name_X  -->   name
+        _____    _____         _____
+          Y        -             Y
+          Y        -             Y
+          -        N             N
+          -        N             N
+
+        Args:
+    		df (Pandas dataframe): Links review dataframe
+
+            from_column (str): Column name from where values will be taken.
+
+            to_column (str): Column name to where values will be moved to.
+
+        Returns:
+            None
+    """
+
+    for index in df.index:
+
+        series = df.iloc[index]
+
+        from_value = series[from_column]
+        to_value = series[to_column]
+
+        if from_value != '' and to_value == '':
+
+            df.at[index, to_column] = from_value
+
+
+def open_mapping_file(file_path):
+    """Open mapping CSV file.
 
     Args:
-        link_series (pd.Series): Series with information about CCDs that need merging.
-                                     Series come from ccds_to_merge.csv file.
-        pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
+        file_path (str): Path to CSV file with mapping information.
 
     Returns:
-        links_to_merge (list): List of struct_conn link dictionaries.
+        mapping_file_df (dataframe): Mapping file as pandas dataframe
+    """
+
+    # Open mapping file as dataframe
+    mapping_file_df = pd.read_csv(file_path, dtype=str, keep_default_na=False)
+
+    return mapping_file_df
+
+
+def open_ccds_to_merge_file(file_path):
+    """Open file with CCDs that need merging and the entries affected.
+
+    Args:
+        file_path (str): Path to CSV file with CCDs that need merging and entries
+                         affected.
+
+    Returns:
+        ccd_to_merge_df (DataFrame): ccds to merge file as pandas dataframe.
+    """
+
+    # Open CSV file
+    ccd_to_merge_df = pd.read_csv(file_path, dtype=str, keep_default_na=False)
+
+    return ccd_to_merge_df
+
+
+def find_links(ccd_to_merge_df, pdb_cif):
+    """Finds links with CCDs that need merging.
+
+        Function that looks in strct_conn category for links where CCDs need merging based
+        on ccds_to_merge.csv file. To find links, struct_conn data as data frame is merged with
+        ccd_to_merge_df, then, rows without information from ccd_to_merge_df are deleted.
+
+
+        Args:
+            ccd_to_merge_df (pd.DataFrame): Dataframe from ccds_to_merge.csv file.
+            pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
+
+        Returns:
+            merged_df (pd.DataFrame): Dataframe with links found in the struct_conn that need merging,
+                                      data from struct-conn was merged with information from
+                                      ccd_to_merge_df.
 
     """
 
-    # Get link from CCD to merge series
-    link_to_merge = {
-        (link_series["ccd_id_to_merge"], link_series["link_atom_1"]),
-        (link_series["ccd_id_to_merge_with"], link_series["link_atom_2"]),
-    }
-
-    # Get struct_conn info
+    # Get struct_conn info for covalent links
     struct_conn = pdb_cif.get_category_list_of_dictionaries("struct_conn")
 
-    links_to_merge = []
+    struct_conn_df = pd.DataFrame(struct_conn)
 
-    for link_dict in struct_conn:
-        link = {
-            (link_dict["ptnr1_label_comp_id"], link_dict["ptnr1_label_atom_id"]),
-            (link_dict["ptnr2_label_comp_id"], link_dict["ptnr2_label_atom_id"]),
-        }
+    covale_df = struct_conn_df[struct_conn_df['conn_type_id'] == 'covale']
 
-        if link == link_to_merge:
-            links_to_merge.append(link_dict)
+    # clean up the ccd_to_merge_df
+    ccd_to_merge_df =ccd_to_merge_df.drop('entries_affected', axis=1)
+    ccd_to_merge_df = ccd_to_merge_df.drop('comments', axis=1)
 
-    return links_to_merge
+    ### try merging using ccd-res and res-ccd options
+    merged_df = pd.merge(covale_df, ccd_to_merge_df,
+                         how='left',
+                         left_on=["ptnr1_label_comp_id", "ptnr1_label_atom_id", "ptnr2_label_comp_id","ptnr2_label_atom_id" ],
+                         right_on = ["ccd_id_to_merge", "link_atom_1", "ccd_id_to_merge_with", "link_atom_2"])
+
+    merged_df = pd.merge(merged_df, ccd_to_merge_df,
+                     how='left',
+                     left_on=["ptnr1_label_comp_id", "ptnr1_label_atom_id", "ptnr2_label_comp_id",
+                              "ptnr2_label_atom_id"],
+                     right_on=["ccd_id_to_merge_with", "link_atom_2", "ccd_id_to_merge", "link_atom_1"])
+
+    # Clean up the data frame
+    merged_df = merged_df.fillna('')
+
+    ccd_to_merge_columns_columns = ccd_to_merge_df.columns
+
+    merged_columns = merged_df.columns
+
+    # Move all data to a single column
+    for target_column in ccd_to_merge_columns_columns:
+
+        if target_column not in merged_columns:
+
+            to_column = target_column + '_x'
+            from_column = target_column + '_y'
+
+            merge_columns(merged_df, from_column, to_column)
+
+            # rename column to original value in ccd_to_merge_df
+            merged_df.rename(columns={to_column:target_column}, inplace=True)
+
+        else:
+
+            to_column = target_column
+            from_column = target_column + '_y'
+
+            merge_columns(merged_df, from_column, to_column)
+
+        merged_df = merged_df.drop(from_column, axis='columns')
+
+    # Remove unwanted links
+
+    mask = (merged_df['ccd_id_to_merge'] != '')
+
+    merged_df = merged_df[mask]
+
+    return merged_df
 
 
-def get_atoms_info(link_dict, pdb_cif):
+def get_mapping(mapping_file_df, link_series):
+    """Open mapping CSV file.
+
+    Args:
+        mapping_file_df (DataFrame): Mapping file as pandas dataframe
+        link_series (Series): struct_conn link series.
+
+
+    Returns:
+        mapping_df (dataframe): Mapping information for the ccd_id_merged.
+    """
+
+    merged_ccd = link_series['ccd_id_merged']
+
+    mask = (mapping_file_df['merged_ccd_id'] == merged_ccd )
+
+    mapping_df = mapping_file_df[mask]
+
+    return mapping_df
+
+
+def get_pdbx_match_header_dict(ccd_id, cICommon):
+    """Get pdbx_match_header category dictionary for a specific CCD id.
+
+    Args:
+        ccd_id (str): Merged CCD ID
+        cICommon : ConfigInfoAppCommon instance
+
+    Returns:
+        pdbx_match_header_dict (dict): pdbx_match_header category dictionary
+
+    """
+
+    CCD_path = get_ccd_path(ccd_id, cICommon)
+
+    # basic pdbx_match_header category dictionary
+    pdbx_match_header_dict = {
+        "items": ["het_id", "prd_id", "comp_file"],
+        "values": [[ccd_id, "?", CCD_path]],
+    }
+
+    return pdbx_match_header_dict
+
+
+def get_atoms_info(link_series, pdb_cif):
     """Get atoms information that match residues in link.
 
     Function converts atom_site category to a dataframe and filtrates it to find atoms
-    that belong to residues in the input link dictionary. This dataframe is additionally
-    filtrated using model number found ('pdbx_PDB_model_num'). The function returns a
-    list of dataframes, where is data frame correspond to the atoms in a model that
-    belong to that link.
+    that belong to residues in the link_series. The function returns a dataframe,
+    which may contain all models that matched the link_series (for NMR entries).
 
     Args:
-        link_dict (dict): Struct_conn link dictionary.
+        link_series (series): Struct_conn link series.
         pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
 
     Returns:
-        model_df_list (list): List of dataframes. each data fram correspond to the atoms
+        atoms_df (DataFrame): DataFrame correspond to the atoms
                               in a link in the respective model.
 
     """
@@ -169,14 +322,18 @@ def get_atoms_info(link_dict, pdb_cif):
 
     # Mask to find atoms in a link
     mask_res = (
-        (atom_site_df["label_comp_id"] == link_dict["ptnr1_label_comp_id"])
-        & (atom_site_df["label_seq_id"] == link_dict["ptnr1_label_seq_id"])
-        & (atom_site_df["label_asym_id"] == link_dict["ptnr1_label_asym_id"])
+        (atom_site_df["label_comp_id"] == link_series["ptnr1_label_comp_id"])
+        & (atom_site_df["label_seq_id"] == link_series["ptnr1_label_seq_id"])
+        & (atom_site_df["label_asym_id"] == link_series["ptnr1_label_asym_id"])
+        & ((atom_site_df["label_alt_id"] == link_series["pdbx_ptnr1_label_alt_id"])|(atom_site_df["label_alt_id"] == ''))
+
+
     ) | (
-        (atom_site_df["label_comp_id"] == link_dict["ptnr2_label_comp_id"])
-        & (atom_site_df["label_seq_id"] == link_dict["ptnr2_label_seq_id"])
-        & (atom_site_df["label_asym_id"] == link_dict["ptnr2_label_asym_id"])
-    )
+        (atom_site_df["label_comp_id"] == link_series["ptnr2_label_comp_id"])
+        & (atom_site_df["label_seq_id"] == link_series["ptnr2_label_seq_id"])
+        & (atom_site_df["label_asym_id"] == link_series["ptnr2_label_asym_id"])
+        & ((atom_site_df["label_alt_id"] == link_series["pdbx_ptnr2_label_alt_id"])|(atom_site_df["label_alt_id"] == ''))
+        )
 
     # dataframe with all atoms that belong to residues in the link.
     atoms_df = atom_site_df[mask_res].drop(
@@ -191,31 +348,17 @@ def get_atoms_info(link_dict, pdb_cif):
         axis=1,
     )
 
-    # List of unique models in the atom dataframe
-    unique_models = atoms_df["pdbx_PDB_model_num"].unique()
-
-    # Get a lisr of dataframes for each model
-    model_df_list = []
-
-    for model_num in unique_models:
-        # Mask to find atoms for a given model
-        model_mask = atoms_df["pdbx_PDB_model_num"] == model_num
-
-        model_df = atoms_df[model_mask]
-
-        model_df_list.append(model_df)
-
-    return model_df_list
+    return atoms_df
 
 
 def get_pdbx_match_mapping_dict(model_df, mapping_df):
     """Get pdbx_match_mapping category dictionary.
 
-    Function uses atoms in a link dataframe and mapping to new merged CCD to create the
+    Function uses atoms in model dataframe and mapping to new merged CCD to create the
     required dictionary for the category pdbx_match_mapping in the new merge CIF file.
 
     Args:
-        model_df (pd.DataFrame): Data frame with atoms in a link.
+        model_df (pd.DataFrame): Data frame with atoms in a residue matching a link.
         mapping_df (pd.DataFrame): Dataframe with mapping to merged CCD.
 
     Returns:
@@ -278,6 +421,48 @@ def get_pdbx_match_mapping_dict(model_df, mapping_df):
     return pdbx_match_mapping_dict
 
 
+def get_mapping_dict_list(models_info_df, mapping_df):
+    """Get list of pdbx_match_mapping category dictionaries found in the CIF model file.
+
+    Args:
+        models_info_df (DataFrame): Data frame with atoms in a residue matching a link.
+
+        mapping_df (pd.DataFrame): Dataframe with mapping to merged CCD.
+
+    Returns:
+        pdbx_match_mapping_dict_list (list): list of pdbx_match_mapping dictionaries
+        found in the CIF model.
+
+    """
+    # get pdbx_match_mapping dictionary
+    pdbx_match_mapping_dict_list = []
+
+
+    # get number of models in models_info_df
+
+    model_num_list = models_info_df['pdbx_PDB_model_num'].unique()
+
+
+    for model_num in model_num_list:
+
+        mask = (models_info_df['pdbx_PDB_model_num'] == model_num)
+
+        model_df = models_info_df[mask]
+
+        pdbx_match_mapping_dict = get_pdbx_match_mapping_dict(model_df, mapping_df)
+
+        if is_mapping_complete(pdbx_match_mapping_dict):
+
+
+            pdbx_match_mapping_dict_list.append(pdbx_match_mapping_dict)
+
+
+        else:
+            return []
+
+        return pdbx_match_mapping_dict_list
+
+
 def is_mapping_complete(pdbx_match_mapping_dict):
     """Check if mapping is complete.
 
@@ -316,61 +501,6 @@ def is_mapping_complete(pdbx_match_mapping_dict):
     return True
 
 
-def get_mapping_dict_list(link_dict, pdb_cif, mapping_df):
-    """Get list of pdbx_match_mapping category dictionaries found in the CIF model file.
-
-    Args:
-        link_dict (dict): Struct_conn link dictionary.
-        pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
-        mapping_df (pd.DataFrame): Dataframe with mapping to merged CCD.
-
-    Returns:
-        pdbx_match_mapping_dict_list (list): list of pdbx_match_mapping dictionaries
-        found in the CIF model.
-
-    """
-
-    # Get list of atoms in a link per model_num
-    model_df_list = get_atoms_info(link_dict, pdb_cif)
-
-    # Map each model model_df_list to new merged CCD and
-    # get pdbx_match_mapping dictionary
-    pdbx_match_mapping_dict_list = []
-
-    for index, model_df in enumerate(model_df_list):
-        pdbx_match_mapping_dict = get_pdbx_match_mapping_dict(model_df, mapping_df)
-
-        if is_mapping_complete(pdbx_match_mapping_dict):
-            pdbx_match_mapping_dict_list.append(pdbx_match_mapping_dict)
-
-        else:
-            return []
-
-    return pdbx_match_mapping_dict_list
-
-
-def get_pdbx_match_header_dict(ccd_id):
-    """Get pdbx_match_header category dictionary.
-
-    Args:
-        ccd_id (str): Merged CCD ID
-
-    Returns:
-        pdbx_match_header_dict (dict): pdbx_match_header category dictionary
-
-    """
-
-    CCD_path = "{}/{}/{}/{}.cif".format(cc_path, ccd_id[0], ccd_id, ccd_id)
-
-    # basic pdbx_match_header category dictionary
-    pdbx_match_header_dict = {
-        "items": ["het_id", "prd_id", "comp_file"],
-        "values": [[ccd_id, "?", CCD_path]],
-    }
-
-    return pdbx_match_header_dict
-
-
 def print_merge_cif(pdbx_match_mapping_dict, pdbx_match_header_dict, file_num):
     """Print temporary merge cif file.
 
@@ -387,8 +517,6 @@ def print_merge_cif(pdbx_match_mapping_dict, pdbx_match_header_dict, file_num):
 
     # Create CIF file
     filename = f"TEMP_{merged_ccd}_{file_num}.cif"
-
-    print(filename)
 
     with open(filename, "w") as file:
         file.write(f"data_merge_{merged_ccd}_{file_num}")
@@ -412,220 +540,91 @@ def print_merge_cif(pdbx_match_mapping_dict, pdbx_match_header_dict, file_num):
     return filename
 
 
-def get_temporary_merge_files(cif_path, mapping_df, link_series):
+def get_temporary_merge_files(pdb_cif, links_to_merge, mapping_file_df, cICommon):
     """Produce temporary merge cif files.
 
     Args:
-        cif_path(str): Path to CIF file model.
-        mapping_df (pd.DataFrame): Dataframe with mapping to merged CCD.
-        link_series (pd.Series): Series with information about CCDs that need merging.
-                                 Series come from ccds_to_merge.csv file.
+
+        pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
+        links_to_merge (DataFrame): Dataframe with links found in the struct_conn that need merging,
+                                    data from struct-conn was merged with information from
+                                    ccd_to_merge_df.
+        mapping_file_df (DataFrame): Mapping file as pandas dataframe
+        cICommon: ConfigInfoAppCommon instance
 
     Returns:
         temp_file_list (list): List of temporary mapping files.
-
     """
-
-    # open CIF model file
-    pdb_cif = mmCIF_handling.mmcifHandling("")
-
-    pdb_cif.set_input_mmcif(cif_path)
-
-    pdb_cif.parse_mmcif()
-
-    # Find links where CCDs need merging
-    links_to_merge = find_links(link_series, pdb_cif)
 
     # Create temporary merge file
 
-    # get pdbx_match_header category dictionary
-    pdbx_match_header_dict = get_pdbx_match_header_dict(link_series["ccd_id_merged"])
+    pdbx_match_mapping_dict_list = []
 
-    # get pdbx_match_mapping dictionaries and print temporaty file
+    for index, link_series in links_to_merge.iterrows():
 
+        models_info_df = get_atoms_info(link_series, pdb_cif)
+
+
+        ### get mapping for the link series
+
+        mask = (mapping_file_df['merged_ccd_id'] == link_series['ccd_id_merged'])
+
+        mapping_df = mapping_file_df[mask]
+
+
+        ### get get_pdbx_match_mapping_dict_list
+        pdbx_match_mapping_dict_list += get_mapping_dict_list(models_info_df, mapping_df)
+
+    ccd_merged = links_to_merge.iloc[0]["ccd_id_merged"]
+
+    ## get pdbx_match_header category dictionary
+    pdbx_match_header_dict = get_pdbx_match_header_dict(ccd_merged, cICommon)
+
+
+    # Print temporary files
     count = 1
 
     temp_file_list = []
 
-    for link_dict in links_to_merge:
-        # get list of pdbx_match_mapping dictionaries to print
-        pdbx_match_mapping_dict_list = get_mapping_dict_list(
-            link_dict, pdb_cif, mapping_df
-        )
+    if len(pdbx_match_mapping_dict_list) != 0:
 
-        if len(pdbx_match_mapping_dict_list) != 0:
-            for pdbx_match_mapping_dict in pdbx_match_mapping_dict_list:
-                temp_file_name = print_merge_cif(
-                    pdbx_match_mapping_dict, pdbx_match_header_dict, count
-                )
+        for pdbx_match_mapping_dict in pdbx_match_mapping_dict_list:
 
-                temp_file_list.append(temp_file_name)
+            temp_file_name = print_merge_cif(pdbx_match_mapping_dict,
+                                             pdbx_match_header_dict,
+                                             count)
 
-                count += 1
+            temp_file_list.append(temp_file_name)
 
-        else:
-            return []
+            count += 1
+
+    else:
+
+        return []
 
     return temp_file_list
 
 
-def run_merge_on_entry(cif_path, mapping_df, link_series, delete_temp_file=True):
-    """Run merging command on cif file using temporary merge cif files.
+def run_merge_on_entry(depID, output_file_path, CCD_to_merge, mapping_file_path, ccds_to_merge_file_path):
+    """Run merge script on entry.
+
 
     Args:
-        cif_path(str): Path to CIF file model.
-        mapping_df (pd.DataFrame): Dataframe with mapping to merged CCD.
-        link_series (pd.Series): Series with information about CCDs that need merging.
-                                 Series come from ccds_to_merge.csv file.
-        delete_temp_file (bool): Deletes temporary files if True
+        depID (str): PDB entry depID.
+        output_file_path (str): Path to where output files will be saved.
+        CCD_to_merge (str): CCD ID that will be merged to a residue in an entry.
+        mapping_file_path (str): Path to the mapping csv file.
+        ccds_to_merge_file_path (str): Path to csv file with information of CCDs and
+                                    residues that need merging.
 
     Returns:
-        bool: True if the merge was successful. False if the CCDs had mapping issues.
+        bool: True if script runs completely, otherwise False.
 
     """
 
-    # Get temporary mapping files
-    temp_file_list = get_temporary_merge_files(cif_path, mapping_df, link_series)
+    print(f'\n### {depID} - {CCD_to_merge}')
 
-    # if no temporary files are produce, the merging is not run
-    if not temp_file_list:
-        return False
-
-    # Prepare merging command line
-    new_file_name = f"{cif_path[:-4]}_new.cif"
-
-    update_entry_cmd = (
-        f"{annot_pack_path}/bin/UpdateEntry -input {cif_path} -output {new_file_name}"
-    )
-
-    for temp_file in temp_file_list:
-        update_entry_cmd += f" -mapping {temp_file}"
-
-    update_entry_cmd += " -merge_polymer_residue -log log5 >& log6"
-
-    # Run command
-    os.system(update_entry_cmd)
-
-    # Remove temporary files
-    if delete_temp_file:
-        for temp_file in temp_file_list:
-            os.remove(temp_file)
-
-    return True
-
-
-def open_mapping_file(file_path):
-    """Open mapping CSV file.
-
-    Args:
-        file_path (str): Path to CSV file with mapping information.
-
-    Returns:
-        mapping_df_dict (dict): Dictionary that maps merged CCD id
-                                with the respective mapping dataframe.
-    """
-
-    # Open mapping file as dtaframe
-    mapping_file_df = pd.read_csv(file_path)
-    mapping_file_df = mapping_file_df.replace({float("nan"): None})
-
-    # Get llist of unique mapping ids
-    mapping_ids = list(mapping_file_df["mapping_id"].unique())
-
-    if None in mapping_ids:
-        mapping_ids.remove(None)
-
-    # Filter using mapping ids
-    mapping_df_dict = {}
-
-    for mapping_id in mapping_ids:
-        mask = mapping_file_df["mapping_id"] == mapping_id
-
-        mapping_df = mapping_file_df[mask]
-
-        merged_ccd_id = mapping_df["merged_ccd_id"].iloc[0]
-
-        mapping_df_dict[merged_ccd_id] = mapping_df
-
-    return mapping_df_dict
-
-
-def open_ccds_to_merge_file(file_path):
-    """Open file with CCDs that need merging and the entries affected.
-
-    Args:
-        file_path (str): Path to CSV file with CCDs that need merging and entries
-                         affected.
-
-    Returns:
-        ccds_to_merge_dict (dict): Dictionary that maps merged CCD id
-                                   with link information and entries affected
-                                   (as a Series).
-    """
-
-    # Open CSV file
-    ccd_to_merge_df = pd.read_csv(file_path)
-
-    # Get each row in the file as series
-    ccds_to_merge_dict = {}
-
-    for index in ccd_to_merge_df.index:
-        ccd_to_merge_series = ccd_to_merge_df.iloc[index]
-
-        merged_ccd_id = ccd_to_merge_series["ccd_id_merged"]
-
-        ccds_to_merge_dict[merged_ccd_id] = ccd_to_merge_series
-
-    return ccds_to_merge_dict
-
-
-def get_entries_names(entries_str):
-    """Get list of entries from the CSV file under "entries_affected" column.
-
-    Method will search for each 4-letter PDB accession code in the string provided.
-    If string is "all", the entry list will be generated from another file (pending).
-
-    Args:
-        entries_str (str): String containing entries affected the CSV file, under the
-                           column "entries_affected".
-
-    Returns:
-        entries_list (list): List of PDB accession codes for entries affected.
-
-    """
-
-    if entries_str == "all":
-        #### PLACEHOLDER FOR ENTRY SEARCH #####
-        entries_list = []
-
-    else:
-        entries = re.findall("\w{4}", entries_str)
-
-        entries_list = []
-
-        for entry_id in entries:
-            entries_list.append(f"{entry_id}.cif")
-
-    return entries_list
-
-
-def run(ccds_to_merge_file_path, mapping_file_path, delete_temp_file=True):
-    """Run merging script on the input files.
-
-    Args:
-        ccds_to_merge_file_path (str): Path to the CSV file containing informaton about
-                                        CCDs to merge and entries affected.
-        mapping_file_path (str): Path to CSV file containing mapping information between
-                                 CCDs that need merging and the resulting new CCD.
-        delete_temp_file (bool): Deletes temporary files if True.
-
-    Returns:
-        None
-
-    """
-    global cc_path, annot_pack_path
-
-    ## Obtain env variables
+    ### Obtain env variables
     cI = ConfigInfo(getSiteId())
     cICommon = ConfigInfoAppCommon(getSiteId())
     annot_pack_path = cI.get("SITE_ANNOT_TOOLS_PATH")
@@ -640,39 +639,122 @@ def run(ccds_to_merge_file_path, mapping_file_path, delete_temp_file=True):
     os.environ["PRD_PATH"] = prd_path
     os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
-    # Open input files
-    ccds_to_merge_dict = open_ccds_to_merge_file(ccds_to_merge_file_path)
-    mapping_df_dict = open_mapping_file(mapping_file_path)
 
-    # Processing entries defined in ccds_to_merge_dict
-    for merged_ccd_id in ccds_to_merge_dict.keys():
-        if merged_ccd_id not in mapping_df_dict.keys():
-            print(
-                f"- ERROR - No mapping information for merged CCD id {merged_ccd_id}. "
-                f"{merged_ccd_id} missing from {mapping_file_path} "
-            )
+    ### Get mapping file
+    mapping_file_df = open_mapping_file(mapping_file_path)
 
-            continue
 
-        mapping_df = mapping_df_dict[merged_ccd_id]
+    ### Get all possible CCD and residue combinations to merge based on CCD_to_merge
 
-        ccds_to_merge_series = ccds_to_merge_dict[merged_ccd_id]
+    ccd_to_merge_df = open_ccds_to_merge_file(ccds_to_merge_file_path)
 
-        entries_list = get_entries_names(ccds_to_merge_series["entries_affected"])
+    # Filter ccd_to_merge df to find only the one that contain ccd_to_merge
+    mask = (ccd_to_merge_df['ccd_id_to_merge'] == CCD_to_merge)
 
-        for entry_file in entries_list:
-            model_file_path = f"data/test_datasets/{entry_file}"
-            run_merge_on_entry(
-                model_file_path,
-                mapping_df,
-                ccds_to_merge_series,
-                delete_temp_file=delete_temp_file,
-            )
+    ccd_to_merge_df = ccd_to_merge_df[mask]
 
+
+    ### Find links that need merging in cif file
+
+    ## open CIF model file from archive
+
+    pdb_cif = mmCIF_handling.mmcifHandling(depID=depID)
+
+    latest_file_path = pdb_cif.get_latest_model()
+
+    pdb_cif.set_input_mmcif(latest_file_path)
+
+    pdb_cif.parse_mmcif()
+    #
+    # # ## From local path
+    # #
+    # pdb_cif = mmCIF_handling.mmcifHandling("")
+    #
+    # latest_file_path = depID
+    #
+    # pdb_cif.set_input_mmcif(depID)
+    #
+    # pdb_cif.parse_mmcif()
+
+    ### Find links that need merging based on ccd_to_merge_df
+
+    links_to_merge = find_links(ccd_to_merge_df, pdb_cif)
+
+    ### Produce temporary files for merging
+
+    temp_file_list = get_temporary_merge_files(pdb_cif, links_to_merge, mapping_file_df, cICommon)
+
+    print('\nTemp files: ', temp_file_list)
+
+
+    ### Run Merge Command
+
+    # if no temporary files are produce, the merging is not run
+    if not temp_file_list:
+
+        return False
+
+    # Prepare merging command line
+    new_file_name = f"{output_file_path}/{depID}_new.cif"
+
+
+    # Command to be run
+    update_entry_cmd = (
+        f"{annot_pack_path}/bin/UpdateEntry -input {latest_file_path} -output {new_file_name}"
+    )
+
+    for temp_file in temp_file_list:
+
+        update_entry_cmd += f" -mapping {temp_file}"
+
+    update_entry_cmd += " -merge_polymer_residue -log log5 >& log6"
+
+    # Run command
+    os.system(update_entry_cmd)
+
+    # Remove temporary file
+    for temp_file in temp_file_list:
+
+        os.remove(temp_file)
+
+    return True
+
+
+### Archive test
 
 if __name__ == "__main__":
-    run(
-        "data/test_datasets/ccds_to_merge.csv",
-        "data/test_datasets/merge_mapping.csv",
-        delete_temp_file=True,
-    )
+
+    run_merge_on_entry('D_1292102561',
+                       '/nfs/public/services/onedep_gpfs/homes/cristian/PTM/py-remediation/remediation/projects/ptm/fix_entries/test_datasets',
+                       'H2S',
+                       "test_datasets/merge_mapping_TEST.csv",
+                       "test_datasets/ccds_to_merge.csv")
+
+
+### Local test: uncomment lines 671 to 677 and comment lines 661 to 667
+
+# if __name__ == "__main__":
+#
+#     output_file_path = '/nfs/public/services/onedep_gpfs/homes/cristian/PTM/py-remediation/remediation/projects/ptm/fix_entries/test_datasets'
+#     open_mapping_file_path = "test_datasets/merge_mapping_TEST.csv"
+#     ccds_to_merge_file_path = "test_datasets/ccds_to_merge.csv"
+#
+#
+#     run_merge_on_entry('test_datasets/1xda.cif', output_file_path, 'MYR',
+#                         open_mapping_file_path, ccds_to_merge_file_path)
+#
+#
+#
+#     run_merge_on_entry('test_datasets/3hyv.cif',  output_file_path, 'H2S',
+#                        open_mapping_file_path, ccds_to_merge_file_path)
+#
+#
+#     run_merge_on_entry('test_datasets/6rtp.cif',  output_file_path, 'H2S',
+#                        open_mapping_file_path, ccds_to_merge_file_path)
+#
+
+
+
+
+
+
