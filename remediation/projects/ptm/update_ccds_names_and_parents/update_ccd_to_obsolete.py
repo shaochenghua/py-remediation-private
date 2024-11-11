@@ -20,36 +20,50 @@ sys.path.append("../../../../")
 from remediation.utils.ligand import read_ccd
 
 
-def update_release_status(cif, status):
-    """Updates release status in ccd.
+def update_release_status(cif):
+    """Updates release status in ccd based on current status.
+
+    The entry release status will be updated to 'OBS' or 'REF_ONLY' if current status
+    is 'REl' or 'HOLD' respectively.
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
-        status (str): Release status. It should be either "OBS" or "REF_ONLY"
 
     Returns:
-        Bool: returns true if ccd is updated, false if there is an error in status name
-
+        Bool: returns true if ccd is updated, false if current status is different from
+              'REl' or 'HOLD'.
         """
 
-    if status not in ("OBS", "REF_ONLY"):
+    # Get current release status
+    current_status = cif.get_cat_item_value("chem_comp", "pdbx_release_status", row=0)
 
-        print('\nERROR - Incorrect status provided. It should be either "OBS" or "REF_ONLY"\n' )
+    if current_status == 'REL':
+
+        new_status = 'OBS'
+
+    elif current_status == 'HOLD':
+
+        new_status = 'REF_ONLY'
+
+    else:
+
+        ccd_id = cif.get_cat_item_value("chem_comp", "id", row=0)
+
+        print(f'\nERROR - Current release status for ccd {ccd_id} is {current_status}, it should be either REL or REF_ONLY\n')
 
         return False
 
-    cif.set_item("chem_comp", "pdbx_release_status", status)
+    # Update status
+    cif.set_item("chem_comp", "pdbx_release_status", new_status)
 
     return True
 
 
-def update_audit_status(cif, ccd_id, status):
+def update_audit_status(cif):
     """Updates pdbx_chem_comp_audit record.
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
-        ccd_id (str): CCD ID.
-        status (str): Release status. It should be either "OBS" or "REF_ONLY"
 
     Returns:
         None
@@ -57,6 +71,12 @@ def update_audit_status(cif, ccd_id, status):
 
     # Get current date.
     date = datetime.today().strftime("%Y-%m-%d")
+
+    # Get current release status
+    status = cif.get_cat_item_value("chem_comp", "pdbx_release_status", row=0)
+
+    # Get ccd id
+    ccd_id = cif.get_cat_item_value("chem_comp", "id", row=0)
 
     if status == "OBS":
 
@@ -85,11 +105,14 @@ def update_audit_status(cif, ccd_id, status):
     # Add record to pdbx_chem_comp_audit
     cif.add_data_to_category({"pdbx_chem_comp_audit": audit_dict})
 
+    # update date when modified if needed
+    cif.set_item("chem_comp", "pdbx_modified_date", date)
 
-def main(ccd_csv_path, ccd_path, ccd_output_path, status):
+
+def main(ccd_csv_path, ccd_path, ccd_output_path):
     """Updates CCD release status and audit record of CCDs to obsolete.
 
-        Updates CCD release status and audit record of CCDs to obsolete foun in
+        Updates CCD release status and audit record of CCDs to obsolete found in
         the CSV file.
 
     Args:
@@ -114,11 +137,11 @@ def main(ccd_csv_path, ccd_path, ccd_output_path, status):
 
         cif = read_ccd(path)
 
-        updated = update_release_status(cif, status)
+        updated = update_release_status(cif)
 
         if updated:
             # Update audit.
-            update_audit_status(cif, ccd_id, status)
+            update_audit_status(cif)
 
             print(f'{ccd_id} - Updated')
 
@@ -135,8 +158,8 @@ if __name__ == "__main__":
     ccd_path = 'data/ccd_to_obsolete'
 
     # Output path
-    ccd_output_path = 'updated_ccd'
+    ccd_output_path = 'updated_ccd/obsoleted_ccd'
 
     # Run script
-    main(ccd_csv_path, ccd_path, ccd_output_path, 'OBS')
+    main(ccd_csv_path, ccd_path, ccd_output_path)
 
