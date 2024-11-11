@@ -294,6 +294,10 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
         # Update audit
         update_audit_name(cif, ccd_id)
 
+        # Update modification date
+        date = datetime.today().strftime("%Y-%m-%d")
+        cif.set_item("chem_comp", "pdbx_modified_date", date)
+
         # Modify Synonym
         synonym_modified = False  # Track if synonym list in the file is modified
 
@@ -335,12 +339,14 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
 
 if __name__ == "__main__":
+
+    print('HERE HERE')
     # Inputs path
-    ccd_input_path = "data/updated_ccd_files"
+    ccd_input_path = "data/ccd_to_update_name_synonym"
     ccd_csv_path = "data/input_datasets/ccds_with_names_to_update_TEST.csv"
 
     # Outputs path
-    ccd_output_path = "data/updated_ccd_files"
+    ccd_output_path = "updated_ccd/name_synonym_changed"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)

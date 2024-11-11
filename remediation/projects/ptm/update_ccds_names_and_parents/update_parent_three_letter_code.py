@@ -198,6 +198,10 @@ def update_audit_parent(cif, ccd_id):
     # Add record to pdbx_chem_comp_audit
     cif.add_data_to_category({"pdbx_chem_comp_audit": audit_dict})
 
+    # Update modification date
+    date = datetime.today().strftime("%Y-%m-%d")
+    cif.set_item("chem_comp", "pdbx_modified_date", date)
+
 
 def check_output(output_file_path, new_parent):
     """Check if output CIF file was updated correctly.
@@ -297,12 +301,11 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
 if __name__ == "__main__":
     # Inputs path
-    ccd_input_path = "data/updated_ccd_files"
+    ccd_input_path = "data/ccd_to_update_parent/Three_letter_CCD"
     ccd_csv_path = "data/input_datasets/ccds_with_parents_to_update.csv"
-    output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     # Outputs path
-    ccd_output_path = "data/updated_ccd_files"
+    ccd_output_path = "updated_ccd/three_letter_code_updated"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)

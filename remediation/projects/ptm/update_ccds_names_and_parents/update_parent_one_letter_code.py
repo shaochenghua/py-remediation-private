@@ -273,6 +273,10 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
             # Update audit.
             update_audit_parent(cif, ccd_id)
 
+            # Update modification date
+            date = datetime.today().strftime("%Y-%m-%d")
+            cif.set_item("chem_comp", "pdbx_modified_date", date)
+
             # Write new file
             output_file = f"{ccd_output_path}/{ccd_id}.cif"
             cif.set_output_mmcif(output_file)
@@ -292,11 +296,11 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
 if __name__ == "__main__":
     # Inputs path
-    ccd_input_path = "data/updated_ccd_files"
+    ccd_input_path = "data/ccd_to_update_parent/One_letter_CCD"
     ccd_csv_path = "data/input_datasets/ccds_with_one_letter_codes_to_update.csv"
 
     # Output path
-    ccd_output_path = "data/updated_ccd_files"
+    ccd_output_path = "updated_ccd/one_letter_code_updated"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)
