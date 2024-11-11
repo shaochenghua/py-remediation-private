@@ -1,0 +1,300 @@
+"""Master script to coordinate remediation process
+
+Plan
+####
+
+---------------------------------
+- = incomplete                  |
+X = complete and tested         |
+O = complete but needs checking |
+---------------------------------
+
+X Have arg flags for each process to be done
+    X If a process is not to be done you dont add the arg
+
+X Read full list of REL entries to remediate
+- Drop the batch and week columns
+X Drop all rows where the status is not 'TODO'
+X Keep only rows where the site is the same as the site it is run at
+X Get full list of non-REL entries for site
+
+X Add all REL cols to the non-REL entries
+- Try to find what needs doing to each non-REL entry
+    - If the row is not 'all' then it can be listed more accurately
+    - If the row is marked as 'all' then I'm not yet sure what to do
+    - For all the struct_conns, do it on all entries
+
+X Add the non-REL entries to the DF of REL entries
+
+- Once the dataset of entries is fully annotated, drop all entries where a process
+  is done that is not in the list being done this week,
+
+- Do a for loop through each entry row
+    - Copy the file to a local folder
+    - Identify the processes that should be run on that row
+    - Run the processes in order using separate functions
+    - Write the output file to the same file in the local folder
+    - Write log for what has worked and what hasn't to a 'log' file
+
+- For each process it needs to do the following:
+    - Call the function that runs the process
+    - As input provide:
+        - NOT SURE YET, POSSIBLY JUST DEP_ID
+
+
+TODO:
+
+- Not sure how to handle reparenting columns
+    - Does the reparenting script get triggered from one letter code, 3 letter code cols
+      or if either is set to 'Y'
+
+- Have an additional argument to handle PRD and NMR entries
+
+
+
+"""
+
+import argparse
+import sys
+
+import pandas as pd
+from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
+
+# Local import
+sys.path.append("../../../../")
+
+query_get_all_site_entries = """
+SELECT
+    structure_id,
+    UPPER(status_code) as status_code
+FROM
+    da_internal.rcsb_status
+"""
+
+
+def check_input_dict_format(list_dict_keys, input_dict):
+    """Checks if input dict in correct format and raises error if it is not
+
+    Args:
+        list_dict_keys (list): List containing dict keys of input dict
+        input_dict (dict): Input dict containing PCM fix processes
+
+    Returns:
+        None
+
+    """
+
+    if (len(input_dict) != 9) | (set(input_dict.keys()) != set(list_dict_keys)):
+        raise ValueError("Process dictionary has incorrect format")
+
+    return None
+
+
+def run(processes_dict, fix_nmr_and_prd_entries=False):
+    """Run master script to coordinate protein modification entry fixes
+
+    Args:
+        processes_dict (dict): Dict detailing which processes to run
+        fix_nmr_and_prd_entries (bool): If False then skip NMR and PRD affected entries
+
+    Returns:
+        None
+    """
+
+    # Load config
+
+    # un-rel statuses to include
+    unrel_status_to_handle = [
+        "AUCO",
+        "AUTH",
+        "HOLD",
+        "HPUB",
+        "POLC",
+        "PROC",
+        "REFI",
+        "REPL",
+        "WAIT",
+    ]
+
+    # Map input process names with entry csv columns
+    map_arg_keys_with_csv_cols = {
+        "rm_struct_conns": "has_struct_conns_likely_to_remove",
+        "reparent": "has_ccds_to_reparent",
+        "update_one_letter_code": "has_ccds_with_one_letter_code_change",
+        "rename": "has_ccds_to_rename",
+        "add_to_polymer": "has_ccds_to_add_to_polypeptide",
+        "rm_from_polymer": "has_ccds_to_remove_from_polypeptide",
+        "split": "has_ccds_to_split",
+        "merge": "has_ccds_to_merge",
+        "replace": "has_ccds_to_replace",
+    }
+
+    # Check processes_dict in correct format
+    check_input_dict_format(list(map_arg_keys_with_csv_cols.keys()), processes_dict)
+
+    # Read input datasets
+    input_dir = "data/input_datasets"
+    df_entries = pd.read_csv(
+        f"{input_dir}/ptm_remediation_list_of_affected_entries.csv",
+        keep_default_na=False,
+        dtype=str,
+    )
+    # df_link_review = pd.read_csv(
+    #     f"{input_dir}/completed_link_review_data.csv", keep_default_na=False
+    # )
+    # df_reparent = pd.read_csv(
+    #     f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False
+    # )
+    # df_one_letter_code = pd.read_csv(
+    #     f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
+    # )
+    # df_polypeptide_add_remove = pd.read_csv(
+    #     f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
+    #     keep_default_na=False,
+    # )
+    # df_split = pd.read_csv(f"{input_dir}/ccds_to_split.csv", keep_default_na=False)
+    # df_merge = pd.read_csv(f"{input_dir}/ccds_to_merge.csv", keep_default_na=False)
+    # df_replace = pd.read_csv(f"{input_dir}/ccds_to_replace.csv",keep_default_na=False)
+
+    # Get full list of entries held at site using SQL along with their REL status
+    print("\nObtaining site entries\n######################")
+    sql_entries = WfDbApi().runSelectSQL(query_get_all_site_entries)
+    df_site_entries = pd.DataFrame(
+        sql_entries,
+        columns=["dep_id", "status_code"],
+    )
+
+    # Create df of unrel entries that might be affected
+    df_unrel_entries = df_site_entries[
+        df_site_entries["status_code"].isin(unrel_status_to_handle)
+    ]
+
+    # Filter entry data by re-rel status and site
+    df_entries = df_entries[df_entries["re_release_status"] == "TODO"]
+    df_entries = df_entries[df_entries["dep_id"].isin(df_site_entries["dep_id"])]
+
+    # Reformat entry DFs
+    cols_to_keep = [
+        "dep_id",
+        "status_code",
+        "has_ccds_to_split",
+        "ccds_to_split",
+        "has_ccds_to_merge",
+        "ccds_to_merge",
+        "has_ccds_to_replace",
+        "ccds_to_replace",
+        "has_ccds_to_add_to_polypeptide",
+        "ccds_to_add_to_polypeptide",
+        "has_ccds_to_remove_from_polypeptide",
+        "ccds_to_remove_from_polypeptide",
+        "has_ccds_to_rename",
+        "ccds_to_rename",
+        "has_ccds_to_reparent",
+        "ccds_to_reparent",
+        "has_ccds_with_one_letter_code_change",
+        "ccds_with_one_letter_codes_to_change",
+        "has_prd_likely_affected",
+        "prds_likely_affected",
+        "has_struct_conns_likely_to_remove",
+        "nmr_files_to_update",
+    ]
+    df_entries = df_entries[cols_to_keep]
+
+    df_unrel_entries = df_unrel_entries.reindex(
+        columns=df_entries.columns, fill_value="?"
+    )
+
+    # Populate unrel DF rows
+    # REQUIRES A COMPLEX FUNCTION TO DO THIS
+
+    # Join rel and unrel DFs (!!!!UNCOMMENT WHEN UNREL ROWS COMPLETELY FILLED!!!!)
+    df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
+    df_entries = df_entries.reset_index(drop=True)
+
+    # Drop rows with processes not run this week
+    processes_to_run = [k for k, v in processes_dict.items() if v]
+    cols_to_filter_by = [map_arg_keys_with_csv_cols[key] for key in processes_to_run]
+    df_entries = df_entries[df_entries[cols_to_filter_by].eq('Y').any(axis=1)]
+
+    # Drop any NMR or PRD rows unless marked to fix
+    if not fix_nmr_and_prd_entries:
+        cols_to_filter_by = ["has_prd_likely_affected", "nmr_files_to_update"]
+        df_entries = df_entries[~df_entries[cols_to_filter_by].eq('Y').any(axis=1)]
+
+    # Print number of entries affected
+    print("\nRunning entry fixes\n###################\n")
+    print(f"{len(df_entries)} entries being fixed by the script\n")
+
+    for _, row in df_entries.iterrows():
+        print(f"Running fixes for {row['dep_id']}")
+
+        if "rm_struct_conns" in processes_to_run:
+            pass
+
+        if "reparent" in processes_to_run:
+            pass
+
+        if "update_one_letter_code" in processes_to_run:
+            pass
+
+        # No processes required for renaming
+        if "rename" in processes_to_run:
+            pass
+
+        if "add_to_polymer" in processes_to_run:
+            pass
+
+        if "rm_from_polymer" in processes_to_run:
+            pass
+
+        if "split" in processes_to_run:
+            pass
+
+        if "merge" in processes_to_run:
+            pass
+
+        if "replace" in processes_to_run:
+            pass
+
+
+if __name__ == "__main__":
+    cmd_parser = argparse.ArgumentParser()
+
+    arg_names = [
+        "rm_struct_conns",
+        "reparent",
+        "update_one_letter_code",
+        "rename",
+        "add_to_polymer",
+        "rm_from_polymer",
+        "split",
+        "merge",
+        "replace",
+    ]
+    for arg_name in arg_names:
+        cmd_parser.add_argument(
+            f"--{arg_name}",
+            default=False,
+            help=f"Runs '{arg_name}' processes from all affected entries",
+            action="store_true",
+        )
+
+    cmd_parser.add_argument(
+        f"--fix_nmr_and_prd_entries",
+        default=False,
+        help=f"If set, NMR and PRD affected entries are also fixed",
+        action="store_true",
+    )
+
+    cmd_args = cmd_parser.parse_args()
+    procs_dict = vars(cmd_args).copy()
+    del procs_dict["fix_nmr_and_prd_entries"]
+
+    # At least 1 process must be run
+    if not any(procs_dict.values()):
+        cmd_parser.error("At least one process must be specified in the arguments")
+
+    run(
+        processes_dict=procs_dict,
+        fix_nmr_and_prd_entries=cmd_args.fix_nmr_and_prd_entries,
+    )
