@@ -63,7 +63,7 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 # Local import
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
-import remove_struct_conn
+from remediation.utils.fixes import remove_struct_conns
 
 query_get_all_site_entries = """
 SELECT
@@ -268,7 +268,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         cif.write_mmcif()
 
         if "rm_struct_conns" in processes_to_run:
-            remove_struct_conn.run(
+            remove_struct_conns.run(
                 df_links_to_remove,
                 dep_id,
                 local_model_path,
