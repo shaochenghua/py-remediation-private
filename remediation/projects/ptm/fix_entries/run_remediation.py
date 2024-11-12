@@ -107,6 +107,14 @@ def link_review_df_to_df_links_to_remove(input_df):
 
     output_df = input_df[input_df["keep"] == "NO"]
     output_df = output_df[cols_to_keep]
+    output_df = output_df.rename(
+        columns={
+            "res_ccd_id": "ccd_id_1",
+            "res_atom_id": "atom_id_1",
+            "mod_ccd_id": "ccd_id_2",
+            "mod_atom_id": "atom_id_2",
+        }
+    )
 
     return output_df
 
@@ -235,7 +243,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     # REQUIRES A COMPLEX FUNCTION TO DO THIS
 
     # Join rel and unrel DFs (!!!!UNCOMMENT WHEN UNREL ROWS COMPLETELY FILLED!!!!)
-    #df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
+    # df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
     df_entries = df_entries.reset_index(drop=True)
 
     # Drop rows with processes not run this week

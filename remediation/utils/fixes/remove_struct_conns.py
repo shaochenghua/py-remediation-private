@@ -6,6 +6,7 @@ To run this utility use the 'run' function. It runs on a single entry
 
 It has the following input args:
         - links_df (pd.DataFrame): DF containing links that need removing.
+            - With the columns: ["ccd_id_1", "atom_id_1", "ccd_id_2", "atom_id_2"]
         - dep_id (str): Dep_ID of entry to remove struct_conns from.
         - input_path (str): Path to input CIF file.
         - output_path (str): Path to output CIF file.
@@ -94,8 +95,8 @@ def convert_links_df_to_tuples(links_df):
 
     for _, row in links_df.iterrows():
         link = {
-            (row["res_ccd_id"], row["res_atom_id"]),
-            (row["mod_ccd_id"], row["mod_atom_id"]),
+            (row["ccd_id_1"], row["atom_id_1"]),
+            (row["ccd_id_2"], row["atom_id_2"]),
         }
         data.append(link)
 
