@@ -48,10 +48,10 @@ TODO:
     - Does the reparenting script get triggered from one letter code, 3 letter code cols
       or if either is set to 'Y'
 
-- Have an additional argument to handle PRD and NMR entries
+- Move all the basic scripts to utils, they might be used in other situations
 
-
-
+- To simplify loading all the DFs, have a function that reads them all and then returns
+  a dict of dfs
 """
 
 import argparse
@@ -62,6 +62,8 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
 # Local import
 sys.path.append("../../../../")
+from remediation.utils.mmcif import mmcifHandling
+import remove_struct_conn
 
 query_get_all_site_entries = """
 SELECT
@@ -90,6 +92,25 @@ def check_input_dict_format(list_dict_keys, input_dict):
     return None
 
 
+def link_review_df_to_df_links_to_remove(input_df):
+    """Convert link review DF to DF of links to remove from entries
+
+    Args:
+        input_df (pd.DataFrame): Input DF as link review CSV dataset as pandas DF
+
+    Returns:
+        pd.DataFrame: Output DF of links to remove from entries
+
+    """
+
+    cols_to_keep = ["mod_ccd_id", "mod_atom_id", "res_ccd_id", "res_atom_id"]
+
+    output_df = input_df[input_df["keep"] == "NO"]
+    output_df = output_df[cols_to_keep]
+
+    return output_df
+
+
 def run(processes_dict, fix_nmr_and_prd_entries=False):
     """Run master script to coordinate protein modification entry fixes
 
@@ -102,6 +123,10 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     """
 
     # Load config
+
+    # Output dir
+    output_dir = "data/updated_mmcif_files"
+    log_dir = "data/logs"
 
     # un-rel statuses to include
     unrel_status_to_handle = [
@@ -132,29 +157,31 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     # Check processes_dict in correct format
     check_input_dict_format(list(map_arg_keys_with_csv_cols.keys()), processes_dict)
 
-    # Read input datasets
+    # Read and parse input datasets
     input_dir = "data/input_datasets"
     df_entries = pd.read_csv(
         f"{input_dir}/ptm_remediation_list_of_affected_entries.csv",
         keep_default_na=False,
         dtype=str,
     )
-    # df_link_review = pd.read_csv(
-    #     f"{input_dir}/completed_link_review_data.csv", keep_default_na=False
-    # )
-    # df_reparent = pd.read_csv(
-    #     f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False
-    # )
-    # df_one_letter_code = pd.read_csv(
-    #     f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
-    # )
-    # df_polypeptide_add_remove = pd.read_csv(
-    #     f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
-    #     keep_default_na=False,
-    # )
-    # df_split = pd.read_csv(f"{input_dir}/ccds_to_split.csv", keep_default_na=False)
-    # df_merge = pd.read_csv(f"{input_dir}/ccds_to_merge.csv", keep_default_na=False)
-    # df_replace = pd.read_csv(f"{input_dir}/ccds_to_replace.csv",keep_default_na=False)
+    df_link_review = pd.read_csv(
+        f"{input_dir}/completed_link_review_data.csv", keep_default_na=False
+    )
+    df_links_to_remove = link_review_df_to_df_links_to_remove(df_link_review)
+
+    df_reparent = pd.read_csv(
+        f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False
+    )
+    df_one_letter_code = pd.read_csv(
+        f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
+    )
+    df_polypeptide_add_remove = pd.read_csv(
+        f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
+        keep_default_na=False,
+    )
+    df_split = pd.read_csv(f"{input_dir}/ccds_to_split.csv", keep_default_na=False)
+    df_merge = pd.read_csv(f"{input_dir}/ccds_to_merge.csv", keep_default_na=False)
+    df_replace = pd.read_csv(f"{input_dir}/ccds_to_replace.csv", keep_default_na=False)
 
     # Get full list of entries held at site using SQL along with their REL status
     print("\nObtaining site entries\n######################")
@@ -208,18 +235,18 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     # REQUIRES A COMPLEX FUNCTION TO DO THIS
 
     # Join rel and unrel DFs (!!!!UNCOMMENT WHEN UNREL ROWS COMPLETELY FILLED!!!!)
-    df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
+    #df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
     df_entries = df_entries.reset_index(drop=True)
 
     # Drop rows with processes not run this week
     processes_to_run = [k for k, v in processes_dict.items() if v]
     cols_to_filter_by = [map_arg_keys_with_csv_cols[key] for key in processes_to_run]
-    df_entries = df_entries[df_entries[cols_to_filter_by].eq('Y').any(axis=1)]
+    df_entries = df_entries[df_entries[cols_to_filter_by].eq("Y").any(axis=1)]
 
     # Drop any NMR or PRD rows unless marked to fix
     if not fix_nmr_and_prd_entries:
         cols_to_filter_by = ["has_prd_likely_affected", "nmr_files_to_update"]
-        df_entries = df_entries[~df_entries[cols_to_filter_by].eq('Y').any(axis=1)]
+        df_entries = df_entries[~df_entries[cols_to_filter_by].eq("Y").any(axis=1)]
 
     # Print number of entries affected
     print("\nRunning entry fixes\n###################\n")
@@ -228,33 +255,51 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     for _, row in df_entries.iterrows():
         print(f"Running fixes for {row['dep_id']}")
 
+        # Set variables
+        dep_id = row["dep_id"]
+        local_model_path = f"{output_dir}/{dep_id}.cif"
+
+        # Write mmCIF to local folder
+        cif = mmcifHandling(depID=dep_id)
+        latest_model_path = cif.get_latest_model()
+        cif.set_input_mmcif(latest_model_path)
+        cif.set_output_mmcif(local_model_path)
+        cif.parse_mmcif()
+        cif.write_mmcif()
+
         if "rm_struct_conns" in processes_to_run:
-            pass
+            remove_struct_conn.run(
+                df_links_to_remove,
+                dep_id,
+                local_model_path,
+                local_model_path,
+                f"{log_dir}/rm_struct_conns_log.csv",
+            )
 
-        if "reparent" in processes_to_run:
-            pass
-
-        if "update_one_letter_code" in processes_to_run:
-            pass
-
-        # No processes required for renaming
-        if "rename" in processes_to_run:
-            pass
-
-        if "add_to_polymer" in processes_to_run:
-            pass
-
-        if "rm_from_polymer" in processes_to_run:
-            pass
-
-        if "split" in processes_to_run:
-            pass
-
-        if "merge" in processes_to_run:
-            pass
-
-        if "replace" in processes_to_run:
-            pass
+        # if "reparent" in processes_to_run:
+        #     pass
+        #
+        # if "update_one_letter_code" in processes_to_run:
+        #     pass
+        #
+        # # No processes required for renaming
+        # if "rename" in processes_to_run:
+        #     pass
+        #
+        # if "add_to_polymer" in processes_to_run:
+        #     pass
+        #
+        # if "rm_from_polymer" in processes_to_run:
+        #     pass
+        #
+        # if "split" in processes_to_run:
+        #     pass
+        #
+        # if "merge" in processes_to_run:
+        #     pass
+        #
+        # if "replace" in processes_to_run:
+        #     pass
 
 
 if __name__ == "__main__":

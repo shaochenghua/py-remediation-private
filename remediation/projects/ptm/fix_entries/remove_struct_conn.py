@@ -1,68 +1,26 @@
-"""Script to remove struct_conn records
+"""Util to remove struct_conn records from a single mmCIF model file
 
-Processing steps:
+This takes a DF of struct_conns and removes all of these from a given mmCIF model file
 
-- Open CSV file with links that need removal.
-- Open CSV file containing entries that need processing.
-- Filer for entries that need links to be removed.
-- For each entry:
-    - Create a mmcifHandling object with the respective dep_id.
-    - Get file path for the latest file in archive and parse the file.
-    - Process the entry by removing links if necessary.
-    - Save new mmCIF to output path.
-    - Update log.
-- Print the log file
+To run this utility use the 'run' function. It runs on a single entry
+
+It has the following input args:
+        - links_df (pd.DataFrame): DF containing links that need removing.
+        - dep_id (str): Dep_ID of entry to remove struct_conns from.
+        - input_path (str): Path to input CIF file.
+        - output_path (str): Path to output CIF file.
+        - log_path (str): Path where log output will be written (as CSV rows)
+
 """
+import csv
+import os
 
-from wwpdb.scripts import mmCIF_handling
 import pandas as pd
+import sys
 
-
-class LogFile():
-    """Class for capturing log information"""
-
-    def __init__(self, entries_df):
-
-        # copy of the main entries data frame
-        self.log_df = entries_df.copy()
-
-        # add columns for log details
-        self.log_df['modified_entry'] = '?'
-
-        self.log_df['details'] = '?'
-
-    def add_log(self, entry_index, details):
-        """Add log info to data frame
-
-        Args:
-            entry_index (int): Entry row index in the data frame
-            details (str): Log details.
-
-        Returns:
-            None
-        """
-
-        if details == 'No links removed':
-
-            self.log_df.at[entry_index, 'modified_entry'] = 'N'
-            self.log_df.at[entry_index, 'details'] = details
-
-        else:
-            self.log_df.at[entry_index, 'modified_entry'] = 'Y'
-            self.log_df.at[entry_index, 'details'] = details
-
-    def print_log(self):
-        """Print save log data to CSV file.
-
-        Returns:
-            none
-        """
-        # Create a data frame with required columns
-        out_df = self.log_df[['entry_id', 'dep_id', 'process_site',
-                              'status_code', 'modified_entry', 'details']].copy()
-
-        # save file
-        out_df.to_csv('log.csv')
+# Local import
+sys.path.append("../../../")
+from remediation.utils.mmcif import mmcifHandling
 
 
 def find_struct_conn_rows(cif, link_list):
@@ -70,36 +28,31 @@ def find_struct_conn_rows(cif, link_list):
 
     Args:
         cif (mmcifHandling instance): mmCif file where link will be search.
-        link_list (Tuple): List of links as sets: [{(CCD1, CCD1_atom), (CCD2, CCD2_atom)},....]
+        link_list (Tuple): List of links as sets:
+            [{(CCD1, CCD1_atom), (CCD2, CCD2_atom)},....]
 
     Returns:
         rows (List): List of row indices where the link was found.
     """
- 
+
     # List of row indices
     rows = []
 
     # struct_conn category
-    cat = cif.get_category_list_of_dictionaries('struct_conn')
+    cat = cif.get_category_list_of_dictionaries("struct_conn")
 
     # Scan each row in struct_conn to find atom pair
     for index, row in enumerate(cat):
-
         # Check if covelent bond
-        if row['conn_type_id'] == 'covale':
-
-            ccd1 = row['ptnr1_label_comp_id'] 
-            ccd1_atom = row['ptnr1_label_atom_id']
-
-            ccd2 = row['ptnr2_label_comp_id']
-            ccd2_atom = row['ptnr2_label_atom_id']
-
-            # Create atom pair set   
-            link = {(ccd1, ccd1_atom), (ccd2, ccd2_atom)}
+        if row["conn_type_id"] == "covale":
+            # Create atom pair set
+            link = {
+                (row["ptnr1_label_comp_id"], row["ptnr1_label_atom_id"]),
+                (row["ptnr2_label_comp_id"], row["ptnr2_label_atom_id"]),
+            }
 
             # check if atom_pair is the same as the found one.
             if link in link_list:
-                
                 rows.append(index)
 
     return rows
@@ -118,211 +71,187 @@ def remove_rows(cif, category, row_indices):
     """
 
     for index, row in enumerate(row_indices):
-        
-        # Updates row index so it matches the target row after removing more than one row.
+        # Updates row index to match target row after removing more than one row.
         row_updated = row - index
-
         cif.remove_row(category, row=row_updated)
 
 
-def get_file_links(links_file):
-    """Get models and links to remove defined in a CSV file.
+def convert_links_df_to_tuples(links_df):
+    """Convert df of links to remove into a tuple format
+
+    The output is a tuple of sets, one for each link to be removed
 
     Args:
-        links_file (str): CSV file with links that need removing.
+        links_df (pd.DataFrame):  DF with links that need removing.
 
     Returns:
-        data (tuple): Tuple with links to be removed as atom pairs in a set ({(CCD1, CCD1_atom), (CCD2, CCD2_atom)}...).
+        data (tuple): Tuple with links to be removed as atom pairs in a set
+        ({(CCD1, CCD1_atom), (CCD2, CCD2_atom)}...).
+
     """
 
-    # Read data files as data frame
-    df = pd.read_csv(links_file)
-    
     data = []
-    
-    for index in range(len(df)):
- 
-        # Get row data as series
-        series = df.iloc[index] 
-    
-        ccd1 = series['res_ccd_id']
-        ccd1_atom = series['res_atom_id']
 
-        ccd2 = series['mod_ccd_id']
-        ccd2_atom = series['mod_atom_id']
-
-        link = {(ccd1, ccd1_atom), (ccd2, ccd2_atom)}
-
+    for _, row in links_df.iterrows():
+        link = {
+            (row["res_ccd_id"], row["res_atom_id"]),
+            (row["mod_ccd_id"], row["mod_atom_id"]),
+        }
         data.append(link)
 
     return tuple(data)
 
-    
-def add_skip_loop(cif):
+
+def add_skip_loop(cif, log_dict):
     """Add skip loop for link task name.
 
     Args:
         cif (mmcifHandling): mmCif file where skip loop will be added.
-    
+        log_dict (dict): Log dict summarising changes to the model file.
+
     Returns:
-        log (str): Log string indicating skip loop status.
+        log_dict (dict): Updated log dict.
     """
 
     # Skip loop info
-    skip_loop_dict = {'items': ['task_name', 'status'], 'values': [['link', 'skip']]}
+    skip_loop_dict = {"items": ["task_name", "status"], "values": [["link", "skip"]]}
 
     # get data processing status category
-    cat = cif.get_category_list_of_dictionaries('pdbx_data_processing_status')
+    cat = cif.get_category_list_of_dictionaries("pdbx_data_processing_status")
 
-    if cat == []:      # if empty, add new category
+    # If empty, add new category
+    if not cat:
+        cif.add_new_category("pdbx_data_processing_status", skip_loop_dict)
+        log_dict["skip_link_already_existed"] = "N"
+        log_dict["skip_link_added"] = "Y"
 
-        cif.add_new_category('pdbx_data_processing_status', skip_loop_dict)
+    # Check if link task name exist, add data to category if not present
+    else:
+        tasks_list = cif.get_cat_item_values("pdbx_data_processing_status", "task_name")
 
-        log = 'pdbx_data_processing_status category added with skip loop'
-       
-    else:             # Check if link task name exist, add data to category if not present
-
-        tasks_list = cif.get_cat_item_values('pdbx_data_processing_status', 'task_name')
-
-        if 'link' not in tasks_list:
-
-            cif.add_data_to_category({'pdbx_data_processing_status': skip_loop_dict})
-        
-            log = 'Skip loop added to pdbx_data_processing_status category'
+        if "link" not in tasks_list:
+            cif.add_data_to_category({"pdbx_data_processing_status": skip_loop_dict})
+            log_dict["skip_link_already_existed"] = "N"
+            log_dict["skip_link_added"] = "Y"
 
         else:
+            log_dict["skip_link_already_existed"] = "Y"
+            log_dict["skip_link_added"] = "N"
 
-            log = 'Skip loop already present in pdbx_data_processing_status category'
-
-    return log
+    return log_dict
 
 
-def update_entry(cif, link_list, output_path):  # script 2
+def update_entry(cif, link_list, output_path):
     """Remove links from entry and updates Cif file.
 
     Method that looks for links to be removed in the CIF file.
-    It will remove the whole struct_conn category if all links 
+    It will remove the whole struct_conn category if all links
     are removed. CIF file will be update to include a skip loop
-    for links if not present. Modified file will be written.    
+    for links if not present. Modified file will be written.
 
     Args:
         cif (mmcifHandling): mmCif file that need links to be removed.
-        link_list (tuple): Tuple with links to be removed as atom pairs in a set ({(CCD1, CCD1_atom), (CCD2, CCD2_atom)}...)
+        link_list (tuple): Tuple with links to be removed as atom pairs in a set
+            ({(CCD1, CCD1_atom), (CCD2, CCD2_atom)}...)
         output_path (str): Path where new CIF file will be written.
 
     Returns:
-        log (str): Log string indicating changes to the file.
+        log_dict (dict): Log dict summarising changes to the file.
     """
 
-    log = ''
+    log_dict = {
+        "dep_id": cif.get_cat_item_value("struct", "entry_id"),
+        "links_removed": "?",
+        "struct_conn_category_removed": "?",
+        "skip_link_added": "?",
+        "skip_link_already_existed": "?",
+        "number_link_rows_removed": "?",
+    }
 
     # Get row indices where link is found
     rows = find_struct_conn_rows(cif, link_list)
 
     # get struct_conn category row dictionaries
-    cat = cif.get_category_list_of_dictionaries('struct_conn')
-
-    # Keep track if any link was removed
-    links_removed = False
+    cat = cif.get_category_list_of_dictionaries("struct_conn")
 
     # check how many links need to be removed from total in struct_conn
     if len(rows) == 0:
+        log_dict["links_removed"] = "N"
+        log_dict["struct_conn_category_removed"] = "N"
+        log_dict["skip_link_added"] = "N"
+        log_dict["skip_link_already_existed"] = "N/A"
+        log_dict["number_link_rows_removed"] = 0
+        return log_dict
 
-        log += 'No links removed'
-        return log
-
+    # remove whole category if all links need removing
     elif len(rows) == len(cat):
-
-        cif.remove_category('struct_conn')    # remove whole category if all links need removing
-            
-        log += 'struct_conn category removed - '
-
+        log_dict["links_removed"] = "Y"
+        log_dict["struct_conn_category_removed"] = "Y"
+        log_dict["number_link_rows_removed"] = len(cat)
+        cif.remove_category("struct_conn")
         links_removed = True
 
     else:
-
-        remove_rows(cif, 'struct_conn', rows)  # remove only partial number of links
-
-        log += '{} links removed from struct_conn - '.format(len(rows))
-
+        # remove only partial number of links
+        remove_rows(cif, "struct_conn", rows)
+        log_dict["links_removed"] = "Y"
+        log_dict["struct_conn_category_removed"] = "N"
+        log_dict["number_link_rows_removed"] = len(rows)
         links_removed = True
 
     # Add skip loop if needed
-
     if links_removed:
-
-        log += add_skip_loop(cif)
+        log_dict = add_skip_loop(cif, log_dict)
 
     cif.set_output_mmcif(output_path)
+    cif.write_mmcif()
 
-    cif.write_mmcif() 
-
-    return log
+    return log_dict
 
 
-def main(links_csv_path='', entries_csv_path='', entries_output_path=''):  # Scrip 3
+def run(links_df, dep_id, input_path, output_path, log_path):
     """Process PDB entries to remove links.
 
     Method that will process all entry files that need links removed.
-   
+
     Args:
-        links_csv_path (str): Path to CSV file containing links that need removing.
-        entries_csv_path (str): Path to CSV file with PDB entries that need links to be removed.
-        entries_output_path (str): Path where new CIF file will be written.
+        links_df (pd.DataFrame): DF containing links that need removing.
+        dep_id (str): Dep_ID of entry to remove struct_conns from.
+        input_path (str): Path to input CIF file.
+        output_path (str): Path to output CIF file.
+        log_path (str): Path where log output will be written (as CSV rows)
 
     Returns:
         None
     """
 
     # Get links to be removed
-    links_list = get_file_links(links_csv_path)
+    links_list = convert_links_df_to_tuples(links_df)
 
-    # Get data frame for entries
-    ptm_remediation_df = pd.read_csv(entries_csv_path)
+    # Create cif object
+    cif = mmcifHandling(depID=dep_id)
+    cif.set_input_mmcif(input_path)
+    cif.parse_mmcif()
 
-    # Filter for entries that need struct_conn to be removed
-    entries_df = ptm_remediation_df.loc[(ptm_remediation_df['has_struct_conns_likely_to_remove'] == 'Y')]
+    # Perform entry update
+    log_dict = update_entry(cif, links_list, output_path)
 
-    # Create log file
-    log_file = LogFile(entries_df)
+    # Write log to CSV
+    log_exists = os.path.exists(log_path)
+    with open(log_path, "a", newline="") as file:
+        log_cols = [
+            "dep_id",
+            "links_removed",
+            "struct_conn_category_removed",
+            "skip_link_added",
+            "skip_link_already_existed",
+            "number_link_rows_removed",
+        ]
+        writer = csv.DictWriter(file, fieldnames=log_cols, lineterminator="\n")
 
-    for index in range(len(entries_df.index)):
-        
-        # Get row data as series
-        series = entries_df.iloc[index]
+        # Make new file if log doesn't exist
+        if not log_exists:
+            writer.writeheader()
 
-        # Get PBB code and dep_id
-        dep_id = series['dep_id']
+        writer.writerow(log_dict)
 
-        pdb_code = series['entry_id']
-
-        pdb_code = pdb_code.lower()
-
-        # Create cif object
-        cif = mmCIF_handling.mmcifHandling(depID=dep_id)
-
-        latest_file_path = cif.get_latest_model()
-
-        cif.set_input_mmcif(latest_file_path)
-
-        cif.parse_mmcif()
-
-        # Create output path for updated cif file
-        entry_output_path = f'{entries_output_path}/{pdb_code}.cif'
-
-        # Performe entry update
-        log = update_entry(cif, links_list, entry_output_path)
-
-        # add log information to log file
-        log_file.add_log(index, log)
-
-    # Output updated log file
-    log_file.print_log()
-
-        
-#####################################################################################
-
-if __name__ == '__main__':
-    main(links_csv_path='Links_to_remove.csv',
-         entries_csv_path='ptm_remediation_list_of_affected_rel_entries_test.csv',
-         entries_output_path='./output3')
