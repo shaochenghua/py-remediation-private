@@ -50,8 +50,6 @@ TODO:
 
 - Move all the basic scripts to utils, they might be used in other situations
 
-- To simplify loading all the DFs, have a function that reads them all and then returns
-  a dict of dfs
 """
 
 import argparse
@@ -90,6 +88,51 @@ def check_input_dict_format(list_dict_keys, input_dict):
         raise ValueError("Process dictionary has incorrect format")
 
     return None
+
+
+def read_handling_data(input_dir):
+    """Read all datasets that describe how to handle CCDs
+
+    Stores the data as a dictionary that contains all the handling data as pandas DFs
+
+    Args:
+        input_dir (str): Path to directory containing input datasets
+
+    Returns:
+        dict: Dict containing pandas DFs of input handling data
+
+    """
+
+    output_dict = {}
+
+    df_link_review = pd.read_csv(
+        f"{input_dir}/completed_link_review_data.csv", keep_default_na=False
+    )
+
+    output_dict["links_to_remove_data"] = link_review_df_to_df_links_to_remove(
+        df_link_review
+    )
+    output_dict["reparent_data"] = pd.read_csv(
+        f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False
+    )
+    output_dict["one_letter_code_data"] = pd.read_csv(
+        f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
+    )
+    output_dict["polypeptide_add_remove_data"] = pd.read_csv(
+        f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
+        keep_default_na=False,
+    )
+    output_dict["split_data"] = pd.read_csv(
+        f"{input_dir}/ccds_to_split.csv", keep_default_na=False
+    )
+    output_dict["merge_data"] = pd.read_csv(
+        f"{input_dir}/ccds_to_merge.csv", keep_default_na=False
+    )
+    output_dict["replace_data"] = pd.read_csv(
+        f"{input_dir}/ccds_to_replace.csv", keep_default_na=False
+    )
+
+    return output_dict
 
 
 def link_review_df_to_df_links_to_remove(input_df):
@@ -167,29 +210,15 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
     # Read and parse input datasets
     input_dir = "data/input_datasets"
+
     df_entries = pd.read_csv(
         f"{input_dir}/ptm_remediation_list_of_affected_entries.csv",
         keep_default_na=False,
         dtype=str,
     )
-    df_link_review = pd.read_csv(
-        f"{input_dir}/completed_link_review_data.csv", keep_default_na=False
-    )
-    df_links_to_remove = link_review_df_to_df_links_to_remove(df_link_review)
 
-    df_reparent = pd.read_csv(
-        f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False
-    )
-    df_one_letter_code = pd.read_csv(
-        f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
-    )
-    df_polypeptide_add_remove = pd.read_csv(
-        f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
-        keep_default_na=False,
-    )
-    df_split = pd.read_csv(f"{input_dir}/ccds_to_split.csv", keep_default_na=False)
-    df_merge = pd.read_csv(f"{input_dir}/ccds_to_merge.csv", keep_default_na=False)
-    df_replace = pd.read_csv(f"{input_dir}/ccds_to_replace.csv", keep_default_na=False)
+    # Load all input handling data into dict of DFs
+    handling_data_dict = read_handling_data(input_dir)
 
     # Get full list of entries held at site using SQL along with their REL status
     print("\nObtaining site entries\n######################")
@@ -277,7 +306,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
         if "rm_struct_conns" in processes_to_run:
             remove_struct_conns.run(
-                df_links_to_remove,
+                handling_data_dict["links_to_remove_data"],
                 dep_id,
                 local_model_path,
                 local_model_path,
