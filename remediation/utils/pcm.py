@@ -1,17 +1,12 @@
 """Functions to generate pdbx_modification_feature and has_protein_modification
 
-To do
-#####
-
-At the moment the pcm.py code points to the local folder storing the updated CCDs and
-not the CVS ligand-dict-v3
-
+This logic is now implementated also in the annotation pack
 """
 
 import sys
 
 # Local import
-sys.path.append("../../../")
+sys.path.append("../../")
 from remediation.utils.ligand import (
     std_amino_acids,
     std_amino_acids_ACE_NH2,
@@ -51,9 +46,7 @@ def gen_pdbx_modification_feature(cICommon, mmcif_obj):
 
     # Collect PCM data from CCD files
     for ccd_id in ccd_list:
-        # When PCM data is added to CCDs in archive, use this instead
-        # ccd_path = get_ccd_path(ccd_id, cICommon)
-        ccd_path = f"../update_ccds_add_pcm_data/data/updated_ccd_files/{ccd_id}.cif"
+        ccd_path = get_ccd_path(ccd_id, cICommon)
         ccd_obj = mmcifHandling("")
         ccd_obj.set_input_mmcif(ccd_path)
         ccd_pdbx_pcm = ccd_obj.get_cat_item_value("chem_comp", "pdbx_pcm")

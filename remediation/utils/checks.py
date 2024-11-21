@@ -3,12 +3,15 @@
 import difflib
 import os
 import subprocess
+import sys
 
 import pandas as pd
 from wwpdb.io.file.mmCIFUtil import mmCIFUtil
 from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
+# Local import
+sys.path.append("../../")
 from remediation.utils.mmcif import mmcifHandling
 
 
