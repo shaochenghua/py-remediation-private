@@ -223,7 +223,7 @@ def run(links_df, dep_id, input_path, output_path, log_path):
         log_path (str): Path where log output will be written (as CSV rows)
 
     Returns:
-        None
+        bool: True if the entry modified, False if entry not modified
     """
 
     # Get links to be removed
@@ -255,4 +255,10 @@ def run(links_df, dep_id, input_path, output_path, log_path):
             writer.writeheader()
 
         writer.writerow(log_dict)
+
+    if log_dict["links_removed"] == "N":
+        return False
+
+    else:
+        return True
 

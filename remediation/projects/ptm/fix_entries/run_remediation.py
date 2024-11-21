@@ -13,7 +13,7 @@ X Have arg flags for each process to be done
     X If a process is not to be done you dont add the arg
 
 X Read full list of REL entries to remediate
-- Drop the batch and week columns
+X Drop the batch and week columns
 X Drop all rows where the status is not 'TODO'
 X Keep only rows where the site is the same as the site it is run at
 X Get full list of non-REL entries for site
@@ -26,15 +26,15 @@ X Add all REL cols to the non-REL entries
 
 X Add the non-REL entries to the DF of REL entries
 
-- Once the dataset of entries is fully annotated, drop all entries where a process
+X Once the dataset of entries is fully annotated, drop all entries where a process
   is done that is not in the list being done this week,
 
-- Do a for loop through each entry row
-    - Copy the file to a local folder
-    - Identify the processes that should be run on that row
-    - Run the processes in order using separate functions
-    - Write the output file to the same file in the local folder
-    - Write log for what has worked and what hasn't to a 'log' file
+X Do a for loop through each entry row
+    X Copy the file to a local folder
+    X Identify the processes that should be run on that row
+    X Run the processes in order using separate functions
+    X Write the output file to the same file in the local folder
+    X Write log for what has worked and what hasn't to a 'log' file
 
 - For each process it needs to do the following:
     - Call the function that runs the process
@@ -44,11 +44,26 @@ X Add the non-REL entries to the DF of REL entries
 
 TODO:
 
+- Not all of the columns are populated correctly:
+    NOT SURE - split - 56 Y, 9948 N
+    NOT SURE - merge - 648 Y, 9356 N
+    NOT FINE - NEED TO ACCOUNT FOR CCD CONTEXT - CONSIDER SKIPPING AS IT'S SO EASY TO FIX MANUALLY replace - 121 Y, 9884 N
+    NOT FINE - NEEDS TO BE NON-POLYMER add polymer - 333 Y, 9667 N
+    FINE - rm polymer - 71 Y, 9929 N
+    FINE - struct_conn ~ 2700 Y
+    FINE - reparent - 65 Y, 9933 N
+    FINE - one letter - 31 Y, 9959 N
+    FINE - PRD - 18 Y, 9983 N
+    FINE - NMR - 51 Y, 9950 N
+
 - Not sure how to handle reparenting columns
     - Does the reparenting script get triggered from one letter code, 3 letter code cols
       or if either is set to 'Y'
 
 - Move all the basic scripts to utils, they might be used in other situations
+
+- Maybe we should be deleting any of the files where no changes were made
+  (entry/MR/CS/STR)
 
 """
 
@@ -62,8 +77,9 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.fixes import remove_struct_conns
+from find_unrel_entry_data import populate_unrel_rows
 
-query_get_all_site_entries = """
+query_all_site_entries = """
 SELECT
     structure_id,
     UPPER(status_code) as status_code
@@ -84,7 +100,7 @@ def check_input_dict_format(list_dict_keys, input_dict):
 
     """
 
-    if (len(input_dict) != 9) | (set(input_dict.keys()) != set(list_dict_keys)):
+    if (len(input_dict) != 8) | (set(input_dict.keys()) != set(list_dict_keys)):
         raise ValueError("Process dictionary has incorrect format")
 
     return None
@@ -118,10 +134,16 @@ def read_handling_data(input_dir):
     output_dict["one_letter_code_data"] = pd.read_csv(
         f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
     )
-    output_dict["polypeptide_add_remove_data"] = pd.read_csv(
+    df_add_remove_polypeptide_data = pd.read_csv(
         f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
         keep_default_na=False,
     )
+    output_dict["polypeptide_add_data"] = df_add_remove_polypeptide_data[
+        df_add_remove_polypeptide_data["add_or_remove"] == "add"
+    ]
+    output_dict["polypeptide_rm_data"] = df_add_remove_polypeptide_data[
+        df_add_remove_polypeptide_data["add_or_remove"] == "remove"
+    ]
     output_dict["split_data"] = pd.read_csv(
         f"{input_dir}/ccds_to_split.csv", keep_default_na=False
     )
@@ -152,10 +174,10 @@ def link_review_df_to_df_links_to_remove(input_df):
     output_df = output_df[cols_to_keep]
     output_df = output_df.rename(
         columns={
-            "res_ccd_id": "ccd_id_1",
-            "res_atom_id": "atom_id_1",
-            "mod_ccd_id": "ccd_id_2",
-            "mod_atom_id": "atom_id_2",
+            "mod_ccd_id": "ccd_id_1",
+            "mod_atom_id": "atom_id_1",
+            "res_ccd_id": "ccd_id_2",
+            "res_atom_id": "atom_id_2",
         }
     )
 
@@ -179,6 +201,10 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     output_dir = "data/updated_mmcif_files"
     log_dir = "data/logs"
 
+    # Output log files
+    summary_log_file = f"{log_dir}/summary_log.csv"
+    rm_struct_conns_log_path = f"{log_dir}/rm_struct_conns_log.csv"
+
     # un-rel statuses to include
     unrel_status_to_handle = [
         "AUCO",
@@ -197,7 +223,6 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         "rm_struct_conns": "has_struct_conns_likely_to_remove",
         "reparent": "has_ccds_to_reparent",
         "update_one_letter_code": "has_ccds_with_one_letter_code_change",
-        "rename": "has_ccds_to_rename",
         "add_to_polymer": "has_ccds_to_add_to_polypeptide",
         "rm_from_polymer": "has_ccds_to_remove_from_polypeptide",
         "split": "has_ccds_to_split",
@@ -222,7 +247,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
     # Get full list of entries held at site using SQL along with their REL status
     print("\nObtaining site entries\n######################")
-    sql_entries = WfDbApi().runSelectSQL(query_get_all_site_entries)
+    sql_entries = WfDbApi().runSelectSQL(query_all_site_entries)
     df_site_entries = pd.DataFrame(
         sql_entries,
         columns=["dep_id", "status_code"],
@@ -251,8 +276,6 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         "ccds_to_add_to_polypeptide",
         "has_ccds_to_remove_from_polypeptide",
         "ccds_to_remove_from_polypeptide",
-        "has_ccds_to_rename",
-        "ccds_to_rename",
         "has_ccds_to_reparent",
         "ccds_to_reparent",
         "has_ccds_with_one_letter_code_change",
@@ -269,10 +292,12 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     )
 
     # Populate unrel DF rows
-    # REQUIRES A COMPLEX FUNCTION TO DO THIS
+    df_unrel_entries = populate_unrel_rows(
+        df_unrel_entries, handling_data_dict, unrel_status_to_handle
+    )
 
-    # Join rel and unrel DFs (!!!!UNCOMMENT WHEN UNREL ROWS COMPLETELY FILLED!!!!)
-    # df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
+    # Join rel and unrel DFs
+    df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
     df_entries = df_entries.reset_index(drop=True)
 
     # Drop rows with processes not run this week
@@ -294,7 +319,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
         # Set variables
         dep_id = row["dep_id"]
-        local_model_path = f"{output_dir}/{dep_id}.cif"
+        local_model_path = f"{output_dir}/{dep_id}_MMCIF.cif.NEW"
 
         # Write mmCIF to local folder
         cif = mmcifHandling(depID=dep_id)
@@ -304,23 +329,44 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         cif.parse_mmcif()
         cif.write_mmcif()
 
+        # Create template summary log row for entry
+        new_log_row = pd.DataFrame(
+            {
+                "dep_id": [dep_id],
+                "struct_conns_removed": ["N"],
+                "ccds_split": ["N"],
+                "ccds_merged": ["N"],
+                "ccds_replaced": ["N"],
+                "ccds_added_to_polymer": ["N"],
+                "ccds_removed_from_polymer": ["N"],
+                "ccds_reparented": ["N"],
+                "ccds_one_letter_code_updated": ["N"],
+                "mmcif_updated": ["N"],
+                "prds_updated": ["N"],
+                "nmr_files_updated": ["N"],
+                "str_updated": ["N"],
+                "cs_updated": ["N"],
+                "mr_updated": ["N"],
+            }
+        )
+
         if "rm_struct_conns" in processes_to_run:
-            remove_struct_conns.run(
+            link_removed = remove_struct_conns.run(
                 handling_data_dict["links_to_remove_data"],
                 dep_id,
                 local_model_path,
                 local_model_path,
-                f"{log_dir}/rm_struct_conns_log.csv",
+                rm_struct_conns_log_path,
             )
+
+            new_log_row.loc[
+                new_log_row["dep_id"] == dep_id, "struct_conns_removed"
+            ] = "Y" if link_removed else "N"
 
         # if "reparent" in processes_to_run:
         #     pass
         #
         # if "update_one_letter_code" in processes_to_run:
-        #     pass
-        #
-        # # No processes required for renaming
-        # if "rename" in processes_to_run:
         #     pass
         #
         # if "add_to_polymer" in processes_to_run:
@@ -338,6 +384,21 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         # if "replace" in processes_to_run:
         #     pass
 
+        # If entry has NMR files
+        #     pass
+        #     In the log it needs to note which files have been updated (CS/STR/MR etc)
+
+        # If entry has PRD files
+        #     In the log it needs to note if the PRD files have been updated and what
+        #     Their IDs are
+
+        # Log if mmCIF file updated
+        if (new_log_row.iloc[:, 1:9] == 'Y').values.any():
+            new_log_row.loc[:, "mmcif_updated"] = "Y"
+
+        # Write log row to disk
+        new_log_row.to_csv(summary_log_file, mode="a", index=False, header=False)
+
 
 if __name__ == "__main__":
     cmd_parser = argparse.ArgumentParser()
@@ -346,7 +407,6 @@ if __name__ == "__main__":
         "rm_struct_conns",
         "reparent",
         "update_one_letter_code",
-        "rename",
         "add_to_polymer",
         "rm_from_polymer",
         "split",
