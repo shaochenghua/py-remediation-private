@@ -81,10 +81,11 @@ def gen_split_mapping_cifs(cICommon, map_path, output_path):
         in_seq_1 = row["in_seq_1"]
         in_seq_2 = row["in_seq_2"]
 
+        # Identify row to map to (excluding map number)
         df_atom_map = df_atom_mappings[
-            df_atom_mappings["mapping_id"]
+            df_atom_mappings["mapping_id"].str.split("_", n=1).str[1]
             == f"{merged_ccd_id}_to_{split_ccd_id_1}_{split_ccd_id_2}"
-        ]
+            ]
 
         # Read CCD to split
         ccd_path = get_ccd_path(row["ccd_id_to_split"], cICommon)

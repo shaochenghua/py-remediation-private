@@ -136,3 +136,23 @@ def get_nonpoly_asym_ids(mmcif_obj):
     nonpoly_struct_asym_list = df_nonpoly_struct_asym['id'].unique().tolist()
 
     return nonpoly_struct_asym_list
+
+
+def get_pdb_id(mmcif_obj):
+    """From a parsed mmCIF obj, get the PDB ID
+
+    Args:
+        mmcif_obj (mmcif.mmcifHandling): CIF object
+
+    Returns:
+        str: PDB ID
+
+    """
+
+    database_2 = mmcif_obj.get_category_list_of_dictionaries("database_2", False)
+    pdb_id = ""
+    for row in database_2:
+        if row["database_id"] == "PDB":
+            pdb_id = row["database_code"]
+
+    return pdb_id

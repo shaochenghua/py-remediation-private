@@ -211,9 +211,7 @@ def update_entry(cif, link_list, output_path):
 
 
 def run(links_df, dep_id, input_path, output_path, log_path):
-    """Process PDB entries to remove links.
-
-    Method that will process all entry files that need links removed.
+    """Process PDB entry to remove links.
 
     Args:
         links_df (pd.DataFrame): DF containing links that need removing.

@@ -65,18 +65,24 @@ TODO:
 - Maybe we should be deleting any of the files where no changes were made
   (entry/MR/CS/STR)
 
+
+- Rename logs to summaries and change all file names
 """
 
 import argparse
+import os
 import sys
+from ast import literal_eval
 
 import pandas as pd
+from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
+from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
 # Local import
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
-from remediation.utils.fixes import remove_struct_conns
+from remediation.utils.fixes import remove_struct_conns, split_ccds_in_entry
 from find_unrel_entry_data import populate_unrel_rows
 
 query_all_site_entries = """
@@ -195,15 +201,17 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         None
     """
 
-    # Load config
-
-    # Output dir
+    # Change to output directory
     output_dir = "data/updated_mmcif_files"
-    log_dir = "data/logs"
+    os.chdir(output_dir)
+    mapping_path = "../mappings"
+    log_dir = "../logs"
+
 
     # Output log files
     summary_log_file = f"{log_dir}/summary_log.csv"
     rm_struct_conns_log_path = f"{log_dir}/rm_struct_conns_log.csv"
+    split_log_path = f"{log_dir}/split_log.csv"
 
     # un-rel statuses to include
     unrel_status_to_handle = [
@@ -234,7 +242,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     check_input_dict_format(list(map_arg_keys_with_csv_cols.keys()), processes_dict)
 
     # Read and parse input datasets
-    input_dir = "data/input_datasets"
+    input_dir = "../input_datasets"
 
     df_entries = pd.read_csv(
         f"{input_dir}/ptm_remediation_list_of_affected_entries.csv",
@@ -315,22 +323,23 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     print(f"{len(df_entries)} entries being fixed by the script\n")
 
     for _, row in df_entries.iterrows():
+
         print(f"Running fixes for {row['dep_id']}")
 
         # Set variables
         dep_id = row["dep_id"]
-        local_model_path = f"{output_dir}/{dep_id}_MMCIF.cif.NEW"
+        mmcif_file_name = f"{dep_id}_MMCIF.cif.NEW"
 
         # Write mmCIF to local folder
         cif = mmcifHandling(depID=dep_id)
         latest_model_path = cif.get_latest_model()
         cif.set_input_mmcif(latest_model_path)
-        cif.set_output_mmcif(local_model_path)
+        cif.set_output_mmcif(mmcif_file_name)
         cif.parse_mmcif()
         cif.write_mmcif()
 
         # Create template summary log row for entry
-        new_log_row = pd.DataFrame(
+        log_row = pd.DataFrame(
             {
                 "dep_id": [dep_id],
                 "struct_conns_removed": ["N"],
@@ -354,13 +363,13 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
             link_removed = remove_struct_conns.run(
                 handling_data_dict["links_to_remove_data"],
                 dep_id,
-                local_model_path,
-                local_model_path,
+                mmcif_file_name,
+                mmcif_file_name,
                 rm_struct_conns_log_path,
             )
 
-            new_log_row.loc[
-                new_log_row["dep_id"] == dep_id, "struct_conns_removed"
+            log_row.loc[
+                log_row["dep_id"] == dep_id, "struct_conns_removed"
             ] = "Y" if link_removed else "N"
 
         # if "reparent" in processes_to_run:
@@ -375,9 +384,24 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         # if "rm_from_polymer" in processes_to_run:
         #     pass
         #
-        # if "split" in processes_to_run:
-        #     pass
-        #
+
+        if "split" in processes_to_run:
+            ccds_to_split = literal_eval(row["ccds_to_split"])
+
+            ccds_split = split_ccds_in_entry.run(
+                handling_data_dict["split_data"],
+                dep_id,
+                ccds_to_split,
+                mapping_path,
+                mmcif_file_name,
+                mmcif_file_name,
+                split_log_path
+            )
+
+            log_row.loc[
+                log_row["dep_id"] == dep_id, "ccds_split"
+            ] = "Y" if ccds_split else "N"
+
         # if "merge" in processes_to_run:
         #     pass
         #
@@ -393,11 +417,11 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         #     Their IDs are
 
         # Log if mmCIF file updated
-        if (new_log_row.iloc[:, 1:9] == 'Y').values.any():
-            new_log_row.loc[:, "mmcif_updated"] = "Y"
+        if (log_row.iloc[:, 1:9] == 'Y').values.any():
+            log_row.loc[:, "mmcif_updated"] = "Y"
 
         # Write log row to disk
-        new_log_row.to_csv(summary_log_file, mode="a", index=False, header=False)
+        log_row.to_csv(summary_log_file, mode="a", index=False, header=False)
 
 
 if __name__ == "__main__":
