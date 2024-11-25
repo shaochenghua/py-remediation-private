@@ -32,7 +32,6 @@ to go through only the rows where the entry ID is mentioned.
 
 - Change all the file paths to make it read/write to more separated folders
 
-
 - It is essential to know what the 1st value of both the inst_id is. What does 1 mean?
     - Changing it doesn't seem to affect the results but I'm sure it does something
     - It can't be blank but it can be anything, including 1, 2, X etc.
@@ -47,6 +46,9 @@ to go through only the rows where the entry ID is mentioned.
     -https://rcsbpdb.atlassian.net/wiki/spaces/wwpdbproject/pages/2322628643/Running+Annotation+Processes+From+Command+Line
 
 
+- Not sure if the log path argument is needed, this depends on if logging for the
+manually handled categories is needed. If it is not then remove this as a function a
+argument
 """
 
 import os
