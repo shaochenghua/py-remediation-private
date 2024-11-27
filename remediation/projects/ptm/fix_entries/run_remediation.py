@@ -44,6 +44,8 @@ X Do a for loop through each entry row
 
 TODO:
 
+- Uncomment out the mapping file checks when the mappings are ready
+
 - Not all of the columns are populated correctly:
     NOT SURE - split - 56 Y, 9948 N
     NOT SURE - merge - 648 Y, 9356 N
@@ -82,7 +84,12 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 # Local import
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
-from remediation.utils.fixes import remove_struct_conns, split_ccds_in_entry
+from remediation.utils.fixes import (
+    remove_struct_conns,
+    split_ccds_in_entry,
+    replace_ccds_in_entry,
+    reparent_ccds_in_entry,
+)
 from find_unrel_entry_data import populate_unrel_rows
 
 query_all_site_entries = """
@@ -153,14 +160,123 @@ def read_handling_data(input_dir):
     output_dict["split_data"] = pd.read_csv(
         f"{input_dir}/ccds_to_split.csv", keep_default_na=False
     )
+    output_dict["split_atom_mappings"] = pd.read_csv(
+        f"{input_dir}/split_mapping.csv", keep_default_na=False
+    )
     output_dict["merge_data"] = pd.read_csv(
         f"{input_dir}/ccds_to_merge.csv", keep_default_na=False
+    )
+    output_dict["merge_atom_mappings"] = pd.read_csv(
+        f"{input_dir}/merge_mapping.csv", keep_default_na=False
     )
     output_dict["replace_data"] = pd.read_csv(
         f"{input_dir}/ccds_to_replace.csv", keep_default_na=False
     )
+    output_dict["replace_atom_mappings"] = pd.read_csv(
+        f"{input_dir}/replace_mapping.csv", keep_default_na=False
+    )
 
     return output_dict
+
+
+def check_all_required_atom_mappings_exist(handling_data_dict, processes_dict):
+    """For processes being run, check that the required atom mappings exist
+
+    This is done just for the processes being run
+
+    Args:
+        handling_data_dict (dict): Dictionary of pandas DFs containing all the data
+                                   required for processing entries
+        processes_dict (dict): Dict detailing which processes to run check on
+
+    Returns:
+        None
+
+    """
+
+    missing_split_mapping_ids = []
+    missing_merge_mapping_ids = []
+    missing_replace_mapping_ids = []
+
+    if processes_dict["split"]:
+        split_df = handling_data_dict["split_data"].copy()
+
+        expected_mapping_ids = set(
+            (
+                (split_df.index + 1).astype(str)
+                + "_"
+                + split_df["ccd_id_to_split"]
+                + "_to_"
+                + split_df["ccd_id_split_1"]
+                + "_"
+                + split_df["ccd_id_split_2"]
+            ).tolist()
+        )
+
+        existing_mapping_ids = set(
+            handling_data_dict["split_atom_mappings"]["mapping_id"].tolist()
+        )
+
+        missing_split_mapping_ids = sorted(
+            list(expected_mapping_ids - existing_mapping_ids)
+        )
+
+    if processes_dict["merge"]:
+        merge_df = handling_data_dict["merge_data"].copy()
+
+        expected_mapping_ids = set(
+            (
+                (merge_df.index + 1).astype(str)
+                + "_"
+                + merge_df["ccd_id_to_merge"]
+                + "_to_"
+                + merge_df["ccd_id_to_merge_with"]
+                + "_"
+                + merge_df["ccd_id_merged"]
+            ).tolist()
+        )
+
+        existing_mapping_ids = set(
+            handling_data_dict["merge_atom_mappings"]["mapping_id"].tolist()
+        )
+
+        missing_merge_mapping_ids = sorted(
+            list(expected_mapping_ids - existing_mapping_ids)
+        )
+
+    if processes_dict["replace"]:
+        replace_df = handling_data_dict["replace_data"].copy()
+
+        expected_mapping_ids = set(
+            (
+                (replace_df.index + 1).astype(str)
+                + "_"
+                + replace_df["ccd_id_to_replace"]
+                + "_to_"
+                + replace_df["ccd_id_new"]
+            ).tolist()
+        )
+
+        existing_mapping_ids = set(
+            handling_data_dict["replace_atom_mappings"]["mapping_id"].tolist()
+        )
+
+        missing_replace_mapping_ids = sorted(
+            list(expected_mapping_ids - existing_mapping_ids)
+        )
+
+    if (
+        missing_split_mapping_ids
+        or missing_merge_mapping_ids
+        or missing_replace_mapping_ids
+    ):
+        print(
+            f"Error: Missing atom mappings required for processes:\n"
+            f"Missing split atom mappings: {missing_split_mapping_ids}\n"
+            f"Missing merge atom mappings: {missing_merge_mapping_ids}\n"
+            f"Missing replace atom mappings: {missing_replace_mapping_ids}\n"
+        )
+        sys.exit(1)
 
 
 def link_review_df_to_df_links_to_remove(input_df):
@@ -204,14 +320,17 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     # Change to output directory
     output_dir = "data/updated_mmcif_files"
     os.chdir(output_dir)
+
+    # Input paths
     mapping_path = "../mappings"
     log_dir = "../logs"
-
 
     # Output log files
     summary_log_file = f"{log_dir}/summary_log.csv"
     rm_struct_conns_log_path = f"{log_dir}/rm_struct_conns_log.csv"
     split_log_path = f"{log_dir}/split_log.csv"
+    merge_log_path = f"{log_dir}/merge_log.csv"
+    replace_log_path = f"{log_dir}/replace_log.csv"
 
     # un-rel statuses to include
     unrel_status_to_handle = [
@@ -252,6 +371,9 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
     # Load all input handling data into dict of DFs
     handling_data_dict = read_handling_data(input_dir)
+
+    # Check the atom mappings are complete for the process being run
+    # check_all_required_atom_mappings_exist(handling_data_dict, processes_dict)
 
     # Get full list of entries held at site using SQL along with their REL status
     print("\nObtaining site entries\n######################")
@@ -323,7 +445,6 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     print(f"{len(df_entries)} entries being fixed by the script\n")
 
     for _, row in df_entries.iterrows():
-
         print(f"Running fixes for {row['dep_id']}")
 
         # Set variables
@@ -359,7 +480,9 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
             }
         )
 
-        if "rm_struct_conns" in processes_to_run:
+        if ("rm_struct_conns" in processes_to_run) and (
+            row["has_struct_conns_likely_to_remove"] == "Y"
+        ):
             link_removed = remove_struct_conns.run(
                 handling_data_dict["links_to_remove_data"],
                 dep_id,
@@ -368,16 +491,32 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
                 rm_struct_conns_log_path,
             )
 
-            log_row.loc[
-                log_row["dep_id"] == dep_id, "struct_conns_removed"
-            ] = "Y" if link_removed else "N"
+            log_row.loc[log_row["dep_id"] == dep_id, "struct_conns_removed"] = (
+                "Y" if link_removed else "N"
+            )
 
-        # if "reparent" in processes_to_run:
-        #     pass
-        #
-        # if "update_one_letter_code" in processes_to_run:
-        #     pass
-        #
+        if ("reparent" in processes_to_run) and (row["has_ccds_to_reparent"] == "Y"):
+            ccds_reparented = reparent_ccds_in_entry.run(
+                mmcif_file_name,
+                mmcif_file_name,
+            )
+
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_reparented"] = (
+                "Y" if ccds_reparented else "N"
+            )
+
+        if ("update_one_letter_code" in processes_to_run) and (
+            row["has_ccds_with_one_letter_code_change"] == "Y"
+        ):
+            ccds_one_letter_code_updated = reparent_ccds_in_entry.run(
+                mmcif_file_name,
+                mmcif_file_name,
+            )
+
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_one_letter_code_updated"] = (
+                "Y" if ccds_one_letter_code_updated else "N"
+            )
+
         # if "add_to_polymer" in processes_to_run:
         #     pass
         #
@@ -385,7 +524,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         #     pass
         #
 
-        if "split" in processes_to_run:
+        if ("split" in processes_to_run) and (row["has_ccds_to_split"] == "Y"):
             ccds_to_split = literal_eval(row["ccds_to_split"])
 
             ccds_split = split_ccds_in_entry.run(
@@ -395,18 +534,32 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
                 mapping_path,
                 mmcif_file_name,
                 mmcif_file_name,
-                split_log_path
+                split_log_path,
             )
 
-            log_row.loc[
-                log_row["dep_id"] == dep_id, "ccds_split"
-            ] = "Y" if ccds_split else "N"
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_split"] = (
+                "Y" if ccds_split else "N"
+            )
 
-        # if "merge" in processes_to_run:
+        # if ("merge" in processes_to_run) and (row["has_ccds_to_merge"] == "Y"):
         #     pass
-        #
-        # if "replace" in processes_to_run:
-        #     pass
+
+        if ("replace" in processes_to_run) and (row["has_ccds_to_replace"] == "Y"):
+            ccds_to_replace = literal_eval(row["ccds_to_replace"])
+
+            ccds_replaced = replace_ccds_in_entry.run(
+                handling_data_dict["replace_data"],
+                dep_id,
+                ccds_to_replace,
+                handling_data_dict["replace_atom_mappings"],
+                mmcif_file_name,
+                mmcif_file_name,
+                replace_log_path,
+            )
+
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_replaced"] = (
+                "Y" if ccds_replaced else "N"
+            )
 
         # If entry has NMR files
         #     pass
@@ -417,7 +570,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         #     Their IDs are
 
         # Log if mmCIF file updated
-        if (log_row.iloc[:, 1:9] == 'Y').values.any():
+        if (log_row.iloc[:, 1:9] == "Y").values.any():
             log_row.loc[:, "mmcif_updated"] = "Y"
 
         # Write log row to disk

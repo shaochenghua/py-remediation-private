@@ -27,6 +27,8 @@ from wwpdb.utils.config.ConfigInfo import getSiteId
 def run_ann_pack_tool(tool_name, input_model_path, output_model_path, log_path=""):
     """Run annotation pack tool using RCSBDpUtility
 
+    If the process fails then the script stops and an error is printed
+
     Args:
         tool_name (str): Tool name in RCSBDpUtility
         input_model_path (str): Relative path to input model
@@ -40,7 +42,13 @@ def run_ann_pack_tool(tool_name, input_model_path, output_model_path, log_path="
 
     dp = RcsbDpUtility(tmpPath=".", siteId=getSiteId(), verbose=True, log=sys.stderr)
     dp.imp(input_model_path)
-    dp.op(tool_name)
+    result = dp.op(tool_name)
+
+    if result != 0:
+        print(
+            f"Error: {tool_name} failed running on {input_model_path}"
+        )
+        sys.exit(1)
 
     if log_path:
         dp.expLog(log_path)
@@ -61,7 +69,9 @@ def run_struct_conn_gen(input_model_path, output_model_path, log_path=""):
         None
     """
 
-    run_ann_pack_tool("annot-link_ssbond", input_model_path, output_model_path)
+    run_ann_pack_tool(
+        "annot-link_ssbond", input_model_path, output_model_path, log_path
+    )
 
 
 def run_geometry_update(input_model_path, output_model_path, log_path=""):
@@ -77,7 +87,9 @@ def run_geometry_update(input_model_path, output_model_path, log_path=""):
 
     """
 
-    run_ann_pack_tool("annot-validate-geometry", input_model_path, output_model_path)
+    run_ann_pack_tool(
+        "annot-validate-geometry", input_model_path, output_model_path, log_path
+    )
 
 
 def run_solvent_update(input_model_path, output_model_path, log_path=""):
@@ -93,7 +105,9 @@ def run_solvent_update(input_model_path, output_model_path, log_path=""):
 
     """
 
-    run_ann_pack_tool("annot-reposition-solvent", input_model_path, output_model_path)
+    run_ann_pack_tool(
+        "annot-reposition-solvent", input_model_path, output_model_path, log_path
+    )
 
 
 def run_distant_solvent_update(input_model_path, output_model_path, log_path=""):
@@ -109,7 +123,9 @@ def run_distant_solvent_update(input_model_path, output_model_path, log_path="")
 
     """
 
-    run_ann_pack_tool("annot-distant-solvent", input_model_path, output_model_path)
+    run_ann_pack_tool(
+        "annot-distant-solvent", input_model_path, output_model_path, log_path
+    )
 
 
 def run_secondary_structure_update(input_model_path, output_model_path, log_path=""):
@@ -125,7 +141,9 @@ def run_secondary_structure_update(input_model_path, output_model_path, log_path
 
     """
 
-    run_ann_pack_tool("annot-secondary-structure", input_model_path, output_model_path)
+    run_ann_pack_tool(
+        "annot-secondary-structure", input_model_path, output_model_path, log_path
+    )
 
 
 def run_base_pair_info(input_model_path, output_model_path, log_path=""):
@@ -141,7 +159,27 @@ def run_base_pair_info(input_model_path, output_model_path, log_path=""):
 
     """
 
-    run_ann_pack_tool("annot-base-pair-info", input_model_path, output_model_path)
+    run_ann_pack_tool(
+        "annot-base-pair-info", input_model_path, output_model_path, log_path
+    )
+
+
+def run_maxit_cif2cif(input_model_path, output_model_path):
+    """Update cif model file using Maxit
+
+    This can be used to update categories such as
+
+    Args:
+        input_model_path (str): Relative path to input model
+        output_model_path (str): Output model path
+        log_path (str): Path to output log location (if empty don't create log file)
+
+    Returns:
+        None
+
+    """
+
+    run_ann_pack_tool("cif2cif", input_model_path, output_model_path)
 
 
 def run_split(
@@ -258,12 +296,12 @@ def run_split(
             sys.exit(1)
 
     # Run ann_pack tools to update other categories
-    run_struct_conn_gen(input_model_path, output_model_path)
-    run_geometry_update(input_model_path, output_model_path)
-    run_solvent_update(input_model_path, output_model_path)
-    run_distant_solvent_update(input_model_path, output_model_path)
-    run_secondary_structure_update(input_model_path, output_model_path)
-    run_base_pair_info(input_model_path, output_model_path)
+    run_struct_conn_gen(output_model_path, output_model_path)
+    run_geometry_update(output_model_path, output_model_path)
+    run_solvent_update(output_model_path, output_model_path)
+    run_distant_solvent_update(output_model_path, output_model_path)
+    run_secondary_structure_update(output_model_path, output_model_path)
+    run_base_pair_info(output_model_path, output_model_path)
 
     # Here run SeqMod to update struct_ref_seq_dif and other categories
 
@@ -307,7 +345,7 @@ def run_merge(
 
 
 def run_replace(
-    annot_pack_path, dep_id, input_entry_path, output_entry_path, mappings_template
+    annot_pack_path, dep_id, input_model_path, output_model_path, mappings_template
 ):
     """Within a PDB entry all instances of 1 CCD with another CCD
 
@@ -316,8 +354,8 @@ def run_replace(
     Args:
         annot_pack_path (str): Annotation pack absolute path
         dep_id (str): Dep ID
-        input_entry_path (str): PDB entry to remediate relative path
-        output_entry_path (str): Output path for PDB entry
+        input_model_path (str): PDB entry to remediate relative path
+        output_model_path (str): Output path for PDB entry
         mapping_template (str): Path for mapping template in .cif format
 
     Returns:
@@ -327,14 +365,14 @@ def run_replace(
 
     update_instance_cmd = (
         f"{annot_pack_path}/bin/updateInstance",
-        f"-i",
-        "{input_entry_path}",
-        f"-o",
-        "{output_entry_path}",
-        f"-assign",
-        "{mappings_template}",
-        f"-log",
-        "replace_{dep_id}_updateInstance.log",
+        "-i",
+        f"{input_model_path}",
+        "-o",
+        f"{output_model_path}",
+        "-assign",
+        f"{mappings_template}",
+        "-log",
+        f"replace_{dep_id}_updateInstance.log",
     )
 
     # Run command and return errors
@@ -354,3 +392,13 @@ def run_replace(
             f"{' '.join(update_instance_cmd)}"
         )
         sys.exit(1)
+
+    # Run ann_pack tools to update other categories
+    run_struct_conn_gen(output_model_path, output_model_path)
+    run_geometry_update(output_model_path, output_model_path)
+    run_solvent_update(output_model_path, output_model_path)
+    run_distant_solvent_update(output_model_path, output_model_path)
+    run_secondary_structure_update(output_model_path, output_model_path)
+    run_base_pair_info(output_model_path, output_model_path)
+
+    # Then run SeqMod to update struct_ref_seq_dif and other categories

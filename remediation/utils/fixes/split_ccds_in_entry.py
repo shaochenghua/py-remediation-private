@@ -6,12 +6,15 @@ BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASE
 ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
 THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
 
+
+Not sure if the log path argument is needed, this depends on if logging for the
+manually handled categories is needed. If it is not then remove this as a function a
+argument
 """
 
 import os
 import pandas as pd
 import sys
-from ast import literal_eval
 
 from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
@@ -25,42 +28,7 @@ from remediation.utils.parse import (
     get_pdb_id,
 )
 from remediation.utils.ann_pack import run_split
-
-
-def filter_split_data_by_entries(split_df, pdb_id, ccds_to_split):
-    """Filter split dataset by if
-
-    Rows are kept if the row runs on all entries containing the CCD or if the row
-    specifically names an entry to run the split on
-
-    Args:
-        split_df (pd.DataFrame): DF containing CCDs to split
-        pdb_id (str): PDB ID
-        ccds_to_split (list): List of CCDs to split in entry
-
-    Returns:
-        pd.DataFrame: filtered split_df
-
-    """
-
-    split_df = split_df[split_df["ccd_id_to_split"].isin(ccds_to_split)]
-
-    # Handle entry specific rows
-    entry_specific_split_df = split_df[split_df["entries_affected"] != "all"].copy()
-    entry_specific_split_df["entries_affected"] = (
-        entry_specific_split_df["entries_affected"].str.strip("[]").str.split(",")
-    )
-    entry_specific_split_df = entry_specific_split_df[
-        entry_specific_split_df["entries_affected"].apply(lambda lst: pdb_id in lst)
-    ]
-
-    # Handle generic rows
-    split_df = split_df[split_df["entries_affected"] == "all"]
-
-    # Join entry-specific and generic rows
-    split_df = pd.concat([split_df, entry_specific_split_df], ignore_index=True)
-
-    return split_df
+from remediation.utils.fixes.data_handling import filter_df_by_ccds_and_entries
 
 
 def run(
@@ -99,7 +67,7 @@ def run(
 
     # Read mmCIF
     mmcif_obj = mmcifHandling("")
-    mmcif_obj.set_input_mmcif(output_path)
+    mmcif_obj.set_input_mmcif(input_path)
     mmcif_obj.parse_mmcif()
 
     # Get mmCIF values
@@ -108,7 +76,9 @@ def run(
     df_atom_site = mmcif_category_to_df(mmcif_obj, "atom_site")
 
     # Filter split DF by the entries affected column
-    split_df = filter_split_data_by_entries(split_df, pdb_id, ccds_to_split)
+    split_df = filter_df_by_ccds_and_entries(
+        split_df, pdb_id, ccds_to_split, "ccd_id_to_split"
+    )
 
     for index, row in split_df.iterrows():
         # Assign mapping template

@@ -4,6 +4,10 @@ Dict and misc checks are performed. Only new misc check warnings/errors
 are written to disc.
 
 This is based on the script py-wwpdb_scripts/wwpdb/scripts/run_v5_checks.py
+
+TODO:
+
+NEED TO RUN A CHECK THAT THE PCM DATA IS CORRECT AND UPDATED
 """
 
 import argparse
