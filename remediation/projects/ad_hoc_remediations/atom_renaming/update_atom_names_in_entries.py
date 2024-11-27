@@ -382,7 +382,6 @@ def run():
         "HPUB",
         "REFI",
         "WAIT",
-        "POLC",
         "PROC",
         "REPL",
     ]

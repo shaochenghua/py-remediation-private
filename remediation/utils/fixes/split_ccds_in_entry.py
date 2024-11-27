@@ -36,6 +36,9 @@ def run(
 ):
     """Process PDB entry to split CCDs
 
+    Requires env variables to be set before running. These can be set by running
+    remediation.utils.ann_pack.set_ann_pack_variables
+
     Args:
         split_df (pd.DataFrame): DF containing CCDs to split
         dep_id (str): Dep_ID of entry to split entries in
@@ -123,7 +126,7 @@ def run(
         # Run split for each instance of residue to split
         for resid_details in resid_details_list:
             run_split(
-                annot_pack_path,
+                os.environ.get("RCSBROOT"),
                 dep_id,
                 input_path,
                 output_path,

@@ -20,8 +20,30 @@ import os
 import subprocess
 import sys
 
+from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
+from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 from wwpdb.utils.dp.RcsbDpUtility import RcsbDpUtility
-from wwpdb.utils.config.ConfigInfo import getSiteId
+
+
+def set_ann_pack_variables():
+    """Set env variables required to run annotation pack tools
+
+    Returns:
+        None
+
+    """
+
+    cI = ConfigInfo(getSiteId())
+    cICommon = ConfigInfoAppCommon(getSiteId())
+
+    site_pack_path = cI.get("SITE_PACKAGES_PATH")
+    pdb2glycan_path = f"{site_pack_path}/pdb2glycan/bin/PDB2Glycan"
+
+    # Set env variables
+    os.environ["RCSBROOT"] = cI.get("SITE_ANNOT_TOOLS_PATH")
+    os.environ["COMP_PATH"] = cICommon.get_site_cc_cvs_path()
+    os.environ["PRD_PATH"] = cICommon.get_site_prd_cvs_path()
+    os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
 
 def run_ann_pack_tool(tool_name, input_model_path, output_model_path, log_path=""):
