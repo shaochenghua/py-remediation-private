@@ -90,7 +90,6 @@ from remediation.utils.fixes import (
     replace_ccds_in_entry,
     reparent_ccds_in_entry,
 )
-from remediation.utils.ann_pack import set_ann_pack_variables
 from find_unrel_entry_data import populate_unrel_rows
 
 query_all_site_entries = """
@@ -317,9 +316,6 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     Returns:
         None
     """
-
-    # Set ann_pack env variables
-    set_ann_pack_variables()
 
     # Change to output directory
     output_dir = "data/updated_mmcif_files"

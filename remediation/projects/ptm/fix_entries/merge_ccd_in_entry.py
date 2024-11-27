@@ -608,9 +608,6 @@ def get_temporary_merge_files(pdb_cif, links_to_merge, mapping_file_df, cICommon
 def run_merge_on_entry(depID, output_file_path, CCD_to_merge, mapping_file_path, ccds_to_merge_file_path):
     """Run merge script on entry.
 
-    Requires env variables to be set before running. These can be set by running
-    remediation.utils.ann_pack.set_ann_pack_variables
-
     Args:
         depID (str): PDB entry depID.
         output_file_path (str): Path to where output files will be saved.
@@ -626,7 +623,20 @@ def run_merge_on_entry(depID, output_file_path, CCD_to_merge, mapping_file_path,
 
     print(f'\n### {depID} - {CCD_to_merge}')
 
+    ### Obtain env variables
+    cI = ConfigInfo(getSiteId())
     cICommon = ConfigInfoAppCommon(getSiteId())
+    annot_pack_path = cI.get("SITE_ANNOT_TOOLS_PATH")
+    site_pack_path = cI.get("SITE_PACKAGES_PATH")
+    pdb2glycan_path = f"{site_pack_path}/pdb2glycan/bin/PDB2Glycan"
+    cc_path = cICommon.get_site_cc_cvs_path()
+    prd_path = cICommon.get_site_prd_cvs_path()
+
+    # Set env variables
+    os.environ["RCSBROOT"] = annot_pack_path
+    os.environ["COMP_PATH"] = cc_path
+    os.environ["PRD_PATH"] = prd_path
+    os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
     ### Get mapping file
     mapping_file_df = open_mapping_file(mapping_file_path)
@@ -688,7 +698,7 @@ def run_merge_on_entry(depID, output_file_path, CCD_to_merge, mapping_file_path,
 
     # Command to be run
     update_entry_cmd = (
-        f"{os.environ.get('RCSBROOT')}/bin/UpdateEntry -input {latest_file_path} -output {new_file_name}"
+        f"{annot_pack_path}/bin/UpdateEntry -input {latest_file_path} -output {new_file_name}"
     )
 
     for temp_file in temp_file_list:

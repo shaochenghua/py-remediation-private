@@ -346,9 +346,6 @@ def add_ccd_to_polymer(PDB_path, CCD_id, target_flag):
 
     Main function that runs merge command for a given entry
 
-    Requires env variables to be set before running. These can be set by running
-    remediation.utils.ann_pack.set_ann_pack_variables
-
     Args:
        PDB_path (str): Path to model CIF file.
        CCD_id (str): CCD id for residue that needs to be merged to polymer sequence.
@@ -409,11 +406,22 @@ def add_ccd_to_polymer(PDB_path, CCD_id, target_flag):
     # Get group_arg_str for all links found
     group_arg_str = get_group_arg_str(links_to_process, target_flag)
 
+    ### Obtain env variables
+    cI = ConfigInfo(getSiteId())
+    cICommon = ConfigInfoAppCommon(getSiteId())
+
+    annot_pack_path = cI.get("SITE_ANNOT_TOOLS_PATH")
+    cc_path = cICommon.get_site_cc_cvs_path()
+
+    # Set env variables
+    os.environ["RCSBROOT"] = annot_pack_path
+    os.environ["COMP_PATH"] = cc_path
+
     # Cif file output name
     output_name = f'{PDB_path[:-4]}_V2.cif'
 
     # get merge command
-    command = f'{os.environ.get("RCSBROOT")}/bin/MergePolymer -input {PDB_path} -output {output_name}{group_arg_str}'
+    command = f'{annot_pack_path}/bin/MergePolymer -input {PDB_path} -output {output_name}{group_arg_str}'
 
     os.system(command)
 
