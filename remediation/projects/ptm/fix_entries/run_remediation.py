@@ -194,14 +194,17 @@ def check_all_required_atom_mappings_exist(handling_data_dict, processes_dict):
 
     """
 
-    missing_split_mapping_ids = []
-    missing_merge_mapping_ids = []
-    missing_replace_mapping_ids = []
+    error = False
+    error_message = f"Error: Missing atom mappings required for processes:\n"
+
+    missing_split_ids = []
+    missing_merge_ids = []
+    missing_replace_ids = []
 
     if processes_dict["split"]:
         split_df = handling_data_dict["split_data"].copy()
 
-        expected_mapping_ids = set(
+        expected_ids = set(
             (
                 (split_df.index + 1).astype(str)
                 + "_"
@@ -213,41 +216,49 @@ def check_all_required_atom_mappings_exist(handling_data_dict, processes_dict):
             ).tolist()
         )
 
-        existing_mapping_ids = set(
+        existing_ids = set(
             handling_data_dict["split_atom_mappings"]["mapping_id"].tolist()
         )
 
-        missing_split_mapping_ids = sorted(
-            list(expected_mapping_ids - existing_mapping_ids)
+        missing_split_ids = list(expected_ids - existing_ids)
+        missing_split_ids = sorted(
+            missing_split_ids, key=lambda f: int(f.split("_")[0])
         )
 
     if processes_dict["merge"]:
         merge_df = handling_data_dict["merge_data"].copy()
 
-        expected_mapping_ids = set(
+        expected_ids = set(
             (
                 (merge_df.index + 1).astype(str)
                 + "_"
-                + merge_df["ccd_id_to_merge"]
+                + merge_df["ccd_id_merged"]
                 + "_to_"
                 + merge_df["ccd_id_to_merge_with"]
                 + "_"
-                + merge_df["ccd_id_merged"]
+                + merge_df["ccd_id_to_merge"]
+                + "_atoms_"
+                + merge_df["link_atom_1"]
+                + "_and_"
+                + merge_df["link_atom_2"]
             ).tolist()
         )
 
-        existing_mapping_ids = set(
-            handling_data_dict["merge_atom_mappings"]["mapping_id"].tolist()
-        )
+        # Find existing mapping IDs and remove atom link info
+        existing_ids = handling_data_dict["merge_atom_mappings"][
+            "mapping_id"
+        ].tolist()
+        existing_ids = set(existing_ids)
 
-        missing_merge_mapping_ids = sorted(
-            list(expected_mapping_ids - existing_mapping_ids)
+        missing_merge_ids = list(expected_ids - existing_ids)
+        missing_merge_ids = sorted(
+            missing_merge_ids, key=lambda f: int(f.split("_")[0])
         )
 
     if processes_dict["replace"]:
         replace_df = handling_data_dict["replace_data"].copy()
 
-        expected_mapping_ids = set(
+        expected_ids = set(
             (
                 (replace_df.index + 1).astype(str)
                 + "_"
@@ -257,25 +268,27 @@ def check_all_required_atom_mappings_exist(handling_data_dict, processes_dict):
             ).tolist()
         )
 
-        existing_mapping_ids = set(
+        existing_ids = set(
             handling_data_dict["replace_atom_mappings"]["mapping_id"].tolist()
         )
 
-        missing_replace_mapping_ids = sorted(
-            list(expected_mapping_ids - existing_mapping_ids)
+        missing_replace_ids = list(expected_ids - existing_ids)
+        missing_replace_ids = sorted(
+            missing_replace_ids, key=lambda f: int(f.split("_")[0])
         )
 
-    if (
-        missing_split_mapping_ids
-        or missing_merge_mapping_ids
-        or missing_replace_mapping_ids
-    ):
-        print(
-            f"Error: Missing atom mappings required for processes:\n"
-            f"Missing split atom mappings: {missing_split_mapping_ids}\n"
-            f"Missing merge atom mappings: {missing_merge_mapping_ids}\n"
-            f"Missing replace atom mappings: {missing_replace_mapping_ids}\n"
-        )
+    if missing_split_ids:
+        error = True
+        error_message += f"Missing split atom mappings: {missing_split_ids}\n"
+    if missing_merge_ids:
+        error = True
+        error_message += f"Missing merge atom mappings: {missing_merge_ids}\n"
+    if missing_replace_ids:
+        error = True
+        error_message += f"Missing replace atom mappings: {missing_replace_ids}\n"
+
+    if error:
+        print(error_message)
         sys.exit(1)
 
 
@@ -372,7 +385,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     handling_data_dict = read_handling_data(input_dir)
 
     # Check the atom mappings are complete for the process being run
-    # check_all_required_atom_mappings_exist(handling_data_dict, processes_dict)
+    check_all_required_atom_mappings_exist(handling_data_dict, processes_dict)
 
     # Get full list of entries held at site using SQL along with their REL status
     print("\nObtaining site entries\n######################")
