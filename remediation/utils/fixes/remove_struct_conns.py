@@ -237,7 +237,7 @@ def run(links_df, dep_id, input_path, output_path, log_path):
 
     # Write log to CSV
     log_exists = os.path.exists(log_path)
-    with open(log_path, "a", newline="") as file:
+    with open(log_path, "a", newline="\n") as file:
         log_cols = [
             "dep_id",
             "links_removed",
