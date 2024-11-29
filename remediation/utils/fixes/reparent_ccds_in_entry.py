@@ -5,7 +5,7 @@ import os
 import sys
 
 # Local import
-sys.path.append("../../../../")
+sys.path.append("../../../")
 from remediation.utils.ann_pack import run_maxit_cif2cif
 
 
