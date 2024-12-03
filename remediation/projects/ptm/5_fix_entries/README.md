@@ -51,6 +51,24 @@ The remediation scripts must be run in a OneDep production environment
   lots of UpdateEntry tool errors. When this occurs it should write this to a log file
   and continue the processing
   - At the moment if this occurs it still says that the merge process was performed
+  - For example:
+
+```*** Error in `/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry': double free or corruption (fasttop): 0x00000000065c11f0 ***
+======= Backtrace: =========
+/lib64/libc.so.6(+0x81329)[0x7f33cd85f329]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x62cbe8]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x5fe88e]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x5ed13a]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x5c7559]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x5cbe7e]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x54b4e1]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x40bbf4]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x49dacc]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x405d81]
+/lib64/libc.so.6(__libc_start_main+0xf5)[0x7f33cd800555]
+/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x404ec9]
+======= Memory map: ========
+00400000-007d2000 r-xp 00000000 00:28 73544253783                        /nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry"""```""
 
 
 - The merge code might not work if there are multiple alt_ids. This is very rare
