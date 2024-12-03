@@ -37,9 +37,11 @@ The remediation scripts must be run in a OneDep production environment
   removing the terminal CCD from the sequence using the existing code to do this. Once
   removed from the sequence, the merge process can be performed successfully
   - The logic would be:
-    - Check if merge is between two peptide residues
-    - If yes then run the process to split the terminal residue from the peptide sequence
-    - If no then just run the merge process
+    - If merge is between two peptide residues and terminal
+      - Then run the process to split the terminal residue 
+        from the peptide sequence. Then run merge process.
+    - If merge is between two non-terminal peptide residues then produce an error
+    - Else just run the merge process
   - Examples of this include:
     - 7AGC - BOC + VAL need merging
     - 2X0 + 4L8 to Z3B
@@ -48,6 +50,7 @@ The remediation scripts must be run in a OneDep production environment
 - In some cases the merge process fails at the annotation pack tool stage. This produces
   lots of UpdateEntry tool errors. When this occurs it should write this to a log file
   and continue the processing
+  - At the moment if this occurs it still says that the merge process was performed
 
 
 - The merge code might not work if there are multiple alt_ids. This is very rare
@@ -83,11 +86,14 @@ The remediation scripts must be run in a OneDep production environment
 - Logs for the `merge`, `split`, `replace` processes are not written to. Either remove
   these variables or add logging code
 
+
 - Make sure that when running there are no temporary files that are not deleted during
   the run (e.g. log files and mapping cif files)
 
+
 - Copy over all the most recent input datasets to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
+
 
 ### Code overview
 
@@ -146,6 +152,9 @@ This includes the following files:
 - `ccds_to_split.csv` - Describes CCD to split
 - `ccds_to_merge.csv` - Describes CCD to merge 
 - `ccds_to_replace.csv` - Describes CCD to replace 
+- `split_mapping.csv` - Provides atom mappings for all split processes
+- `merge_mapping` - Provides atom mappings for all merge processes
+- `replace_mapping` - Provides atom mappings for all replace processes
 
 Output files are written to the following subdirectories:
 - `data/updated_mmcif_files` - All updated mmCIF model files
