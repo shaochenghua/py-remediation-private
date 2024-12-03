@@ -1,4 +1,4 @@
-"""Run dict and misc checks on backbone annotation files
+"""Run dict and misc checks on the PCM-fixed model files
 
 Dict and misc checks are performed. Only new misc check warnings/errors
 are written to disc.

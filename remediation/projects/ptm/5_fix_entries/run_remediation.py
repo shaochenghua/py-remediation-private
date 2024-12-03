@@ -184,7 +184,7 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
     # Input paths
     mapping_path = "../mappings"
-    log_dir = "../logs"
+    log_dir = "../output_summaries"
 
     # Output log files
     summary_log_file = f"{log_dir}/summary_log.csv"

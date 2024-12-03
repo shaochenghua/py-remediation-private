@@ -80,6 +80,12 @@ The remediation scripts must be run in a OneDep production environment
     NMR/PRD files are affected. 
 
 
+- Logs for the `merge`, `split`, `replace` processes are not written to. Either remove
+  these variables or add logging code
+
+- Make sure that when running there are no temporary files that are not deleted during
+  the run (e.g. log files and mapping cif files)
+
 - Copy over all the most recent input datasets to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
 
