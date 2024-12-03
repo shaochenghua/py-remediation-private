@@ -13,8 +13,8 @@ The stages will be done in the following order:
 - _pdbx_chem_comp_pcm
 - _chem_comp.pdbx_pcm
 
-3. Update PDB entry files that have struct_conns to remove or contain PCMs but DO NOT 
-have any of the following:
+3. Update PDB entry files that contain PCMs but DO NOT have any of the following:
+- struct_conns to remove
 - CCDs to rename
 - CCDs with parents to change
 - CCDs to split/merge/replace
@@ -29,20 +29,23 @@ have any of the following:
 - _chem_comp.one_letter_code
 
 5. Update PDB entry files that contain PCMs and require any of the following:
+- struct_conns to remove
 - CCDs to rename
 - CCDs with parents to change
 - CCDs to split/merge/replace
 - CCDs to add or remove from a polypeptide sequence
+- NMR files to update
 - PRDs where any of the above changes the PRD definition
 
 Directory structure
 ###################
 
 Within this project, the stages have been split into subdirectories:
-- `create_new_ccds` - Stage 1
-- `update_ccds_add_pcm_data` - Stage 2
-- `pcm_remediate_entries` - Stages 3 and 5
-- `update_ccds_names_and_parents` - Stage 4
+- `1_create_new_ccds` - Stage 1
+- `2_update_ccds_add_pcm_data` - Stage 2
+- `3_pcm_remediate_entries` - Stage 3
+- `4_update_ccds_names_and_parents` - Stage 4
+- `5_fix_entries` - Stage 5
 
 Within each directory there is a `README.md` that describes the rollout process for this 
 stage.
