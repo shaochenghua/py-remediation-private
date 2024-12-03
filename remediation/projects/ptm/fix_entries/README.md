@@ -1,0 +1,222 @@
+PTM remediation - Entries that require fixes
+--------------------------------------------
+
+### Background
+
+These scripts are used to fix entries where PCMs have been incorrectly handled and 
+require changes before re-release. 
+
+They perform the following processes on entry files:
+- Remove struct_conn records
+- Merge CCDs
+- Split CCDs
+- Replace CCDs
+- Add a CCD to the N/C-terminus of a polymer sequence
+- Remove a CCD from the N/C-terminus of a polymer sequence
+- Update the residue parent and one-letter code data
+
+The remediation scripts must be run in a OneDep production environment
+
+### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
+
+- None of the scripts update the struct_ref categories in the model file. We need to 
+  write new code to update these categories because there is no existing OneDep tool to 
+  update these. 
+  - We should test how Maxit regenerates these categories when it is completely deleted 
+  - This affects the following processes:
+    - Merging CCDs
+    - Replacing CCDs
+    - Splitting CCDs
+    - Adding a CCD to the N-/C-terminus of a polymer
+    - Removing a CCD from the N-/C-terminus of a polymer
+    - Updating the CCD parent and one-letter code in the entry files
+
+
+- The merge process does not work when the two CCDs to merge are both in the polypeptide
+  sequence. This mostly occurs on the N-/C-termini, which can be easily resolved by
+  removing the terminal CCD from the sequence using the existing code to do this. Once
+  removed from the sequence, the merge process can be performed successfully
+  - The logic would be:
+    - Check if merge is between two peptide residues
+    - If yes then run the process to split the terminal residue from the peptide sequence
+    - If no then just run the merge process
+  - Examples of this include:
+    - 7AGC - BOC + VAL need merging
+    - 2X0 + 4L8 to Z3B
+
+
+- In some cases the merge process fails at the annotation pack tool stage. This produces
+  lots of UpdateEntry tool errors. When this occurs it should write this to a log file
+  and continue the processing
+
+
+- The merge code might not work if there are multiple alt_ids. This is very rare
+  so hard to test, but it would be good to warn the user about this so we can at least
+  identify any cases of it.
+
+
+- The method for obtaining which unreleased entries are affected is incomplete and needs
+  to be reviewed. Especially for the following processes:
+  - Replacing CCDs (Likely do all of these manually to avoid incorrect replacements)
+  - Splitting CCDs
+  - Merging CCDs
+  - CCDs to add to polymer
+
+
+- Need to check that the merging still works in the following situations
+  - When an entry needs multiple CCDs to be merged
+  - When an entry has a CCD that can be mapped in multiple ways
+    - E.g. BOC, 2X0/Z3B etc. 
+
+
+- Test runs of all scripts at all sites
+  - Handling of cases which produce an error and cannot be fixed in an automated way
+
+
+- There is currently no code to update the NMR and PRD files affected by the remediation
+  process. These might need to be fixed manually. 
+  - If not explicitly run using the `--fix_nmr_and_prd_entries` flag, then all entries 
+    where NMR or PRD files are affected are skipped. There are only ~200 entries where 
+    NMR/PRD files are affected. 
+
+
+- Copy over all the most recent input datasets to `data/input_datasets`
+  - This will ensure that the data is correct and up-to-date
+
+### Code overview
+
+1. `run_remediation.py`
+   - The master script that coordinates the file update processes
+   - It finds all the REL and unREL entries to remediate and what needs remediating
+   - Then it loops through each entry and calls the remediation functions required
+   - The following flags can be used: 
+     - `--rm_struct_conns`
+     - `--reparent`
+     - `--update_one_letter_code`
+     - `--add_to_polymer`
+     - `--rm_from_polymer`
+     - `--split`
+     - `--merge`
+     - `--replace`
+     - `--fix_nmr_and_prd_entries`
+   - Multiple processes can be run at once by using multiple flags, e.g.
+     - To run merge split replace use command:
+     - `python run_remediation.py --merge --split --replace`
+
+
+2. All the functions that perform the remediation fixes are stored in:
+   - `py-remediation/remediation/utils/fixes`
+   - These run the annotation pack tools which are called from:
+     - `py-remediation/remediation/utils/ann_pack.py`
+             
+
+3. `find_unrel_entry_data.py`
+   - Contains the code to find all the unreleased entries that require fixes
+   - This does not need to be run separately, it is called by the master script
+           
+
+4. `run_checks.py`
+   - Runs dict and misc checks for all output files in the folder 
+   `data/updated_mmcif_files/`
+          
+
+5. `add_updated_entry_files_to_OneDep.py`
+   - Copies the updated files from the local directory back to the OneDep archive
+   - To avoid accidentally running this, the flag `--copy_to_archive` must be added
+   for the copy to be performed.
+                
+
+### Input and Output files
+
+All files required for the entry remediation are stored in:
+- `data/input_datasets`
+
+This includes the following files:
+- `ptm_remediation_list_of_affected_entries.csv` - Describes all REL entries that require remediation
+- `complete_link_review_data.csv` - Contains data for identfying the struct_conns to remove
+- `ccds_with_parents_to_update.csv` - Describes CCDs to reparent
+- `ccds_with_one_letter_codes_to_update.csv` - Describes CCDs to update 1-letter code 
+- `ccds_to_add_or_remove_from_polypeptide_sequence.csv` - Describes CCDs to add/remove from polymer sequence
+- `ccds_to_split.csv` - Describes CCD to split
+- `ccds_to_merge.csv` - Describes CCD to merge 
+- `ccds_to_replace.csv` - Describes CCD to replace 
+
+Output files are written to the following subdirectories:
+- `data/updated_mmcif_files` - All updated mmCIF model files
+- `data/updated_nmr_files` - All updated NMR model files
+- `data/output_summaries` - CSV summaries outlining which processes performed
+
+
+### Testing scripts
+
+The master script (`run_remediation.py`) first copies the archive model file locally to 
+`data/updated_mmcif_files` before any changes are made. All processes save their output
+to the subdirectories in the `data` directory. This allows local testing of the scripts. 
+
+DO NOT run the script `add_updated_entry_files_to_OneDep.py` with the flag 
+`--copy_to_archive` unless performing the final remediation.
+
+### Perform remediation to remove struct_conns - All sites
+1. Change to directory containing remediation scripts
+
+`cd py-remediation/remediation/projects/ptm/fix_entries`
+
+2. Run bash remediation script
+
+`python run_remediation.py --rm_struct_conns > data/check_output_files/run_remediation.log`
+
+3. Run the dictionary and misc checks on the output files
+
+`python run_checks.py`
+
+4. Check the output files 
+- All dict checks in `data/check_output_files`
+- All entry misc_check_DIFF.log files in `data/check_output_files`
+  - These contain the new lines added by the misc check after backbone added
+  - To get context of these lines, look at associated entry misc_check.log file
+- Spot check data files in `data/updated_mmcif_files`
+
+Once the output files are checked and ready to copy to archive, run the following:
+
+`python add_updated_entry_files_to_OneDep.py --copy_to_archive > data/check_output_files/archive_copy.log`
+
+
+### Perform remediation of PCM CCDs -- PDBE ONLY
+
+Before performing the remediation of CCD names and parents, the CCDs must be updated
+in CVS. This will be done at PDBe before the CCD names and parents are updated in the 
+entry files.
+
+The steps for performing the CCD part of the remediation can be found in:
+`py-remediation/remediation/projects/ptm/update_ccds_names_and_parents/README.md`
+
+### Perform multi-process remediation of PCM entries - All sites
+
+Once the CCDs are updated by PDBe and synced to all sites, the remaining PCM entries 
+can be remediated. 
+
+1. Change to directory containing remediation scripts
+
+`cd py-remediation/remediation/projects/ptm/fix_entries`
+
+2. Run remediation script
+
+`python run_remediation.py --reparent --update_one_letter_code --add_to_polymer --rm_from_polymer --split --merge --replace > data/check_output_files/run_remediation.log`
+
+3. Run the dictionary and misc checks on the output files
+
+`python run_checks.py`
+
+4. Check the output files 
+- All dict checks in `data/check_output_files`
+- All entry misc_check_DIFF.log files in `data/check_output_files`
+  - These contain the new lines added by the misc check after backbone added
+  - To get context of these lines, look at associated entry misc_check.log file
+- Spot check data files in `data/updated_mmcif_files`
+
+Once the output files are checked and ready to copy to archive, run the following:
+
+`python add_updated_entry_files_to_OneDep.py --copy_to_archive > data/check_output_files/archive_copy.log`
+
+5. Read through the file `data/check_output_files/archive_copy.log` to ensure no errors
+
