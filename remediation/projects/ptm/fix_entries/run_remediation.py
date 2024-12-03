@@ -1,47 +1,5 @@
 """Master script to coordinate remediation process
 
-Plan
-####
-
----------------------------------
-- = incomplete                  |
-X = complete and tested         |
-O = complete but needs checking |
----------------------------------
-
-X Have arg flags for each process to be done
-    X If a process is not to be done you dont add the arg
-
-X Read full list of REL entries to remediate
-X Drop the batch and week columns
-X Drop all rows where the status is not 'TODO'
-X Keep only rows where the site is the same as the site it is run at
-X Get full list of non-REL entries for site
-
-X Add all REL cols to the non-REL entries
-- Try to find what needs doing to each non-REL entry
-    - If the row is not 'all' then it can be listed more accurately
-    - If the row is marked as 'all' then I'm not yet sure what to do
-    - For all the struct_conns, do it on all entries
-
-X Add the non-REL entries to the DF of REL entries
-
-X Once the dataset of entries is fully annotated, drop all entries where a process
-  is done that is not in the list being done this week,
-
-X Do a for loop through each entry row
-    X Copy the file to a local folder
-    X Identify the processes that should be run on that row
-    X Run the processes in order using separate functions
-    X Write the output file to the same file in the local folder
-    X Write log for what has worked and what hasn't to a 'log' file
-
-- For each process it needs to do the following:
-    - Call the function that runs the process
-    - As input provide:
-        - NOT SURE YET, POSSIBLY JUST DEP_ID
-
-
 TODO:
 
 - Uncomment out the mapping file checks when the mappings are ready
@@ -67,7 +25,6 @@ TODO:
 - Maybe we should be deleting any of the files where no changes were made
   (entry/MR/CS/STR)
 
-
 - Rename logs to summaries and change all file names
 """
 
@@ -83,12 +40,13 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.fixes import (
-    make_mapping_cifs,
     remove_struct_conns,
     split_ccds_in_entry,
+    merge_ccds_in_entry,
     replace_ccds_in_entry,
     reparent_ccds_in_entry,
 )
+from remediation.utils.fixes.split_ccds_in_entry import write_split_mapping_cifs
 from remediation.utils.fixes.data_handling import check_all_atom_mappings_exist
 from find_unrel_entry_data import populate_unrel_rows
 
@@ -142,14 +100,17 @@ def read_handling_data(input_dir):
         df_link_review
     )
     output_dict["reparent_data"] = pd.read_csv(
-        f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False
+        f"{input_dir}/ccds_with_parents_to_update.csv", keep_default_na=False, dtype=str
     )
     output_dict["one_letter_code_data"] = pd.read_csv(
-        f"{input_dir}/ccds_with_one_letter_codes_to_update.csv", keep_default_na=False
+        f"{input_dir}/ccds_with_one_letter_codes_to_update.csv",
+        keep_default_na=False,
+        dtype=str,
     )
     df_add_remove_polypeptide_data = pd.read_csv(
         f"{input_dir}/ccds_to_add_or_remove_from_polypeptide_sequence.csv",
         keep_default_na=False,
+        dtype=str,
     )
     output_dict["polypeptide_add_data"] = df_add_remove_polypeptide_data[
         df_add_remove_polypeptide_data["add_or_remove"] == "add"
@@ -158,22 +119,22 @@ def read_handling_data(input_dir):
         df_add_remove_polypeptide_data["add_or_remove"] == "remove"
     ]
     output_dict["split_data"] = pd.read_csv(
-        f"{input_dir}/ccds_to_split.csv", keep_default_na=False
+        f"{input_dir}/ccds_to_split.csv", keep_default_na=False, dtype=str
     )
     output_dict["split_atom_mappings"] = pd.read_csv(
-        f"{input_dir}/split_mapping.csv", keep_default_na=False
+        f"{input_dir}/split_mapping.csv", keep_default_na=False, dtype=str
     )
     output_dict["merge_data"] = pd.read_csv(
-        f"{input_dir}/ccds_to_merge.csv", keep_default_na=False
+        f"{input_dir}/ccds_to_merge.csv", keep_default_na=False, dtype=str
     )
     output_dict["merge_atom_mappings"] = pd.read_csv(
-        f"{input_dir}/merge_mapping.csv", keep_default_na=False
+        f"{input_dir}/merge_mapping.csv", keep_default_na=False, dtype=str
     )
     output_dict["replace_data"] = pd.read_csv(
-        f"{input_dir}/ccds_to_replace.csv", keep_default_na=False
+        f"{input_dir}/ccds_to_replace.csv", keep_default_na=False, dtype=str
     )
     output_dict["replace_atom_mappings"] = pd.read_csv(
-        f"{input_dir}/replace_mapping.csv", keep_default_na=False
+        f"{input_dir}/replace_mapping.csv", keep_default_na=False, dtype=str
     )
 
     return output_dict
@@ -276,18 +237,16 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
     # Check atom mappings complete and make atom mapping CIF files for merge/split
     if "split" in processes_to_run:
-
         check_all_atom_mappings_exist(
             "split",
             handling_data_dict["split_data"],
             handling_data_dict["split_atom_mappings"],
         )
 
-        make_mapping_cifs.run(
-            "split",
+        write_split_mapping_cifs(
             handling_data_dict["split_data"],
             handling_data_dict["split_atom_mappings"],
-            mapping_path
+            mapping_path,
         )
 
     if "merge" in processes_to_run:
@@ -295,12 +254,6 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
             "merge",
             handling_data_dict["merge_data"],
             handling_data_dict["merge_atom_mappings"],
-        )
-        make_mapping_cifs.run(
-            "merge",
-            handling_data_dict["merge_data"],
-            handling_data_dict["merge_atom_mappings"],
-            mapping_path
         )
 
     if "replace" in processes_to_run:
@@ -475,8 +428,22 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
                 "Y" if ccds_split else "N"
             )
 
-        # if ("merge" in processes_to_run) and (row["has_ccds_to_merge"] == "Y"):
-        #     pass
+        if ("merge" in processes_to_run) and (row["has_ccds_to_merge"] == "Y"):
+            ccds_to_merge = literal_eval(row["ccds_to_merge"])
+
+            ccds_merged = merge_ccds_in_entry.run(
+                handling_data_dict["merge_data"],
+                dep_id,
+                ccds_to_merge,
+                handling_data_dict["merge_atom_mappings"],
+                mmcif_file_name,
+                mmcif_file_name,
+                merge_log_path,
+            )
+
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_merged"] = (
+                "Y" if ccds_merged else "N"
+            )
 
         if ("replace" in processes_to_run) and (row["has_ccds_to_replace"] == "Y"):
             ccds_to_replace = literal_eval(row["ccds_to_replace"])

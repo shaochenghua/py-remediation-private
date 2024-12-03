@@ -335,7 +335,6 @@ def run(
     # Run replace command
     run_replace(
         annot_pack_path,
-        dep_id,
         output_path,
         output_path,
         mapping_file,

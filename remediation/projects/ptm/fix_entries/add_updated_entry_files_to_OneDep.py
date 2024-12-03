@@ -49,28 +49,28 @@ def run(to_archive=False):
         update_mr = row["mr_updated"].values[0]
 
         if update_mmcif == "Y":
-            input_file_path = f"data/updated_non_ccd_files/{dep_id}_MMCIF.cif.NEW"
+            input_file_path = f"data/updated_mmcif_files/{dep_id}_MMCIF.cif.NEW"
             ch.set_output_mmcif(output_path=input_file_path)
 
             if to_archive:
                 ch.copy_output_to_next_model()
 
         if update_str == "Y":
-            input_file_path = f"data/updated_non_ccd_files/{dep_id}_STR.cif.NEW"
+            input_file_path = f"data/updated_nmr_files/{dep_id}_STR.cif.NEW"
             ch.set_output_mmcif(output_path=input_file_path)
 
             if to_archive:
                 ch.copy_output_to_next_str()
 
         if update_cs == "Y":
-            input_file_path = f"data/updated_non_ccd_files/{dep_id}_CS.cif.NEW"
+            input_file_path = f"data/updated_nmr_files/{dep_id}_CS.cif.NEW"
             ch.set_output_mmcif(output_path=input_file_path)
 
             if to_archive:
                 ch.copy_output_to_next_cs()
 
         if update_mr == "Y":
-            input_file_path = f"data/updated_non_ccd_files/{dep_id}_MR.mr.NEW"
+            input_file_path = f"data/updated_nmr_files/{dep_id}_MR.mr.NEW"
             ch.set_output_mmcif(output_path=input_file_path)
 
             if to_archive:

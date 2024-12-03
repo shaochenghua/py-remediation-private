@@ -70,8 +70,26 @@ def run_struct_conn_gen(input_model_path, output_model_path, log_path=""):
     """
 
     run_ann_pack_tool(
-        "annot-link_ssbond", input_model_path, output_model_path, log_path
+        "annot-link-ssbond", input_model_path, output_model_path, log_path
     )
+
+
+def run_struct_conn_and_pcm_gen(input_model_path, output_model_path, log_path=""):
+    """Regenerate struct_conn and PCM data for model file
+
+    Args:
+        input_model_path (str): Relative path to input model
+        output_model_path (str): Output model path
+        log_path (str): Path to output log location (if empty don't create log file)
+
+    Returns:
+        None
+    """
+
+    run_ann_pack_tool(
+        "annot-link-ssbond-with-ptm", input_model_path, output_model_path, log_path
+    )
+
 
 
 def run_geometry_update(input_model_path, output_model_path, log_path=""):
@@ -184,7 +202,6 @@ def run_maxit_cif2cif(input_model_path, output_model_path):
 
 def run_split(
     annot_pack_path,
-    dep_id,
     input_model_path,
     output_model_path,
     resid_details,
@@ -197,7 +214,6 @@ def run_split(
 
     Args:
         annot_pack_path (str): Annotation pack absolute path
-        dep_id (str): Dep ID
         input_model_path (str): Relative path to input model to remediate
         output_model_path (str): Output model path
         resid_details (str): Details of residue to remediate
@@ -296,7 +312,7 @@ def run_split(
             sys.exit(1)
 
     # Run ann_pack tools to update other categories
-    run_struct_conn_gen(output_model_path, output_model_path)
+    run_struct_conn_and_pcm_gen(output_model_path, output_model_path)
     run_geometry_update(output_model_path, output_model_path)
     run_solvent_update(output_model_path, output_model_path)
     run_distant_solvent_update(output_model_path, output_model_path)
@@ -315,11 +331,9 @@ def run_split(
 
 def run_merge(
     annot_pack_path,
-    dep_id,
-    input_entry_path,
-    output_entry_path,
-    resid_details,
-    mapping_template,
+    input_model_path,
+    output_model_path,
+    list_map_cif_files,
 ):
     """Within a PDB entry merge 2 CCDs into 1 polymer CCD
 
@@ -327,25 +341,71 @@ def run_merge(
 
     Args:
         annot_pack_path (str): Annotation pack absolute path
-        dep_id (str): Dep ID
-        input_entry_path (str): PDB entry to remediate relative path
-        output_entry_path (str): Output path for PDB entry
-        resid_details (str): NOT SURE ABOUT FORMAT YET
+        input_model_path (str): PDB entry to remediate relative path
+        output_model_path (str): Output path for PDB entry
+        list_map_cif_files (str): List of map cif files required for merge command
         mapping_template (str): Path for mapping template in .cif format
 
     Returns:
         None
     """
 
-    # Here put the generic code to run merging from merge_ccd_in_entry.py
+    # Create list of temp files
+    temp_log = "temp.log"
+    temp_files = list_map_cif_files + [temp_log]
 
-    # Then run SeqMod to update struct_ref_seq_dif and other categories
+    # Create command to run update and save output to disk
+    update_entry_cmd = [
+        f"{annot_pack_path}/bin/UpdateEntry",
+        "-input",
+        f"{input_model_path}",
+        "-output",
+        f"{output_model_path}",
+    ]
 
-    # Then maybe run AnnMod tools to update other categories
+    for map_cif in list_map_cif_files:
+        update_entry_cmd.extend(["-mapping", map_cif])
+
+    update_entry_cmd.extend(["-merge_polymer_residue", "-log", temp_log])
+
+    # Run command and return errors
+    cmd_result = subprocess.run(
+        update_entry_cmd,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        check=False,
+    )
+
+    # Raise error if the command results in segmentation fault
+    if cmd_result.returncode == -11:
+        print(
+            f"Error: Check mapping files - "
+            f"Segmentation fault detected in command: \n"
+            f"{' '.join(update_entry_cmd)}"
+        )
+        sys.exit(1)
+
+    # Run ann_pack tools to update other categories
+    run_struct_conn_and_pcm_gen(output_model_path, output_model_path)
+    run_geometry_update(output_model_path, output_model_path)
+    run_solvent_update(output_model_path, output_model_path)
+    run_distant_solvent_update(output_model_path, output_model_path)
+    run_secondary_structure_update(output_model_path, output_model_path)
+    run_base_pair_info(output_model_path, output_model_path)
+
+    # Here run SeqMod to update struct_ref_seq_dif and other categories
+
+    # Remove temp files
+    for file in temp_files:
+        try:
+            os.remove(file)
+        except FileNotFoundError:
+            pass
 
 
 def run_replace(
-    annot_pack_path, dep_id, input_model_path, output_model_path, mappings_template
+    annot_pack_path, input_model_path, output_model_path, mappings_template
 ):
     """Within a PDB entry all instances of 1 CCD with another CCD
 
@@ -353,7 +413,6 @@ def run_replace(
 
     Args:
         annot_pack_path (str): Annotation pack absolute path
-        dep_id (str): Dep ID
         input_model_path (str): PDB entry to remediate relative path
         output_model_path (str): Output path for PDB entry
         mapping_template (str): Path for mapping template in .cif format
@@ -362,6 +421,10 @@ def run_replace(
         None
 
     """
+
+    # Create list of temp files
+    temp_log = "temp.log"
+    temp_files = [temp_log]
 
     update_instance_cmd = (
         f"{annot_pack_path}/bin/updateInstance",
@@ -372,7 +435,7 @@ def run_replace(
         "-assign",
         f"{mappings_template}",
         "-log",
-        f"replace_{dep_id}_updateInstance.log",
+        f"{temp_log}",
     )
 
     # Run command and return errors
@@ -394,7 +457,7 @@ def run_replace(
         sys.exit(1)
 
     # Run ann_pack tools to update other categories
-    run_struct_conn_gen(output_model_path, output_model_path)
+    run_struct_conn_and_pcm_gen(output_model_path, output_model_path)
     run_geometry_update(output_model_path, output_model_path)
     run_solvent_update(output_model_path, output_model_path)
     run_distant_solvent_update(output_model_path, output_model_path)
@@ -402,3 +465,10 @@ def run_replace(
     run_base_pair_info(output_model_path, output_model_path)
 
     # Then run SeqMod to update struct_ref_seq_dif and other categories
+
+    # Remove temp files
+    for file in temp_files:
+        try:
+            os.remove(file)
+        except FileNotFoundError:
+            pass
