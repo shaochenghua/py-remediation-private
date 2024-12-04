@@ -6,13 +6,14 @@ import sys
 
 # Local import
 sys.path.append("../../../")
-from remediation.utils.ann_pack import run_maxit_cif2cif
+from remediation.utils.ann_pack import run_maxit_cif2cif, run_struct_conn_and_pcm_gen
 
 
 def run(input_path, output_path):
     """Process PDB entry to update CCD parents
 
-    This just runs Maxit, which updates the entry sequence data
+    This runs Maxit, which updates the entry sequence data. Then updates the PCM
+    data.
 
     Args:
         input_path (str): Path to input CIF file.
@@ -23,6 +24,9 @@ def run(input_path, output_path):
     """
 
     run_maxit_cif2cif(input_path, output_path)
+    run_struct_conn_and_pcm_gen(input_path, output_path)
+
+    # The struct_ref categories need to be updated here
 
     return True
 

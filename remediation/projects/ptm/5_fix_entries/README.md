@@ -51,7 +51,7 @@ The remediation scripts must be run in a OneDep production environment
   lots of UpdateEntry tool errors. When this occurs it should write this to a log file
   and continue the processing
   - At the moment if this occurs it still says that the merge process was performed
-  - For example:
+  - For example for the entry D_1290026030:
 
 ```*** Error in `/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry': double free or corruption (fasttop): 0x00000000065c11f0 ***
 ======= Backtrace: =========
