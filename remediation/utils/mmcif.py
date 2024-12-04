@@ -90,6 +90,14 @@ class mmcifHandling:
             except:  # noqa: B001, E722
                 self.working_path = tempfile.mkdtemp()
 
+    @staticmethod
+    def read_cif(path):
+        cif = mmcifHandling("")
+        cif.set_input_mmcif(path)
+        cif.parse_mmcif()
+
+        return cif
+
     def get_archive_path(self):
         return self.pathInfo.getArchivePath(dataSetId=self.depid)
 

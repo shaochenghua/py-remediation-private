@@ -22,7 +22,7 @@ import sys
 
 # Local import
 sys.path.append("../../../../")
-from remediation.utils.ligand import read_ccd
+from remediation.utils.mmcif import mmcifHandling
 
 
 def add_synonym(cif, synonym, comp_id):
@@ -275,7 +275,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
         print(f"Running name update for {ccd_id}")
 
         path = "{}/{}.cif".format(ccd_input_path, ccd_id)
-        cif = read_ccd(path)
+        cif = mmcifHandling.read_cif(path)
 
         # Update name
         old_name = cif.get_cat_item_value("chem_comp", "name", row=0)

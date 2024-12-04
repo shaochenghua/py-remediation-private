@@ -1,20 +1,6 @@
 """Utils related to ligand definitions and file paths"""
 
-import logging
 import os
-import shutil
-import sys
-import tempfile
-
-from mmcif.api.DataCategory import DataCategory
-from mmcif.io.IoAdapterCore import IoAdapterCore as IoAdapterCore
-from wwpdb.io.locator.PathInfo import PathInfo
-from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
-from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
-
-# Local import
-sys.path.append("../../")
-from remediation.utils.mmcif import mmcifHandling
 
 # All the amino acids CCD IDs that occur naturally in polypeptides (incl. D-amino acids)
 std_amino_acids = [
@@ -139,24 +125,6 @@ def get_ccd_path(ccd_id, cICommon, relative_path=False):
         ccd_file = os.path.join(ccd_root_path, ccd_id[3:], ccd_id, f"{ccd_id}.cif")
 
     return ccd_file
-
-
-def read_ccd(path):
-    """Opens CCD CIF file.
-
-    Args:
-        path (str): Path to CCD CIF file.
-
-    Returns:
-        cif (mmCIF_handling.mmcifHandling): CCD CIF object.
-
-    """
-
-    cif = mmcifHandling("")
-    cif.set_input_mmcif(path)
-    cif.parse_mmcif()
-
-    return cif
 
 
 def get_prd_path(prd_id, cICommon):

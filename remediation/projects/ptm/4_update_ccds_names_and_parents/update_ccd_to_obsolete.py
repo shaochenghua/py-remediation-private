@@ -17,7 +17,7 @@ import pandas as pd
 
 # Local import
 sys.path.append("../../../../")
-from remediation.utils.ligand import read_ccd
+from remediation.utils.mmcif import mmcifHandling
 
 
 def update_release_status(cif):
@@ -135,7 +135,7 @@ def main(ccd_csv_path, ccd_path, ccd_output_path):
 
         path = "{}/{}.cif".format(ccd_path, ccd_id)
 
-        cif = read_ccd(path)
+        cif = mmcifHandling.read_cif(path)
 
         updated = update_release_status(cif)
 

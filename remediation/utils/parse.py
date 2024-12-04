@@ -2,12 +2,6 @@
 
 import pandas as pd
 
-from mmcif.api.DataCategory import DataCategory
-from mmcif.io.IoAdapterCore import IoAdapterCore as IoAdapterCore
-from wwpdb.io.locator.PathInfo import PathInfo
-from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
-from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
-
 
 def mmcif_category_to_df(mmcif_obj, category_name):
     """Converts a mmCIF category into a pandas DF using OneDep mmCIF parser

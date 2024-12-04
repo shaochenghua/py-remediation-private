@@ -20,7 +20,7 @@ import sys
 
 # Local import
 sys.path.append("../../../../")
-from remediation.utils.ligand import read_ccd
+from remediation.utils.mmcif import mmcifHandling
 
 
 def check_old_parent_in_cif(cif, old_parent):
@@ -214,7 +214,7 @@ def check_output(output_file_path, new_parent):
         None
     """
 
-    new_cif = read_ccd(output_file_path)
+    new_cif = mmcifHandling.read_cif(output_file_path)
 
     # Information in CIF file
     ccd_id = new_cif.get_cat_item_value("chem_comp", "id", row=0)
@@ -264,7 +264,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
         path = "{}/{}.cif".format(ccd_input_path, ccd_id)
 
-        cif = read_ccd(path)
+        cif = mmcifHandling.read_cif(path)
 
         # Check if old name matches the one in the cif file
         if not check_old_parent_in_cif(cif, row["Old parent"]):

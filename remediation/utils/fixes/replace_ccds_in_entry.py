@@ -261,9 +261,7 @@ def gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df):
         file.write(f"data_{dep_id}\n")
 
     # Populate the mapping file
-    mmcif_map_obj = mmcifHandling("")
-    mmcif_map_obj.set_input_mmcif(output_map_path)
-    mmcif_map_obj.parse_mmcif()
+    mmcif_map_obj = mmcifHandling.read_cif(output_map_path)
 
     replace_mmcif_category_with_df(
         mmcif_map_obj, "pdbx_instance_assignment", df_inst_assign
@@ -317,9 +315,7 @@ def run(
     os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
     # Read mmCIF
-    mmcif_obj = mmcifHandling("")
-    mmcif_obj.set_input_mmcif(input_path)
-    mmcif_obj.parse_mmcif()
+    mmcif_obj = mmcifHandling.read_cif(input_path)
 
     pdb_id = get_pdb_id(mmcif_obj).upper()
 

@@ -22,7 +22,7 @@ import sys
 
 # Local import
 sys.path.append("../../../../")
-from remediation.utils.ligand import read_ccd
+from remediation.utils.mmcif import mmcifHandling
 
 
 def check_current_parent_in_cif(cif, current_parent):
@@ -255,7 +255,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
         print(f"Running parent 1-letter code update for {ccd_id}")
 
         path = "{}/{}.cif".format(ccd_input_path, ccd_id)
-        cif = read_ccd(path)
+        cif = mmcifHandling.read_cif(path)
 
         # Check if old name matches the one in the cif file
         if not check_current_parent_in_cif(cif, row["current_parent"]):

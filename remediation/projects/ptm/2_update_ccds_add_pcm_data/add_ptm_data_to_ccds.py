@@ -90,9 +90,7 @@ def run():
 
         # Get from CVS when running live, currently testing locally
         ccd_path = get_ccd_path(ccd_id, cICommon)
-        ccd_obj = mmcifHandling("")
-        ccd_obj.set_input_mmcif(ccd_path)
-        ccd_obj.parse_mmcif()
+        ccd_obj = mmcifHandling.read_cif(ccd_path)
 
         # Find PCM rows to add to CCD
         df_ccd_pcm_rows = df_ann[df_ann["comp_id"] == ccd_id]

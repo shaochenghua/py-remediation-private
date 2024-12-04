@@ -8,13 +8,13 @@ import os
 import sys
 
 # Local import
-sys.path.append("../../../../")
+sys.path.append("../../../")
 from remediation.utils.ann_pack import run_merge
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.ligand import get_ccd_path
 
 
-def find_links(ccd_to_merge_df, pdb_cif):
+def find_links(ccd_to_merge_df, mmcif_obj):
     """Finds links with CCDs that need merging.
 
     Function that looks in strct_conn category for links where CCDs need merging based
@@ -24,7 +24,7 @@ def find_links(ccd_to_merge_df, pdb_cif):
 
     Args:
         ccd_to_merge_df (pd.DataFrame): Dataframe from ccds_to_merge.csv file.
-        pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
+        mmcif_obj (mmCIF_handling instance): mmCIF_handling instance for model file.
 
     Returns:
         merged_df (pd.DataFrame): Dataframe with links found in the struct_conn that need merging,
@@ -34,7 +34,7 @@ def find_links(ccd_to_merge_df, pdb_cif):
     """
 
     # Get struct_conn info for covalent links
-    struct_conn = pdb_cif.get_category_list_of_dictionaries("struct_conn")
+    struct_conn = mmcif_obj.get_category_list_of_dictionaries("struct_conn")
 
     struct_conn_df = pd.DataFrame(struct_conn)
 
@@ -138,7 +138,7 @@ def get_pdbx_match_header_dict(ccd_id, cICommon):
     return pdbx_match_header_dict
 
 
-def get_atoms_info(link_series, pdb_cif):
+def get_atoms_info(link_series, mmcif_obj):
     """Get atoms information that match residues in link.
 
     Function converts atom_site category to a dataframe and filtrates it to find atoms
@@ -147,7 +147,7 @@ def get_atoms_info(link_series, pdb_cif):
 
     Args:
         link_series (series): Struct_conn link series.
-        pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
+        mmcif_obj (mmCIF_handling instance): mmCIF_handling instance for model file.
 
     Returns:
         atoms_df (DataFrame): DataFrame correspond to the atoms
@@ -156,7 +156,7 @@ def get_atoms_info(link_series, pdb_cif):
     """
 
     # Get atom_site info as dataframe
-    atom_site_list = pdb_cif.get_category_list_of_dictionaries("atom_site")
+    atom_site_list = mmcif_obj.get_category_list_of_dictionaries("atom_site")
     atom_site_df = pd.DataFrame(atom_site_list)
 
     # Mask to find atoms in a link
@@ -355,26 +355,24 @@ def write_merge_cif(pdbx_match_mapping_dict, pdbx_match_header_dict, file_num):
         file.write(f"data_merge_{merged_ccd}_{file_num}")
 
     # Create mmCIF_handling object
-    cif = mmcifHandling("")
-    cif.set_input_mmcif(filename)
-    cif.parse_mmcif()
-    cif.set_output_mmcif(filename)
+    mmcif_obj = mmcifHandling.read_cif(filename)
+    mmcif_obj.set_output_mmcif(filename)
 
     # Add new categories
-    cif.add_new_category("pdbx_match_header", pdbx_match_header_dict)
-    cif.add_new_category("pdbx_match_mapping", pdbx_match_mapping_dict)
+    mmcif_obj.add_new_category("pdbx_match_header", pdbx_match_header_dict)
+    mmcif_obj.add_new_category("pdbx_match_mapping", pdbx_match_mapping_dict)
 
-    cif.write_mmcif()
+    mmcif_obj.write_mmcif()
 
     return filename
 
 
-def get_merge_cif_files(pdb_cif, links_to_merge, mapping_file_df, cICommon):
+def get_merge_cif_files(mmcif_obj, links_to_merge, mapping_file_df, cICommon):
     """Produce temporary merge cif files.
 
     Args:
 
-        pdb_cif (mmCIF_handling instance): mmCIF_handling instance for model file.
+        mmcif_obj (mmCIF_handling instance): mmCIF_handling instance for model file.
         links_to_merge (DataFrame): Dataframe with links found in the struct_conn that need merging,
                                     data from struct-conn was merged with information from
                                     ccd_to_merge_df.
@@ -389,7 +387,7 @@ def get_merge_cif_files(pdb_cif, links_to_merge, mapping_file_df, cICommon):
     mapping_cif_list = []
 
     for index, link_row in links_to_merge.iterrows():
-        models_info_df = get_atoms_info(link_row, pdb_cif)
+        models_info_df = get_atoms_info(link_row, mmcif_obj)
 
         # Get mapping for the link row
         mapping_df = mapping_file_df[
@@ -470,9 +468,7 @@ def run(
     os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
     # Read mmCIF
-    mmcif_obj = mmcifHandling("")
-    mmcif_obj.set_input_mmcif(input_path)
-    mmcif_obj.parse_mmcif()
+    mmcif_obj = mmcifHandling.read_cif(input_path)
 
     # Run merge for each instance of residue to split
     merge_run = False

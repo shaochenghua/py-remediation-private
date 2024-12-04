@@ -228,9 +228,7 @@ def run(links_df, dep_id, input_path, output_path, log_path):
     links_list = convert_links_df_to_tuples(links_df)
 
     # Create cif object
-    cif = mmcifHandling(depID=dep_id)
-    cif.set_input_mmcif(input_path)
-    cif.parse_mmcif()
+    cif = mmcifHandling.read_cif(input_path)
 
     # Perform entry update
     log_dict = update_entry(cif, links_list, output_path)

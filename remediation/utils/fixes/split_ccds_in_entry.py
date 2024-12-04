@@ -71,9 +71,7 @@ def write_split_mapping_cifs(df_summary, df_map, output_path):
 
         # Read CCD to split
         ccd_path = get_ccd_path(row["ccd_id_to_split"], cICommon)
-        ccd_obj = mmcifHandling("")
-        ccd_obj.set_input_mmcif(ccd_path)
-        ccd_obj.parse_mmcif()
+        ccd_obj = mmcifHandling.read_cif(ccd_path)
 
         # Set _chem_comp items
         ccd_obj.set_item("chem_comp", "pdbx_release_status", "REF_ONLY")
@@ -209,9 +207,7 @@ def run(
     os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
     # Read mmCIF
-    mmcif_obj = mmcifHandling("")
-    mmcif_obj.set_input_mmcif(input_path)
-    mmcif_obj.parse_mmcif()
+    mmcif_obj = read_cif(input_path)
 
     # Get mmCIF values
     pdb_id = get_pdb_id(mmcif_obj).upper()
