@@ -345,7 +345,7 @@ if __name__ == "__main__":
     ccd_csv_path = "data/input_datasets/ccds_with_names_to_update.csv"
 
     # Outputs path
-    ccd_output_path = "updated_ccd/updated_ccd_files"
+    ccd_output_path = "data/updated_ccd_files"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)

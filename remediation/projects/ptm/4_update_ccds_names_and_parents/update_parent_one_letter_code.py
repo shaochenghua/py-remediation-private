@@ -187,7 +187,7 @@ def check_three_letter_parent(cif):
         )
 
 
-def update_audit_parent(cif, ccd_id):
+def update_audit_one_letter_code(cif, ccd_id):
     """Updates pdbx_chem_comp_audit record.
 
     Updates pdbx_chem_comp_audit record if CCD parent was modified.
@@ -215,7 +215,7 @@ def update_audit_parent(cif, ccd_id):
             "details",
         ],
         "values": [
-            [ccd_id, "Modify parent residue", date, "PDBE", "MGB", "PTM remediation"]
+            [ccd_id, "Modify one letter code", date, "PDBE", "MGB", "PTM remediation"]
         ],
     }
 
@@ -271,7 +271,7 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
         if updated:
             # Update audit.
-            update_audit_parent(cif, ccd_id)
+            update_audit_one_letter_code(cif, ccd_id)
 
             # Update modification date
             date = datetime.today().strftime("%Y-%m-%d")
