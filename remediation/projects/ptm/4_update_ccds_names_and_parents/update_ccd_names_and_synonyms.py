@@ -340,13 +340,12 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
 if __name__ == "__main__":
 
-    print('HERE HERE')
     # Inputs path
-    ccd_input_path = "data/ccd_to_update_name_synonym"
-    ccd_csv_path = "data/input_datasets/ccds_with_names_to_update_TEST.csv"
+    ccd_input_path = "data/updated_ccd_files"
+    ccd_csv_path = "data/input_datasets/ccds_with_names_to_update.csv"
 
     # Outputs path
-    ccd_output_path = "updated_ccd/name_synonym_changed"
+    ccd_output_path = "updated_ccd/updated_ccd_files"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)

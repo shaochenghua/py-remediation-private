@@ -296,11 +296,11 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
 if __name__ == "__main__":
     # Inputs path
-    ccd_input_path = "data/ccd_to_update_parent/One_letter_CCD"
+    ccd_input_path = "data/updated_ccd_files"
     ccd_csv_path = "data/input_datasets/ccds_with_one_letter_codes_to_update.csv"
 
     # Output path
-    ccd_output_path = "updated_ccd/one_letter_code_updated"
+    ccd_output_path = "data/updated_ccd_files"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
     main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)

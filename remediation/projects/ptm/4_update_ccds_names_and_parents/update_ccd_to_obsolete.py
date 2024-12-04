@@ -154,11 +154,11 @@ def main(ccd_csv_path, ccd_path, ccd_output_path):
 
 if __name__ == "__main__":
     # Inputs path
-    ccd_csv_path = 'data/ccd_to_obsolete/ccds_to_obsolete.csv'
-    ccd_path = 'data/ccd_to_obsolete'
+    ccd_csv_path = 'data/input_datasets/ccds_to_obsolete.csv'
+    ccd_path = 'data/updated_ccd_files'
 
     # Output path
-    ccd_output_path = 'updated_ccd/obsoleted_ccd'
+    ccd_output_path = 'data/updated_ccd_files'
 
     # Run script
     main(ccd_csv_path, ccd_path, ccd_output_path)
