@@ -1,12 +1,12 @@
-"""Updates CCD parent, from https://rcsbpdb.atlassian.net/browse/DAOTHER-9277 task 1.
+"""Updates CCD parent 3-letter and single letter codes
 
-Updates CCD parent 3-letter and single letter codes.
+Completed as part of DAOTHER-9277 task 2
 
 Processing steps:
 - Reads CSV file containing CCD IDs and parent to be modified.
 - For each CCD ID in this file:
     - Reads the CCD file
-    - Check if old parent matches the value in cif file. Process CCD if they are the same.
+    - Check if old parent matches the value in cif file. Process CCD if they are equal.
     - Updates CCD parent with 3-letter code new parent
     - Convert 3-letter name to single letter name
     - Updates CCD parent with single-letter code
@@ -20,53 +20,58 @@ import sys
 
 # Local import
 sys.path.append("../../../../")
+from remediation.utils.ligand import std_amino_acids_three_to_one_letter_dict
 from remediation.utils.mmcif import mmcifHandling
+from remediation.utils.ligand import add_audit_row
 
 
-def check_old_parent_in_cif(cif, old_parent):
-    """Checks whether old parent matches the parent in CIF file.
+def check_old_parent_in_ccd(ccd_obj, current_parent):
+    """Checks whether old parent matches the parent in CCD file.
 
-    Checks whether old parent provided in the CSV file matches the parent in CIF file chem_comp
-    category. Returns True if both values are the same
+    Checks whether old parent provided in the CSV file matches the parent in CCD file
+    chem_comp category. Returns True if both values are the same
 
     Args:
-        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
-        old_parent (str): Old parent defined in the CSV file.
+        ccd_obj (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
+        current_parent (str): Old parent defined in the CSV file.
 
     Returns:
-        Bool: Returns True if old name matches the parent in CIF file, otherwise it returns False.
+        Bool: Returns True if old name matches the parent in CCD file, otherwise it
+              returns False.
     """
 
-    # Get chem_comp in CIF file
-    chem_comp = cif.get_category_list_of_dictionaries("chem_comp")[0]
+    # Get chem_comp in CCD file
+    chem_comp = ccd_obj.get_category_list_of_dictionaries("chem_comp")[0]
     ccd_id = chem_comp["id"]
 
-    # Parent in Cif file
-    cif_parent = chem_comp["mon_nstd_parent_comp_id"]
+    # Parent in CCD file
+    ccd_parent = chem_comp["mon_nstd_parent_comp_id"]
 
-    # Check if old parent matches the Cif file
-    if old_parent in ("", "?", "None", "UNK"):
-        if cif_parent != "":
-            print(
-                f"Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n"
-            )
-            return False
+    # Check if old parent matches the CCD file
+    null_values = ("", "?", "None", "UNK")
+    if current_parent in null_values and ccd_parent != "":
+        mismatch = True
+    elif current_parent not in null_values and current_parent != ccd_parent:
+        mismatch = True
+    else:
+        mismatch = False
+
+    if mismatch:
+        print(
+            f"Mismatch - CCD {ccd_id}, old parent: {current_parent}, "
+            f"in CIF file: {ccd_parent}\n"
+        )
+        return False
 
     else:
-        if old_parent != cif_parent:
-            print(
-                f"Mismatch - CCD {ccd_id}, old parent: {old_parent}, in CIF file: {cif_parent}\n"
-            )
-            return False
-
-    return True
+        return True
 
 
 def three_to_single_letter(three_letter_parent):
     """Converts parent amino acid 3-letter code to single letter code.
 
-    Each amino acid in the parent name will be converted to single letter code and combined in a
-    parent name with single letters eg. 'SER' -> 'S',  'SER, GLY' -> 'SG'
+    Each amino acid in the parent name will be converted to single letter code and
+    combined in a parent name with single letters eg. 'SER' -> 'S',  'SER, GLY' -> 'SG'
 
     Args:
         three_letter_parent (str): Parent name in 3-letter code.
@@ -74,49 +79,6 @@ def three_to_single_letter(three_letter_parent):
     Returns:
         single_letter_parent (str): Parent name in single letter code.
     """
-
-    # Dictionary that maps 3-letter codes to single letter codes.
-    three_to_one = {
-        "ALA": "A",
-        "VAL": "V",
-        "ILE": "I",
-        "LEU": "L",
-        "MET": "M",
-        "PHE": "F",
-        "TYR": "Y",
-        "TRP": "W",
-        "SER": "S",
-        "THR": "T",
-        "ASN": "N",
-        "GLN": "Q",
-        "CYS": "C",
-        "GLY": "G",
-        "PRO": "P",
-        "ARG": "R",
-        "HIS": "H",
-        "LYS": "K",
-        "ASP": "D",
-        "GLU": "E",
-        "DAL": "A",
-        "DVA": "V",
-        "DIL": "I",
-        "DLE": "L",
-        "MED": "M",
-        "DPN": "F",
-        "DTY": "Y",
-        "DTR": "W",
-        "DSN": "S",
-        "DTH": "T",
-        "DSG": "N",
-        "DGN": "Q",
-        "DCY": "C",
-        "DPR": "P",
-        "DAR": "R",
-        "DHI": "H",
-        "DLY": "K",
-        "DAS": "D",
-        "DGL": "E",
-    }
 
     # Parent name in single letter code
     single_letter_parent = ""
@@ -131,7 +93,7 @@ def three_to_single_letter(three_letter_parent):
             one_letter = "?"
 
         else:
-            one_letter = three_to_one[code]
+            one_letter = std_amino_acids_three_to_one_letter_dict[code]
 
         # Add letter to parent name
         single_letter_parent += one_letter
@@ -139,13 +101,13 @@ def three_to_single_letter(three_letter_parent):
     return single_letter_parent
 
 
-def update_parent(cif, new_parent):
-    """Update parent in Cif file with new parent.
+def update_parent(ccd_obj, new_parent):
+    """Update parent in CCD file with new parent.
 
     chem-comp category is updated with parent 3-letter and single letter codes.
 
     Args:
-        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
+        ccd_obj (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
         new_parent (str): New parent defined in the CSV file.
 
     Returns:
@@ -160,47 +122,8 @@ def update_parent(cif, new_parent):
     single_letter_parent = three_to_single_letter(new_parent)
 
     # Update cif file
-    cif.set_item("chem_comp", "mon_nstd_parent_comp_id", new_parent)
-    cif.set_item("chem_comp", "one_letter_code", single_letter_parent)
-
-
-def update_audit_parent(cif, ccd_id):
-    """Updates pdbx_chem_comp_audit record.
-
-    Updates pdbx_chem_comp_audit record if CCD parent was modified.
-
-    Args:
-        cif (mmCIF_handling.mmcifHandling): CCD CIF object to be updated.
-        ccd_id (str): CCD ID.
-
-    Returns:
-        None
-    """
-
-    # Get current date.
-    date = datetime.today().strftime("%Y-%m-%d")
-
-    # Dictionary used to add data to category
-    audit_dict = {
-        "items": [
-            "comp_id",
-            "action_type",
-            "date",
-            "processing_site",
-            "annotator",
-            "details",
-        ],
-        "values": [
-            [ccd_id, "Modify parent residue", date, "PDBE", "MGB", "PTM remediation"]
-        ],
-    }
-
-    # Add record to pdbx_chem_comp_audit
-    cif.add_data_to_category({"pdbx_chem_comp_audit": audit_dict})
-
-    # Update modification date
-    date = datetime.today().strftime("%Y-%m-%d")
-    cif.set_item("chem_comp", "pdbx_modified_date", date)
+    ccd_obj.set_item("chem_comp", "mon_nstd_parent_comp_id", new_parent)
+    ccd_obj.set_item("chem_comp", "one_letter_code", single_letter_parent)
 
 
 def check_output(output_file_path, new_parent):
@@ -230,24 +153,29 @@ def check_output(output_file_path, new_parent):
         print("ERROR - ", ccd_id)
 
 
-def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
+def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
     """Updates CCD parent.
 
     Updates CCD parent with new value provided in CSV file.
 
     Args:
-        ccd_csv_path (str): Path to CSV file with information about CCD that needs modification
-                            and the modification needed. Such file must have the following headers:
-                            CCD_id,	Old parent,	New parent
-
-        ccd_input_path (str): Path to folder containing CCD CIF files to be modified.
-        ccd_output_path (str): Path to folder where modified files will be saved.
+        ccd_csv_path (str): Path to CSV file with information about CCD that needs
+                            modification and the modification needed. Such file must
+                            have the following headers:
+                                - CCD_id
+                                - Old parent
+                                - New parent
+        ccd_input_dir (str): Path to folder containing CCD CIF files to be modified.
+        ccd_output_dir (str): Path to folder where modified files will be saved.
         summary_output_path (str): Path to folder where output summary will be saved.
 
     Returns:
         None
 
     """
+
+    # Set update date
+    date = datetime.today().strftime("%Y-%m-%d")
 
     # Open CSV file to Pandas data frame.
     df = pd.read_csv(ccd_csv_path, dtype=str, keep_default_na=False, na_values=["_"])
@@ -256,18 +184,16 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
     df_summary = pd.read_csv(summary_output_path, dtype=str, keep_default_na=False)
 
     for _, row in df.iterrows():
-
         # Open CCD CIF file
         ccd_id = row["ccd_id"]
 
         print(f"Running parent 3-letter code update for {ccd_id}")
 
-        path = "{}/{}.cif".format(ccd_input_path, ccd_id)
-
-        cif = mmcifHandling.read_cif(path)
+        ccd_path = f"{ccd_input_dir}/{ccd_id}.cif"
+        ccd_obj = mmcifHandling.read_cif(ccd_path)
 
         # Check if old name matches the one in the cif file
-        if not check_old_parent_in_cif(cif, row["Old parent"]):
+        if not check_old_parent_in_ccd(ccd_obj, row["Old parent"]):
             print(
                 "Warning there is a mismatch in the current 3 letter code "
                 "between input CSV and current CCD value"
@@ -275,13 +201,25 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
         # Add new parent
         new_parent = row["New parent"]
-        update_parent(cif, new_parent)
-        update_audit_parent(cif, ccd_id)
+        update_parent(ccd_obj, new_parent)
+
+        # Update audit
+        add_audit_row(
+            ccd_obj,
+            "Modify parent residue",
+            date,
+            "PDBE",
+            "MGB",
+            "PTM remediation",
+        )
+
+        # Update modification date
+        ccd_obj.set_item("chem_comp", "pdbx_modified_date", date)
 
         # Write new file
-        output_file = f"{ccd_output_path}/{ccd_id}.cif"
-        cif.set_output_mmcif(output_file)
-        cif.write_mmcif()
+        output_file = f"{ccd_output_dir}/{ccd_id}.cif"
+        ccd_obj.set_output_mmcif(output_file)
+        ccd_obj.write_mmcif()
 
         # Check that output is correct
         check_output(output_file, new_parent)
@@ -300,12 +238,13 @@ def main(ccd_csv_path, ccd_input_path, ccd_output_path, summary_output_path):
 
 
 if __name__ == "__main__":
+
     # Inputs path
     ccd_input_path = "data/updated_ccd_files"
-    ccd_csv_path = "data/input_datasets/ccds_with_parents_to_update.csv"
+    summary_csv_path = "data/input_datasets/ccds_with_parents_to_update.csv"
 
     # Outputs path
     ccd_output_path = "data/updated_ccd_files"
     output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
 
-    main(ccd_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)
+    run(summary_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)

@@ -16,41 +16,48 @@ before being committed to the remote CVS.
 
 ### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
 
-The obsolete process is written but has not been added to the bash scripts
+The obsolete script first needs to check if the CCD is used in any entries
+- If it is, then it needs to produce a warning during the run
+- It should ideally also check if there are any PRDs that contain the CCD
+- This functionality should be then carefully tested
 
-The following files have not been carefully tested yet:
-- add_updated_ccds_to_cvs.py
-- commit_ccds_to_cvs.py
-- copy_ccds_affected_to_local.py
-- create_lists_to_cvs_commit.py
-- create_template_output_summary.py
-- README.md
-- run_checks.py
-- run_pt1.sh
-- run_pt2.sh
-- run_pt3.sh
-- run_pt4.sh
-- update_ccd_names_and_synonyms.py
-- update_parent_one_letter_code.py
-- update_parent_three_letter_code.py
-- update_ccd_to_obsolete.py
+The obsolete script needs to be moved so that it is a separate stage (stage 6)
+- This is because it can only be run once the entries have been updated
+- If it is run before this it will flag many entries that contain the CCDs but are about
+  to be remediated
 
-For some reason some of the scripts run but not correctly produce output
-  - E.g. the naming script.
-  - It might be that this is because the later scripts are overwriting the output
+rename the script update_ccd_to_obsolete.py to update_ccds_to_obsolete.py
 
-copy_ccds_affected_to_local needs to be modified to also include CCDs to obsolete
+Does the update_parent_three_letter_code need to check if it was updated in the same
+way as it is done for the one letter code
 
-
-
-The obsolete code needs to log the data in the output summary CSV file
-
-- Some of the code needs refactoring and better commenting
+Some of the code needs refactoring and better commenting
   - There is a lot of code duplication and some code could be abstracted
     - E.g. audit writing could be abstracted
 
-- Copy over all the most recent input datasets to `data/input_datasets`
-  - This will ensure that the data is correct and up-to-date
+  - Copy over all the most recent input datasets to `data/input_datasets`
+    - This will ensure that the data is correct and up-to-date
+
+### Testing
+
+Scripts not systematically tested:
+- add_updated_ccds_to_cvs.py
+- commit_ccds_to_cvs.py
+- run_pt2.sh
+- run_pt3.sh
+- run_pt4.sh
+- Do one test of the whole process and read all check logs
+
+Scripts where testing complete:
+- update_parent_three_letter_code.py
+- update_parent_one_letter_code.py
+- update_ccd_names_and_synonyms.py
+- run_checks.py
+- run_pt1.sh
+- create_lists_to_cvs_commit.py
+- create_template_output_summary.py
+- copy_ccds_affected_to_local.py
+- update_ccd_to_obsolete.py (except check if CCD is found in any entries/PRDs)
 
 ### Performing rollout
 
@@ -72,13 +79,16 @@ The obsolete code needs to log the data in the output summary CSV file
 
 `bash run_pt1.sh`
 
-4. Check the logs of the dict and chemrefui checks for CCDs
+Carefully check the data printed to terminal and make sure there are no errors and
+warnings
+
+4. Check the logs of the dict checks for CCDs
 
 5. Copy updated CCDs to local CVS:
 
 `bash run_pt2.sh`
 
-6. Check peptide CCDs and PRDs are in local CVS
+6. Check the updated CCDs and PRDs are in local CVS
 
 7. Test run of CVS commit on small number of CCDs
 

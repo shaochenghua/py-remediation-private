@@ -37,11 +37,18 @@ def run():
         keep_default_na=False,
         na_values=["_"],
     )
+    df_obsolete = pd.read_csv(
+        "data/input_datasets/ccds_to_obsolete.csv",
+        dtype=str,
+        keep_default_na=False,
+        na_values=["_"],
+    )
 
     ccd_ids_list = (
         df_names["ccd_id"].unique().tolist()
         + df_parent_one_letter["ccd_id"].unique().tolist()
         + df_parent_three_letters["ccd_id"].unique().tolist()
+        + df_obsolete["ccds_to_obsolete"].unique().tolist()
     )
     ccd_ids_list = sorted(set(ccd_ids_list))
 

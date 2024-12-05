@@ -81,84 +81,18 @@ TODO Later:
     -https://rcsbpdb.atlassian.net/wiki/spaces/wwpdbproject/pages/2322628643/Running+Annotation+Processes+From+Command+Line
 
 """
-import sys
+
+import os
 import pandas as pd
+import sys
+
 from wwpdb.utils.config.ConfigInfo import ConfigInfo, getSiteId
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
-import os
-
-
 
 # Local import
-sys.path.append("../../../../")
-from remediation.utils.ligand import read_ccd
-
-
-def find_CCD_struct_conn(cif, CCD_id):
-    """Finds struct_conn record for CCD_id.
-
-   Args:
-       cif (mmCIF_handling.mmcifHandling): CIF object to be updated.
-       CCD_id (str): CCD used to find link records.
-
-   Returns:
-       links_df (Pandas dataframe): Dataframe containing struct_conn records where CCD_id is found.
-   """
-
-    # struct_conn category
-    cat = cif.get_category_list_of_dictionaries('struct_conn')
-
-    # List of dictionaries for each link information
-    link_dict_list = []
-
-    for link in cat:
-
-        if CCD_id == link['ptnr1_label_comp_id']: # Conditions find where CCD is ptnr1 or ptnr2
-
-            link_dict = {'lig_label_comp_id': link['ptnr1_label_comp_id'], # {lig_label_comp_id}
-                         'lig_label_asym_id': link['ptnr1_label_asym_id'],
-                         'lig_label_seq_id': link['ptnr1_label_seq_id'],
-                         'lig_PDB_ins_code': link['pdbx_ptnr1_PDB_ins_code'],#{pdbx_lig_PDB_ins_code}
-                         'lig_auth_seq_id': link['ptnr1_auth_seq_id'], #{lig_auth_seq_id}
-                         'lig_auth_asym_id': link['ptnr1_auth_asym_id'],  #{lig_auth_asym_id}
-
-                         'poly_label_comp_id': link['ptnr2_label_comp_id'],
-                         'poly_label_asym_id': link['ptnr2_label_asym_id'],
-                         'poly_label_seq_id': link['ptnr2_label_seq_id'],
-                         'poly_auth_seq_id': link['ptnr2_auth_seq_id'],
-                         'poly_auth_asym_id': link['ptnr2_auth_asym_id'], # {poly_auth_asym_id}
-
-                         'id': link['id']}
-
-            link_dict_list.append(link_dict)
-
-        elif CCD_id == link['ptnr2_label_comp_id']:
-
-            link_dict = {'poly_label_comp_id': link['ptnr1_label_comp_id'],
-                         'poly_label_asym_id': link['ptnr1_label_asym_id'],
-                         'poly_label_seq_id': link['ptnr1_label_seq_id'],
-                         'poly_auth_seq_id': link['ptnr1_auth_seq_id'],
-                         'poly_auth_asym_id': link['ptnr1_auth_asym_id'], # {poly_auth_asym_id}
-
-                         'lig_label_comp_id': link['ptnr2_label_comp_id'], # {lig_label_comp_id}
-                         'lig_label_asym_id': link['ptnr2_label_asym_id'],
-                         'lig_label_seq_id': link['ptnr2_label_seq_id'],
-                         'lig_PDB_ins_code': link['pdbx_ptnr2_PDB_ins_code'],#{pdbx_lig_PDB_ins_code}
-                         'lig_auth_seq_id': link['ptnr2_auth_seq_id'], #{lig_auth_seq_id}
-                         'lig_auth_asym_id': link['ptnr2_auth_asym_id'], #{lig_auth_asym_id}}
-
-                         'id': link['id']}
-
-            link_dict_list.append(link_dict)
-
-    if len(link_dict_list) == 0:  # Rise error if no links found
-
-        print('ERROR - CCD not found in struct_conn category.\n')
-
-    # Convert to dataframe
-    links_df = pd.DataFrame(link_dict_list)
-
-    return links_df
+sys.path.append("../../../")
+from remediation.utils.fixes.data_handling import find_struct_conns_by_ccd
+from remediation.utils.mmcif import mmcifHandling
 
 
 def check_both_poly(cif, link_series):
@@ -304,7 +238,7 @@ def get_split_arg_str(links_to_process):
     return split_arg_str
 
 
-def remove_ccd_from_polymer(PDB_path, CCD_id):
+def run(PDB_path, CCD_id):
     """Remove CCD_id from polymer sequence.
 
     Main function that runs splitting command for a given entry
@@ -317,22 +251,25 @@ def remove_ccd_from_polymer(PDB_path, CCD_id):
        None
    """
 
-    print(f'\nProcessing entry {PDB_path}')
+    cI = ConfigInfo(getSiteId())
+    cICommon = ConfigInfoAppCommon(getSiteId())
 
-    #Open cif file
-    cif = read_ccd(PDB_path)
+    # Load annotation pack and other env variables
+    annot_pack_path = cI.get("SITE_ANNOT_TOOLS_PATH")
+    cc_path = cICommon.get_site_cc_cvs_path()
+
+    # Set env variables
+    os.environ["RCSBROOT"] = annot_pack_path
+    os.environ["COMP_PATH"] = cc_path
+
+    # Open cif file
+    cif = mmcifHandling.read_cif(PDB_path)
 
     # Get links containing CCD_id
-    links_df = find_CCD_struct_conn(cif, CCD_id)
-
-    # Stop if no links found
-    if len(links_df) == 0:
-
-        return
+    links_df = find_struct_conns_by_ccd(cif, CCD_id)
 
     # check all links found
     links_to_process = []
-
     for _, row in links_df.iterrows():
 
         error_log = ''
@@ -362,18 +299,11 @@ def remove_ccd_from_polymer(PDB_path, CCD_id):
 
             print(f'struct_conn id {id} - ERROR{error_log}')
 
+    if len(links_to_process) == 0:
+        return False
+
     # Get split_arg_str for all links found
     split_arg_str = get_split_arg_str(links_to_process)
-
-    # Obtain env variables
-    cI = ConfigInfo(getSiteId())
-    cICommon = ConfigInfoAppCommon(getSiteId())
-    annot_pack_path = cI.get("SITE_ANNOT_TOOLS_PATH")
-    cc_path = cICommon.get_site_cc_cvs_path()
-
-    # Set env variables
-    os.environ["RCSBROOT"] = annot_pack_path
-    os.environ["COMP_PATH"] = cc_path
 
     # Cif file output name
     output_name = f'{PDB_path[:-4]}_V2.cif'
@@ -384,16 +314,18 @@ def remove_ccd_from_polymer(PDB_path, CCD_id):
     # Run command
     os.system(command)
 
+    return True
 
-if __name__ == "__main__":
-    # N-terminal
-    remove_ccd_from_polymer('entries_to_split/5L3F.cif', '6FH')
-    remove_ccd_from_polymer('entries_to_split/5LMY.cif', 'MYR')
-    remove_ccd_from_polymer('entries_to_split/6RQS.cif', 'BTN') # Not modeled
-    remove_ccd_from_polymer('entries_to_split/3D2Y.cif', 'AH0')
 
-    # C-terminal
-    remove_ccd_from_polymer('entries_to_split/1A07.cif', 'DIP')
-    remove_ccd_from_polymer('entries_to_split/5MBW.cif', 'CLR') #Not modeled
-    remove_ccd_from_polymer('entries_to_split/6WO2.cif', 'U67')
+# if __name__ == "__main__":
+#     # N-terminal
+#     run('entries_to_split/5L3F.cif', '6FH')
+#     run('entries_to_split/5LMY.cif', 'MYR')
+#     run('entries_to_split/6RQS.cif', 'BTN') # Not modeled
+#     run('entries_to_split/3D2Y.cif', 'AH0')
+#
+#     # C-terminal
+#     run('entries_to_split/1A07.cif', 'DIP')
+#     run('entries_to_split/5MBW.cif', 'CLR') #Not modeled
+#     run('entries_to_split/6WO2.cif', 'U67')
 

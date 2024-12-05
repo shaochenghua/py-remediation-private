@@ -1,8 +1,4 @@
-"""Run dict and PTM chemrefui checks on PTM annotation CCD files
-
-The logic for the ChemRefUI checks has been copied from the ptm_analysis repo
-
-"""
+"""Run dict checks on CCD files"""
 
 import os
 import sys
@@ -39,17 +35,10 @@ def run():
         checker = dict_cif_checker(ccd_path)
         checker.run()
 
-        # ChemRefUI checks
-        chemrefui_errors = check_ccd_pcm_category(ccd_path)
-
-        if len(chemrefui_errors) != 0:
-            with open(f"{f}_chemrefui_checks.log", "w") as file:
-                file.write(chemrefui_errors)
-
     # Remove cif files in output dir
     cwd_files = os.listdir(".")
     for item in cwd_files:
-        if item.endswith((".cif")):
+        if item.endswith(".cif"):
             os.remove(item)
 
 

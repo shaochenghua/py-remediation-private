@@ -37,6 +37,9 @@ The stages will be done in the following order:
 - NMR files to update
 - PRDs where any of the above changes the PRD definition
 
+6. Obsolete CCDs that are no longer used and should not be used in future entries
+
+
 Directory structure
 ###################
 
@@ -46,6 +49,7 @@ Within this project, the stages have been split into subdirectories:
 - `3_pcm_remediate_entries` - Stage 3
 - `4_update_ccds_names_and_parents` - Stage 4
 - `5_fix_entries` - Stage 5
+- `6-obsolete_ccds` - Stage 6
 
 Within each directory there is a `README.md` that describes the rollout process for this 
 stage.

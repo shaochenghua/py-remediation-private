@@ -19,6 +19,12 @@ The remediation scripts must be run in a OneDep production environment
 
 ### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
 
+- The following processes are still not well integrated into the master script:
+  - CCD replace process
+  - CCD add to polymer process
+  - CCD remove from polymer process
+
+
 - None of the scripts update the struct_ref categories in the model file. We need to 
   write new code to update these categories because there is no existing OneDep tool to 
   update these. 
@@ -188,6 +194,26 @@ to the subdirectories in the `data` directory. This allows local testing of the 
 
 DO NOT run the script `add_updated_entry_files_to_OneDep.py` with the flag 
 `--copy_to_archive` unless performing the final remediation.
+
+Scripts not systematically tested:
+- find_unrel_entry_data.py
+- add_updated_entry_files_to_OneDep.py
+- run_checks.py
+- run_remediation.py
+- split process
+- merge process
+- replace process
+- add to polymer process
+- remove from polymer process
+- reparenting process
+
+Scripts tested on a variety of examples:
+- struct_conn removal
+
+Scripts tested on all examples:
+
+
+Testing complete:
 
 ### Perform remediation to remove struct_conns - All sites
 1. Change to directory containing remediation scripts
