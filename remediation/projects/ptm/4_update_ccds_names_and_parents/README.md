@@ -16,27 +16,12 @@ before being committed to the remote CVS.
 
 ### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
 
-The obsolete script first needs to check if the CCD is used in any entries
-- If it is, then it needs to produce a warning during the run
-- It should ideally also check if there are any PRDs that contain the CCD
-- This functionality should be then carefully tested
+- Does the update_parent_three_letter_code need to check if it was updated in the same
+way as it is done for the one letter code?
 
-The obsolete script needs to be moved so that it is a separate stage (stage 6)
-- This is because it can only be run once the entries have been updated
-- If it is run before this it will flag many entries that contain the CCDs but are about
-  to be remediated
 
-rename the script update_ccd_to_obsolete.py to update_ccds_to_obsolete.py
-
-Does the update_parent_three_letter_code need to check if it was updated in the same
-way as it is done for the one letter code
-
-Some of the code needs refactoring and better commenting
-  - There is a lot of code duplication and some code could be abstracted
-    - E.g. audit writing could be abstracted
-
-  - Copy over all the most recent input datasets to `data/input_datasets`
-    - This will ensure that the data is correct and up-to-date
+- Copy over all the most recent input datasets to `data/input_datasets`
+  - This will ensure that the data is correct and up-to-date
 
 ### Testing
 
@@ -75,7 +60,7 @@ Scripts where testing complete:
 
 `cd ../py_remediation/remediation/projects/ptm/update_ccds_names_and_parents`
 
-3. Add PTM data to CCDs and create lists of CVS files to commit:
+3. Add update the CCDs locally and create lists of CVS files to commit:
 
 `bash run_pt1.sh`
 
@@ -88,7 +73,7 @@ warnings
 
 `bash run_pt2.sh`
 
-6. Check the updated CCDs and PRDs are in local CVS
+6. Check the updated CCDs are in local CVS
 
 7. Test run of CVS commit on small number of CCDs
 

@@ -1,1 +1,1 @@
-This folder contains the output summaries for the dict/chemrefui check script
+This folder contains the output summaries for the dict check script

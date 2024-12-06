@@ -35,6 +35,13 @@ def run():
         checker = dict_cif_checker(ccd_path)
         checker.run()
 
+        # ChemRefUI checks
+        chemrefui_errors = check_ccd_pcm_category(ccd_path)
+
+        if len(chemrefui_errors) != 0:
+            with open(f"{f}_chemrefui_checks.log", "w") as file:
+                file.write(chemrefui_errors)
+
     # Remove cif files in output dir
     cwd_files = os.listdir(".")
     for item in cwd_files:

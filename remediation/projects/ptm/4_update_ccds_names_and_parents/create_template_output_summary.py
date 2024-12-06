@@ -10,7 +10,7 @@ def run():
     summary_2d_list = []
     with open(list_file, "r") as file:
         for line in file:
-            summary_2d_list.append([line.strip(), "N", "N", "N", "N", "N"])
+            summary_2d_list.append([line.strip(), "N", "N", "N", "N"])
 
     df_summary = pd.DataFrame(
         summary_2d_list,
@@ -20,7 +20,6 @@ def run():
             "synonym_updated",
             "parent_one_letter_code_updated",
             "parent_three_letter_code_updated",
-            "ccd_obsoleted",
         ],
     )
     df_summary.to_csv("data/output_summaries/update_ccd_summary.csv", index=False)
