@@ -27,6 +27,12 @@ TODO:
             - 0WV: D_1290038423, D_1290047766
             - G0R: D_1292122395, D_1292125997
             ...
+- Add a second check in the same location that does the same check but in PRDs
+    - Uses the same steps as above but instead queries the following data:
+        - prdv4.pdbx_reference_entity_poly_seq (column "mon_id")
+
+- For example queries look at the queries in:
+    - py-remediation/remediation/projects/ptm/5_fix_entries/find_unrel_entry_data.py
 """
 
 import sys
