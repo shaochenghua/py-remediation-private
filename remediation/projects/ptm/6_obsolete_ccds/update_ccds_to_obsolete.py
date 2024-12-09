@@ -9,6 +9,24 @@
     - if file was updated
         - Update audit record
         - Save CCD file in new directory
+
+TODO:
+
+- Add a check at the start of the process to ensure that these entries are not in any
+  existing mmCIF files. This can be done with the following steps:
+    - Load the SQL engine class: from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
+    - Create a query that searches da_internal_combine.chem_comp (column "id") and
+      creates a list of CCDs that are found in this table but also marked as to
+      obsolete.
+      - I would recommend running a fairly basic query here, then filtering and
+        reformatting it with pandas
+    - Print this list as an error and exit the process before updating the CCD files
+    - If possible, also get a list of all the entries that contain the CCD and print it
+      like this:
+        - Error, the following CCDs are still found in entries:
+            - 0WV: D_1290038423, D_1290047766
+            - G0R: D_1292122395, D_1292125997
+            ...
 """
 
 import sys
