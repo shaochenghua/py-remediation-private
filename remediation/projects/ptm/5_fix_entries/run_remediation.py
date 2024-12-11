@@ -1,32 +1,4 @@
-"""Master script to coordinate remediation process
-
-TODO:
-
-- Uncomment out the mapping file checks when the mappings are ready
-
-- Not all of the columns are populated correctly:
-    NOT SURE - split - 56 Y, 9948 N
-    NOT SURE - merge - 648 Y, 9356 N
-    NOT FINE - NEED TO ACCOUNT FOR CCD CONTEXT - CONSIDER SKIPPING AS IT'S SO EASY TO FIX MANUALLY replace - 121 Y, 9884 N
-    NOT FINE - NEEDS TO BE NON-POLYMER add polymer - 333 Y, 9667 N
-    FINE - rm polymer - 71 Y, 9929 N
-    FINE - struct_conn ~ 2700 Y
-    FINE - reparent - 65 Y, 9933 N
-    FINE - one letter - 31 Y, 9959 N
-    FINE - PRD - 18 Y, 9983 N
-    FINE - NMR - 51 Y, 9950 N
-
-- Not sure how to handle reparenting columns
-    - Does the reparenting script get triggered from one letter code, 3 letter code cols
-      or if either is set to 'Y'
-
-- Move all the basic scripts to utils, they might be used in other situations
-
-- Maybe we should be deleting any of the files where no changes were made
-  (entry/MR/CS/STR)
-
-- Rename logs to summaries and change all file names
-"""
+"""Master script to coordinate remediation process"""
 
 import argparse
 import os
@@ -39,12 +11,22 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 # Local import
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
+from remediation.utils.ann_pack import (
+    run_struct_conn_and_pcm_gen,
+    run_geometry_update,
+    run_solvent_update,
+    run_distant_solvent_update,
+    run_secondary_structure_update,
+    run_base_pair_info,
+)
 from remediation.utils.fixes import (
     remove_struct_conns,
+    reparent_ccds_in_entry,
+    add_ccds_to_polymer_in_entry,
+    remove_ccds_from_polymer_in_entry,
     split_ccds_in_entry,
     merge_ccds_in_entry,
     replace_ccds_in_entry,
-    reparent_ccds_in_entry,
 )
 from remediation.utils.fixes.split_ccds_in_entry import write_split_mapping_cifs
 from remediation.utils.fixes.data_handling import check_all_atom_mappings_exist
@@ -189,6 +171,8 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     # Output log files
     summary_log_file = f"{log_dir}/summary_log.csv"
     rm_struct_conns_log_path = f"{log_dir}/rm_struct_conns_log.csv"
+    add_to_polypeptide_log = f"{log_dir}/add_ccds_to_polypeptide_log.csv"
+    rm_from_polypeptide_log = f"{log_dir}/rm_ccds_from_polypeptide_log.csv"
     split_log_path = f"{log_dir}/split_log.csv"
     merge_log_path = f"{log_dir}/merge_log.csv"
     replace_log_path = f"{log_dir}/replace_log.csv"
@@ -404,12 +388,40 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
                 "Y" if ccds_one_letter_code_updated else "N"
             )
 
-        # if "add_to_polymer" in processes_to_run:
-        #     pass
-        #
-        # if "rm_from_polymer" in processes_to_run:
-        #     pass
-        #
+        if ("add_to_polymer" in processes_to_run) and (
+            row["has_ccds_to_add_to_polypeptide"] == "Y"
+        ):
+            ccds_to_add_to_polymer = literal_eval(row["ccds_to_add_to_polypeptide"])
+
+            ccds_added_to_polymer = add_ccds_to_polymer_in_entry.run(
+                handling_data_dict["polypeptide_add_data"],
+                ccds_to_add_to_polymer,
+                mmcif_file_name,
+                mmcif_file_name,
+                add_to_polypeptide_log,
+            )
+
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_added_to_polymer"] = (
+                "Y" if ccds_added_to_polymer else "N"
+            )
+
+        if ("rm_from_polymer" in processes_to_run) and (
+            row["has_ccds_to_remove_from_polypeptide"] == "Y"
+        ):
+            ccds_to_remove_from_polymer = literal_eval(
+                row["ccds_to_remove_from_polypeptide"]
+            )
+
+            ccds_removed_from_polymer = remove_ccds_from_polymer_in_entry.run(
+                ccds_to_remove_from_polymer,
+                mmcif_file_name,
+                mmcif_file_name,
+                rm_from_polypeptide_log,
+            )
+
+            log_row.loc[log_row["dep_id"] == dep_id, "ccds_removed_from_polymer"] = (
+                "Y" if ccds_removed_from_polymer else "N"
+            )
 
         if ("split" in processes_to_run) and (row["has_ccds_to_split"] == "Y"):
             ccds_to_split = literal_eval(row["ccds_to_split"])
@@ -473,6 +485,15 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
         # Log if mmCIF file updated
         if (log_row.iloc[:, 1:9] == "Y").values.any():
             log_row.loc[:, "mmcif_updated"] = "Y"
+
+        # Update other annotation categories in mmCIF
+        if log_row["mmcif_updated"][0] == "Y":
+            run_struct_conn_and_pcm_gen(mmcif_file_name, mmcif_file_name)
+            run_geometry_update(mmcif_file_name, mmcif_file_name)
+            run_solvent_update(mmcif_file_name, mmcif_file_name)
+            run_distant_solvent_update(mmcif_file_name, mmcif_file_name)
+            run_secondary_structure_update(mmcif_file_name, mmcif_file_name)
+            run_base_pair_info(mmcif_file_name, mmcif_file_name)
 
         # Write log row to disk
         log_row.to_csv(summary_log_file, mode="a", index=False, header=False)

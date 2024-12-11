@@ -74,18 +74,18 @@ def get_entry_and_ccds_affected_by_process(df_unrel_chem_comp, df_process, ccd_c
     """
 
     # Get list of CCD IDs affected by process
-    ccds_to_add_to_polymer = df_process[ccd_column].unique().tolist()
+    ccds_affected_by_process = df_process[ccd_column].unique().tolist()
 
     # Get dict of entries and CCDs to add to polypeptide
     df_unrel_chem_comp_affected = df_unrel_chem_comp[
-        df_unrel_chem_comp["ccd_id"].isin(ccds_to_add_to_polymer)
+        df_unrel_chem_comp["ccd_id"].isin(ccds_affected_by_process)
     ]
     dict_affected_entries_and_ccds = (
         df_unrel_chem_comp_affected.groupby("dep_id")["ccd_id"].apply(list).to_dict()
     )
     entries_affected = list(dict_affected_entries_and_ccds.keys())
 
-    return (entries_affected, dict_affected_entries_and_ccds)
+    return entries_affected, dict_affected_entries_and_ccds
 
 
 def populate_process_cols(df_unrel_entries, process_data, flag_col, ccd_col=None):
@@ -119,6 +119,11 @@ def populate_process_cols(df_unrel_entries, process_data, flag_col, ccd_col=None
 
     if ccd_col:
         df_unrel_entries[ccd_col] = df_unrel_entries["dep_id"].map(process_data[1])
+
+        # Convert the lists into strings so they match the REL data format
+        df_unrel_entries[ccd_col] = df_unrel_entries[ccd_col].apply(
+            lambda x: str(x) if isinstance(x, list) else x
+        )
 
     return df_unrel_entries
 

@@ -1,4 +1,5 @@
-"""Functions required for the data handling of the entry fix processes"""
+"""Functions required for the data processing of the entry fix processes"""
+
 import sys
 
 import pandas as pd
@@ -128,3 +129,63 @@ def check_all_atom_mappings_exist(map_type, df_summary, df_map):
         error_message += f"Missing {map_type} atom mappings: {missing_map_ids}\n"
         print(error_message)
         sys.exit(1)
+
+
+def find_struct_conns_by_ccd(mmcif_obj, ccd_id):
+    """Finds struct_conn record that contain a specified CCD ID
+
+   Args:
+       mmcif_obj (mmCIF_handling.mmcifHandling): CIF object to be updated.
+       ccd_id (str): CCD ID used to find link records.
+
+   Returns:
+       links_df (pd.DataFrame): Dataframe containing struct_conn records where
+       ccd_id is found.
+   """
+
+    # struct_conn category
+    cat = mmcif_obj.get_category_list_of_dictionaries('struct_conn')
+
+    # List of dictionaries for each link information
+    link_dict_list = []
+
+    for link in cat:
+
+        # Find rows where CCD is ptnr1 or ptnr2
+        if ccd_id == link['ptnr1_label_comp_id']:
+
+            link_dict = {'lig_label_comp_id': link['ptnr1_label_comp_id'],
+                         'lig_label_asym_id': link['ptnr1_label_asym_id'],
+                         'lig_label_seq_id': link['ptnr1_label_seq_id'],
+                         'lig_PDB_ins_code': link['pdbx_ptnr1_PDB_ins_code'],
+                         'lig_auth_seq_id': link['ptnr1_auth_seq_id'],
+                         'lig_auth_asym_id': link['ptnr1_auth_asym_id'],
+                         'poly_label_comp_id': link['ptnr2_label_comp_id'],
+                         'poly_label_asym_id': link['ptnr2_label_asym_id'],
+                         'poly_label_seq_id': link['ptnr2_label_seq_id'],
+                         'poly_auth_seq_id': link['ptnr2_auth_seq_id'],
+                         'poly_auth_asym_id': link['ptnr2_auth_asym_id'],
+                         'id': link['id']}
+
+            link_dict_list.append(link_dict)
+
+        elif ccd_id == link['ptnr2_label_comp_id']:
+            link_dict = {'poly_label_comp_id': link['ptnr1_label_comp_id'],
+                         'poly_label_asym_id': link['ptnr1_label_asym_id'],
+                         'poly_label_seq_id': link['ptnr1_label_seq_id'],
+                         'poly_auth_seq_id': link['ptnr1_auth_seq_id'],
+                         'poly_auth_asym_id': link['ptnr1_auth_asym_id'],
+                         'lig_label_comp_id': link['ptnr2_label_comp_id'],
+                         'lig_label_asym_id': link['ptnr2_label_asym_id'],
+                         'lig_label_seq_id': link['ptnr2_label_seq_id'],
+                         'lig_PDB_ins_code': link['pdbx_ptnr2_PDB_ins_code'],
+                         'lig_auth_seq_id': link['ptnr2_auth_seq_id'],
+                         'lig_auth_asym_id': link['ptnr2_auth_asym_id'],
+                         'id': link['id']}
+
+            link_dict_list.append(link_dict)
+
+    # Convert to dataframe
+    links_df = pd.DataFrame(link_dict_list)
+
+    return links_df

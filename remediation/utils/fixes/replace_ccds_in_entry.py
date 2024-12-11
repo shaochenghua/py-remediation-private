@@ -8,26 +8,6 @@ This script is specific to replacing polypeptide-associated CCDs. When it replac
 When 'standalone' CCDs are replaced, this refers to CCDs that have no struct_conn
 records.
 
-TODO:
-
-CRITICAL in the line that defines the inst_id format:
-inst_id_rows = atom_site_rows.apply(
-            lambda r: f"1_"
-            f"{r['auth_asym_id']}_"
-            f"{r['label_comp_id']}_"
-            f"{r['auth_seq_id']}_"
-            f"{r['pdbx_PDB_ins_code']}",
-            axis=1,
-        )
-THE 1_ AT THE START ABSOLUTELY MUST BE CHANGED SO THAT IT IS THE TRUE VALUE AND NOT JUST
-1 ALWAYS. THIS VALUE MUST BE TAKEN FROM _atom_site.pdbx_PDB_model_num. ALSO IT IS
-ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE FIRST.
-
-- Change all the file paths to make it read/write to more separated folders
-
-- Not sure if the log path argument is needed, this depends on if logging for the
-manually handled categories is needed. If it is not then remove this as a function a
-argument
 """
 
 import os

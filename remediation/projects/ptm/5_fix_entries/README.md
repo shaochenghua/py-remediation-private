@@ -125,6 +125,7 @@ The remediation scripts must be run in a OneDep production environment
 - Copy over all the most recent input datasets to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
 
+- Update docstrings so they are accurate and clear
 
 TODO LIST FOR run_remediation.py:
 

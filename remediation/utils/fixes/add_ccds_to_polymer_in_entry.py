@@ -32,16 +32,15 @@ Logic:
         - The start and end label_seq_ids for the entity from _entity_poly_seq
 
     - If the instance doesn't pass any of these checks then skip it
-    - Store all IDs required to create group_arg_str (DONE)
+    - Store all IDs required to create group_arg_list (DONE)
         - There can be multiple instances so put into a list
 
 - Run the MergePolymer command which should be in the utils/ann_pack.py
     - This should be called add_ccd_to_polymer
     - it should run the following command:
-    {annot_pack_path}/bin/MergePolymer -input {input_pdb} -output {output_pdb} -group {group_arg_str}}
+    {annot_pack_path}/bin/MergePolymer -input {input_pdb} -output {output_pdb} -group {group_arg_list}}
         - If there are multiple CCDs to add, add multiple -split args
 
-Structure of group_arg_str:
 
 If it is N-term:
 {struct_conn.ptnrY_auth_asym_id}_{struct_conn.ptnrY_label_comp_id}_{struct_conn.ptnrY_auth_seq_id}_{struct_conn.pdbx_ptnrY_PDB_ins_code},{struct_conn.ptnrX_auth_asym_id}
@@ -62,8 +61,8 @@ If it is C-term:
 Example Entries:
 
 Entry ID - CCD ID - Terminus Details
-1BHQ - ACE - N-terminal - ACE needs to be added to both chains (N-terminal)
-4TKY - NH2 - C-terminal - NH2 needs to be added to entity 2 (C-terminal)
+1BHQ - ACE - n_terminus - ACE needs to be added to both chains (N-terminal)
+4TKY - NH2 - c_terminus - NH2 needs to be added to entity 2 (C-terminal)
 
 TODO now:
 
@@ -89,6 +88,7 @@ TODO Later:
 
 """
 
+import csv
 import os
 import pandas as pd
 import sys
@@ -98,20 +98,22 @@ from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
 # Local import
 sys.path.append("../../../")
+from remediation.utils.ann_pack import run_merge_polymer
 from remediation.utils.fixes.data_handling import find_struct_conns_by_ccd
 from remediation.utils.mmcif import mmcifHandling
 
 
-def check_lig_non_poly(cif, link_series):
+def check_lig_non_poly(cif, link_series, log_dict):
     """Check whether ligand CCD is not part of the polymer sequence.
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CIF object to be updated.
         link_series (Pandas series): Series containing link information.
+        log_dict (dict): Log dict summarising changes to the model file.
 
     Returns:
-        Tuple: Returns tuple with values (bool, str) where bool is True if ligand CCDs is a non polymer.
-               String contains log information when bool is false.
+        Tuple: Returns tuple with values (bool, dict) where bool is True if ligand CCDs
+               is a non polymer. Dict contains updated log dict
     """
 
     # Get pdbx_nonpoly_scheme and pdbx_entity_nonpoly categories
@@ -122,15 +124,18 @@ def check_lig_non_poly(cif, link_series):
     non_poly_df = pd.DataFrame(non_poly)
     entity_nonpoly_df = pd.DataFrame(entity_nonpoly)
 
+    if len(non_poly_df) == 0:
+        return False, log_dict
+
     # Filter using CCD label_comp_id, label_asym_id and auth_seq_id
-    mask = (
+    non_poly_df = non_poly_df[
         (non_poly_df["mon_id"] == link_series["lig_label_comp_id"])
         & (non_poly_df["asym_id"] == link_series["lig_label_asym_id"])
         & (non_poly_df["pdb_seq_num"] == link_series["lig_auth_seq_id"])
-    )
+    ]
 
-    # Filtered non_poly_df
-    non_poly_df = non_poly_df[mask]
+    if len(non_poly_df) == 0:
+        return False, log_dict
 
     # Get entities in pdbx_entity_nonpoly
     entities = entity_nonpoly_df["entity_id"].tolist()
@@ -140,22 +145,25 @@ def check_lig_non_poly(cif, link_series):
 
     # Check whether lig_entity found in the non_polymer entity list
     if lig_entity in entities:
-        return True, ""
+        log_dict["ccd_is_non_poly"] = "Y"
+        return True, log_dict
 
     else:
-        return False, " - Ligand CCD not in pdbx_entity_nonpoly"
+        return False, log_dict
 
 
-def check_entity_poly(cif, link_series):
+def check_attached_to_polypeptide(cif, link_series, log_dict):
     """Check whether polymer CCD is part of the polymer sequence.
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CIF object to be updated.
         link_series (Pandas series): Series containing link information.
+        log_dict (dict): Log dict summarising changes to the model file.
 
     Returns:
-        Tuple: Returns tuple with values (bool, str) where bool is True if polymer CCDs is part of a polymer.
-               String contains log information when bool is false.
+        Tuple: Returns tuple with values (bool, dict) where bool is True if polymer CCD
+               is part of a polymer. Dict contains updated log dict
+
     """
 
     # Get entity_poly and struct_asym categories
@@ -175,38 +183,46 @@ def check_entity_poly(cif, link_series):
         right_on=["entity_id"],
     )
 
-    # Filter using label_asym_id from polymer CCD
-    mask = merged_df["id"] == link_series["poly_label_asym_id"]
+    if len(merged_df) == 0:
+        return False, log_dict
 
-    masked_df = merged_df[mask]
+    # Filter using label_asym_id from polymer CCD
+    merged_df = merged_df[merged_df["id"] == link_series["poly_label_asym_id"]]
+
+    if len(merged_df) == 0:
+        return False, log_dict
 
     # Check if entity is a polymer sequence
-    if masked_df.iloc[0]["type"] in (
-        "polypeptide(L)",
+    if merged_df.iloc[0]["type"].lower() in (
+        "polypeptide(l)",
         "polypeptide(d)",
         "peptide nucleic acid",
     ):
-        return True, ""
+        log_dict["ccd_attached_to_polypeptide"] = "Y"
+        return True, log_dict
 
     else:
-        return False, " - Polymer CCD not par of polymer sequence"
+        return False, log_dict
 
 
-def check_lig_position(cif, link_series, target_flag):
+def check_lig_position(cif, link_series, terminal_site, log_dict):
     """Check whether ligand CCDs is located at the specified end of the sequence.
 
     Args:
         cif (mmCIF_handling.mmcifHandling): CIF object to be updated.
         link_series (Pandas series): Series containing link information.
-        target_flag (str): String indicating where ligand CCD will be added ('C-terminal' or 'N-terminal')
+        terminal_site (str): String indicating where ligand CCD will be added
+                            ('n_terminus' or 'c_terminus')
+        log_dict (dict): Log dict summarising changes to the model file.
+
 
     Returns:
-        Tuple: Returns tuple with values (bool, str) where bool is True if ligand CCD is located at the target_flag.
-               String contains log information when bool is false.
+        Tuple: Returns tuple with values (bool, dict) where bool is True if ligand CCD
+               located at the terminal_site. Dict contains updated log dict
+
     """
 
     # Get pdbx_poly_seq_scheme and struct_asym categories
-
     poly_seq_scheme = cif.get_category_list_of_dictionaries("pdbx_poly_seq_scheme")
     struct_asym = cif.get_category_list_of_dictionaries("struct_asym")
 
@@ -215,85 +231,102 @@ def check_lig_position(cif, link_series, target_flag):
     poly_seq_scheme_df = pd.DataFrame(poly_seq_scheme)
 
     # Filter struct_asym to get polymer entity_id using chain_id
-    mask = struct_asym_df["id"] == link_series["poly_label_asym_id"]
-
-    struct_asym_df = struct_asym_df[mask]
+    struct_asym_df = struct_asym_df[
+        struct_asym_df["id"] == link_series["poly_label_asym_id"]
+    ]
 
     # Get polymer entity_id
     poly_entity = struct_asym_df.iloc[0]["entity_id"]
 
-    # Filter poly_seq_scheme by entity_id, label_asym_id and rows with some value in auth_seq_num
+    # Filter poly_seq_scheme by entity_id, label_asym_id
+    # and rows with some value in auth_seq_num
     mask_entity = (
         (poly_seq_scheme_df["entity_id"] == poly_entity)
         & (poly_seq_scheme_df["asym_id"] == link_series["poly_label_asym_id"])
         & (poly_seq_scheme_df["auth_seq_num"] != "")
     )
-
     poly_seq_scheme_df = poly_seq_scheme_df[mask_entity]
 
-    # get polymer sequence start and end.
+    # Get polymer sequence start and end.
     entity_start = poly_seq_scheme_df.iloc[0]["seq_id"]
     entity_end = poly_seq_scheme_df.iloc[-1]["seq_id"]
 
-    # Check whether target_flag matches to the polymer label_seq_id
-    if target_flag == "N-terminal" and entity_start == link_series["poly_label_seq_id"]:
-        return True, ""
+    # Check whether terminal_site matches to the polymer label_seq_id
+    if (
+        terminal_site == "n_terminus"
+        and entity_start == link_series["poly_label_seq_id"]
+    ):
+        log_dict["ccd_on_terminus"] = "Y"
+        return True, log_dict
 
-    elif target_flag == "C-terminal" and entity_end == link_series["poly_label_seq_id"]:
-        return True, ""
+    elif (
+        terminal_site == "c_terminus" and entity_end == link_series["poly_label_seq_id"]
+    ):
+        log_dict["ccd_on_terminus"] = "Y"
+        return True, log_dict
 
     else:
-        return False, f" - Ligand CCD not located at {target_flag}"
+        return False, log_dict
 
 
-def get_group_arg_str(links_to_process, target_flag):
-    """Get group_arg_str for merge command
+def get_group_arg_list(links_to_process, terminal_site):
+    """Get group_arg_list for merge command
 
-     Method uses information from links to create a group_arg_str
+     Method uses information from links to create a group_arg_list
      used for the merge command.
 
      Args:
-        links_to_process (list): List of pandas series containing information for each link that needs processing.
-        target_flag (str): String indicating where ligand CCD will be added ('C-terminal' or 'N-terminal')
+        links_to_process (list): List of pandas series containing information for each
+                                 link that needs processing.
+        terminal_site (str): String indicating where ligand CCD will be added
+                            ('n_terminus' or 'c_terminus')
 
     Returns:
-        group_arg_str (str): group_arg_str used to complete the merge command.
+        group_arg_list (list): group_arg_list used to complete the merge command.
+                               e.g. ["1_ACE_132_,1", "2_ACE_432_,2"]
     """
 
-    group_arg_str = ""
-
+    group_arg_list = []
     for link in links_to_process:
-        if target_flag == "N-terminal":
-            group_arg_str += "-group {}_{}_{}_{},{}".format(
-                link["lig_auth_asym_id"],
-                link["lig_label_comp_id"],
-                link["lig_auth_seq_id"],
-                link["lig_PDB_ins_code"],
-                link["poly_auth_asym_id"],
+        if terminal_site == "n_terminus":
+            group_arg_list.append(
+                "{}_{}_{}_{},{}".format(
+                    link["lig_auth_asym_id"],
+                    link["lig_label_comp_id"],
+                    link["lig_auth_seq_id"],
+                    link["lig_PDB_ins_code"],
+                    link["poly_auth_asym_id"],
+                )
             )
 
-        elif target_flag == "C-terminal":
-            group_arg_str += "-group {},{}_{}_{}_{}".format(
-                link["poly_auth_asym_id"],
-                link["lig_auth_asym_id"],
-                link["lig_label_comp_id"],
-                link["lig_auth_seq_id"],
-                link["lig_PDB_ins_code"],
+        elif terminal_site == "c_terminus":
+            group_arg_list.append(
+                "{},{}_{}_{}_{}".format(
+                    link["poly_auth_asym_id"],
+                    link["lig_auth_asym_id"],
+                    link["lig_label_comp_id"],
+                    link["lig_auth_seq_id"],
+                    link["lig_PDB_ins_code"],
+                )
             )
 
-    return group_arg_str
+    # Remove duplicate values
+    group_arg_list = list(set(group_arg_list))
+
+    return group_arg_list
 
 
-def run(CCD_id, input_path, output_path, target_flag):
+def run(add_polypeptide_df, ccds_to_add, input_path, output_path, log_path):
     """Add CCD_id to polymer sequence.
 
      Main function that runs merge command for a given entry
 
      Args:
-         input_path (str): Path to input CIF file.
-         output_path (str): Path to output CIF file.
-        CCD_id (str): CCD id for residue that needs to be merged to polymer sequence.
-        target_flag (str): String indicating where ligand CCD will be added ('C-terminal' or 'N-terminal')
+        add_polypeptide_df (pd.DataFrame): DF containing CCDs to add to polypeptide
+        ccds_to_add (list): List of CCD IDs to add to polymer sequence
+        input_path (str): Path to input CIF file.
+        output_path (str): Path to output CIF file
+        log_path (str): Path where log output will be written (as CSV rows)
 
     Returns:
         None
@@ -313,56 +346,77 @@ def run(CCD_id, input_path, output_path, target_flag):
     # Read mmCIF
     cif = mmcifHandling.read_cif(input_path)
 
-    # Get links containing CCD_id
-    links_df = find_struct_conns_by_ccd(cif, CCD_id)
+    # create log row
+    log_dict = {
+        "dep_id": cif.get_cat_item_value("struct", "entry_id"),
+        "ccds_added": "N",
+        "ccd_found_in_struct_conn": "N",
+        "ccd_is_non_poly": "N",
+        "ccd_attached_to_polypeptide": "N",
+        "ccd_on_terminus": "N",
+    }
 
-    # check all links found
-    links_to_process = []
-    for _, row in links_df.iterrows():
-        error_log = ""
+    ccds_added = False
+    for ccd_id in ccds_to_add:
+        # Get terminal site data
+        terminal_site = add_polypeptide_df.loc[
+            add_polypeptide_df["ccd_id"] == ccd_id, "terminus_to_add_to"
+        ].values[0]
 
-        # check 1: ligand CCD in non_poly
-        check1, log1 = check_lig_non_poly(cif, row)
-        error_log += log1
+        # Get links containing CCD ID
+        links_df = find_struct_conns_by_ccd(cif, ccd_id)
 
-        # check 2: Other CCD belongs to polymer chain
-        check2, log2 = check_entity_poly(cif, row)
-        error_log += log2
+        if len(links_df) != 0:
+            log_dict["ccd_found_in_struct_conn"] = "Y"
 
-        # Check 3: Check that polymer CCD on the correct position
-        check3, log3 = check_lig_position(cif, row, target_flag)
-        error_log += log3
+        # Check all links found
+        links_to_process = []
+        for _, row in links_df.iterrows():
+            # Reset check bool values
+            check_poly_result = False
+            check_position_result = False
 
-        id = row["id"]
+            # Check 1: ligand CCD in non_poly
+            check_non_poly_result, log_dict = check_lig_non_poly(cif, row, log_dict)
 
-        if check1 and check2 and check3:
-            links_to_process.append(row)
-            print(f"struct_conn id {id} - OK")
+            # Check 2: Other CCD belongs to polymer chain
+            if check_non_poly_result:
+                check_poly_result, log_dict = check_attached_to_polypeptide(
+                    cif, row, log_dict
+                )
 
-        else:
-            print(f"struct_conn id {id} - ERROR{error_log}")
+            # Check 3: Check that polymer CCD on the correct position
+            if check_poly_result:
+                check_position_result, log_dict = check_lig_position(
+                    cif, row, terminal_site, log_dict
+                )
 
-    # Stop processing if no correct links found
-    if len(links_to_process) == 0:
-        return False
+            if check_non_poly_result and check_poly_result and check_position_result:
+                links_to_process.append(row)
 
-    # Get group_arg_str for all links found
-    group_arg_str = get_group_arg_str(links_to_process, target_flag)
-    print(group_arg_str)
-    sys.exit(1)
-    # get merge command
-    command = f"{annot_pack_path}/bin/MergePolymer -input {input_path} -output {output_path} {group_arg_str}"
+        # Stop processing if no correct links found
+        if len(links_to_process) == 0:
+            continue
 
-    os.system(command)
+        # Get group_arg_list for all links found
+        group_arg_list = get_group_arg_list(links_to_process, terminal_site)
 
-    return True
+        run_merge_polymer(annot_pack_path, input_path, output_path, group_arg_list)
 
+        # Here update struct_ref categories
 
-# if __name__ == "__main__":
-#     run('entries_to_add/1HMD.cif', 'ACE', 'C-terminal')
-#     run('entries_to_add/6YX0.cif', 'PWQ', 'N-terminal')
-#     run('entries_to_add/6XTM.cif', 'SOA', 'N-terminal')
-#
-#     run('entries_to_add/1KOB.cif', 'VAL', 'C-terminal')
-#     run('entries_to_add/5KHY.cif', 'ETA', 'C-terminal')
-#     run('entries_to_add/6FI4.cif', '60H', 'C-terminal')
+        log_dict["ccds_added"] = "Y"
+        ccds_added = True
+
+    # Write log to CSV
+    log_exists = os.path.exists(log_path)
+    with open(log_path, "a", newline="\n") as file:
+        writer = csv.DictWriter(file, fieldnames=log_dict.keys(), lineterminator="\n")
+
+        # Make new file if log doesn't exist
+        if not log_exists:
+            writer.writeheader()
+
+        writer.writerow(log_dict)
+
+    return ccds_added

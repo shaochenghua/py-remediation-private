@@ -1,15 +1,6 @@
 """Runs all the CCD splitting processes for one entry
 
-TODO:
 
-BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASES THE
-ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
-THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
-
-
-Not sure if the log path argument is needed, this depends on if logging for the
-manually handled categories is needed. If it is not then remove this as a function a
-argument
 """
 
 import os
@@ -207,7 +198,7 @@ def run(
     os.environ["PDB2GLYCAN"] = pdb2glycan_path
 
     # Read mmCIF
-    mmcif_obj = read_cif(input_path)
+    mmcif_obj = mmcifHandling.read_cif(input_path)
 
     # Get mmCIF values
     pdb_id = get_pdb_id(mmcif_obj).upper()
