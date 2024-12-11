@@ -139,13 +139,14 @@ def filter_atom_site_rows(
     return atom_site_rows
 
 
-def gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df):
+def gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df, output_map_path):
     """Generate replace map file by finding all instances of CCDs to replace in entry
 
     Args:
         mmcif_obj (mmcif.mmcifHandling): Entry mmCIF object
         replace_df (pd.DataFrame): DF containing CCDs to replace
         replace_mapping_df (pd.DataFrame): DF containing replace atom mappings
+        output_map_path (str): Path to output map file
 
     """
 
@@ -236,7 +237,6 @@ def gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df):
         df_atom_map = pd.concat([df_atom_map, df_atom_map_chunk])
 
     # Create the mapping file
-    output_map_path = f"{dep_id}_replace_mapping.cif"
     with open(output_map_path, "w") as file:
         file.write(f"data_{dep_id}\n")
 
@@ -255,24 +255,19 @@ def gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df):
 
 def run(
     replace_df,
-    dep_id,
     ccds_to_replace,
     replace_mapping_df,
     input_path,
     output_path,
-    log_path,
 ):
     """Process PDB entry to replace CCDs
 
-
     Args:
         replace_df (pd.DataFrame): DF containing CCDs to replace
-        dep_id (str): Dep_ID of entry to split entries in
         ccds_to_replace (list): List of CCDs to replace in entry
         replace_mapping_df (pd.DataFrame): DF containing replace atom mappings
         input_path (str): Path to input CIF file.
         output_path (str): Path to output CIF file.
-        log_path (str): Path where log output will be written (as CSV rows)
 
     Returns:
         bool: True if the entry modified, False if entry not modified
@@ -298,6 +293,7 @@ def run(
     mmcif_obj = mmcifHandling.read_cif(input_path)
 
     pdb_id = get_pdb_id(mmcif_obj).upper()
+    dep_id = mmcif_obj.get_cat_item_value("struct", "entry_id")
 
     # Filter replace data
     replace_df = filter_df_by_ccds_and_entries(
@@ -305,8 +301,8 @@ def run(
     )
 
     # Gen mapping file
-    gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df)
     mapping_file = f"{dep_id}_replace_mapping.cif"
+    gen_replace_mapping_file(mmcif_obj, replace_df, replace_mapping_df, mapping_file)
 
     # Run replace command
     run_replace(
@@ -315,3 +311,5 @@ def run(
         output_path,
         mapping_file,
     )
+
+    return True

@@ -217,9 +217,6 @@ def populate_unrel_rows(df_unrel_entries, handling_data_dict, unrel_status_to_ha
     merge_col_data = get_entry_and_ccds_affected_by_process(
         df_unrel_chem_comp, handling_data_dict["merge_data"], "ccd_id_to_merge"
     )
-    replace_col_data = get_entry_and_ccds_affected_by_process(
-        df_unrel_chem_comp, handling_data_dict["replace_data"], "ccd_id_to_replace"
-    )
     add_to_polymer_col_data = get_entry_and_ccds_affected_by_process(
         df_unrel_chem_comp, handling_data_dict["polypeptide_add_data"], "ccd_id"
     )
@@ -257,12 +254,8 @@ def populate_unrel_rows(df_unrel_entries, handling_data_dict, unrel_status_to_ha
     )
 
     # Populate replace columns
-    df_unrel_entries = populate_process_cols(
-        df_unrel_entries,
-        replace_col_data,
-        "has_ccds_to_replace",
-        "ccds_to_replace",
-    )
+    df_unrel_entries["has_ccds_to_replace"] = "N"
+    df_unrel_entries["ccds_to_replace"] = ""
 
     # Populate add to polypeptide columns
     df_unrel_entries = populate_process_cols(
@@ -332,12 +325,5 @@ def populate_unrel_rows(df_unrel_entries, handling_data_dict, unrel_status_to_ha
     df_unrel_entries = df_unrel_entries[
         df_unrel_entries[process_cols].eq("Y").any(axis=1)
     ]
-
-    # PRINT STATEMENTS USED FOR TESTING
-    # df_unrel_entries = df_unrel_entries.iloc[:, :-14]
-    # print(df_unrel_entries)
-    # print(df_unrel_entries[df_unrel_entries["has_ccds_to_replace"] == "N"])
-    # print(df_unrel_entries[df_unrel_entries["has_ccds_to_replace"] == "Y"])
-    # print(df_unrel_entries[df_unrel_entries["has_ccds_to_replace"] == "?"])
 
     return df_unrel_entries

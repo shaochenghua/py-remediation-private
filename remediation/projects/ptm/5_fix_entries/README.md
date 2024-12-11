@@ -19,9 +19,68 @@ The remediation scripts must be run in a OneDep production environment
 
 ### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
 
-- The following processes are still not well integrated into the master script:
-  - CCD replace process
+Marcus plans to complete before going on leave:
 
+- (run_remediation.py) Not sure how to handle reparenting columns
+    - Does the reparenting script get triggered from one letter code, 3 letter code cols
+      or if either is set to 'Y'
+
+
+- (replace_ccds_in_entry.py) CRITICAL in the line that defines the inst_id format:
+inst_id_rows = atom_site_rows.apply(
+            lambda r: f"1_"
+            f"{r['auth_asym_id']}_"
+            f"{r['label_comp_id']}_"
+            f"{r['auth_seq_id']}_"
+            f"{r['pdbx_PDB_ins_code']}",
+            axis=1,
+        )
+THE 1_ AT THE START ABSOLUTELY MUST BE CHANGED SO THAT IT IS THE TRUE VALUE AND NOT JUST
+1 ALWAYS. THIS VALUE MUST BE TAKEN FROM _atom_site.pdbx_PDB_model_num. ALSO IT IS
+ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE FIRST.
+
+
+- The method for obtaining which unreleased entries are affected is incomplete and needs
+  to be reviewed. Especially for the following processes:
+  - Splitting CCDs
+  - Merging CCDs
+  - CCDs to add to polymer
+  - Not all of the columns are populated correctly:
+      NOT SURE - split - 56 Y, 9948 N
+      NOT SURE - merge - 648 Y, 9356 N
+      NOT FINE - NEEDS TO BE NON-POLYMER add polymer - 333 Y, 9667 N
+      FINE - rm polymer - 71 Y, 9929 N
+      FINE - struct_conn ~ 2700 Y
+      FINE - reparent - 65 Y, 9933 N
+      FINE - one letter - 31 Y, 9959 N
+      FINE - PRD - 18 Y, 9983 N
+      FINE - NMR - 51 Y, 9950 N
+
+
+- (split_ccds_in_entry.py) BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASES THE
+ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
+THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
+
+
+- The merge process does not work when the two CCDs to merge are both in the polypeptide
+  sequence. This mostly occurs on the N-/C-termini, which can be easily resolved by
+  removing the terminal CCD from the sequence using the existing code to do this. Once
+  removed from the sequence, the merge process can be performed successfully
+  - The logic would be:
+    - If merge is between two peptide residues and terminal
+      - Then run the process to split the terminal residue 
+        from the peptide sequence. Then run merge process.
+    - If merge is between two non-terminal peptide residues then produce an error
+    - Else just run the merge process
+  - Examples of this include:
+    - 7AGC - BOC + VAL need merging
+    - 2X0 + 4L8 to Z3B
+
+
+- Update docstrings so they are accurate and clear
+
+
+Must be completed after Marcus goes on leave:
 
 - None of the scripts update the struct_ref categories in the model file. We need to 
   write new code to update these categories because there is no existing OneDep tool to 
@@ -42,28 +101,8 @@ The remediation scripts must be run in a OneDep production environment
     where NMR or PRD files are affected are skipped. There are only ~200 entries where 
     NMR/PRD files are affected.
 
-    
-- The method for obtaining which unreleased entries are affected is incomplete and needs
-  to be reviewed. Especially for the following processes:
-  - Replacing CCDs (Likely do all of these manually to avoid incorrect replacements)
-  - Splitting CCDs
-  - Merging CCDs
-  - CCDs to add to polymer
 
-
-- The merge process does not work when the two CCDs to merge are both in the polypeptide
-  sequence. This mostly occurs on the N-/C-termini, which can be easily resolved by
-  removing the terminal CCD from the sequence using the existing code to do this. Once
-  removed from the sequence, the merge process can be performed successfully
-  - The logic would be:
-    - If merge is between two peptide residues and terminal
-      - Then run the process to split the terminal residue 
-        from the peptide sequence. Then run merge process.
-    - If merge is between two non-terminal peptide residues then produce an error
-    - Else just run the merge process
-  - Examples of this include:
-    - 7AGC - BOC + VAL need merging
-    - 2X0 + 4L8 to Z3B
+Unsorted:
 
 - In some rare cases, the process of adding a CCD to the N- or C-terminus does not work
   because there are unmodelled CCDs that are on the terminus that clash with the 
@@ -112,12 +151,6 @@ The remediation scripts must be run in a OneDep production environment
   - Handling of cases which produce an error and cannot be fixed in an automated way
 
 
-- Logs for the `merge`, `split`, `replace` processes are not written to. Either remove
-  these variables or add logging code
-
-- Logs for remove CCDs from polymer are written as strings. Have them instead write 
-  to a CSV file.
-
 - Make sure that when running there are no temporary files that are not deleted during
   the run (e.g. log files and mapping cif files)
 
@@ -125,60 +158,6 @@ The remediation scripts must be run in a OneDep production environment
 - Copy over all the most recent input datasets to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
 
-- Update docstrings so they are accurate and clear
-
-TODO LIST FOR run_remediation.py:
-
-- Uncomment out the mapping file checks when the mappings are ready
-
-- Not all of the columns are populated correctly:
-    NOT SURE - split - 56 Y, 9948 N
-    NOT SURE - merge - 648 Y, 9356 N
-    NOT FINE - NEED TO ACCOUNT FOR CCD CONTEXT - CONSIDER SKIPPING AS IT'S SO EASY TO FIX MANUALLY replace - 121 Y, 9884 N
-    NOT FINE - NEEDS TO BE NON-POLYMER add polymer - 333 Y, 9667 N
-    FINE - rm polymer - 71 Y, 9929 N
-    FINE - struct_conn ~ 2700 Y
-    FINE - reparent - 65 Y, 9933 N
-    FINE - one letter - 31 Y, 9959 N
-    FINE - PRD - 18 Y, 9983 N
-    FINE - NMR - 51 Y, 9950 N
-
-- Not sure how to handle reparenting columns
-    - Does the reparenting script get triggered from one letter code, 3 letter code cols
-      or if either is set to 'Y'
-
-- Move all the basic scripts to utils, they might be used in other situations
-
-- Maybe we should be deleting any of the files where no changes were made
-  (entry/MR/CS/STR)
-
-
-
-TODO LIST FOR split_ccds_in_entry.py:
-
-BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASES THE
-ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
-THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
-
-Not sure if the log path argument is needed, this depends on if logging for the
-manually handled categories is needed. If it is not then remove this as a function a
-argument
-
-
-TODO LIST FOR replace_ccds_in_entry.py:
-
-CRITICAL in the line that defines the inst_id format:
-inst_id_rows = atom_site_rows.apply(
-            lambda r: f"1_"
-            f"{r['auth_asym_id']}_"
-            f"{r['label_comp_id']}_"
-            f"{r['auth_seq_id']}_"
-            f"{r['pdbx_PDB_ins_code']}",
-            axis=1,
-        )
-THE 1_ AT THE START ABSOLUTELY MUST BE CHANGED SO THAT IT IS THE TRUE VALUE AND NOT JUST
-1 ALWAYS. THIS VALUE MUST BE TAKEN FROM _atom_site.pdbx_PDB_model_num. ALSO IT IS
-ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE FIRST.
 
 - Change all the file paths to make it read/write to more separated folders
 
@@ -191,18 +170,12 @@ TODO LIST FOR the util ann_pack.py:
 Will need to make sure it works for when the CCD is split into two non-standard CCDs
 - Struct_ref_seq_dif might not be updated for these cases e.g. O12 to ORN + DAO
 
-- SeqMod and AnnMod might need to be run after each split/merge/replace
-    - There are some categories that definitely need updating
-    - This includes struct_ref_seq_dif
 
-Try the same process but for a merge example
-- I think this might work using the UpdateEntry flag -merge_polymer_residue
-
-Essential - Add logs so that when errors occur during these processes they can be caught
 
 ### Known entries that require manual fixes
 
-5MBW - CLR needs removing from sequence. Not removed because it forms no struct_conn
+5MBW - CLR needs removing from sequence but has no coordinates. 
+       Not removed because it forms no struct_conn
 
 ### Code overview
 

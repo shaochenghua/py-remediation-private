@@ -173,9 +173,6 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
     rm_struct_conns_log_path = f"{log_dir}/rm_struct_conns_log.csv"
     add_to_polypeptide_log = f"{log_dir}/add_ccds_to_polypeptide_log.csv"
     rm_from_polypeptide_log = f"{log_dir}/rm_ccds_from_polypeptide_log.csv"
-    split_log_path = f"{log_dir}/split_log.csv"
-    merge_log_path = f"{log_dir}/merge_log.csv"
-    replace_log_path = f"{log_dir}/replace_log.csv"
 
     # List processes to run
     processes_to_run = [k for k, v in processes_dict.items() if v]
@@ -428,12 +425,10 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
             ccds_split = split_ccds_in_entry.run(
                 handling_data_dict["split_data"],
-                dep_id,
                 ccds_to_split,
                 mapping_path,
                 mmcif_file_name,
                 mmcif_file_name,
-                split_log_path,
             )
 
             log_row.loc[log_row["dep_id"] == dep_id, "ccds_split"] = (
@@ -445,12 +440,10 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
             ccds_merged = merge_ccds_in_entry.run(
                 handling_data_dict["merge_data"],
-                dep_id,
                 ccds_to_merge,
                 handling_data_dict["merge_atom_mappings"],
                 mmcif_file_name,
                 mmcif_file_name,
-                merge_log_path,
             )
 
             log_row.loc[log_row["dep_id"] == dep_id, "ccds_merged"] = (
@@ -462,12 +455,10 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
             ccds_replaced = replace_ccds_in_entry.run(
                 handling_data_dict["replace_data"],
-                dep_id,
                 ccds_to_replace,
                 handling_data_dict["replace_atom_mappings"],
                 mmcif_file_name,
                 mmcif_file_name,
-                replace_log_path,
             )
 
             log_row.loc[log_row["dep_id"] == dep_id, "ccds_replaced"] = (

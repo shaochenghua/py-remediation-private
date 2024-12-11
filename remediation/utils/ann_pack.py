@@ -476,7 +476,7 @@ def run_replace(
 
     # Create list of temp files
     temp_log = "temp.log"
-    temp_files = [temp_log]
+    temp_files = [temp_log, mappings_template, "updateInstance.log"]
 
     update_instance_cmd = (
         f"{annot_pack_path}/bin/updateInstance",

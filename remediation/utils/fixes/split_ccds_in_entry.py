@@ -164,18 +164,16 @@ def write_split_mapping_cifs(df_summary, df_map, output_path):
 
 
 def run(
-    split_df, dep_id, ccds_to_split, mapping_path, input_path, output_path, log_path
+    split_df, ccds_to_split, mapping_path, input_path, output_path
 ):
     """Process PDB entry to split CCDs
 
     Args:
         split_df (pd.DataFrame): DF containing CCDs to split
-        dep_id (str): Dep_ID of entry to split entries in
         ccds_to_split (list): List of CCDs to split in entry
         mapping_path (str): Path to directory containing mapping CIF files
         input_path (str): Path to input CIF file.
         output_path (str): Path to output CIF file.
-        log_path (str): Path where log output will be written (as CSV rows)
 
     Returns:
         bool: True if the entry modified, False if entry not modified

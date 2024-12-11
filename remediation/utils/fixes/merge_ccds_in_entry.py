@@ -420,14 +420,14 @@ def get_merge_cif_files(mmcif_obj, links_to_merge, mapping_file_df, cICommon):
     return mapping_cif_list
 
 
+
 def run(
-    merge_df, depID, ccds_to_merge, merge_map_df, input_path, output_path, log_path
+    merge_df, ccds_to_merge, merge_map_df, input_path, output_path
 ):
     """Process PDB entry to merge CCDs
 
     Args:
         merge_df (pd.DataFrame): DF containing CCDs to merge
-        dep_id (str): Dep_ID of entry to split entries in
         ccds_to_merge (list): List of CCDs to merge in entry
         merge_map_df (str): DF containing atom mappings for CCDs to merge
         input_path (str): Path to input CIF file.
@@ -436,18 +436,6 @@ def run(
 
     Returns:
         bool: True if the entry modified, False if entry not modified
-    """
-    """
-    Args:
-        ccds_to_merge_file_path (str): Path to csv file with information of CCDs and
-                                    residues that need merging.
-        depID (str): PDB entry depID.
-        output_file_path (str): Path to where output files will be saved.
-        CCD_to_merge (str): CCD ID that will be merged to a residue in an entry.
-        mapping_file_path (str): Path to the mapping csv file.
-
-    Returns:
-        bool: True if script runs completely, otherwise False.
 
     """
 

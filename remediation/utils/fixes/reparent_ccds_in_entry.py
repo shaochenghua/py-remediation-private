@@ -17,7 +17,7 @@ def run(input_path, output_path):
 
     Args:
         input_path (str): Path to input CIF file.
-        input_path (str): Path to output CIF file.
+        output_path (str): Path to output CIF file.
 
     Returns:
         bool: True if the entry modified, False if entry not modified
