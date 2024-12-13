@@ -1,10 +1,11 @@
-PTM CCD remediation - Adding PCM data
--------------------------------------
+PTM CCD remediation - Updating CCD chemical names and parents
+-------------------------------------------------------------
 
 ### Background
 
-This will be performed once some of the entries containing PCM data have already been 
-released. 
+This will be performed once the entries containing PCMs but requiring no fixes are 
+re-released. It must be performed before the entries requiring PCM fixes are 
+remediated.
 
 This process performs the following:
 - The CCD will have their names and parent data updated
@@ -14,14 +15,15 @@ All of this will be performed by PDBe, the other sites need to take no action.
 The CCDs are written locally first and then will be copied over to the local CVS
 before being committed to the remote CVS.
 
-### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
+### OUTSTANDING ISSUES TO FIX
 
-- Does the update_parent_three_letter_code need to check if it was updated in the same
-way as it is done for the one letter code?
+- Does the update_parent_three_letter_code script need to check if it was updated in the 
+same way as it is done for the one letter code script?
 
 - Finish testing the scripts described in the section below
 
-- Copy over all the most recent input datasets to `data/input_datasets`
+- Just before the remediation, copy over all the most recent input datasets from the 
+`ptm_analysis` repo to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
 
 ### Testing
@@ -65,7 +67,7 @@ Scripts where testing complete:
 
 `bash run_pt1.sh`
 
-Carefully check the data printed to terminal and make sure there are no errors and
+- Carefully check the data printed to terminal and make sure there are no errors or
 warnings
 
 4. Check the logs of the dict checks for CCDs
@@ -82,8 +84,11 @@ warnings
 
 8. Checkout one CCD from remote CVS to test if commit successful (in home dir):
 - checkout the 3 ccds:
+
 `cvs co ligand-dict-v3/6/6CV/6CV.cif`
+
 `cvs co ligand-dict-v3/E/EO2/EO2.cif`
+
 `cvs co ligand-dict-v3/3/30F/30F.cif`
 
 9. Commit updated CCDs to remote CVS:
@@ -94,7 +99,9 @@ warnings
 
 11. Checkout one CCD from remote CVS to test if commit successful (in home dir):
 - checkout 2 ccds:
+
 `cvs co ligand-dict-v3/0/0CS/0CS.cif`
+
 `cvs co ligand-dict-v3/Y/YPZ/YPZ.cif`
 
 12. Copy whole of `data/` directory into home directory as a record of the remediation

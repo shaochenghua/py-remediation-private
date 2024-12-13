@@ -4,7 +4,7 @@ PTM remediation - Entries that require fixes
 ### Background
 
 These scripts are used to fix entries where PCMs have been incorrectly handled and 
-require changes before re-release. 
+require changes before re-release. They also fix unreleased entries. 
 
 They perform the following processes on entry files:
 - Remove struct_conn records
@@ -17,16 +17,18 @@ They perform the following processes on entry files:
 
 The remediation scripts must be run in a OneDep production environment
 
-### INCOMPLETE ISSUES THAT NEED FIXING BEFORE REMEDIATION IS PERFORMED
+### OUTSTANDING ISSUES TO FIX
 
-Marcus plans to complete before going on leave:
+##### Issues Marcus will complete before going on leave
 
-- (run_remediation.py) Not sure how to handle reparenting columns
+- (In run_remediation.py) Not sure how to handle reparenting columns
     - Does the reparenting script get triggered from one letter code, 3 letter code cols
       or if either is set to 'Y'
 
 
-- (replace_ccds_in_entry.py) CRITICAL in the line that defines the inst_id format:
+- (In replace_ccds_in_entry.py) CRITICAL in the line that defines the inst_id format:
+
+```
 inst_id_rows = atom_site_rows.apply(
             lambda r: f"1_"
             f"{r['auth_asym_id']}_"
@@ -34,10 +36,17 @@ inst_id_rows = atom_site_rows.apply(
             f"{r['auth_seq_id']}_"
             f"{r['pdbx_PDB_ins_code']}",
             axis=1,
-        )
+        ) 
+```
+
 THE 1_ AT THE START ABSOLUTELY MUST BE CHANGED SO THAT IT IS THE TRUE VALUE AND NOT JUST
-1 ALWAYS. THIS VALUE MUST BE TAKEN FROM _atom_site.pdbx_PDB_model_num. ALSO IT IS
+1 ALWAYS. THIS VALUE MUST BE TAKEN FROM `_atom_site.pdbx_PDB_model_num`. ALSO IT IS
 ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE FIRST.
+
+
+- At the end of the run_remediation.py for loop, if the mmcif file is not updated then 
+it should be deleted from the folder.
+    - This reduces the number of misc/dict checks that must be performed
 
 
 - The method for obtaining which unreleased entries are affected is incomplete and needs
@@ -46,6 +55,7 @@ ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE 
   - Merging CCDs
   - CCDs to add to polymer
   - Not all of the columns are populated correctly:
+```
       NOT SURE - split - 56 Y, 9948 N
       NOT SURE - merge - 648 Y, 9356 N
       NOT FINE - NEEDS TO BE NON-POLYMER add polymer - 333 Y, 9667 N
@@ -55,11 +65,12 @@ ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE 
       FINE - one letter - 31 Y, 9959 N
       FINE - PRD - 18 Y, 9983 N
       FINE - NMR - 51 Y, 9950 N
+```
 
-
-- (split_ccds_in_entry.py) BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS DONE FOR MULTIPLE CASES THE
-ENTITIES ARE HANDLED CORRECTLY, E.G. in 1XDA if you try to merge all LYS + MYR to MYK
-THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
+- (In split_ccds_in_entry.py) BE CAREFUL FOR ALL MERGE/SPLIT/REPLACE CODE THAT IF IT IS 
+DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY, 
+  - E.G. in 1XDA if you try to merge all LYS + MYR to MYK 
+  - THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
 
 
 - The merge process does not work when the two CCDs to merge are both in the polypeptide
@@ -80,7 +91,11 @@ THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
 - Update docstrings so they are accurate and clear
 
 
-Must be completed after Marcus goes on leave:
+- Make sure that when running there are no temporary files that are not deleted during
+  the run (e.g. log files and mapping cif files)
+
+
+##### Issues that will not be completed before Marcus goes on leave
 
 - None of the scripts update the struct_ref categories in the model file. We need to 
   write new code to update these categories because there is no existing OneDep tool to 
@@ -102,7 +117,16 @@ Must be completed after Marcus goes on leave:
     NMR/PRD files are affected.
 
 
-Unsorted:
+- Test runs of all scripts at all sites
+  - Handling of cases which produce an error and cannot be fixed in an automated way
+
+##### Issues to handle shortly before the remediation starts
+
+- Just before the remediation, copy over all the most recent input datasets from the 
+`ptm_analysis` repo to `data/input_datasets`
+  - This will ensure that the data is correct and up-to-date
+
+##### Unsorted issues
 
 - In some rare cases, the process of adding a CCD to the N- or C-terminus does not work
   because there are unmodelled CCDs that are on the terminus that clash with the 
@@ -118,7 +142,8 @@ Unsorted:
   - At the moment if this occurs it still says that the merge process was performed
   - For example for the entry D_1290026030:
 
-```*** Error in `/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry': double free or corruption (fasttop): 0x00000000065c11f0 ***
+```
+*** Error in `/nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry': double free or corruption (fasttop): 0x00000000065c11f0 ***
 ======= Backtrace: =========
 /lib64/libc.so.6(+0x81329)[0x7f33cd85f329]
 /nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x62cbe8]
@@ -133,7 +158,8 @@ Unsorted:
 /lib64/libc.so.6(__libc_start_main+0xf5)[0x7f33cd800555]
 /nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry[0x404ec9]
 ======= Memory map: ========
-00400000-007d2000 r-xp 00000000 00:28 73544253783                        /nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry"""```""
+00400000-007d2000 r-xp 00000000 00:28 73544253783                        /nfs/public/services/onedep_gpfs/resources/tools/tools-centos-7.9/packages/annotation/bin/UpdateEntry"""
+```
 
 
 - The merge code might not work if there are multiple alt_ids. This is very rare
@@ -147,29 +173,38 @@ Unsorted:
     - E.g. BOC, 2X0/Z3B etc. 
 
 
-- Test runs of all scripts at all sites
-  - Handling of cases which produce an error and cannot be fixed in an automated way
+- Will need to make sure it works for when the CCD is split into two non-standard CCDs
+  - Struct_ref_seq_dif might not be updated for these cases e.g. O12 to ORN + DAO
 
 
-- Make sure that when running there are no temporary files that are not deleted during
-  the run (e.g. log files and mapping cif files)
+### Testing scripts
+
+The master script (`run_remediation.py`) first copies the archive model file locally to 
+`data/updated_mmcif_files` before any changes are made. All processes save their output
+to the subdirectories in the `data` directory. This allows local testing of the scripts. 
+
+DO NOT run the script `add_updated_entry_files_to_OneDep.py` with the flag 
+`--copy_to_archive` unless performing the final remediation.
+
+Scripts not systematically tested:
+- find_unrel_entry_data.py
+- add_updated_entry_files_to_OneDep.py
+- run_checks.py
+- run_remediation.py
+- split process
+- merge process
+- replace process
+- add to polymer process
+- remove from polymer process
+- reparenting process
+
+Scripts tested on a variety of examples:
+- struct_conn removal
+
+Scripts tested on all examples:
 
 
-- Copy over all the most recent input datasets to `data/input_datasets`
-  - This will ensure that the data is correct and up-to-date
-
-
-- Change all the file paths to make it read/write to more separated folders
-
-- Not sure if the log path argument is needed, this depends on if logging for the
-manually handled categories is needed. If it is not then remove this as a function a
-argument
-
-TODO LIST FOR the util ann_pack.py:
-
-Will need to make sure it works for when the CCD is split into two non-standard CCDs
-- Struct_ref_seq_dif might not be updated for these cases e.g. O12 to ORN + DAO
-
+Testing complete:
 
 
 ### Known entries that require manual fixes
@@ -242,36 +277,6 @@ Output files are written to the following subdirectories:
 - `data/updated_mmcif_files` - All updated mmCIF model files
 - `data/updated_nmr_files` - All updated NMR model files
 - `data/output_summaries` - CSV summaries outlining which processes performed
-
-
-### Testing scripts
-
-The master script (`run_remediation.py`) first copies the archive model file locally to 
-`data/updated_mmcif_files` before any changes are made. All processes save their output
-to the subdirectories in the `data` directory. This allows local testing of the scripts. 
-
-DO NOT run the script `add_updated_entry_files_to_OneDep.py` with the flag 
-`--copy_to_archive` unless performing the final remediation.
-
-Scripts not systematically tested:
-- find_unrel_entry_data.py
-- add_updated_entry_files_to_OneDep.py
-- run_checks.py
-- run_remediation.py
-- split process
-- merge process
-- replace process
-- add to polymer process
-- remove from polymer process
-- reparenting process
-
-Scripts tested on a variety of examples:
-- struct_conn removal
-
-Scripts tested on all examples:
-
-
-Testing complete:
 
 ### Perform remediation to remove struct_conns - All sites
 1. Change to directory containing remediation scripts
