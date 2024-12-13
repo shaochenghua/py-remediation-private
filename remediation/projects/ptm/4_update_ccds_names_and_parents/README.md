@@ -19,6 +19,7 @@ before being committed to the remote CVS.
 - Does the update_parent_three_letter_code need to check if it was updated in the same
 way as it is done for the one letter code?
 
+- Finish testing the scripts described in the section below
 
 - Copy over all the most recent input datasets to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date

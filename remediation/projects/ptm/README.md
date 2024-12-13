@@ -40,8 +40,7 @@ The stages will be done in the following order:
 6. Obsolete CCDs that are no longer used and should not be used in future entries
 
 
-Directory structure
-###################
+### Directory structure
 
 Within this project, the stages have been split into subdirectories:
 - `1_create_new_ccds` - Stage 1
