@@ -179,13 +179,10 @@ def run(processes_dict, fix_nmr_and_prd_entries=False):
 
     # un-rel statuses to include
     unrel_status_to_handle = [
-        "AUCO",
         "AUTH",
         "HOLD",
         "HPUB",
-        "PROC",
         "REFI",
-        "REPL",
         "WAIT",
     ]
 

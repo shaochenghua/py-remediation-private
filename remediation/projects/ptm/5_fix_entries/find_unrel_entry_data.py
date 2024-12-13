@@ -20,6 +20,7 @@ LEFT JOIN da_internal.rcsb_status rs ON
     rs.Structure_ID = cc.Structure_ID
 WHERE 
     rs.status_code IN {}
+    AND rs.pdb_id != ""
     AND cc.id NOT IN {}
 """
 
@@ -33,6 +34,7 @@ LEFT JOIN da_internal.rcsb_status rs ON
     rs.Structure_ID = pen.Structure_ID
 WHERE 
     rs.status_code IN {}
+    AND rs.pdb_id != ""
 """
 
 query_unrel_site_entries_with_prd = """
@@ -42,6 +44,7 @@ LEFT JOIN da_internal.rcsb_status rs ON
     rs.Structure_ID = pmf.Structure_ID
 WHERE 
     rs.status_code IN {}
+    AND rs.pdb_id != ""
 """
 
 query_unrel_nmr_site_entries = """
@@ -49,6 +52,7 @@ SELECT rs.Structure_ID
 FROM da_internal.rcsb_status rs
 WHERE 
     rs.status_code IN {}
+    AND rs.pdb_id != ""
     AND rs.exp_method LIKE '%NMR%'
 """
 
