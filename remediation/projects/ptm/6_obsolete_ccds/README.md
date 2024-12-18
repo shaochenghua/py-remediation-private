@@ -30,7 +30,12 @@ before being committed to the remote CVS.
 
 ### Testing
 
-Scripts not systematically tested:
+Scripts where testing complete:
+- update_ccd_to_obsolete.py (except check if CCD is found in any entries/PRDs)
+- run_pt1.sh
+- create_lists_to_cvs_commit.py
+- create_template_output_summary.py
+- run_checks.py
 - add_updated_ccds_to_cvs.py
 - commit_ccds_to_cvs.py
 - run_pt2.sh
@@ -38,12 +43,6 @@ Scripts not systematically tested:
 - run_pt4.sh
 - Do one test of the whole process and read all check logs
 
-Scripts where testing complete:
-- update_ccd_to_obsolete.py (except check if CCD is found in any entries/PRDs)
-- run_pt1.sh
-- create_lists_to_cvs_commit.py
-- create_template_output_summary.py
-- run_checks.py
 
 ### Performing rollout
 

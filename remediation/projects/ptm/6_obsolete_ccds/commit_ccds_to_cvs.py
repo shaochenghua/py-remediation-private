@@ -29,23 +29,18 @@ def run(list_file, commit_message):
     for ccd_id in ccd_list:
         ccd_relative_file_path = get_ccd_path(ccd_id, cICommon, relative_path=True)
 
-        print(os.getcwd())
-        print(ccd_id)
-        print(ccd_relative_file_path)
-        print(commit_message)
-        print(output_log)
-        # result = run_cvs_commit(
-        #     file_id=ccd_id,
-        #     file_path=ccd_relative_file_path,
-        #     message=commit_message,
-        #     output_log_path=output_log,
-        #     suppress_errors=False,
-        # )
-        #
-        # if result:
-        #     print(f"Successfully committed CCD: {ccd_id}")
-        # else:
-        #     print(f"Error committing CCD: {ccd_id}")
+        result = run_cvs_commit(
+            file_id=ccd_id,
+            file_path=ccd_relative_file_path,
+            message=commit_message,
+            output_log_path=output_log,
+            suppress_errors=False,
+        )
+
+        if result:
+            print(f"Successfully committed CCD: {ccd_id}")
+        else:
+            print(f"Error committing CCD: {ccd_id}")
 
 
 if __name__ == "__main__":
