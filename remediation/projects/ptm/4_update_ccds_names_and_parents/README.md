@@ -20,21 +20,11 @@ before being committed to the remote CVS.
 - Does the update_parent_three_letter_code script need to check if it was updated in the 
 same way as it is done for the one letter code script?
 
-- Finish testing the scripts described in the section below
-
 - Just before the remediation, copy over all the most recent input datasets from the 
 `ptm_analysis` repo to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
 
 ### Testing
-
-Scripts not systematically tested:
-- add_updated_ccds_to_cvs.py
-- commit_ccds_to_cvs.py
-- run_pt2.sh
-- run_pt3.sh
-- run_pt4.sh
-- Do one test of the whole process and read all check logs
 
 Scripts where testing complete:
 - update_parent_three_letter_code.py
@@ -45,7 +35,12 @@ Scripts where testing complete:
 - create_lists_to_cvs_commit.py
 - create_template_output_summary.py
 - copy_ccds_affected_to_local.py
-- update_ccd_to_obsolete.py (except check if CCD is found in any entries/PRDs)
+- update_ccd_to_obsolete.py (except check if CCD is found in any entries/PRDs)- add_updated_ccds_to_cvs.py
+- commit_ccds_to_cvs.py
+- run_pt2.sh
+- run_pt3.sh
+- run_pt4.sh
+- Do one test of the whole process and read all check logs
 
 ### Performing rollout
 

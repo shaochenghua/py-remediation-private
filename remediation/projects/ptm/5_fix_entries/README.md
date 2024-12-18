@@ -72,6 +72,11 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
   - E.G. in 1XDA if you try to merge all LYS + MYR to MYK 
   - THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
 
+- (For all processes) Test what happens to the secondary structure data when skip helix
+  and skip sheets are set. These should prevent the secondary structure from changing
+  but we need to ensure this because depositors sometimes have been very specific about
+  this. When we moved legacy entries to OneDep we set these skip operations to prevent
+  the secondary structure changing due to automated processes.
 
 - The merge process does not work when the two CCDs to merge are both in the polypeptide
   sequence. This mostly occurs on the N-/C-termini, which can be easily resolved by
