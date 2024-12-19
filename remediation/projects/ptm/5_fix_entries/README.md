@@ -19,13 +19,6 @@ The remediation scripts must be run in a OneDep production environment
 
 ### OUTSTANDING ISSUES TO FIX
 
-##### Issues Marcus will complete before going on leave
-
-- (In run_remediation.py) Not sure how to handle reparenting columns
-    - Does the reparenting script get triggered from one letter code, 3 letter code cols
-      or if either is set to 'Y'
-
-
 - (In replace_ccds_in_entry.py) CRITICAL in the line that defines the inst_id format:
 
 ```
@@ -43,11 +36,18 @@ THE 1_ AT THE START ABSOLUTELY MUST BE CHANGED SO THAT IT IS THE TRUE VALUE AND 
 1 ALWAYS. THIS VALUE MUST BE TAKEN FROM `_atom_site.pdbx_PDB_model_num`. ALSO IT IS
 ESSENTIAL THAT IT REPLACES FOR ALL PDB MODELS THE CCD IS FOUND IN, NOT JUST THE FIRST.
 
+- (For all processes) Test what happens to the secondary structure data when skip helix
+  and skip sheets are set. These should prevent the secondary structure from changing
+  but we need to ensure this because depositors sometimes have been very specific about
+  this. When we moved legacy entries to OneDep we set these skip operations to prevent
+  the secondary structure changing due to automated processes.
 
 - At the end of the run_remediation.py for loop, if the mmcif file is not updated then 
 it should be deleted from the folder.
     - This reduces the number of misc/dict checks that must be performed
 
+- Make sure that when running there are no temporary files that are not deleted during
+  the run (e.g. log files and mapping cif files)
 
 - The method for obtaining which unreleased entries are affected is incomplete and needs
   to be reviewed. Especially for the following processes:
@@ -72,11 +72,6 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
   - E.G. in 1XDA if you try to merge all LYS + MYR to MYK 
   - THEN IT WILL SPLIT THE ENTITY INTO TWO INCORRECTLY
 
-- (For all processes) Test what happens to the secondary structure data when skip helix
-  and skip sheets are set. These should prevent the secondary structure from changing
-  but we need to ensure this because depositors sometimes have been very specific about
-  this. When we moved legacy entries to OneDep we set these skip operations to prevent
-  the secondary structure changing due to automated processes.
 
 - The merge process does not work when the two CCDs to merge are both in the polypeptide
   sequence. This mostly occurs on the N-/C-termini, which can be easily resolved by
@@ -92,15 +87,6 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
     - 7AGC - BOC + VAL need merging
     - 2X0 + 4L8 to Z3B
 
-
-- Update docstrings so they are accurate and clear
-
-
-- Make sure that when running there are no temporary files that are not deleted during
-  the run (e.g. log files and mapping cif files)
-
-
-##### Issues that will not be completed before Marcus goes on leave
 
 - None of the scripts update the struct_ref categories in the model file. We need to 
   write new code to update these categories because there is no existing OneDep tool to 
@@ -125,13 +111,6 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
 - Test runs of all scripts at all sites
   - Handling of cases which produce an error and cannot be fixed in an automated way
 
-##### Issues to handle shortly before the remediation starts
-
-- Just before the remediation, copy over all the most recent input datasets from the 
-`ptm_analysis` repo to `data/input_datasets`
-  - This will ensure that the data is correct and up-to-date
-
-##### Unsorted issues
 
 - In some rare cases, the process of adding a CCD to the N- or C-terminus does not work
   because there are unmodelled CCDs that are on the terminus that clash with the 
@@ -181,6 +160,12 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
 - Will need to make sure it works for when the CCD is split into two non-standard CCDs
   - Struct_ref_seq_dif might not be updated for these cases e.g. O12 to ORN + DAO
 
+
+##### Issues to handle shortly before the remediation starts
+
+- Just before the remediation, copy over all the most recent input datasets from the 
+`ptm_analysis` repo to `data/input_datasets`
+  - This will ensure that the data is correct and up-to-date
 
 ### Testing scripts
 
