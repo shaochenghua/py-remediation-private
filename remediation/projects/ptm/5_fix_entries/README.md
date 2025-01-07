@@ -182,7 +182,7 @@ KeyError: 'conn_type_id'
 ```
 
 
-- Another bug in the split script affects a legacy RCSB entry:
+- Another bug in the merge script affects a legacy RCSB entry:
 ```
 Running fixes for D_1000170266
 Error: Check mapping files - Fault detected in command:
