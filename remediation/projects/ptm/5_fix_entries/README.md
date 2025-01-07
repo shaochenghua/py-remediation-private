@@ -161,6 +161,35 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
   - Struct_ref_seq_dif might not be updated for these cases e.g. O12 to ORN + DAO
 
 
+- There are some known bugs with the split script. For example it crashes if struct_conn
+  does not exist any more.
+```
+Running fixes for D_1001407491
+Traceback (most recent call last):
+  File "/autofs/wwpdb_da_group_data/data_depgrp/PTM/py-remediation/remediation/projects/ptm/5_fix_entries/run_remediation.py", line 526, in <module>
+    run(
+  File "/autofs/wwpdb_da_group_data/data_depgrp/PTM/py-remediation/remediation/projects/ptm/5_fix_entries/run_remediation.py", line 438, in run
+    ccds_merged = merge_ccds_in_entry.run(
+  File "/autofs/wwpdb_da_group_data/data_depgrp/PTM/py-remediation/remediation/projects/ptm/5_fix_entries/../../../../remediation/utils/fixes/merge_ccds_in_entry.py", line 468, in run
+    links_to_merge = find_links(merge_df_filtered, mmcif_obj)
+  File "/autofs/wwpdb_da_group_data/data_depgrp/PTM/py-remediation/remediation/projects/ptm/5_fix_entries/../../../../remediation/utils/fixes/merge_ccds_in_entry.py", line 41, in find_links
+    covale_df = struct_conn_df[struct_conn_df["conn_type_id"] == "covale"]
+  File "/wwpdb_da/da_top/wwpdb_python/lib/python3.10/site-packages/pandas/core/frame.py", line 3761, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/wwpdb_da/da_top/wwpdb_python/lib/python3.10/site-packages/pandas/core/indexes/range.py", line 349, in get_loc
+    raise KeyError(key)
+KeyError: 'conn_type_id' 
+```
+
+
+- Another bug in the split script affects a legacy RCSB entry:
+```
+Running fixes for D_1000170266
+Error: Check mapping files - Fault detected in command:
+/wwpdb_da/da_top/tools/packages/annotation/bin/GenMappingFile -orig_cif A_NPH_117_.orig.cif -merge_cif A_NPH_117_.merge.cif -comp_cif A_NPH_117_.comp.cif -chopper_cif ../mappings/NPH_to_CYS_YSN_mapping.cif -output A_NPH_117_.mapping.cif -option split
+-log temp.log 
+```
+
 ##### Issues to handle shortly before the remediation starts
 
 - Just before the remediation, copy over all the most recent input datasets from the 
