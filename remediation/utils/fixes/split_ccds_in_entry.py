@@ -99,6 +99,9 @@ def write_split_mapping_cifs(df_summary, df_map, output_path):
             "polymer" if in_seq_2 == "Y" else "non-polymer"
         )
 
+        # Remove rows where the atom is not mapped
+        df_chem_comp_atom = df_chem_comp_atom.dropna(subset=['pdbx_component_atom_id'])
+
         # Populate pdbx_component_id
         df_chem_comp_atom.loc[
             df_chem_comp_atom["pdbx_polymer_type"] == "polymer", "pdbx_component_id"
