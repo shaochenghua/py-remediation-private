@@ -37,14 +37,15 @@ def inputArg():
     
     return (N, site, b_check)
 
-def readId(site):
+def readId(site, folder=DATA_SUPPORT_DIR):
     filename_list = site + ".list"
-    filepath_list = os.path.join(DATA_SUPPORT_DIR, filename_list)
+    filepath_list = os.path.join(folder, filename_list)
     if os.path.isfile(filepath_list):
         with open(filepath_list) as f:
             l_id = f.read().splitlines()
     else:
         print("Wrong site. Please re-run and choose proper site. Use -h option for help")
+        
         sys.exit()
 
     return list(set(l_id))
@@ -52,27 +53,27 @@ def readId(site):
 def queryId(l_id):
     Q = Query()
     
-    l_pdb_id_rel = Q.getListRel("da_internal", return_id="structure_id")
-    print("find %s released entries in DB" % str(len(l_pdb_id_rel)))
+    l_id_rel = Q.getListRel("da_internal", return_id="structure_id")
+    print("find %s released entries in DB" % str(len(l_id_rel)))
     
-    l_pdb_id_pending = Q.getListPostRelPending(return_id="dep_set_id")
-    print("find %s post-release pending update entries in DB" % str(len(l_pdb_id_pending)))
+    l_id_pending = Q.getListPostRelPending(return_id="dep_set_id")
+    print("find %s post-release pending update entries in DB" % str(len(l_id_pending)))
     
-    l_pdb_id_unlock = Q.getListUnlock(return_id="dep_set_id")
-    print("find %s unlocked entries in DB" % str(len(l_pdb_id_unlock)))
+    l_id_unlock = Q.getListUnlock(return_id="dep_set_id")
+    print("find %s unlocked entries in DB" % str(len(l_id_unlock)))
 
     l_id_filtered = []
     for id in l_id:
-        if l_pdb_id_rel and (pdb_id not in l_pdb_id_rel):
-            print("warning! %s is not in REL status, skip it" % pdb_id)
+        if l_id_rel and (id not in l_id_rel):
+            print("warning! %s is not in REL status, skip it" % id)
             continue
 
-        if l_pdb_id_pending and (pdb_id in l_pdb_id_pending):
-            print("warning! %s is pending post-release update, skip it" % pdb_id)
+        if l_id_pending and (id in l_id_pending):
+            print("warning! %s is pending post-release update, skip it" % id)
             continue
 
-        if l_pdb_id_unlock and (pdb_id in l_pdb_id_unlock):
-            print("warning! %s is unlocked, skip it" % pdb_id)
+        if l_id_unlock and (id in l_id_unlock):
+            print("warning! %s is unlocked, skip it" % id)
             continue
         
         l_id_filtered.append(id)
@@ -80,6 +81,7 @@ def queryId(l_id):
     return l_id_filtered
 
 def processId(N, l_id, folder=DATA_DIR):
+    print(folder)
     # read existing id picked
     filename_picked_all = "picked_all.list"
     filepath_picked_all = os.path.join(folder, filename_picked_all) 
