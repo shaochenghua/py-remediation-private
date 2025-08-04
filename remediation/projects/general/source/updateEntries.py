@@ -18,6 +18,9 @@ DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(DIR)
 DATA_DIR = os.path.join(PROJECT_DIR, 'data')
 DATA_TEMP_DIR = os.path.join(DATA_DIR, 'data_temp')
+DATA_SUPPORT_DIR = os.path.join(PROJECT_DIR, 'data_support_static')
+DATA_REF_DIR = os.path.join(PROJECT_DIR, 'data_reference_generated')
+
 if not os.path.isdir(DATA_TEMP_DIR):
     os.makedirs(DATA_TEMP_DIR)
 
@@ -91,7 +94,7 @@ def updateAll(l_dep_id, d_par_by_id={}, site_id=None, b_test=False,filepath_add_
     for dep_id in l_dep_id:  # go through the entire list
         logger.info("to process %s" % dep_id)
         if b_test:
-            (filepath_in, filepath_out) = getFilePath(dep_id, site_id, DATA_TEST_DIR)
+            (filepath_in, filepath_out) = getFilePath(dep_id, site_id, DATA_TEMP_DIR)
         else:
             (filepath_in, filepath_out) = getFilePath(dep_id, site_id)
         
@@ -123,7 +126,7 @@ def updateAll(l_dep_id, d_par_by_id={}, site_id=None, b_test=False,filepath_add_
                 continue
         
         if filepath_add_cat:
-            if not op.addCat(dc_to_add):
+            if not op.addDataCategory(dc_to_add):
                 logger.error('failed to add to %s the categories in %s', dep_id, filepath_add_cat)
                 l_fail.append(dep_id)
                 continue
@@ -232,7 +235,7 @@ def parseInput():
     else:
         d_par_by_id = {}
 
-    return (l_dep_id, d_par_by_id, site_id, b_test, filepath_add_cat, b_first) 
+    return (l_dep_id, d_par_by_id, site_id, b_test, filepath_add_cat, b_first, b_killWF) 
 
 
 def main():
