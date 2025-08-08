@@ -115,7 +115,8 @@ def updateAll(l_dep_id, d_par_by_id={}, site_id=None, b_test=False,filepath_add_
             l_fail.append(dep_id)
             continue
 
-        op = UpdateOne()
+        op = UpdateOne() # data update
+        
         if not op.read(filepath_in, size_limit=100000000):
             continue
         

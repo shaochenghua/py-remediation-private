@@ -27,7 +27,8 @@ def inputArg():
     Record the newly picked IDs in data/to_process.list, and append the IDs to data/picked_all.list. 
     """)
     parser.add_argument("num_entry", metavar='N', type=int, help="number of entries to be processed")
-    parser.add_argument("-s", "--site", required=True, dest="site", help="select one from PDBE/PDBC/PDBJ-OneDep/PDBJ-Legacy/RCSB-OneDep/RCSB-GroupDep/RCSB-Legacy/")
+    parser.add_argument("-s", "--site", dest="site", help="select one from PDBE/PDBC/PDBJ-OneDep/PDBJ-Legacy/RCSB-OneDep/RCSB-GroupDep/RCSB-Legacy/")
+    parser.add_argument("-l", "--list", dest="list", help="filepath of input id list")
     parser.add_argument("-c", "--checkDB", action="store_true", help="option to check database to skip entries not in REL status, unlocked, or pending post-release re-upload process")
                         
     args = parser.parse_args()
