@@ -74,7 +74,7 @@ class Entry(object):
         try:
             for cat_name in dc_to_add.getObjNameList():
                 if cat_name in self.dc0.getObjNameList():
-                    logger.error('category %s to add is already present', cat_name)
+                    logger.warning('category %s to add is already present', cat_name)
                     return False
                 
                 cat_to_add = dc_to_add.getObj(cat_name)

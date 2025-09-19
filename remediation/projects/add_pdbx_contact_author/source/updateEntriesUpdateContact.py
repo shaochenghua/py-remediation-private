@@ -36,7 +36,8 @@ sys.path.insert(0, DIR)
 sys.path.insert(0, UTIL_DIR)
 
 from file_io.getFilePath import getFilePath  # need change if not in OneDep env
-from update_entry.updateBase import UpdateOne  
+from update_entry.updateBase import UpdateOne
+from operate_mmcif.convertCatDataFormat import convertCatObjToDict
 
 import logging
 log_format = logging.Formatter('%(asctime)s - %(levelname)s - %(module)s - %(funcName)s:%(lineno)d - %(message)s')
@@ -75,6 +76,44 @@ def readList(filepath, col=0, sep=None, b_skip_header=False):
     return l_id
 
 
+def updateOneContact(filepath_add_cat, filepath_in, filepath_out, dep_id, b_first, b_killWF):
+    io = IoAdapterCore()
+    l_dc = io.readFile(filepath_add_cat)
+    dc_to_add = l_dc[0]
+    op = UpdateOne()
+    if not op.read(filepath_in, size_limit=100000000):
+        logger.error("failed to read from %s", filepath_in)
+        return False
+
+    if op.addDataCategory(dc_to_add):
+        logger.info('succeeded in adding to %s the categories in %s', dep_id, filepath_add_cat)
+    else:
+        cat_obj = dc_to_add.getObj("pdbx_contact_author")
+        d_cat_from = convertCatObjToDict(cat_obj)
+        if op.mergeCat(d_cat_from, l_merge_by_items=["_pdbx_contact_author.email"]):
+            logger.info('succeeded in merging to %s the categories in %s', dep_id, filepath_add_cat)
+        else:
+            logger.error('failed to add to %s the categories in %s', dep_id, filepath_add_cat)
+            return False
+
+    if not op.writeTempCheck(temp_folder=DATA_TEMP_DIR):  # write temperary file for verification
+        logger.error('failed to write temparary file for %s', dep_id)
+        return False
+
+    if b_killWF:
+        op.killWF()  # kill WFE only on successfully updated entry
+
+    if not op.write(filepath_out, b_first=b_first):  # write file to destination
+        logger.error('failed to write output file %s', filepath_out)
+        return False
+
+    if not os.path.isfile(filepath_out):
+        logger.error('failed to access output file %s', filepath_out)
+        return False
+
+    return True
+
+
 def updateAll(l_dep_id, site_id=None, b_test=False, b_first=None, b_killWF=False):
     """
     update list of entries
@@ -83,7 +122,6 @@ def updateAll(l_dep_id, site_id=None, b_test=False, b_first=None, b_killWF=False
     l_fail = []
     dFilepath = {}
 
-    io = IoAdapterCore()
     
     for dep_id in l_dep_id:  # go through the entire list
         logger.info("to process %s" % dep_id)
@@ -94,8 +132,6 @@ def updateAll(l_dep_id, site_id=None, b_test=False, b_first=None, b_killWF=False
             logger.error('failed to find file of categories to add at %s', filepath_add_cat)
             l_fail.append(dep_id)
             continue
-        l_dc = io.readFile(filepath_add_cat)
-        dc_to_add = l_dc[0]
         
         if b_test:
             (filepath_in, filepath_out) = getFilePath(dep_id, site_id, DATA_TEMP_DIR)
@@ -104,7 +140,6 @@ def updateAll(l_dep_id, site_id=None, b_test=False, b_first=None, b_killWF=False
         
         logger.info("input filepath: %s", filepath_in)
         logger.info("output filepath: %s", filepath_out)
-        
 
         if filepath_in:
             logger.info("found input file at %s", filepath_in)
@@ -113,38 +148,13 @@ def updateAll(l_dep_id, site_id=None, b_test=False, b_first=None, b_killWF=False
             l_fail.append(dep_id)
             continue
 
-        op = UpdateOne()
-        if not op.read(filepath_in, size_limit=100000000):
-            continue
-        
-        
-        if filepath_add_cat:
-            if not op.addDataCategory(dc_to_add):
-                logger.error('failed to add to %s the categories in %s', dep_id, filepath_add_cat)
-                l_fail.append(dep_id)
-                continue
-            
-        if not op.writeTempCheck(temp_folder=DATA_TEMP_DIR):  # write temperary file for verification
-            logger.error('failed to write temparary file for %s', dep_id)
+        if updateOneContact(filepath_add_cat, filepath_in, filepath_out, dep_id, b_first, b_killWF):
+            l_success.append(dep_id)
+            logger.info('succeeded in generating update for %s', dep_id)
+            dFilepath[dep_id] = filepath_out
+        else:
+            logger.error("failed to update input file at %s" % filepath_in)
             l_fail.append(dep_id)
-            continue
-
-        if b_killWF:
-            op.killWF()  # kill WFE only on successfully updated entry
-        
-        if not op.write(filepath_out, b_first=b_first):  # write file to destination
-            logger.error('failed to write output file %s', filepath_out)
-            l_fail.append(dep_id)
-            continue
-        
-        if not os.path.isfile(filepath_out):
-            logger.error('failed to access output file %s', filepath_out)
-            l_fail.append(dep_id)
-            continue
-
-        l_success.append(dep_id)
-        logger.info('succeeded in generating update for %s', dep_id)
-        dFilepath[dep_id] = filepath_out
 
     filepath_success = os.path.join(DATA_DIR, "success.list")
     with open(filepath_success, 'w') as file_success:
