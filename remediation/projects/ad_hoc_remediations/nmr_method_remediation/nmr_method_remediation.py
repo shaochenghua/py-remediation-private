@@ -10,9 +10,6 @@ and updates the files with standardized method names.
 
 ## Updates
 2025-10-22: Working as expected
-
-## TO DO:
-When ready uncomment the line that copies the updated file to the next model in archive directory
 """
 import argparse
 import logging
@@ -228,7 +225,7 @@ def run_process_entry(depid, worked_entries, null_method_mapping=None):
             ch.set_output_mmcif(output_path=working_cif)
 
             # Copy the updated file to the next model in archive directory
-            #ch.copy_output_to_next_model()
+            ch.copy_output_to_next_model()
             logging.info("SUCCESSFULLY updated entry "+depid+"")
             worked_entries.append(depid)
 
@@ -366,3 +363,4 @@ def main():
 
 if '__main__' in __name__:
     main()
+
