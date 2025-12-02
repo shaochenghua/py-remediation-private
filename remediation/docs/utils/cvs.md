@@ -5,7 +5,7 @@
 
 This document provides comprehensive documentation for the function that can commit CCD (Chemical Component Dictionary) files to CVS programmatically.
 
-> 📚 **See also:** [Utils Documentation README](README.md) | [Documentation Plan](DOCUMENTATION_PLAN.md)
+> 📚 **See also:** [Utils Documentation README](README.md)
 
 ## Table of Contents
 
@@ -376,3 +376,4 @@ commit_from_file_list(
 ## Version History
 
 This documentation covers the CVS commit functionality as of the current codebase state. The `cvs.py` module currently contains only the `run_cvs_commit()` function. For updates or modifications, refer to the source file and commit history.
+
