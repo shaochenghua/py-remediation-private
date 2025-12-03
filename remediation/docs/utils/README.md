@@ -6,6 +6,7 @@ This directory contains comprehensive documentation for all utility modules in t
 
 ### ✅ Completed
 - **[CVS Utilities](cvs.md)** - Functions for committing CCD files to CVS
+- **[CVS Commit Script](commit_cvs.md)** - General-purpose script for committing CCD files to CVS
 - **[Ligand Utilities](ligand.md)** - Functions for retrieving CCD/PRD/PRDCC file paths programmatically
 - **[Parse Utilities](parse.md)** - Functions for converting Gemmi mmCIF categories to pandas DataFrames
 - **[Site Utilities](site.md)** - Functions for selecting wwPDB process site identifiers
@@ -17,6 +18,7 @@ This directory contains comprehensive documentation for all utility modules in t
 
 ## Quick Links
 - [CVS Utilities](cvs.md) - CVS commit/add operations
+- [CVS Commit Script](commit_cvs.md) - General-purpose script for committing CCD files to CVS
 - [Ligand Utilities](ligand.md) - CCD/PRD/PRDCC file path utilities
 - [Parse Utilities](parse.md) - Gemmi mmCIF category to DataFrame conversion
 - [Site Utilities](site.md) - wwPDB site selection and filtering
@@ -25,6 +27,7 @@ This directory contains comprehensive documentation for all utility modules in t
 ## Documentation Status
 
 - ✅ `cvs.py` - Fully documented
+- ✅ `commit_ccds_to_cvs.py` - Fully documented
 - ✅ `ligand.py` - Fully documented
 - ✅ `parse.py` - Fully documented
 - ✅ `site.py` - Fully documented
@@ -39,7 +42,7 @@ This directory contains comprehensive documentation for all utility modules in t
 
 The `remediation/utils/` directory contains utility modules organized by functionality:
 
-- **Core Utilities:** `cvs.py`, `ligand.py`, `mmcif.py`, `parse.py`
+- **Core Utilities:** `cvs.py`, `commit_ccds_to_cvs.py`, `ligand.py`, `mmcif.py`, `parse.py`
 - **Validation:** `checks.py`
 - **Processing:** `ann_pack.py`, `pcm.py`
 - **Configuration:** `site.py`
