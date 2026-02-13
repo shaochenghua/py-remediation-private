@@ -40,31 +40,31 @@ def classify_nmr_method(method_text):
     
     # Classification logic from method_update.py
     if 'torsion' in method_str or 'angle' in method_str:
-        return 'simulated annealing / torsion angle dynamics'
+        return 'torsion angle dynamics simulated annealing'
     elif 'molecular dynamic' in method_str:
-        return 'simulated annealing / molecular dynamics'
+        return 'molecular dynamics simulated annealing'
     elif 'md' in method_str:
-        return 'simulated annealing / molecular dynamics'
+        return 'molecular dynamics simulated annealing'
     elif 'simulated' in method_str or 'distance' in method_str or 'annealing' in method_str:
-        return 'simulated annealing / DGSA-distance geometry'
+        return 'distance geometry simulated annealing'
     elif 'simulating' in method_str:
-        return 'simulated annealing / DGSA-distance geometry'
+        return 'distance geometry simulated annealing'
     elif 'tad' in method_str:
-        return 'simulated annealing / torsion angle dynamics'
+        return 'torsion angle dynamics simulated annealing'
     elif 'dg' in method_str or 'sa' in method_str:
-        return 'simulated annealing / DGSA-distance geometry'
+        return 'distance geometry simulated annealing'
     elif 'restrained' in method_str:
-        return 'simulated annealing / molecular dynamics'
+        return 'molecular dynamics simulated annealing'
     elif 'cns' in method_str:
-        return 'simulated annealing / molecular dynamics'
+        return 'molecular dynamics simulated annealing'
     elif 'aria' in method_str:
-        return 'simulated annealing / DGSA-distance geometry'
+        return 'distance geometry simulated annealing'
     elif 'xplor' in method_str or 'x-plor' in method_str:
-        return 'simulated annealing / DGSA-distance geometry'
+        return 'distance geometry simulated annealing'
     elif 'dyana' in method_str or 'cyana' in method_str or 'diana' in method_str:
-        return 'simulated annealing / torsion angle dynamics'
+        return 'torsion angle dynamics simulated annealing'
     elif 'candid' in method_str:
-        return 'simulated annealing / torsion angle dynamics'
+        return 'torsion angle dynamics simulated annealing'
     else:
         # Return original method if no classification matches
         return method_text
@@ -363,4 +363,5 @@ def main():
 
 if '__main__' in __name__:
     main()
+
 
