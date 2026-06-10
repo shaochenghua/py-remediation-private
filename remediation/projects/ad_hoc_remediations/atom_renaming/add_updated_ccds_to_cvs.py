@@ -20,16 +20,16 @@ def run():
     # Get site OneDep config info
     cICommon = ConfigInfoAppCommon()
 
-    ccd_ids_to_update = [
+    comp_ids_to_update = [
         file.split(".")[0]
         for file in os.listdir("data/updated_ccds")
         if file.endswith(".cif")
     ]
-    ccd_ids_to_update = sorted(list(set(ccd_ids_to_update)))
+    comp_ids_to_update = sorted(list(set(comp_ids_to_update)))
 
-    for ccd_id in ccd_ids_to_update:
-        updated_file_path = f"data/updated_ccds/{ccd_id}.cif"
-        ccd_cvs_path = get_ccd_path(ccd_id, cICommon)
+    for comp_id in comp_ids_to_update:
+        updated_file_path = f"data/updated_ccds/{comp_id}.cif"
+        ccd_cvs_path = get_ccd_path(comp_id, cICommon)
         shutil.copy2(updated_file_path, ccd_cvs_path)
 
 

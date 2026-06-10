@@ -1,49 +1,64 @@
-"""Creates the lists of peptide CCDs, all CCDs and PRD/PRDCC files affected"""
+"""Creates lists of CCD, PRD and PRDCC files to commit to CVS."""
+
+import os
 
 import pandas as pd
-from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
+
+from ccd_rename_eval import CCD_UPDATED
+
+CCD_SUMMARY_CSV = "data/output_summaries/atom_rename_ccd_summary.csv"
+PRD_SUMMARY_CSV = "data/output_summaries/atom_rename_prd_summary.csv"
+CCD_LIST_PATH = "data/cvs_to_commit_file_lists/ccd_files.txt"
+PRD_LIST_PATH = "data/cvs_to_commit_file_lists/prd_files.txt"
+PRDCC_LIST_PATH = "data/cvs_to_commit_file_lists/prdcc_files.txt"
 
 
 def write_ccd_list():
-    na_values = [""]
+    """List CCD comp_ids that were written to data/updated_ccds/."""
 
-    # Read unified dataset
-    annotation_df = pd.read_csv(
-        "data/atom_mapping.csv",
-        na_values=na_values,
-        keep_default_na=False,
-    )
+    os.makedirs(os.path.dirname(CCD_LIST_PATH), exist_ok=True)
 
-    # List all peptide CCD IDs to commit
-    peptide_ccd_ids = annotation_df["chem_comp_id"].dropna().unique().tolist()
+    if os.path.isfile(CCD_SUMMARY_CSV):
+        summary_df = pd.read_csv(CCD_SUMMARY_CSV)
+        comp_ids = (
+            summary_df.loc[summary_df["ccd_status"] == CCD_UPDATED, "comp_id"]
+            .astype(str)
+            .unique()
+            .tolist()
+        )
+    else:
+        updated_dir = "data/updated_ccds"
+        comp_ids = [
+            os.path.splitext(filename)[0]
+            for filename in os.listdir(updated_dir)
+            if filename.endswith(".cif")
+        ]
 
-    with open("data/cvs_to_commit_file_lists/ccd_files.txt", "w") as file:
-        for item in peptide_ccd_ids:
-            file.write(item + "\n")
+    with open(CCD_LIST_PATH, "w") as file:
+        for comp_id in sorted(comp_ids):
+            file.write(comp_id + "\n")
 
 
 def write_prd_list():
+    prd_summary_df = pd.read_csv(PRD_SUMMARY_CSV)
+    prd_files_to_update = prd_summary_df.loc[
+        prd_summary_df["prd_updated"] == "Y", "prd_id"
+    ].unique().tolist()
 
-    prd_summary_df = pd.read_csv(
-        "data/output_summaries/atom_rename_prd_summary.csv",
-    )
-    prd_files_to_update_df = prd_summary_df[prd_summary_df["prd_updated"] == "Y"]
-    prd_files_to_update = prd_files_to_update_df["prd_id"].unique().tolist()
-
-    with open("data/cvs_to_commit_file_lists/prd_files.txt", "w") as file:
+    os.makedirs(os.path.dirname(PRD_LIST_PATH), exist_ok=True)
+    with open(PRD_LIST_PATH, "w") as file:
         for item in prd_files_to_update:
             file.write(item + "\n")
 
 
 def write_prdcc_list():
+    prd_summary_df = pd.read_csv(PRD_SUMMARY_CSV)
+    prd_files_to_update = prd_summary_df.loc[
+        prd_summary_df["prdcc_updated"] == "Y", "prd_id"
+    ].unique().tolist()
 
-    prd_summary_df = pd.read_csv(
-        "data/output_summaries/atom_rename_prd_summary.csv",
-    )
-    prd_files_to_update_df = prd_summary_df[prd_summary_df["prdcc_updated"] == "Y"]
-    prd_files_to_update = prd_files_to_update_df["prd_id"].unique().tolist()
-
-    with open("data/cvs_to_commit_file_lists/prdcc_files.txt", "w") as file:
+    os.makedirs(os.path.dirname(PRDCC_LIST_PATH), exist_ok=True)
+    with open(PRDCC_LIST_PATH, "w") as file:
         for item in prd_files_to_update:
             file.write(item + "\n")
 

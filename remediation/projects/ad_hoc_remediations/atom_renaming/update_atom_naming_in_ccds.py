@@ -5,11 +5,14 @@ Processing steps:
 - It checks for any comments and empty cells in the annotation spreadsheet
 - If required it downloads the CCD file
 - For each CCD in this file:
-    - Reads the CCD file
-    - Updates atom naming
+    - Evaluates whether all mapping rows can be applied (handles prior manual edits)
+    - Skips the CCD without writing when conflicts remain
+    - Updates atom naming when the full mapping is applicable
         - Needs to update both chem_comp_atom and chem_comp_bond
     - Adds audit data
     - Saves CCD file in new directory
+    - Logs per-atom outcomes and per-CCD summary
+    - Writes atom_mapping_applied.csv for the entry update step (pt4)
 
 Args:
     --no_warn: Ignore critical warnings
@@ -17,203 +20,224 @@ Args:
 """
 
 import argparse
+import logging
+import os
 import sys
-from datetime import datetime
 
 import gemmi
 import pandas as pd
 from wwpdb.io.file.mmCIFUtil import mmCIFUtil
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
-from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
 # Local import
 sys.path.append("../../../")
 from remediation.utils.ligand import get_ccd_path
-from remediation.utils.parse import gemmi_mmcif_category_to_df
+
+from audit_config import (
+    AUDIT_ACTION_TYPE,
+    AUDIT_ANNOTATOR,
+    AUDIT_DETAILS,
+    AUDIT_PROCESSING_SITE,
+)
+from ccd_rename_eval import (
+    CCD_SKIPPED_COMPLETE,
+    CCD_SKIPPED_CONFLICT,
+    CCD_SKIPPED_NO_MAPPING,
+    CCD_UPDATED,
+    evaluate_ccd_renames,
+    summarise_plan,
+    update_chem_comp_atom,
+    update_chem_comp_audit,
+    update_chem_comp_bond,
+    update_modified_date,
+)
+from mapping_config import ATOM_MAPPING_SOURCE, write_applied_mapping
+
+LOG_DIR = "data/logs"
+DETAIL_CSV = "data/output_summaries/atom_rename_ccd_detail.csv"
+SUMMARY_CSV = "data/output_summaries/atom_rename_ccd_summary.csv"
 
 
-def update_chem_comp_atom(gemmi_obj, new_ccd_data_df):
-    """Updates chem_comp_atom data with new annotation data
+def setup_logging():
+    """Configure console and file logging for the CCD update run."""
 
-    This is performed in-place so nothing is returned.
+    os.makedirs(LOG_DIR, exist_ok=True)
+    log_path = os.path.join(LOG_DIR, "update_atom_naming_in_ccds.log")
 
-    Args:
-        gemmi_obj (gemmi.cif.Block): CIF block object containing CCD data
-        new_ccd_data_df (pd.DataFrame): DF containing new annotations for CCD
-
-    Returns:
-        None
-
-    """
-
-    chem_comp_atom_df = gemmi_mmcif_category_to_df(gemmi_obj, "_chem_comp_atom.")
-
-    # Cols to replace existing cols
-    cols_to_replace_existing = [
-        "new_atom_id",
-        "new_alt_atom_id",
-    ]
-
-    # Rename columns
-    new_ccd_data_df = new_ccd_data_df.rename(
-        columns={
-            "id": "atom_id",
-        },
+    log_format = logging.Formatter(
+        "%(asctime)s - %(levelname)s - %(funcName)s - %(message)s"
     )
 
-    # Update atom_id and alt_atom_id
-    chem_comp_atom_df["atom_id"] = chem_comp_atom_df["new_atom_id"]
-    chem_comp_atom_df["alt_atom_id"] = chem_comp_atom_df["new_alt_atom_id"]
+    logger = logging.getLogger("atom_renaming.ccd")
+    logger.setLevel(logging.INFO)
+    logger.handlers.clear()
 
-    # Update the Gemmi CCD using transformed DF
-    loop = gemmi_obj.find_loop("_chem_comp_atom.comp_id").get_loop()
-    gemmi_obj.init_mmcif_loop("_chem_comp_atom", chem_comp_atom_cols)
-    loop.set_all_values(chem_comp_atom_df.to_numpy().transpose())
+    stream_handler = logging.StreamHandler()
+    stream_handler.setFormatter(log_format)
+    logger.addHandler(stream_handler)
 
+    file_handler = logging.FileHandler(log_path, mode="w")
+    file_handler.setFormatter(log_format)
+    logger.addHandler(file_handler)
 
-def update_chem_comp_bond(gemmi_obj, new_ccd_data_df):
-    """Updates chem_comp_bond data with atom ids
-
-    This is performed in-place so nothing is returned.
-
-    Args:
-        gemmi_obj (gemmi.cif.Block): CIF block object containing CCD data
-        new_ccd_data_df (pd.DataFrame): DF containing new annotations for CCD
-
-    Returns:
-        None
-
-    """
-
-    chem_comp_bond_df = gemmi_mmcif_category_to_df(gemmi_obj, "_chem_comp_bond.")
-    chem_comp_bond_cols = list(chem_comp_bond_df.columns)
-
-    # Map to dictionary
-    atom_map_dict = pd.Series(
-        new_ccd_data_df.new_atom_id.values, index=new_ccd_data_df.id
-    ).to_dict()
-
-    # Replace atom ids
-    chem_comp_bond_df.replace({"atom_id_1": atom_map_dict}, inplace=True)
-    chem_comp_bond_df.replace({"atom_id_2": atom_map_dict}, inplace=True)
-
-    # Update the Gemmi CCD using transformed DF
-    loop = gemmi_obj.find_loop("_chem_comp_bond.comp_id").get_loop()
-    gemmi_obj.init_mmcif_loop("_chem_comp_bond", chem_comp_bond_cols)
-    loop.set_all_values(chem_comp_bond_df.to_numpy().transpose())
+    return logger
 
 
-def update_modified_date(gemmi_obj):
-    """Updates chem_comp.pdbx_modified_date
+def validate_new_alt_atom_ids(gemmi_obj, ccd_df, comp_id):
+    """Backward-compatible validation wrapper around evaluate_ccd_renames."""
 
-    This is performed in-place so nothing is returned.
-
-    Args:
-        gemmi_obj (gemmi.cif.Block): CIF block object containing CCD data
-
-    Returns:
-        None
-
-    """
-
-    date = str(datetime.today().strftime("%Y-%m-%d"))
-    gemmi_obj.set_pair("_chem_comp.pdbx_modified_date", date)
+    plan = evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id)
+    if plan["blocking_reasons"]:
+        raise ValueError(plan["blocking_reasons"][0])
 
 
-def update_chem_comp_audit(gemmi_obj, site, action_type, annotator, details):
-    """Updates pdbx_chem_comp_audit data with new row
-
-    This is performed in-place so nothing is returned.
-
-    Args:
-        gemmi_obj (gemmi.cif.Block): CIF block object containing CCD data
-
-    Returns:
-        None
-
-    """
-
-    chem_comp_audit_df = gemmi_mmcif_category_to_df(gemmi_obj, "_pdbx_chem_comp_audit.")
-    chem_comp_audit_cols = list(chem_comp_audit_df.columns)
-
-    ccd_id = gemmi_obj.find_value("_chem_comp.id")
-    date = str(datetime.today().strftime("%Y-%m-%d"))
-
-    new_row = pd.DataFrame(
-        [
-            {
-                "comp_id": ccd_id,
-                "action_type": action_type,
-                "date": date,
-                "processing_site": site,
-                "annotator": annotator,
-                "details": details,
-            }
-        ],
-        columns=chem_comp_audit_cols,
-    )
-
-    chem_comp_audit_df = pd.concat([chem_comp_audit_df, new_row])
-
-    # Remove old table
-    table = gemmi_obj.find_mmcif_category("_pdbx_chem_comp_audit.")
-    table_loc = gemmi_obj.get_index("_pdbx_chem_comp_audit.comp_id")
-    table.erase()
-
-    # Write new table
-    gemmi_obj.init_mmcif_loop("_pdbx_chem_comp_audit", chem_comp_audit_cols)
-    loop = gemmi_obj.find_loop("_pdbx_chem_comp_audit.comp_id").get_loop()
-    loop.set_all_values(chem_comp_audit_df.to_numpy().transpose())
-
-    # Move loop to original position
-    table_loc_new = gemmi_obj.get_index("_pdbx_chem_comp_audit.comp_id")
-    gemmi_obj.move_item(table_loc_new, table_loc)
+def _log_plan(logger, plan):
+    comp_id = plan["comp_id"]
+    logger.info("CCD %s evaluation:", comp_id)
+    for record in plan["atom_rows"]:
+        logger.info(
+            "  %s -> %s: %s (%s)",
+            record["atom_id"],
+            record["new_atom_id"],
+            record["status"],
+            record["reason"],
+        )
+    for reason in plan["blocking_reasons"]:
+        logger.warning("  blocking: %s", reason)
 
 
-def update_ccds(cICommon, ccd_ids, ann_df):
+def update_ccds(cICommon, comp_ids, ann_df, logger):
     """Update all CCDs with new atom naming
 
     This is performed in-place with the output written to disk.
 
     Args:
         cICommon (obj): Config info obj
-        ccd_ids (list): list of all CCD IDs annotated with updated atom names
+        comp_ids (list): list of all comp_id values annotated with updated atom names
         ann_df (pd.DataFrame): DF containing atom mapping annotation data
+        logger (logging.Logger): Logger for run output
     """
 
-    for ccd_id in ccd_ids:
+    os.makedirs("data/updated_ccds", exist_ok=True)
+    os.makedirs(os.path.dirname(DETAIL_CSV), exist_ok=True)
 
-        ccd_df = ann_df.loc[ann_df["chem_comp_id"] == ccd_id].copy()
+    detail_rows = []
+    summary_rows = []
 
-        # Read ccd as Gemmi obj
-        ccd_path = get_ccd_path(ccd_id, cICommon)
+    for comp_id in comp_ids:
+        logger.info("Processing CCD %s", comp_id)
+        ccd_df = ann_df.loc[ann_df["comp_id"] == comp_id].copy()
+
+        if len(ccd_df) == 0:
+            logger.warning("CCD %s: no mapping rows found; skipping", comp_id)
+            summary_rows.append(
+                {
+                    "comp_id": comp_id,
+                    "ccd_status": CCD_SKIPPED_NO_MAPPING,
+                    "message": "no mapping rows for comp_id",
+                    **{
+                        key: 0
+                        for key in (
+                            "will_rename",
+                            "will_update_alt",
+                            "already_applied",
+                            "already_correct",
+                            "no_change",
+                            "conflicts",
+                        )
+                    },
+                }
+            )
+            continue
+
+        ccd_path = get_ccd_path(comp_id, cICommon)
+        logger.info("CCD %s: reading %s", comp_id, ccd_path)
         gemmi_ccd = gemmi.cif.read(ccd_path)[-1]
 
-        # Update CCD categories
-        update_chem_comp_atom(gemmi_ccd, ccd_df)
-        update_chem_comp_bond(gemmi_ccd, ccd_df)
-        update_modified_date(gemmi_ccd)
-        update_chem_comp_audit(gemmi_ccd)
+        plan = evaluate_ccd_renames(gemmi_ccd, ccd_df, comp_id)
+        _log_plan(logger, plan)
+        counts = summarise_plan(plan)
+        detail_rows.extend(plan["atom_rows"])
 
-        # Write the new CCD to file
-        gemmi_ccd.write_file(
-            f"data/updated_ccds/{ccd_id}.cif",
-            gemmi.cif.Style.Aligned,
+        if plan["can_update"]:
+            logger.info(
+                "CCD %s: applying %s rename(s) and %s alt update(s)",
+                comp_id,
+                counts["will_rename"],
+                counts["will_update_alt"],
+            )
+            update_chem_comp_atom(gemmi_ccd, ccd_df)
+            update_chem_comp_bond(gemmi_ccd, ccd_df)
+            update_modified_date(gemmi_ccd)
+            update_chem_comp_audit(
+                gemmi_ccd,
+                AUDIT_PROCESSING_SITE,
+                AUDIT_ACTION_TYPE,
+                AUDIT_ANNOTATOR,
+                AUDIT_DETAILS,
+            )
+
+            output_path = f"data/updated_ccds/{comp_id}.cif"
+            gemmi_ccd.write_file(output_path, gemmi.cif.Style.Aligned)
+
+            cif_obj = mmCIFUtil(filePath=output_path)
+            cif_obj.WriteCif(outputFilePath=output_path)
+
+            logger.info("CCD %s: written to %s", comp_id, output_path)
+            summary_rows.append(
+                {
+                    **counts,
+                    "ccd_status": CCD_UPDATED,
+                    "message": "mapping applied",
+                }
+            )
+            continue
+
+        if plan["skip_complete"]:
+            logger.info(
+                "CCD %s: no update required; mapping already satisfied or only "
+                "identity rows remain",
+                comp_id,
+            )
+            summary_rows.append(
+                {
+                    **counts,
+                    "ccd_status": CCD_SKIPPED_COMPLETE,
+                    "message": "no changes required",
+                }
+            )
+            continue
+
+        logger.warning(
+            "CCD %s: not updated due to %s conflict(s); see detail log",
+            comp_id,
+            counts["conflicts"],
+        )
+        summary_rows.append(
+            {
+                **counts,
+                "ccd_status": CCD_SKIPPED_CONFLICT,
+                "message": "; ".join(plan["blocking_reasons"]),
+            }
         )
 
-        # Reformat with OneDep CIF parser
-        cif_obj = mmCIFUtil(filePath=f"data/updated_ccds/{ccd_id}.cif")
-        cif_obj.WriteCif(outputFilePath=f"data/updated_ccds/{ccd_id}.cif")
+    detail_df = pd.DataFrame(detail_rows)
+    summary_df = pd.DataFrame(summary_rows).sort_values(by="comp_id")
 
-    # Create summary csv
-    summary_df = ann_df[["chem_comp_id"]].drop_duplicates()
-    summary_df = summary_df.sort_values(by="chem_comp_id")
-    summary_df = summary_df.rename(
-        columns={"chem_comp_id": "ccd_id"}
+    detail_df.to_csv(DETAIL_CSV, index=False)
+    summary_df.to_csv(SUMMARY_CSV, index=False)
+
+    logger.info("Wrote per-atom detail to %s", DETAIL_CSV)
+    logger.info("Wrote per-CCD summary to %s", SUMMARY_CSV)
+    logger.info(
+        "CCD run complete: %s updated, %s skipped (conflict), %s skipped (complete)",
+        len(summary_df[summary_df["ccd_status"] == CCD_UPDATED]),
+        len(summary_df[summary_df["ccd_status"] == CCD_SKIPPED_CONFLICT]),
+        len(summary_df[summary_df["ccd_status"] == CCD_SKIPPED_COMPLETE]),
     )
-    summary_df.to_csv(
-        "data/output_summaries/atom_rename_ccd_summary.csv", index=False
-    )
+
+    write_applied_mapping(ann_df, summary_df, logger)
+
 
 def run(
     no_warn=False,
@@ -228,33 +252,40 @@ def run(
 
     """
 
-    # Get site OneDep config info
+    logger = setup_logging()
+    logger.info("Starting CCD atom renaming")
+
     cICommon = ConfigInfoAppCommon()
 
     na_values = [""]
 
-    # Read unified dataset
     annotation_df = pd.read_csv(
-        "data/atom_mapping.csv",
+        ATOM_MAPPING_SOURCE,
         na_values=na_values,
         keep_default_na=False,
     )
 
-    # List all peptide CCD IDs to update atom naming annotation to
-    ccd_ids = annotation_df["chem_comp_id"].dropna().unique().tolist()
+    if "new_alt_atom_id" not in annotation_df.columns:
+        annotation_df["new_alt_atom_id"] = annotation_df["new_atom_id"]
+    else:
+        annotation_df["new_alt_atom_id"] = annotation_df["new_alt_atom_id"].fillna(
+            annotation_df["new_atom_id"]
+        )
 
-    # Remove gaps from df
+    comp_ids = annotation_df["comp_id"].dropna().unique().tolist()
+
     annotation_df = annotation_df.dropna(axis=0, how="all")
 
-    # Warning that there are unresolved issues in the comments
-    if (not no_warn) and (not pd.isnull(annotation_df["comments"]).all()):
+    if (not no_warn) and (
+        "comments" in annotation_df.columns
+        and not pd.isnull(annotation_df["comments"]).all()
+    ):
         raise ValueError("Unresolved issues in the annotation comments")
 
-    # Warning that there are gaps in the annotation
     any_missing_annotation = (
         annotation_df[
             [
-                "chem_comp_id",
+                "comp_id",
                 "atom_id",
                 "new_atom_id",
             ]
@@ -266,8 +297,8 @@ def run(
     if (not no_warn) and any_missing_annotation:
         raise ValueError("Annotation dataset is incomplete and contains empty cells")
 
-    # Update CCDs with atom renaming
-    update_ccds(cICommon, ccd_ids, annotation_df)
+    logger.info("Loaded mapping for %s CCD(s)", len(comp_ids))
+    update_ccds(cICommon, comp_ids, annotation_df, logger)
 
 
 if __name__ == "__main__":

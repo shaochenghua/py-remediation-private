@@ -1,61 +1,46 @@
-"""Commit CCDs to CVS and log all output to data/check_output_files
-
-TO DO:
-
-THE ABSOLUTE PATHS NEED TO BE CHANGED TO RELATIVE PATHS
-
-"""
+"""Commit PRD and PRDCC files to CVS and log output under data/cvs_commit_logs/."""
 
 import os
 import sys
 
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
-# Local import
 sys.path.append("../../../")
 from remediation.utils.cvs import run_cvs_commit
 from remediation.utils.ligand import get_prd_path, get_prdcc_path
 
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+LOG_DIR = os.path.join(SCRIPT_DIR, "data", "cvs_commit_logs")
+PRD_INPUT_FILE = os.path.join(SCRIPT_DIR, "data", "cvs_to_commit_file_lists", "prd_files.txt")
+PRDCC_INPUT_FILE = os.path.join(
+    SCRIPT_DIR, "data", "cvs_to_commit_file_lists", "prdcc_files.txt"
+)
+
+
+def _read_id_list(list_file):
+    id_list = []
+    with open(list_file, "r") as file:
+        for line in file:
+            id_list.append(line.strip())
+    return id_list
+
 
 def run():
-
     cICommon = ConfigInfoAppCommon()
+    os.makedirs(LOG_DIR, exist_ok=True)
 
-    base_path = "/nfs/public/services/onedep_gpfs/"
+    prd_output_log = os.path.join(LOG_DIR, "prd_cvs_commit_output.log")
+    prdcc_output_log = os.path.join(LOG_DIR, "prdcc_cvs_commit_output.log")
 
-    prd_input_file = "data/cvs_to_commit_file_lists/prd_files.txt"
-    prdcc_input_file = "data/cvs_to_commit_file_lists/prdcc_files.txt"
+    prd_list = _read_id_list(PRD_INPUT_FILE)
+    prdcc_list = _read_id_list(PRDCC_INPUT_FILE)
 
-    prd_output_log = (
-        base_path + "homes/mbage/ptm/ptm_remediation/pdbe/ptm/"
-        "backbone_remediation/data/cvs_commit_logs/"
-        "prd_cvs_commit_output.log"
-    )
-
-    prdcc_output_log = (
-        base_path + "homes/mbage/ptm/ptm_remediation/pdbe/ptm/"
-        "backbone_remediation/data/cvs_commit_logs/"
-        "prdcc_cvs_commit_output.log"
-    )
-
-    # Read list of PRDs to commit
-    prd_list = []
-    with open(prd_input_file, "r") as file:
-        for line in file:
-            prd_list.append(line.strip())
-
-    # Read list of PRDCCs to commit
-    prdcc_list = []
-    with open(prdcc_input_file, "r") as file:
-        for line in file:
-            prdcc_list.append(line.strip())
-
-    # Run commits separately for each PRD file
-    os.chdir(cICommon.get_site_prd_cvs_path())
+    prd_cvs_root = cICommon.get_site_prd_cvs_path()
+    os.chdir(prd_cvs_root)
     for prd_id in prd_list:
-
         prd_file_path = get_prd_path(prd_id, cICommon)
-        prd_relative_file_path = prd_file_path[77:]
+        prd_relative_file_path = os.path.relpath(prd_file_path, prd_cvs_root)
+        prd_relative_file_path = prd_relative_file_path.replace("\\", "/")
 
         result = run_cvs_commit(
             file_id=prd_id,
@@ -69,12 +54,12 @@ def run():
         else:
             print(f"Error committing PRD: {prd_id}")
 
-    # Run commits separately for each PRDCC file
-    os.chdir(cICommon.get_site_prdcc_cvs_path())
+    prdcc_cvs_root = cICommon.get_site_prdcc_cvs_path()
+    os.chdir(prdcc_cvs_root)
     for prd_id in prdcc_list:
-
         prdcc_file_path = get_prdcc_path(prd_id, cICommon)
-        prdcc_relative_file_path = prdcc_file_path[79:]
+        prdcc_relative_file_path = os.path.relpath(prdcc_file_path, prdcc_cvs_root)
+        prdcc_relative_file_path = prdcc_relative_file_path.replace("\\", "/")
 
         result = run_cvs_commit(
             file_id=prd_id,

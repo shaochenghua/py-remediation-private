@@ -1,23 +1,23 @@
-"""From annotation spreadsheet, performs atom renaming on prd files
+"""From annotation spreadsheet, performs atom renaming on entry files
 
 Processing steps:
-- Reads the annotation CSV file
+- Reads atom_mapping_applied.csv from the CCD step (not the original atom_mapping.csv)
 - Sets the entry statuses to include
 - Obtains list of all entries containing CCDs with atom name changes
 - Check all entries are uncompressed
-- For each entry, updates atom names in mmCIF file
+- For each entry, evaluates atom rename mapping per file type
+- Skips file output when mapping is already satisfied or conflicts remain
+- Updates atom names in mmCIF file when remediation is required
 - If entry is NMR, updates CS/STR/MR files
-- Writes summary file
-
+- Writes per-atom detail and per-entry summary files
 
 """
 
 import argparse
 import glob
+import logging
 import os
-import re
 import sys
-from datetime import datetime
 
 import gemmi
 import pandas as pd
@@ -28,113 +28,85 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 # Local import
 sys.path.append("../../../")
 from remediation.utils.checks import check_entries_uncompressed
-from remediation.utils.ligand import get_prd_path, get_prdcc_path
-from remediation.utils.parse import gemmi_mmcif_category_to_df
 from remediation.utils.mmcif import mmcifHandling
 
+from entry_rename_eval import (
+    ENTRY_SKIPPED_COMPLETE,
+    ENTRY_SKIPPED_CONFLICT,
+    ENTRY_SKIPPED_NO_FILE,
+    ENTRY_UPDATED,
+    apply_entry_renames,
+    apply_mr_renames,
+    evaluate_entry_renames,
+    evaluate_mr_renames,
+    merge_entry_plans,
+    summarise_entry_plan,
+)
+from mapping_config import ATOM_MAPPING_APPLIED, load_applied_mapping
 
-def update_cif_block(gemmi_block, df_categories_to_update, df_atom_names_to_fix):
-    """For a gemmi block, go through all categories to update and replace atom names
+LOG_DIR = "data/logs"
+DETAIL_CSV = "data/output_summaries/atom_rename_entry_detail.csv"
+SUMMARY_CSV = "data/output_summaries/atom_rename_entry_summary.csv"
 
-    The gemmi object is modified in place so is not returned as a variable.
 
-    Args:
-        gemmi_block (gemmi.cif.Block): Gemmi block object
-        df_categories_to_update (pd.DataFrame): DF with categories and items to update
-        df_atom_names_to_fix (pd.DataFrame): DF with old/new atom mappings
+def setup_logging():
+    os.makedirs(LOG_DIR, exist_ok=True)
+    log_path = os.path.join(LOG_DIR, "update_atom_names_in_entries.log")
 
-    Returns:
-        
-        bool: If any changes have been made to block, return True
+    log_format = logging.Formatter(
+        "%(asctime)s - %(levelname)s - %(funcName)s - %(message)s"
+    )
 
-    """
+    logger = logging.getLogger("atom_renaming.entry")
+    logger.setLevel(logging.INFO)
+    logger.handlers.clear()
 
-    # Copy each category that needs updating to a DF,
-    # then replace the values and rewrite category
-    cif_updated = "N"
-    for _, categories_row in df_categories_to_update.iterrows():
+    stream_handler = logging.StreamHandler()
+    stream_handler.setFormatter(log_format)
+    logger.addHandler(stream_handler)
 
-        category_name = categories_row["category"]
-        ccd_id_map_item = categories_row["ccd_id_map_item"]
-        df_category = gemmi_mmcif_category_to_df(gemmi_block, category_name)
+    file_handler = logging.FileHandler(log_path, mode="w")
+    file_handler.setFormatter(log_format)
+    logger.addHandler(file_handler)
 
-        # Add row to record the rows that are updated
-        df_category["row_updated"] = "N"
+    return logger
 
-        # Check category has any items to update
-        update_item_list = categories_row["update_items_list"].strip("[]").split(",")
-        update_item_list = list(set(df_category.columns).intersection(update_item_list))
 
-        # Skip category if empty, or it has no items to update
-        if len(df_category) == 0 | len(update_item_list) == 0:
+def _log_plan(logger, plan):
+    logger.info(
+        "Entry %s %s evaluation:",
+        plan["entry_id"],
+        plan["file_type"],
+    )
+    for record in plan["atom_rows"]:
+        if record["status"] == "not_in_entry":
             continue
-
-        # For each atom name change, find and replace any occurrences in the category DF
-        for _, fix_row in df_atom_names_to_fix.iterrows():
-
-            ccd_id_to_fix = fix_row["chem_comp_id"]
-            old_atom_name = fix_row["id"]
-            new_atom_name = fix_row["new_atom_id"]
-
-            # Skip if item not in category
-            if ccd_id_map_item not in df_category.columns:
-                continue
-
-            df_rows_to_replace = df_category[
-                (df_category[ccd_id_map_item] == ccd_id_to_fix)
-            ]
-
-            df_rows_to_replace = df_rows_to_replace[
-                df_rows_to_replace[update_item_list].eq(old_atom_name).any(axis=1)
-            ]
-
-            # Ignore all rows already updated
-            df_rows_to_replace = df_rows_to_replace[
-                (df_rows_to_replace["row_updated"] != "Y")
-            ]
-
-            # Skip atom name change if there are no rows that contain it
-            if len(df_rows_to_replace) == 0:
-                continue
-
-            df_category.loc[df_rows_to_replace.index, update_item_list] = new_atom_name
-            df_category.loc[df_rows_to_replace.index, "row_updated"] = "Y"
-
-            cif_updated = "Y"
-
-        # Drop row recording any updated category rows
-        df_category.drop("row_updated", axis=1, inplace=True)
-
-        # Update the Gemmi obj using the category DF
-        gemmi_block.set_mmcif_category(
-            category_name, df_category.to_dict(orient="list"), raw=True
+        logger.info(
+            "  %s %s -> %s: %s (%s) [old=%s new=%s]",
+            record["comp_id"],
+            record["atom_id"],
+            record["new_atom_id"],
+            record["status"],
+            record["reason"],
+            record["occurrences_old"],
+            record["occurrences_new"],
         )
+    for reason in plan["blocking_reasons"]:
+        logger.warning("  blocking: %s", reason)
 
-    return cif_updated
+
+def _file_status_from_plan(plan, file_exists):
+    if not file_exists:
+        return ENTRY_SKIPPED_NO_FILE
+    if plan["can_update"]:
+        return ENTRY_UPDATED
+    if plan["skip_complete"]:
+        return ENTRY_SKIPPED_COMPLETE
+    return ENTRY_SKIPPED_CONFLICT
 
 
-def update_cif_file(file_type, entry_id, df_atom_names_to_fix):
-    """Find CIF file with entry ID, read and update categories with new atom names
-
-    This can be used to update the following files:
-        - mmCIF entry
-        - CS
-        - STR
-
-    The categories that need updating are stored in {file_type}_items_to_update.csv
-    The gemmi object is modified in place so is not returned as a variable.
-    The output files are called the same as the original file but with the suffix .NEW
-
-    Args:
-        file_type (str): Can be 'MMCIF', 'CS', 'STR'
-        entry_id (str): entry ID
-        df_atom_names_to_fix (pd.DataFrame): DF with old/new atom mappings
-
-    Returns:
-        bool: If any changes have been made to block, return True
-    """
-
-    file_updated = "N/A"
+def update_cif_file(file_type, entry_id, df_atom_names_to_fix, logger):
+    """Find CIF file with entry ID, evaluate and update atom names when required."""
 
     file_formats_dict = {
         "MMCIF": f"{entry_id}_model_P*.cif.V*",
@@ -142,27 +114,29 @@ def update_cif_file(file_type, entry_id, df_atom_names_to_fix):
         "CS": f"{entry_id}_cs_P*.cif.V*",
     }
 
-    # Initiate file handler
     if file_type in ["MMCIF", "STR", "CS"]:
         ch = mmcifHandling(depID=entry_id)
         archive_path = ch.get_archive_path()
-
     else:
         raise ValueError("File name does not match accepted type")
 
-    # Do nothing if there is no file to update
     files = glob.glob(os.path.join(archive_path, file_formats_dict[file_type]))
     if len(files) == 0:
         ch.remove_working_path()
-
         if file_type == "MMCIF":
             raise FileNotFoundError(
                 f"mmCIF file for {entry_id} not found, check it's uncompressed"
             )
+        empty_plan = {
+            "entry_id": entry_id,
+            "file_type": file_type,
+            "can_update": False,
+            "skip_complete": True,
+            "atom_rows": [],
+            "blocking_reasons": [],
+        }
+        return _file_status_from_plan(empty_plan, file_exists=False), empty_plan
 
-        return file_updated
-
-    # Get latest file version from OneDep
     if file_type == "MMCIF":
         file_path = ch.copy_latest_model_to_working()
     elif file_type == "STR":
@@ -171,8 +145,6 @@ def update_cif_file(file_type, entry_id, df_atom_names_to_fix):
         file_path = ch.copy_latest_cs_to_working()
 
     gemmi_obj = gemmi.cif.read(file_path)
-
-    # Import list of categories and items to replace
     df_categories_to_update = pd.read_csv(
         os.path.join(
             "data/cif_items_to_update",
@@ -180,201 +152,107 @@ def update_cif_file(file_type, entry_id, df_atom_names_to_fix):
         )
     )
 
-    # Update CIF object
+    block_plans = []
     for block in gemmi_obj:
-        block_updated = update_cif_block(
-            block, df_categories_to_update, df_atom_names_to_fix
+        block_plans.append(
+            evaluate_entry_renames(
+                block,
+                df_categories_to_update,
+                df_atom_names_to_fix,
+                entry_id,
+                file_type,
+            )
         )
+    plan = merge_entry_plans(block_plans)
+    _log_plan(logger, plan)
 
-        if block_updated == "Y":
-            file_updated = "Y"
+    file_status = _file_status_from_plan(plan, file_exists=True)
 
-    # Write the CIF to local file
-    if file_updated == "Y":
-        gemmi_obj.write_file(
-            f"data/updated_entries/{entry_id}_{file_type}.cif.NEW",
-            gemmi.cif.Style.Aligned,
+    if plan["can_update"]:
+        logger.info("Entry %s %s: applying renames", entry_id, file_type)
+        for block in gemmi_obj:
+            apply_entry_renames(block, df_categories_to_update, df_atom_names_to_fix)
+
+        output_path = f"data/updated_entries/{entry_id}_{file_type}.cif.NEW"
+        gemmi_obj.write_file(output_path, gemmi.cif.Style.Aligned)
+
+        cif_obj = mmCIFUtil(filePath=output_path)
+        cif_obj.WriteCif(outputFilePath=output_path)
+        logger.info("Entry %s %s: written to %s", entry_id, file_type, output_path)
+    elif plan["skip_complete"]:
+        logger.info(
+            "Entry %s %s: no update required; mapping already satisfied",
+            entry_id,
+            file_type,
         )
-
-        # Reformat with OneDep CIF parser
-        cif_obj = mmCIFUtil(
-            filePath=f"data/updated_entries/{entry_id}_{file_type}.cif.NEW"
-        )
-        cif_obj.WriteCif(
-            outputFilePath=f"data/updated_entries/{entry_id}_{file_type}.cif.NEW"
-        )
-
     else:
-        file_updated = "N"
+        logger.warning(
+            "Entry %s %s: not updated due to conflict(s)",
+            entry_id,
+            file_type,
+        )
 
-    if file_type in ["MMCIF", "STR", "CS"]:
-        ch.remove_working_path()
-
-    return file_updated
+    ch.remove_working_path()
+    return file_status, plan
 
 
-def update_mr_file(entry_id, df_atom_names_to_fix):
-    """Find MR file with entry ID, read and update with new atom names
+def update_mr_file(entry_id, df_atom_names_to_fix, logger):
+    """Find MR file with entry ID, evaluate and update atom names when required."""
 
-    The output files are called the same as the original file but with the suffix .NEW
-
-    This finds rows where the old atom name and new atom names are found in
-    the line with the correct whitespace around them. The old value is replaced
-    with a mock value of XXXX or YYYY, recording which atom name + ccd id combindation
-    has been replaced. Once all the atom names are updated in the row, then the mock
-    values are replaced by the new atom names. This approach prevents the overwriting of
-    the new values in a row.
-
-    Args:
-        entry_id (str): entry ID
-        df_atom_names_to_fix (pd.DataFrame): DF with old/new atom mappings
-
-    Returns:
-        bool: If any changes have been made to block, return True
-    """
-
-    file_updated = "N/A"
-
-    # Get the latest MR version
     ch = mmcifHandling(depID=entry_id)
-
     file_format = f"{entry_id}_mr_P*.mr.V*"
     archive_path = ch.get_archive_path()
 
-    # Do nothing if there is no file to update
     files = glob.glob(os.path.join(archive_path, file_format))
     if len(files) == 0:
         ch.remove_working_path()
-
-        return file_updated
+        empty_plan = {
+            "entry_id": entry_id,
+            "file_type": "MR",
+            "can_update": False,
+            "skip_complete": True,
+            "atom_rows": [],
+            "blocking_reasons": [],
+        }
+        return _file_status_from_plan(empty_plan, file_exists=False), empty_plan
 
     file_path = ch.copy_latest_mr_to_working()
+    with open(file_path) as mr_file:
+        file_text = mr_file.read()
+
+    plan = evaluate_mr_renames(file_text, df_atom_names_to_fix, entry_id)
+    _log_plan(logger, plan)
+    file_status = _file_status_from_plan(plan, file_exists=True)
     new_file_path = f"data/updated_entries/{entry_id}_MR.mr.NEW"
 
-    with open(file_path) as mr_file:
-        with open(new_file_path, "w") as new_file:
-
-            # Clear new file
-            new_file.truncate(0)
-
-            # For each line in MR file, check and replace atom names that need fixing
-            for line in mr_file:
-
-                new_line = line
-                mock_value = "XXXX"
-                updated_values = []
-
-                for _, row in df_atom_names_to_fix.iterrows():
-
-                    ccd_id = row["chem_comp_id"]
-                    old_atom_name = row["id"]
-                    new_atom_name = row["new_atom_id"]
-                    len_old_name = len(old_atom_name)
-                    len_new_name = len(new_atom_name)
-                    len_diff = len_new_name - len_old_name
-
-                    # Finds atom names separated from ccd id by a variable length
-                    # of whitespace only. The atom name must follow a whitespace
-                    pattern = r"((?<=\s){}\b)(?=\s+{})".format(old_atom_name, ccd_id)
-                    pattern_found = re.search(pattern, new_line)
-
-                    if pattern_found:
-
-                        # If atom name goes from 4 to 1 characters
-                        if len_old_name == 4 and len_new_name < 4:
-                            space_pattern = r"((?<=\s){}\b)({})".format(
-                                old_atom_name, (" " * -len_diff)
-                            )
-                            new_line = re.sub(
-                                space_pattern, r"\1" + (-len_diff * " "), new_line
-                            )
-
-                            left_buffer = " "
-                            right_buffer = " " * (3 - len_new_name)
-                            new_atom_name = left_buffer + new_atom_name + right_buffer
-
-                        # If atom name goes from 3 to 1 characters
-                        elif len_old_name == 3 and len_new_name == 1:
-                            space_pattern = r"((?<=\s){}\b)(?=\s+{})".format(
-                                old_atom_name, (" " * -len_diff) + ccd_id
-                            )
-                            new_line = re.sub(
-                                space_pattern, r"\1" + (-len_diff * " "), new_line
-                            )
-                            new_atom_name = new_atom_name + "  "
-
-                        # If new name is longer and 4 chars, move name left 1 space
-                        elif len_diff > 0 and len_new_name == 4:
-                            space_pattern = r"((?<=\s){})(?=\s+{})".format(
-                                " " + old_atom_name + (r"\s" * (len_diff - 1)), ccd_id
-                            )
-                            new_line = re.sub(space_pattern, old_atom_name, new_line)
-
-                        # If name is longer, shorten gap by the length difference
-                        elif len_diff > 0:
-                            space_pattern = r"((?<=\s){})(?=\s+{})".format(
-                                old_atom_name + (r"\s" * len_diff), ccd_id
-                            )
-                            new_line = re.sub(space_pattern, old_atom_name, new_line)
-
-                        # If name is shorter, lengthen gap by the length difference
-                        elif len_diff < 0:
-                            space_pattern = r"((?<=\s){}\b)(?=\s+{})".format(
-                                old_atom_name, (" " * -len_diff) + ccd_id
-                            )
-                            new_line = re.sub(
-                                space_pattern, r"\1" + (-len_diff * " "), new_line
-                            )
-
-                        # Replace old atom name with new atom name
-                        new_line = re.sub(pattern, mock_value, new_line)
-                        mock_value = "YYYY"
-                        updated_values.append((new_atom_name, ccd_id))
-                        file_updated = "Y"
-
-                # Replace mock values with new values
-                if len(updated_values) > 0:
-                    mock_pattern = r"((?<=\s){}\b)(?=\s+{})".format(
-                        "XXXX", updated_values[0][1]
-                    )
-                    new_line = re.sub(mock_pattern, updated_values[0][0], new_line)
-                if len(updated_values) > 1:
-                    mock_pattern = r"((?<=\s){}\b)(?=\s+{})".format(
-                        "YYYY", updated_values[1][1]
-                    )
-                    new_line = re.sub(mock_pattern, updated_values[1][0], new_line)
-                if len(updated_values) > 2:
-                    raise ValueError(
-                        "MR file unexpectedly contains a row "
-                        "where 2 or more atom names replaced."
-                    )
-
-                new_file.write(new_line)
-
-    # If no changes, remove newly written file
-    if file_updated != "Y":
-        file_updated = "N"
-        os.remove(new_file_path)
+    if plan["can_update"]:
+        logger.info("Entry %s MR: applying renames", entry_id)
+        new_text, changed = apply_mr_renames(file_text, df_atom_names_to_fix)
+        if changed:
+            with open(new_file_path, "w") as new_file:
+                new_file.write(new_text)
+            logger.info("Entry %s MR: written to %s", entry_id, new_file_path)
+        else:
+            file_status = ENTRY_SKIPPED_COMPLETE
+    elif plan["skip_complete"]:
+        logger.info("Entry %s MR: no update required", entry_id)
+    else:
+        logger.warning("Entry %s MR: not updated due to conflict(s)", entry_id)
 
     ch.remove_working_path()
+    return file_status, plan
 
-    return file_updated
 
+def run(mapping_path=ATOM_MAPPING_APPLIED):
+    """Runs main function of standalone script."""
 
-def run():
-    """Runs main function of standalone script
+    logger = setup_logging()
+    logger.info("Starting entry atom renaming")
 
-    Returns:
-        Updated CIF and MR files
-        csv file: Summary of updated entry files (mmCIF, STR, CS and MR)
-
-    """
-
-    # Get site OneDep config info
-    cICommon = ConfigInfoAppCommon()
+    os.makedirs("data/updated_entries", exist_ok=True)
+    os.makedirs(os.path.dirname(DETAIL_CSV), exist_ok=True)
 
     na_values = [""]
-
     status_to_include = [
         "REL",
         "AUTH",
@@ -386,38 +264,35 @@ def run():
         "PROC",
         "REPL",
     ]
-    # status_to_exclude = ["OBS", "WDRN", "AUCO"]
 
-    # Set annotation file
-    annotation_csv_path = "data/atom_mapping.csv"
+    df_ann = load_applied_mapping(logger, mapping_path=mapping_path, na_values=na_values)
 
-    # Read unified dataset
-    df_ann = pd.read_csv(
-        annotation_csv_path,
-        na_values=na_values,
-        keep_default_na=False,
-    )
-
-    df_ann.dropna(axis=0, how="all", inplace=True)
-
-    df_name_changes = df_ann[
-        df_ann["id"] != df_ann["new_atom_id"]
-    ]
-
+    df_name_changes = df_ann[df_ann["atom_id"] != df_ann["new_atom_id"]]
     df_name_changes = df_name_changes[
-        ["chem_comp_id", "id", "new_atom_id"]
+        ["comp_id", "atom_id", "new_atom_id"]
     ].drop_duplicates()
 
-    set_ccds_with_name_changes = set(
-        df_ann["chem_comp_id"].unique().tolist()
-    )
+    set_ccds_with_name_changes = set(df_ann["comp_id"].astype(str).unique().tolist())
+    if len(set_ccds_with_name_changes) == 0:
+        logger.info("No comp_id values in applied mapping; finishing without entry updates")
+        pd.DataFrame(
+            columns=[
+                "entry_id",
+                "status",
+                "mmcif_status",
+                "str_status",
+                "cs_status",
+                "mr_status",
+            ]
+        ).to_csv(SUMMARY_CSV, index=False)
+        pd.DataFrame().to_csv(DETAIL_CSV, index=False)
+        return
 
-    # Get all affected entries
     ccd_list_str = "(" + str(set_ccds_with_name_changes)[1:-1] + ")"
 
     query_get_entries = """
 SELECT
-    a.id,
+    a.id AS comp_id,
     a.structure_id,
     UPPER(b.exp_method) as exp_method,
     UPPER(b.status_code) as status_code,
@@ -432,79 +307,84 @@ WHERE
         ccd_list_str
     )
 
-    # Get SQL results and convert into DF
     sql_entry_results = WfDbApi().runSelectSQL(query_get_entries)
     df_sql_get_entries = pd.DataFrame(
         sql_entry_results,
-        columns=["id", "structure_id", "exp_method", "status_code", "process_site"],
+        columns=["comp_id", "structure_id", "exp_method", "status_code", "process_site"],
     )
 
-    # Filter out all entries to work with
     df_entries_to_fix = df_sql_get_entries[
         df_sql_get_entries["status_code"].isin(status_to_include)
     ]
-
     list_entries_to_fix = df_entries_to_fix["structure_id"].unique().tolist()
 
-    # Check all entry directories are uncompressed
     check_entries_uncompressed(list_entries_to_fix)
+    logger.info("Loaded %s entries to process", len(list_entries_to_fix))
 
-    # Create entry summary DF
-    df_entry_summary = pd.DataFrame(
-        columns=[
-            "entry_id",
-            "status",
-            "mmcif_updated",
-            "str_updated",
-            "cs_updated",
-            "mr_updated",
-        ]
-    )
+    detail_rows = []
+    summary_rows = []
 
-    i = 1
-    for entry_id in list_entries_to_fix:
-        # Print progress
-        print("Entry ID: ", entry_id, i)
-        i += 1
+    for i, entry_id in enumerate(list_entries_to_fix, start=1):
+        logger.info("Processing entry %s (%s/%s)", entry_id, i, len(list_entries_to_fix))
 
-        # Set summary data as 'N/A' by default
         entry_status = df_entries_to_fix.loc[
             df_entries_to_fix["structure_id"] == entry_id, "status_code"
         ].tolist()[0]
 
-        ccds_to_fix_in_entry = df_entries_to_fix.loc[
-            df_entries_to_fix["structure_id"] == entry_id, "id"
+        comp_ids_to_fix_in_entry = df_entries_to_fix.loc[
+            df_entries_to_fix["structure_id"] == entry_id, "comp_id"
         ].tolist()
 
         atom_names_to_fix_in_entry = df_name_changes[
-            df_name_changes["chem_comp_id"].isin(ccds_to_fix_in_entry)
+            df_name_changes["comp_id"].isin(comp_ids_to_fix_in_entry)
         ]
 
-        mmcif_updated = update_cif_file("MMCIF", entry_id, atom_names_to_fix_in_entry)
+        mmcif_status, mmcif_plan = update_cif_file(
+            "MMCIF", entry_id, atom_names_to_fix_in_entry, logger
+        )
+        str_status, str_plan = update_cif_file(
+            "STR", entry_id, atom_names_to_fix_in_entry, logger
+        )
+        cs_status, cs_plan = update_cif_file(
+            "CS", entry_id, atom_names_to_fix_in_entry, logger
+        )
+        mr_status, mr_plan = update_mr_file(entry_id, atom_names_to_fix_in_entry, logger)
 
-        str_updated = update_cif_file("STR", entry_id, atom_names_to_fix_in_entry)
-        cs_updated = update_cif_file("CS", entry_id, atom_names_to_fix_in_entry)
-        mr_updated = update_mr_file(entry_id, atom_names_to_fix_in_entry)
+        for plan in (mmcif_plan, str_plan, cs_plan, mr_plan):
+            detail_rows.extend(plan["atom_rows"])
 
-        # Add summary info for the files that need updating
-        new_row = pd.DataFrame(
+        summary_rows.append(
             {
-                "status": [entry_status],
-                "entry_id": [entry_id],
-                "mmcif_updated": [mmcif_updated],
-                "str_updated": [str_updated],
-                "cs_updated": [cs_updated],
-                "mr_updated": [mr_updated],
+                "entry_id": entry_id,
+                "status": entry_status,
+                "mmcif_status": mmcif_status,
+                "str_status": str_status,
+                "cs_status": cs_status,
+                "mr_status": mr_status,
+                **{
+                    f"mmcif_{key}": value
+                    for key, value in summarise_entry_plan(mmcif_plan).items()
+                    if key not in ("entry_id", "file_type")
+                },
             }
         )
 
-        # Append the new row to the DataFrame
-        df_entry_summary = pd.concat([df_entry_summary, new_row], ignore_index=True)
+    detail_df = pd.DataFrame(detail_rows)
+    summary_df = pd.DataFrame(summary_rows).sort_values(by="entry_id")
 
-    df_entry_summary.to_csv(
-        "data/output_summaries/atom_rename_entry_summary.csv", index=False
-    )
+    detail_df.to_csv(DETAIL_CSV, index=False)
+    summary_df.to_csv(SUMMARY_CSV, index=False)
+
+    logger.info("Wrote per-atom detail to %s", DETAIL_CSV)
+    logger.info("Wrote per-entry summary to %s", SUMMARY_CSV)
 
 
 if __name__ == "__main__":
-    run()
+    cmd_parser = argparse.ArgumentParser()
+    cmd_parser.add_argument(
+        "--mapping",
+        default=ATOM_MAPPING_APPLIED,
+        help="Applied atom mapping CSV from CCD step (default: %(default)s)",
+    )
+    cmd_args = cmd_parser.parse_args()
+    run(mapping_path=cmd_args.mapping)
