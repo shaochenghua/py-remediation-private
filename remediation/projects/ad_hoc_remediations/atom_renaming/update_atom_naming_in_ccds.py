@@ -82,14 +82,6 @@ def setup_logging():
     return logger
 
 
-def validate_new_alt_atom_ids(gemmi_obj, ccd_df, comp_id):
-    """Backward-compatible validation wrapper around evaluate_ccd_renames."""
-
-    plan = evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id)
-    if plan["blocking_reasons"]:
-        raise ValueError(plan["blocking_reasons"][0])
-
-
 def _log_plan(logger, plan):
     comp_id = plan["comp_id"]
     logger.info("CCD %s evaluation:", comp_id)
@@ -160,10 +152,9 @@ def update_ccds(cICommon, comp_ids, ann_df, logger):
 
         if plan["can_update"]:
             logger.info(
-                "CCD %s: applying %s rename(s) and %s alt update(s)",
+                "CCD %s: applying %s rename(s)",
                 comp_id,
                 counts["will_rename"],
-                counts["will_update_alt"],
             )
             update_chem_comp_atom(gemmi_ccd, ccd_df)
             update_chem_comp_bond(gemmi_ccd, ccd_df)
@@ -263,13 +254,6 @@ def run(
         na_values=na_values,
         keep_default_na=False,
     )
-
-    if "new_alt_atom_id" not in annotation_df.columns:
-        annotation_df["new_alt_atom_id"] = annotation_df["new_atom_id"]
-    else:
-        annotation_df["new_alt_atom_id"] = annotation_df["new_alt_atom_id"].fillna(
-            annotation_df["new_atom_id"]
-        )
 
     comp_ids = annotation_df["comp_id"].dropna().unique().tolist()
 

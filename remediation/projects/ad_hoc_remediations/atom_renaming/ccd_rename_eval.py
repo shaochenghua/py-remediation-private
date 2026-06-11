@@ -50,10 +50,8 @@ def get_chem_comp_atom_df(gemmi_obj):
 
 
 def normalise_mapping_df(ccd_df):
-    ccd_ann = ccd_df[["atom_id", "new_atom_id", "new_alt_atom_id"]].copy()
-    return _normalise_atom_id_columns(
-        ccd_ann, ["atom_id", "new_atom_id", "new_alt_atom_id"]
-    )
+    ccd_ann = ccd_df[["atom_id", "new_atom_id"]].copy()
+    return _normalise_atom_id_columns(ccd_ann, ["atom_id", "new_atom_id"])
 
 
 def build_effective_mapping(ccd_ann, atom_ids):
@@ -69,7 +67,6 @@ def build_effective_mapping(ccd_ann, atom_ids):
                     "match_atom_id": atom_id,
                     "source_atom_id": atom_id,
                     "new_atom_id": new_atom_id,
-                    "new_alt_atom_id": row["new_alt_atom_id"],
                 }
             )
         elif new_atom_id in atom_ids:
@@ -78,7 +75,6 @@ def build_effective_mapping(ccd_ann, atom_ids):
                     "match_atom_id": new_atom_id,
                     "source_atom_id": atom_id,
                     "new_atom_id": new_atom_id,
-                    "new_alt_atom_id": row["new_alt_atom_id"],
                 }
             )
     return pd.DataFrame(effective_rows)
@@ -123,13 +119,11 @@ def evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id):
     for _, ann_row in ccd_ann.iterrows():
         atom_id = ann_row["atom_id"]
         new_atom_id = ann_row["new_atom_id"]
-        new_alt_atom_id = ann_row["new_alt_atom_id"]
 
         record = {
             "comp_id": comp_id,
             "atom_id": atom_id,
             "new_atom_id": new_atom_id,
-            "new_alt_atom_id": new_alt_atom_id,
             "status": None,
             "reason": None,
         }
