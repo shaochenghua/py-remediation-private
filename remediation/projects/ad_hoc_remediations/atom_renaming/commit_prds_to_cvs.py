@@ -5,7 +5,7 @@ import sys
 
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.cvs import run_cvs_commit
 from remediation.utils.ligand import get_prd_path, get_prdcc_path
 

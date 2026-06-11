@@ -21,7 +21,7 @@ from wwpdb.io.file.mmCIFUtil import mmCIFUtil
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.ligand import get_prd_path, get_prdcc_path
 from remediation.utils.parse import gemmi_mmcif_category_to_df
 
@@ -269,6 +269,18 @@ WHERE
 
     list_prds_to_fix = df_sql_get_prds["prd_id"].unique().tolist()
     logger.info("Loaded %s PRD(s) to process", len(list_prds_to_fix))
+
+    if len(list_prds_to_fix) == 0:
+        logger.info(
+            "No PRD(s) reference mapped comp_id(s); finishing without PRD updates"
+        )
+        pd.DataFrame(columns=["prd_id", "prd_updated", "prdcc_updated"]).to_csv(
+            SUMMARY_CSV, index=False
+        )
+        pd.DataFrame().to_csv(DETAIL_CSV, index=False)
+        logger.info("Wrote per-atom detail to %s", DETAIL_CSV)
+        logger.info("Wrote PRD summary to %s", SUMMARY_CSV)
+        return
 
     detail_rows = []
     summary_rows = []

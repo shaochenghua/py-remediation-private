@@ -1,0 +1,2 @@
+# Shell scripts must use LF so bash on Linux/OneDep does not see CRLF errors.
+*.sh text eol=lf

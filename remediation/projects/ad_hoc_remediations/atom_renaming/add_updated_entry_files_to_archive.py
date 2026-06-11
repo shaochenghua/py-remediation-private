@@ -11,7 +11,7 @@ import sys
 import pandas as pd
 from wwpdb.apps.wf_engine.engine.WFEapplications import killAllWF
 
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.mmcif import mmcifHandling
 
 from entry_rename_eval import ENTRY_UPDATED

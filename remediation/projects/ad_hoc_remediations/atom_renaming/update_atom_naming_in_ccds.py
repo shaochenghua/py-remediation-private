@@ -29,8 +29,7 @@ import pandas as pd
 from wwpdb.io.file.mmCIFUtil import mmCIFUtil
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
-# Local import
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.ligand import get_ccd_path
 
 from audit_config import (

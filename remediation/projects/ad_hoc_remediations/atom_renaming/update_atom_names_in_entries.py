@@ -25,8 +25,7 @@ from wwpdb.io.file.mmCIFUtil import mmCIFUtil
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 
-# Local import
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.checks import check_entries_uncompressed
 from remediation.utils.mmcif import mmcifHandling
 

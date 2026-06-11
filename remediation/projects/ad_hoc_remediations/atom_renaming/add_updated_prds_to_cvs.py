@@ -10,8 +10,7 @@ import sys
 import pandas as pd
 from wwpdb.utils.config.ConfigInfoApp import ConfigInfoAppCommon
 
-# Local import
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.ligand import get_prd_path, get_prdcc_path
 
 

@@ -16,7 +16,11 @@ from wwpdb.utils.wf.dbapi.WfDbApi import WfDbApi
 def get_ccd_path(ccd_id, cICommon):
     """Get the full path to a CCD file within OneDep
 
-    This uses site-config, which holds the CCD CVS path
+    This uses site-config, which holds the CCD CVS path.
+
+    OneDep ligand-dict-v3 layout:
+      - 3-character codes: {first_char}/{ccd_id}/{ccd_id}.cif  (e.g. 4/4DU/4DU.cif)
+      - 5-character codes: {last_two_chars}/{ccd_id}/{ccd_id}.cif  (e.g. 9V/A1I9V/A1I9V.cif)
 
     Args:
         ccd_id (str): CCD ID
@@ -29,7 +33,11 @@ def get_ccd_path(ccd_id, cICommon):
 
     ccd_id = ccd_id.upper()
     ccd_root_path = cICommon.get_site_cc_cvs_path()
-    ccd_file = os.path.join(ccd_root_path, ccd_id[0], ccd_id, f"{ccd_id}.cif")
+    if len(ccd_id) == 5:
+        dir_key = ccd_id[-2:]
+    else:
+        dir_key = ccd_id[0]
+    ccd_file = os.path.join(ccd_root_path, dir_key, ccd_id, f"{ccd_id}.cif")
 
     return ccd_file
 

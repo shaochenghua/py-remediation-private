@@ -12,6 +12,19 @@ CCD_LIST_PATH = "data/cvs_to_commit_file_lists/ccd_files.txt"
 PRD_LIST_PATH = "data/cvs_to_commit_file_lists/prd_files.txt"
 PRDCC_LIST_PATH = "data/cvs_to_commit_file_lists/prdcc_files.txt"
 
+PRD_SUMMARY_COLUMNS = ["prd_id", "prd_updated", "prdcc_updated"]
+
+
+def _load_prd_summary():
+    """Load PRD summary CSV, tolerating a missing or empty file."""
+
+    if not os.path.isfile(PRD_SUMMARY_CSV) or os.path.getsize(PRD_SUMMARY_CSV) == 0:
+        return pd.DataFrame(columns=PRD_SUMMARY_COLUMNS)
+    try:
+        return pd.read_csv(PRD_SUMMARY_CSV)
+    except pd.errors.EmptyDataError:
+        return pd.DataFrame(columns=PRD_SUMMARY_COLUMNS)
+
 
 def write_ccd_list():
     """List CCD comp_ids that were written to data/updated_ccds/."""
@@ -40,10 +53,15 @@ def write_ccd_list():
 
 
 def write_prd_list():
-    prd_summary_df = pd.read_csv(PRD_SUMMARY_CSV)
-    prd_files_to_update = prd_summary_df.loc[
-        prd_summary_df["prd_updated"] == "Y", "prd_id"
-    ].unique().tolist()
+    prd_summary_df = _load_prd_summary()
+    if "prd_updated" not in prd_summary_df.columns:
+        prd_files_to_update = []
+    else:
+        prd_files_to_update = (
+            prd_summary_df.loc[prd_summary_df["prd_updated"] == "Y", "prd_id"]
+            .unique()
+            .tolist()
+        )
 
     os.makedirs(os.path.dirname(PRD_LIST_PATH), exist_ok=True)
     with open(PRD_LIST_PATH, "w") as file:
@@ -52,10 +70,15 @@ def write_prd_list():
 
 
 def write_prdcc_list():
-    prd_summary_df = pd.read_csv(PRD_SUMMARY_CSV)
-    prd_files_to_update = prd_summary_df.loc[
-        prd_summary_df["prdcc_updated"] == "Y", "prd_id"
-    ].unique().tolist()
+    prd_summary_df = _load_prd_summary()
+    if "prdcc_updated" not in prd_summary_df.columns:
+        prd_files_to_update = []
+    else:
+        prd_files_to_update = (
+            prd_summary_df.loc[prd_summary_df["prdcc_updated"] == "Y", "prd_id"]
+            .unique()
+            .tolist()
+        )
 
     os.makedirs(os.path.dirname(PRDCC_LIST_PATH), exist_ok=True)
     with open(PRDCC_LIST_PATH, "w") as file:

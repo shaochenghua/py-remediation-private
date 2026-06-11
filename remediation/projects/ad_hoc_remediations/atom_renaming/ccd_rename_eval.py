@@ -56,34 +56,6 @@ def normalise_mapping_df(ccd_df):
     )
 
 
-def _alt_would_conflict(
-    chem_comp_atom_df, atom_id, new_alt_atom_id, atoms_being_renamed
-):
-    if pd.isna(new_alt_atom_id):
-        return False, None
-
-    atom_rows = chem_comp_atom_df[chem_comp_atom_df["atom_id"] == atom_id]
-    if len(atom_rows) == 0:
-        return False, None
-
-    current_alt = atom_rows["alt_atom_id"].iloc[0]
-    if str(new_alt_atom_id) == str(current_alt):
-        return False, None
-
-    other_rows = chem_comp_atom_df[chem_comp_atom_df["atom_id"] != atom_id]
-    other_rows = other_rows[~other_rows["atom_id"].isin(atoms_being_renamed)]
-    other_alt_values = other_rows["alt_atom_id"].astype(str)
-
-    if str(new_alt_atom_id) in other_alt_values.values:
-        return (
-            True,
-            f"new_alt_atom_id '{new_alt_atom_id}' already exists as alt_atom_id "
-            f"on another atom",
-        )
-
-    return False, None
-
-
 def build_effective_mapping(ccd_ann, atom_ids):
     """Map annotation rows onto atoms present in the CCD file."""
 
@@ -130,12 +102,6 @@ def simulate_atom_table_after_renames(chem_comp_atom_df, ccd_ann):
         sim_df["atom_id"] != sim_df["new_atom_id"]
     )
     sim_df.loc[rename_mask, "atom_id"] = sim_df.loc[rename_mask, "new_atom_id"]
-    sim_df.loc[rename_mask, "alt_atom_id"] = sim_df.loc[rename_mask, "new_alt_atom_id"]
-
-    alt_only_mask = sim_df["new_atom_id"].notna() & ~rename_mask
-    sim_df.loc[alt_only_mask, "alt_atom_id"] = sim_df.loc[
-        alt_only_mask, "new_alt_atom_id"
-    ]
     return sim_df[chem_comp_atom_df.columns]
 
 
@@ -150,10 +116,6 @@ def evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id):
     chem_comp_atom_df = get_chem_comp_atom_df(gemmi_obj)
     atom_ids = set(chem_comp_atom_df["atom_id"])
     ccd_ann = normalise_mapping_df(ccd_df)
-
-    atoms_being_renamed = set(
-        ccd_ann.loc[ccd_ann["atom_id"] != ccd_ann["new_atom_id"], "atom_id"]
-    )
 
     atom_rows = []
     blocking_reasons = []
@@ -180,69 +142,20 @@ def evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id):
                 )
                 blocking_reasons.append(record["reason"])
             else:
-                current = chem_comp_atom_df.loc[
-                    chem_comp_atom_df["atom_id"] == atom_id
-                ].iloc[0]
-                alt_conflict, alt_reason = _alt_would_conflict(
-                    chem_comp_atom_df,
-                    atom_id,
-                    new_alt_atom_id,
-                    atoms_being_renamed,
+                record["status"] = STATUS_NO_CHANGE
+                record["reason"] = (
+                    "atom_id unchanged in mapping; alt_atom_id left unchanged"
                 )
-                if alt_conflict:
-                    record["status"] = STATUS_CONFLICT
-                    record["reason"] = alt_reason
-                    blocking_reasons.append(
-                        f"{comp_id}: atom_id '{atom_id}': {alt_reason}"
-                    )
-                elif str(current["alt_atom_id"]) == str(new_alt_atom_id):
-                    record["status"] = STATUS_NO_CHANGE
-                    record["reason"] = (
-                        "atom_id unchanged in mapping; alt_atom_id already correct"
-                    )
-                else:
-                    record["status"] = STATUS_WILL_UPDATE_ALT
-                    record["reason"] = (
-                        f"atom_id unchanged; alt_atom_id will change from "
-                        f"'{current['alt_atom_id']}' to '{new_alt_atom_id}'"
-                    )
             atom_rows.append(record)
             continue
 
         if atom_id not in atom_ids:
             if new_atom_id in atom_ids:
-                current = chem_comp_atom_df.loc[
-                    chem_comp_atom_df["atom_id"] == new_atom_id
-                ].iloc[0]
-                alt_conflict, alt_reason = _alt_would_conflict(
-                    chem_comp_atom_df,
-                    new_atom_id,
-                    new_alt_atom_id,
-                    atoms_being_renamed,
+                record["status"] = STATUS_ALREADY_APPLIED
+                record["reason"] = (
+                    f"source atom_id '{atom_id}' absent; target atom_id "
+                    f"'{new_atom_id}' already present (likely prior update)"
                 )
-                if alt_conflict:
-                    record["status"] = STATUS_CONFLICT
-                    record["reason"] = (
-                        f"source atom_id '{atom_id}' absent and target '{new_atom_id}' "
-                        f"present, but {alt_reason}"
-                    )
-                    blocking_reasons.append(
-                        f"{comp_id}: atom_id '{atom_id}': {record['reason']}"
-                    )
-                elif str(current["alt_atom_id"]) == str(new_alt_atom_id):
-                    record["status"] = STATUS_ALREADY_APPLIED
-                    record["reason"] = (
-                        f"source atom_id '{atom_id}' absent; target atom_id "
-                        f"'{new_atom_id}' already present with correct alt_atom_id "
-                        f"(likely manual update)"
-                    )
-                else:
-                    record["status"] = STATUS_WILL_UPDATE_ALT
-                    record["reason"] = (
-                        f"source atom_id '{atom_id}' absent; target atom_id "
-                        f"'{new_atom_id}' already present; alt_atom_id will be updated "
-                        f"from '{current['alt_atom_id']}' to '{new_alt_atom_id}'"
-                    )
             else:
                 record["status"] = STATUS_CONFLICT
                 record["reason"] = (
@@ -258,48 +171,15 @@ def evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id):
         current = chem_comp_atom_df.loc[chem_comp_atom_df["atom_id"] == atom_id].iloc[
             0
         ]
-        if str(current["atom_id"]) == str(new_atom_id) and str(
-            current["alt_atom_id"]
-        ) == str(new_alt_atom_id):
+        if str(current["atom_id"]) == str(new_atom_id):
             record["status"] = STATUS_ALREADY_CORRECT
-            record["reason"] = "atom_id and alt_atom_id already match mapping"
-        elif str(current["atom_id"]) == str(new_atom_id):
-            alt_conflict, alt_reason = _alt_would_conflict(
-                chem_comp_atom_df,
-                atom_id,
-                new_alt_atom_id,
-                atoms_being_renamed,
-            )
-            if alt_conflict:
-                record["status"] = STATUS_CONFLICT
-                record["reason"] = alt_reason
-                blocking_reasons.append(
-                    f"{comp_id}: atom_id '{atom_id}': {alt_reason}"
-                )
-            else:
-                record["status"] = STATUS_WILL_UPDATE_ALT
-                record["reason"] = (
-                    f"atom_id '{new_atom_id}' already present; alt_atom_id will "
-                    f"change from '{current['alt_atom_id']}' to '{new_alt_atom_id}'"
-                )
+            record["reason"] = "atom_id already matches mapping; alt_atom_id left unchanged"
         else:
-            alt_conflict, alt_reason = _alt_would_conflict(
-                chem_comp_atom_df,
-                atom_id,
-                new_alt_atom_id,
-                atoms_being_renamed,
+            record["status"] = STATUS_WILL_RENAME
+            record["reason"] = (
+                f"atom_id will change from '{atom_id}' to '{new_atom_id}' "
+                f"(alt_atom_id left unchanged)"
             )
-            if alt_conflict:
-                record["status"] = STATUS_CONFLICT
-                record["reason"] = alt_reason
-                blocking_reasons.append(
-                    f"{comp_id}: atom_id '{atom_id}': {alt_reason}"
-                )
-            else:
-                record["status"] = STATUS_WILL_RENAME
-                record["reason"] = (
-                    f"atom_id will change from '{atom_id}' to '{new_atom_id}'"
-                )
 
         atom_rows.append(record)
 
@@ -378,14 +258,6 @@ def update_chem_comp_atom(gemmi_obj, new_ccd_data_df):
     )
     chem_comp_atom_df.loc[rename_mask, "atom_id"] = chem_comp_atom_df.loc[
         rename_mask, "new_atom_id"
-    ]
-    chem_comp_atom_df.loc[rename_mask, "alt_atom_id"] = chem_comp_atom_df.loc[
-        rename_mask, "new_alt_atom_id"
-    ]
-
-    alt_only_mask = chem_comp_atom_df["new_atom_id"].notna() & ~rename_mask
-    chem_comp_atom_df.loc[alt_only_mask, "alt_atom_id"] = chem_comp_atom_df.loc[
-        alt_only_mask, "new_alt_atom_id"
     ]
 
     chem_comp_atom_df = chem_comp_atom_df[chem_comp_atom_cols]

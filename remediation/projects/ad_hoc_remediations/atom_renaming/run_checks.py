@@ -13,8 +13,7 @@ import argparse
 import os
 import sys
 
-# Local import
-sys.path.append("../../../")
+import path_setup  # noqa: F401
 from remediation.utils.checks import dict_cif_checker, misc_checker
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +50,9 @@ def dict_check_cifs(file_type):
         new_files_dir = UPDATED_CCDS_DIR
         if not os.path.isdir(new_files_dir):
             return
-        files_list = os.listdir(new_files_dir)
+        files_list = [
+            item for item in os.listdir(new_files_dir) if item.endswith(".cif")
+        ]
     elif file_type == "PRD":
         new_files_dir = UPDATED_PRDS_DIR
         if not os.path.isdir(new_files_dir):
