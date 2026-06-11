@@ -42,9 +42,10 @@ logger.addHandler(c_handler)
 
 
 def main():
-    (l_dep_id, site_id, b_test, b_killWF) = parseInput()
-    l_special = ["updatePhenix"]
-    updateAll(l_dep_id, site_id, b_test, l_special, DATA_DIR, b_killWF)
+    folder = DATA_DIR
+    l_special = ["updateSf"]
+    (l_dep_id, site_id, b_test, b_killWF) = parseInput(folder)
+    updateAll(l_dep_id, site_id, b_test, l_special, folder, b_killWF)
         
     
 if __name__ == "__main__":
