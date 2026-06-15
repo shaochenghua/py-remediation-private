@@ -9,7 +9,10 @@ import re
 
 import pandas as pd
 
-from ccd_rename_eval import gemmi_mmcif_category_to_df
+from ccd_rename_eval import (
+    _normalise_atom_id_columns,
+    gemmi_mmcif_category_to_df,
+)
 
 STATUS_WILL_RENAME = "will_rename"
 STATUS_ALREADY_APPLIED = "already_applied"
@@ -65,6 +68,8 @@ def build_block_context(gemmi_block, df_categories_to_update):
         update_item_list = list(set(df_category.columns).intersection(update_item_list))
         if len(update_item_list) == 0:
             continue
+
+        df_category = _normalise_atom_id_columns(df_category, update_item_list)
 
         categories.append(
             {

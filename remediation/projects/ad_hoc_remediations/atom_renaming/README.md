@@ -45,8 +45,8 @@ Expected columns: `comp_id`, `atom_id`, `new_atom_id`, optional `comments`.
 
 ### Behaviour notes
 
-- **CCD:** all-or-nothing per comp_id; conflicts skip the CCD file and exclude it from `atom_mapping_applied.csv`
-- **PRD / entries:** evaluate before write; obsolete-atom gate makes re-runs idempotent on entries
+- **CCD:** all-or-nothing per comp_id; conflicts skip the CCD file and exclude it from `atom_mapping_applied.csv`. Renames that would change `type_symbol` (e.g. `N4`→`O4`) are rejected in pt1.
+- **PRD / entries:** evaluate before write; obsolete-atom gate makes re-runs idempotent on entries. Entry updates strip CIF quotes from atom_id fields before matching (same as pt1).
 - **Category lists:** `data/cif_items_to_update/*.csv` drive which mmCIF items are updated
 
 ### Local testing (no OneDep)

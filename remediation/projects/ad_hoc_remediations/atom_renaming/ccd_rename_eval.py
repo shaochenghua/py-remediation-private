@@ -14,6 +14,51 @@ STATUS_ALREADY_APPLIED = "already_applied"
 STATUS_NO_CHANGE = "no_change"
 STATUS_CONFLICT = "conflict"
 
+# Two-letter element symbols at the start of atom_id (CA excluded; see below).
+_TWO_LETTER_ELEMENTS = frozenset(
+    {
+        "BR",
+        "CL",
+        "FE",
+        "MG",
+        "MN",
+        "ZN",
+        "CU",
+        "NA",
+        "CO",
+        "NI",
+        "CR",
+        "SE",
+        "SI",
+        "LI",
+        "AL",
+        "AS",
+        "AG",
+        "AU",
+        "BA",
+        "BI",
+        "CD",
+        "CS",
+        "GA",
+        "GE",
+        "HG",
+        "IN",
+        "PB",
+        "PD",
+        "PT",
+        "RB",
+        "SN",
+        "SR",
+        "TE",
+        "TI",
+        "U",
+        "V",
+        "W",
+        "XE",
+        "ZR",
+    }
+)
+
 CCD_UPDATED = "updated"
 CCD_SKIPPED_CONFLICT = "skipped_conflict"
 CCD_SKIPPED_COMPLETE = "skipped_already_complete"
@@ -52,6 +97,66 @@ def get_chem_comp_atom_df(gemmi_obj):
 def normalise_mapping_df(ccd_df):
     ccd_ann = ccd_df[["atom_id", "new_atom_id"]].copy()
     return _normalise_atom_id_columns(ccd_ann, ["atom_id", "new_atom_id"])
+
+
+def _normalise_type_symbol(value):
+    if pd.isna(value):
+        return None
+    return str(value).strip().upper()
+
+
+def _type_symbol_for_atom_id(chem_comp_atom_df, atom_id):
+    matches = chem_comp_atom_df[chem_comp_atom_df["atom_id"] == atom_id]
+    if len(matches) == 0:
+        return None
+    if "type_symbol" not in matches.columns:
+        return None
+    return _normalise_type_symbol(matches.iloc[0]["type_symbol"])
+
+
+def _element_symbol_from_atom_id(atom_id, type_symbol_hint=None):
+    """Infer element code from a ligand atom_id (best-effort for sanity checks)."""
+
+    atom_id = str(atom_id).strip().upper()
+    if len(atom_id) >= 2:
+        two = atom_id[:2]
+        if two in _TWO_LETTER_ELEMENTS:
+            # Alpha-carbon in many residues is CA with type_symbol C, not calcium.
+            if two == "CA" and type_symbol_hint and type_symbol_hint.upper() == "C":
+                return "C"
+            return two
+    if len(atom_id) >= 1:
+        return atom_id[0]
+    return None
+
+
+def type_symbol_rename_conflict(chem_comp_atom_df, atom_id, new_atom_id):
+    """Return a reason string if a rename would change type_symbol, else None."""
+
+    if atom_id == new_atom_id:
+        return None
+
+    src_type = _type_symbol_for_atom_id(chem_comp_atom_df, atom_id)
+    if src_type is None:
+        return None
+
+    tgt_type = _type_symbol_for_atom_id(chem_comp_atom_df, new_atom_id)
+    if tgt_type is not None:
+        if src_type != tgt_type:
+            return (
+                f"type_symbol would change from '{src_type}' to '{tgt_type}' "
+                f"when renaming '{atom_id}' to '{new_atom_id}'"
+            )
+        return None
+
+    implied = _element_symbol_from_atom_id(new_atom_id, type_symbol_hint=src_type)
+    if implied is None or src_type == implied:
+        return None
+
+    return (
+        f"type_symbol '{src_type}' for '{atom_id}' does not match element "
+        f"implied by new name '{new_atom_id}' ('{implied}')"
+    )
 
 
 def build_effective_mapping(ccd_ann, atom_ids):
@@ -169,11 +274,19 @@ def evaluate_ccd_renames(gemmi_obj, ccd_df, comp_id):
             record["status"] = STATUS_ALREADY_CORRECT
             record["reason"] = "atom_id already matches mapping; alt_atom_id left unchanged"
         else:
-            record["status"] = STATUS_WILL_RENAME
-            record["reason"] = (
-                f"atom_id will change from '{atom_id}' to '{new_atom_id}' "
-                f"(alt_atom_id left unchanged)"
+            type_conflict = type_symbol_rename_conflict(
+                chem_comp_atom_df, atom_id, new_atom_id
             )
+            if type_conflict is not None:
+                record["status"] = STATUS_CONFLICT
+                record["reason"] = type_conflict
+                blocking_reasons.append(f"{comp_id}: {type_conflict}")
+            else:
+                record["status"] = STATUS_WILL_RENAME
+                record["reason"] = (
+                    f"atom_id will change from '{atom_id}' to '{new_atom_id}' "
+                    f"(alt_atom_id left unchanged)"
+                )
 
         atom_rows.append(record)
 
