@@ -35,7 +35,7 @@ cd py-remediation/remediation/projects/ad_hoc_remediations/atom_renaming
 bash run_remediation_pdbe_only_pt1.sh
 ```
 
-Review `atom_rename_ccd_summary.csv` (`updated` vs `skipped_conflict`), dict check logs, and `atom_mapping_applied.csv`. Stop if unexpected conflicts.
+Review data/output_summaries/`atom_rename_ccd_summary.csv` (`updated` vs `skipped_conflict`), dict check logs, and `atom_mapping_applied.csv`. Stop if unexpected conflicts.
 
 ---
 

@@ -192,21 +192,13 @@ def evaluate_entry_renames(
                     f"present {occ_new} time(s)"
                 )
             else:
-                if atom_id in obsolete_atom_ids and comp_needs_work:
-                    record["status"] = STATUS_CONFLICT
-                    record["reason"] = (
-                        f"legacy atom_id '{atom_id}' expected during remediation "
-                        f"but not found in {file_type}"
-                    )
-                    blocking_reasons.append(
-                        f"{entry_id} {file_type} {comp_id} {atom_id}: {record['reason']}"
-                    )
-                else:
-                    record["status"] = STATUS_ALREADY_CORRECT
-                    record["reason"] = (
-                        f"atom_id '{atom_id}' and '{new_atom_id}' not present "
-                        f"(not applicable in this file)"
-                    )
+                # Neither source nor target present: atom not modelled / not referenced.
+                # Do not block remediation for other atoms in the same comp_id.
+                record["status"] = STATUS_ALREADY_CORRECT
+                record["reason"] = (
+                    f"atom_id '{atom_id}' and '{new_atom_id}' not present "
+                    f"(not applicable in this file)"
+                )
 
             atom_rows.append(record)
 
@@ -386,12 +378,6 @@ def evaluate_mr_renames(file_text, mapping_df, entry_id):
                 record["status"] = STATUS_ALREADY_APPLIED
                 record["reason"] = (
                     f"source '{atom_id}' absent; target '{new_atom_id}' in MR"
-                )
-            elif atom_id in obsolete_atom_ids and comp_needs_work:
-                record["status"] = STATUS_CONFLICT
-                record["reason"] = f"legacy atom_id '{atom_id}' expected in MR"
-                blocking_reasons.append(
-                    f"{entry_id} MR {comp_id} {atom_id}: {record['reason']}"
                 )
             else:
                 record["status"] = STATUS_ALREADY_CORRECT

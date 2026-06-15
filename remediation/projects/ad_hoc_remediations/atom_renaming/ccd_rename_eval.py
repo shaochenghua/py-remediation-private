@@ -291,6 +291,42 @@ def update_chem_comp_bond(gemmi_obj, new_ccd_data_df):
     loop.set_all_values(chem_comp_bond_df.to_numpy().transpose())
 
 
+def update_pdbx_chem_comp_pcm(gemmi_obj, new_ccd_data_df):
+    """Update pdbx_chem_comp_pcm.comp_id_linking_atom for renamed atoms."""
+
+    rename_df = new_ccd_data_df[
+        new_ccd_data_df["atom_id"] != new_ccd_data_df["new_atom_id"]
+    ]
+    if len(rename_df) == 0:
+        return
+
+    category = gemmi_obj.find_mmcif_category("_pdbx_chem_comp_pcm.")
+    if category is None or len(category) == 0:
+        return
+
+    pcm_df = gemmi_mmcif_category_to_df(gemmi_obj, "_pdbx_chem_comp_pcm.")
+    if "comp_id_linking_atom" not in pcm_df.columns:
+        return
+
+    pcm_df = _normalise_atom_id_columns(pcm_df, ["comp_id_linking_atom"])
+
+    rename_df = _normalise_atom_id_columns(
+        rename_df.copy(), ["atom_id", "new_atom_id"]
+    )
+    atom_map_dict = pd.Series(
+        rename_df.new_atom_id.values, index=rename_df.atom_id
+    ).to_dict()
+
+    before = pcm_df["comp_id_linking_atom"].tolist()
+    pcm_df.replace({"comp_id_linking_atom": atom_map_dict}, inplace=True)
+    if before == pcm_df["comp_id_linking_atom"].tolist():
+        return
+
+    gemmi_obj.set_mmcif_category(
+        "_pdbx_chem_comp_pcm", pcm_df.to_dict(orient="list"), raw=True
+    )
+
+
 def update_modified_date(gemmi_obj):
     date = str(datetime.today().strftime("%Y-%m-%d"))
     gemmi_obj.set_pair("_chem_comp.pdbx_modified_date", date)
