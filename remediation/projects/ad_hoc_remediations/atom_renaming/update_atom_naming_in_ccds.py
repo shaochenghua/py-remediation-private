@@ -8,7 +8,8 @@ Processing steps:
     - Evaluates whether all mapping rows can be applied (handles prior manual edits)
     - Skips the CCD without writing when conflicts remain
     - Updates atom naming when the full mapping is applicable
-        - Needs to update both chem_comp_atom and chem_comp_bond
+        - Needs to update chem_comp_atom, chem_comp_bond, and
+          pdbx_chem_comp_pcm (when present)
     - Adds audit data
     - Saves CCD file in new directory
     - Logs per-atom outcomes and per-CCD summary
@@ -49,6 +50,7 @@ from ccd_rename_eval import (
     update_chem_comp_audit,
     update_chem_comp_bond,
     update_modified_date,
+    update_pdbx_chem_comp_pcm,
 )
 from mapping_config import ATOM_MAPPING_SOURCE, write_applied_mapping
 
@@ -158,6 +160,7 @@ def update_ccds(cICommon, comp_ids, ann_df, logger):
             )
             update_chem_comp_atom(gemmi_ccd, ccd_df)
             update_chem_comp_bond(gemmi_ccd, ccd_df)
+            update_pdbx_chem_comp_pcm(gemmi_ccd, ccd_df)
             update_modified_date(gemmi_ccd)
             update_chem_comp_audit(
                 gemmi_ccd,
