@@ -627,6 +627,7 @@ if depid:
 ## Related Files
 
 - **Module:** `remediation/utils/mmcif.py`
+- **Related:** [Archive Restore Utility](archive_restore.md) - Copy a previous archive `.V*` file to the next version
 - **Related:** [Parse Utilities](parse.md) - Alternative parsing methods
 - **Related:** [Ligand Utilities](ligand.md) - CCD file path utilities
 - **Dependencies:** OneDep mmCIF parser, database APIs, PathInfo system

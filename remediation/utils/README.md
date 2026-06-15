@@ -14,6 +14,7 @@ Utility functions and classes for PDB archive remediation tasks.
 - **[Parse Utilities](../docs/utils/parse.md)** - Functions for converting Gemmi mmCIF categories to DataFrames
 - **[Site Utilities](../docs/utils/site.md)** - Functions for selecting wwPDB process site identifiers
 - **[mmCIF Utilities](../docs/utils/mmcif.md)** - Comprehensive mmCIF file handling class and database functions
+- **[Archive Restore Utility](../docs/utils/archive_restore.md)** - Roll back bad archive copies by appending a previous `.V*` version
 - **[Checks Utilities](../docs/utils/checks.md)** - File validation using CifCheck and MiscChecking tools
 - **[PCM Utilities](../docs/utils/pcm.md)** - Protein modification feature generation and annotation
 - **[Annotation Pack Utilities](../docs/utils/ann_pack.md)** - Wrappers for OneDep annotation pack tools
@@ -30,6 +31,7 @@ This directory contains utility modules organized by functionality:
 - **`commit_ccds_to_cvs.py`** - General-purpose script for committing CCD files to CVS with multiple input methods
 - **`ligand.py`** - Ligand definitions and file path utilities
 - **`mmcif.py`** - mmCIF file handling and database operations
+- **`restore_archive_from_previous.py`** - Restore archive files from a previous version
 - **`parse.py`** - mmCIF parsing utilities
 
 ### Validation & Processing
@@ -55,6 +57,7 @@ Most utilities require OneDep infrastructure and should be run from a OneDep pro
 - ✅ `parse.py` - Fully documented
 - ✅ `site.py` - Fully documented
 - ✅ `mmcif.py` - Fully documented
+- ✅ `restore_archive_from_previous.py` - Fully documented
 - ✅ `checks.py` - Fully documented
 - ✅ `pcm.py` - Fully documented
 - ✅ `ann_pack.py` - Fully documented

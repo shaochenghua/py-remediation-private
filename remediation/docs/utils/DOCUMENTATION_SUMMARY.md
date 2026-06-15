@@ -17,6 +17,7 @@ All documentation files are located in `docs/utils/` with the following naming c
 - ✅ **[Ligand Utilities](ligand.md)** - CCD/PRD/PRDCC file path utilities
 - ✅ **[Parse Utilities](parse.md)** - Gemmi mmCIF category to DataFrame conversion
 - ✅ **[mmCIF Utilities](mmcif.md)** - Comprehensive mmCIF file handling class and database functions
+- ✅ **[Archive Restore Utility](archive_restore.md)** - Restore archive files from a previous `.V*` version
 
 ### Validation & Processing
 - ✅ **[Checks Utilities](checks.md)** - File validation using CifCheck and MiscChecking tools
@@ -31,23 +32,24 @@ All documentation files are located in `docs/utils/` with the following naming c
 
 ## Documentation Statistics
 
-- **Total Modules Documented:** 17 Python files
-- **Main Modules:** 9
+- **Total Modules Documented:** 18 Python files
+- **Main Modules:** 10
 - **Fixes Subdirectory Modules:** 8
 - **Total Functions/Classes Documented:** ~75+
 
 ## Module Breakdown
 
-### Main Utils Modules (9)
+### Main Utils Modules (10)
 1. `cvs.py` - CVS commit operations
 2. `ligand.py` - Ligand file path utilities
 3. `parse.py` - mmCIF parsing utilities
 4. `site.py` - Site selection utilities
 5. `mmcif.py` - mmCIF file handling
-6. `checks.py` - File validation and checks
-7. `pcm.py` - Protein modification feature generation
-8. `ann_pack.py` - Annotation pack tools
-9. `fixes/` directory - Entry fix utilities
+6. `restore_archive_from_previous.py` - Archive version rollback utility
+7. `checks.py` - File validation and checks
+8. `pcm.py` - Protein modification feature generation
+9. `ann_pack.py` - Annotation pack tools
+10. `fixes/` directory - Entry fix utilities
 
 ### Fixes Subdirectory (8 modules)
 1. `data_handling.py` - Shared data processing utilities
