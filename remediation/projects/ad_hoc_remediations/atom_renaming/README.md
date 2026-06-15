@@ -37,7 +37,7 @@ Expected columns: `comp_id`, `atom_id`, `new_atom_id`, optional `comments`.
 | `update_atom_naming_in_ccds.py` | `atom_mapping.csv` | `data/updated_ccds/`, `atom_mapping_applied.csv`, `atom_rename_ccd_detail.csv`, `atom_rename_ccd_summary.csv`, `data/logs/update_atom_naming_in_ccds.log` |
 | `update_atom_names_in_prds.py` | `atom_mapping_applied.csv` | `data/updated_prds/`, `atom_rename_prd_detail.csv`, `atom_rename_prd_summary.csv`, `data/logs/update_atom_names_in_prds.log` |
 | `update_atom_names_in_entries.py` | `atom_mapping_applied.csv` | `data/updated_entries/`, `atom_rename_entry_detail.csv`, `atom_rename_entry_summary.csv`, `data/logs/update_atom_names_in_entries.log` |
-| `run_checks.py` | `--type CCD\|PRD\|MMCIF\|ALL` | Dict (+ misc for mmCIF) logs in `data/check_output_files/` |
+| `run_checks.py` | `--type CCD\|PRD\|MMCIF\|ALL`; for MMCIF also `--checks dict\|misc\|all` (default `all`) | Dict and/or misc logs in `data/check_output_files/` |
 | `create_lists_to_cvs_commit.py` | CCD/PRD summaries | `data/cvs_to_commit_file_lists/*.txt` (CCDs with status `updated` only) |
 | `commit_ccds_to_cvs.py` | `--list_file` | `data/cvs_commit_logs/ccd_cvs_commit_output.log` |
 | `commit_prds_to_cvs.py` | PRD commit lists | `data/cvs_commit_logs/prd_*.log` |

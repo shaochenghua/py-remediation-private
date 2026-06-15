@@ -32,7 +32,7 @@ cd py-remediation/remediation/projects/ad_hoc_remediations/atom_renaming
 ## 2. pt1 — update CCD/PRD, checks, commit lists
 
 ```bash
-bash run_remediation_pdbe_only_pt1.sh
+bash run_remediation_pdbe_only_pt1_update_ccd_prd_checks_and_commit_lists.sh
 ```
 
 Review data/output_summaries/`atom_rename_ccd_summary.csv` (`updated` vs `skipped_conflict`), dict check logs, and `atom_mapping_applied.csv`. Stop if unexpected conflicts.
@@ -52,7 +52,7 @@ Other wwPDB sites use this file from git when running [GUIDE_ENTRY_UPDATES.md](G
 ## 3. pt2 — copy into local CVS checkout
 
 ```bash
-bash run_remediation_pdbe_only_pt2.sh
+bash run_remediation_pdbe_only_pt2_copy_to_local_cvs.sh
 ```
 
 ---
@@ -60,7 +60,7 @@ bash run_remediation_pdbe_only_pt2.sh
 ## 4. pt3 — commit to remote CVS
 
 ```bash
-bash run_remediation_pdbe_only_pt3.sh
+bash run_remediation_pdbe_only_pt3_commit_cvs.sh
 ```
 
 Review `data/cvs_commit_logs/`. Tell other sites when they can sync CCD CVS and pull the git commit that contains `atom_mapping_applied.csv`.

@@ -3,7 +3,7 @@
 This can be performed on MMCIF, CCD or PRD files.
 
 On PRD and CCD files, dict checks are performed
-On MMCIF files, dict and misc checks are performed. Only new misc check warnings/errors
+On MMCIF files, dict and/or misc checks are performed (see `--checks`). Only new misc check warnings/errors
 are written to disc.
 
 This is based on the script py-wwpdb_scripts/wwpdb/scripts/run_v5_checks.py
@@ -23,8 +23,11 @@ UPDATED_PRDS_DIR = os.path.join(SCRIPT_DIR, "data", "updated_prds")
 CHECK_OUTPUT_DIR = os.path.join(SCRIPT_DIR, "data", "check_output_files")
 
 
-def check_mmcifs():
-    """Find output mmCIF files and run dict/misc checks on each."""
+def check_mmcifs(checks="all"):
+    """Find output mmCIF files and run dict and/or misc checks on each."""
+
+    if checks not in ("dict", "misc", "all"):
+        raise ValueError("checks must be 'dict', 'misc', or 'all'")
 
     if not os.path.isdir(UPDATED_ENTRIES_DIR):
         return
@@ -35,12 +38,17 @@ def check_mmcifs():
         if item.endswith("_MMCIF.cif.NEW")
     ]
 
+    run_dict = checks in ("dict", "all")
+    run_misc = checks in ("misc", "all")
+
     for file_path in files_path_list:
         print("Checking: ", file_path)
-        d_checker = dict_cif_checker(file_path, first_block_only=True)
-        d_checker.run()
-        m_checker = misc_checker(file_path)
-        m_checker.run()
+        if run_dict:
+            d_checker = dict_cif_checker(file_path, first_block_only=True)
+            d_checker.run()
+        if run_misc:
+            m_checker = misc_checker(file_path)
+            m_checker.run()
 
 
 def dict_check_cifs(file_type):
@@ -71,7 +79,7 @@ def dict_check_cifs(file_type):
         checker.run()
 
 
-def run(file_type):
+def run(file_type, checks="all"):
     """Runs main function of standalone script."""
 
     os.makedirs(CHECK_OUTPUT_DIR, exist_ok=True)
@@ -81,7 +89,7 @@ def run(file_type):
         raise ValueError("File type does not match an accepted type")
 
     if file_type in ["MMCIF", "ALL"]:
-        check_mmcifs()
+        check_mmcifs(checks=checks)
     if file_type in ["CCD", "ALL"]:
         dict_check_cifs("CCD")
     if file_type in ["PRD", "ALL"]:
@@ -100,5 +108,14 @@ if __name__ == "__main__":
         choices=["MMCIF", "CCD", "PRD", "ALL"],
         help="Type of CIF file to perform checks on",
     )
+    cmd_parser.add_argument(
+        "--checks",
+        choices=["dict", "misc", "all"],
+        default="all",
+        help=(
+            "For MMCIF/ALL: run dictionary checks, misc checks, or both "
+            "(default: all). Ignored for CCD/PRD."
+        ),
+    )
     cmd_args = cmd_parser.parse_args()
-    run(file_type=cmd_args.type)
+    run(file_type=cmd_args.type, checks=cmd_args.checks)
