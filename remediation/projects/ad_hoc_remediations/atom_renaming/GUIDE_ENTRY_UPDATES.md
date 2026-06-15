@@ -9,8 +9,11 @@ Updates deposited entries using `atom_mapping_applied.csv` from pt1.
 
 ## 0. Prerequisites
 
-- `atom_mapping_applied.csv` exists (from PDBe pt1, or copied from PDBe).
-- CCD CVS changes are live at your site (other sites: sync first).
+- Pull the latest `py-remediation` branch for this batch. Confirm
+  `data/output_summaries/atom_mapping_applied.csv` is present (committed by PDBe
+  after pt1).
+- CCD CVS changes are live at your site (**other sites:** sync CCD CVS from PDBe
+  before pt4).
 - OneDep environment active:
   ```bash
   source /wwpdb_da/site-config/init/env.csh -h `hostname`

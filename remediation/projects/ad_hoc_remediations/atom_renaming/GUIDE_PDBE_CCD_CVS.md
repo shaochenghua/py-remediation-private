@@ -37,6 +37,16 @@ bash run_remediation_pdbe_only_pt1.sh
 
 Review data/output_summaries/`atom_rename_ccd_summary.csv` (`updated` vs `skipped_conflict`), dict check logs, and `atom_mapping_applied.csv`. Stop if unexpected conflicts.
 
+**Commit the applied mapping for other sites** (laptop or any host with git):
+
+```bash
+git add data/output_summaries/atom_mapping_applied.csv
+git commit -m "Add atom_mapping_applied.csv for <batch label>"
+git push
+```
+
+Other wwPDB sites use this file from git when running [GUIDE_ENTRY_UPDATES.md](GUIDE_ENTRY_UPDATES.md). Do not rely on ad hoc file transfer.
+
 ---
 
 ## 3. pt2 — copy into local CVS checkout
@@ -53,17 +63,17 @@ bash run_remediation_pdbe_only_pt2.sh
 bash run_remediation_pdbe_only_pt3.sh
 ```
 
-Review `data/cvs_commit_logs/`. Tell other sites when they can sync CCD CVS.
+Review `data/cvs_commit_logs/`. Tell other sites when they can sync CCD CVS and pull the git commit that contains `atom_mapping_applied.csv`.
 
 ---
 
 ## 5. Archive successful run (laptop + git, not OneDep)
 
-After a successful batch, copy summaries/logs from OneDep to your laptop, then:
+After a successful batch, copy `atom_mapping_applied.csv` (if pt1 ran only on OneDep) and other summaries/logs from OneDep to your laptop, then:
 
 ```bash
 python archive_remediation_run.py --label <comp_id_or_batch>
-git add data/mapping_archive/
+git add data/mapping_archive/ data/output_summaries/atom_mapping_applied.csv
 git commit -m "Archive atom renaming mapping <label>"
 ```
 

@@ -15,7 +15,7 @@ Audit metadata is configured in `audit_config.py` (PDBe, DH, *Modify atom id*).
 | File | Purpose |
 |------|---------|
 | `data/atom_mapping.csv` | Full mapping input (all CCDs to attempt) |
-| `data/output_summaries/atom_mapping_applied.csv` | Written by CCD step — comp_ids that passed CCD remediation; used by PRD and entry steps |
+| `data/output_summaries/atom_mapping_applied.csv` | Written by CCD step (pt1); **committed to git** — comp_ids that passed CCD remediation; used by PRD and entry steps |
 
 Expected columns: `comp_id`, `atom_id`, `new_atom_id`, optional `comments`.
 
