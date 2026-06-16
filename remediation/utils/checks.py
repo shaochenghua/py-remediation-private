@@ -47,7 +47,16 @@ class dict_cif_checker:
         self.first_block_only = first_block_only
 
 
-    def run(self):
+    def run(self, quiet=False):
+        """Run CifCheck on the file.
+
+        Args:
+            quiet: If True, suppress CifCheck stdout/stderr (useful when running
+                checks in parallel).
+
+        Returns:
+            int: CifCheck process exit code.
+        """
 
         cmd = [
             self.checker,
@@ -60,7 +69,12 @@ class dict_cif_checker:
         if self.first_block_only:
             cmd.append("-checkFirstBlock")
 
-        subprocess.call(cmd)
+        run_kwargs = {}
+        if quiet:
+            run_kwargs["stdout"] = subprocess.DEVNULL
+            run_kwargs["stderr"] = subprocess.DEVNULL
+
+        return subprocess.run(cmd, **run_kwargs).returncode
 
 
 class misc_checker:

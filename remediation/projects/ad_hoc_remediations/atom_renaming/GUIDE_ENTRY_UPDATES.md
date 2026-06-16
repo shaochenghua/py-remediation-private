@@ -40,6 +40,18 @@ bash run_remediation_pt4a_update_entries_locally.sh
 bash run_remediation_pt4b_dict_checks.sh
 ```
 
+By default this runs **8 parallel workers** (`JOBS=8`). Override if needed:
+
+```bash
+JOBS=4 bash run_remediation_pt4b_dict_checks.sh
+# or
+python run_checks.py --type MMCIF --checks dict --jobs 4
+```
+
+Progress is printed as `Completed (X/Y): …` as each entry finishes. With `jobs > 1`, CifCheck
+output is suppressed to avoid interleaved logs; re-run a failed entry with `--jobs 1` for full
+CifCheck diagnostics. Use `JOBS=1` for fully sequential, verbose output.
+
 **pt4c (optional, misc checks):**
 
 ```bash
@@ -49,6 +61,12 @@ bash run_remediation_pt4c_misc_checks.sh
 `run_remediation_pt4.sh` and `run_remediation.sh` are aliases for pt4a.
 
 Review `atom_rename_entry_summary.csv` and `data/updated_entries/` after pt4a. Review `data/check_output_files/` after pt4b/pt4c.
+
+**Note on parallelism:** pt4b dict checks are a good fit for parallel runs (independent read-only
+`CifCheck` subprocesses per file). **pt4a** (`update_atom_names_in_entries.py`) is still sequential:
+each entry copies files from archive, may update several formats (mmCIF, STR, CS, MR), and appends to
+shared summary/detail CSVs and a single log file. Parallelizing pt4a is feasible but needs more care
+(aggregating results, isolated working directories, and safer failure handling on writes).
 
 ---
 

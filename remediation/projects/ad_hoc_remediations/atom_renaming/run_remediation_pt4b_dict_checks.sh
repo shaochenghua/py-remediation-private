@@ -2,4 +2,6 @@
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/env.sh"
 
-python run_checks.py --type MMCIF --checks dict
+JOBS="${JOBS:-8}"
+
+python run_checks.py --type MMCIF --checks dict --jobs "$JOBS"
