@@ -32,17 +32,32 @@ def check_mmcifs(checks="all"):
     if not os.path.isdir(UPDATED_ENTRIES_DIR):
         return
 
-    files_path_list = [
+    files_path_list = sorted(
         os.path.join(UPDATED_ENTRIES_DIR, item)
         for item in os.listdir(UPDATED_ENTRIES_DIR)
         if item.endswith("_MMCIF.cif.NEW")
-    ]
+    )
 
     run_dict = checks in ("dict", "all")
     run_misc = checks in ("misc", "all")
+    total = len(files_path_list)
 
-    for file_path in files_path_list:
-        print("Checking: ", file_path)
+    if total == 0:
+        print("No MMCIF files to check.", flush=True)
+        return
+
+    check_types = []
+    if run_dict:
+        check_types.append("dict")
+    if run_misc:
+        check_types.append("misc")
+    print(
+        f"Running {' and '.join(check_types)} checks on {total} MMCIF file(s)...",
+        flush=True,
+    )
+
+    for index, file_path in enumerate(files_path_list, start=1):
+        print(f"Checking ({index}/{total}): {file_path}", flush=True)
         if run_dict:
             d_checker = dict_cif_checker(file_path, first_block_only=True)
             d_checker.run()
@@ -71,10 +86,11 @@ def dict_check_cifs(file_type):
     else:
         raise ValueError("File type does not match an accepted type")
 
-    files_path_list = [os.path.join(new_files_dir, file) for file in files_list]
+    files_path_list = sorted(os.path.join(new_files_dir, file) for file in files_list)
+    total = len(files_path_list)
 
-    for file_path in files_path_list:
-        print("Checking: ", file_path)
+    for index, file_path in enumerate(files_path_list, start=1):
+        print(f"Checking ({index}/{total}): {file_path}", flush=True)
         checker = dict_cif_checker(file_path)
         checker.run()
 
