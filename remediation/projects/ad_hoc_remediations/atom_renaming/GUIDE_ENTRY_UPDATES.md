@@ -34,23 +34,37 @@ Misc checks (pt4c) compare each updated file against the current archive model a
 bash run_remediation_pt4a_update_entries_locally.sh
 ```
 
-**pt4b (optional, dictionary checks):**
+**pt4b (optional, dictionary checks + allowlist validation):**
 
 ```bash
 bash run_remediation_pt4b_dict_checks.sh
 ```
 
-By default this runs **8 parallel workers** (`JOBS=8`). Override if needed:
+By default this runs **8 parallel workers** (`JOBS=8`), then validates all diag logs against the
+acceptable-error allowlist. Override parallelism if needed:
 
 ```bash
 JOBS=4 bash run_remediation_pt4b_dict_checks.sh
-# or
-python run_checks.py --type MMCIF --checks dict --jobs 4
 ```
 
 Progress is printed as `Completed (X/Y): …` as each entry finishes. With `jobs > 1`, CifCheck
-output is suppressed to avoid interleaved logs; re-run a failed entry with `--jobs 1` for full
+output is suppressed to avoid interleaved logs; re-run a single entry with `--jobs 1` for full
 CifCheck diagnostics. Use `JOBS=1` for fully sequential, verbose output.
+
+CifCheck writes `*_MMCIF.cif.NEW-diag.log` files under `data/check_output_files/`. Many entries
+report dictionary errors at this stage because only a subset of mmCIF categories are updated in
+pt4a; OneDep refreshes the rest on re-upload and release. See
+[DICT_CHECK_ACCEPTABLE_ERRORS.md](DICT_CHECK_ACCEPTABLE_ERRORS.md) for the known acceptable
+patterns (validated on batch run Jun 2026 and test re-release `D_1000200911`).
+
+Review `data/output_summaries/dict_check_validation_summary.csv` after pt4b; investigate any rows
+with `unexpected_errors` before pt5. The script exits non-zero if unexpected errors are found.
+
+To re-validate an existing log directory without re-running CifCheck:
+
+```bash
+CHECK_DIR=/path/to/check_output_files python validate_dict_check_output.py
+```
 
 **pt4c (optional, misc checks):**
 
