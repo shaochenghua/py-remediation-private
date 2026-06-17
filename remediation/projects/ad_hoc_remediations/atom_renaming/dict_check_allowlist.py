@@ -116,8 +116,14 @@ ACCEPTABLE_PARCHILD_CHILD_ITEMS = frozenset(
 # Key-item errors on metadata placeholders refreshed by OneDep on re-upload/release.
 ACCEPTABLE_KEY_ITEMS = frozenset(
     {
-        "_database_PDB_rev.num",
         "_audit_contact_author.name",
+    }
+)
+
+# Key-item errors acceptable only while the entry is not yet released (status != REL).
+NON_REL_ONLY_KEY_ITEMS = frozenset(
+    {
+        "_database_PDB_rev.num",
     }
 )
 
@@ -228,7 +234,7 @@ def _dedupe_errors(errors: Iterable[DiagError]) -> list[DiagError]:
     return unique
 
 
-def is_acceptable_error(error: DiagError) -> bool:
+def is_acceptable_error(error: DiagError, entry_status: str | None = None) -> bool:
     """Return True if this error is a known transient post-pt4a pattern."""
 
     parent_link = error.parent_link
@@ -243,8 +249,12 @@ def is_acceptable_error(error: DiagError) -> bool:
         return True
 
     key_match = KEY_ITEM_RE.match(error.headline)
-    if key_match and key_match.group(1) in ACCEPTABLE_KEY_ITEMS:
-        return True
+    if key_match:
+        item = key_match.group(1)
+        if item in ACCEPTABLE_KEY_ITEMS:
+            return True
+        if item in NON_REL_ONLY_KEY_ITEMS:
+            return entry_status is not None and entry_status != "REL"
 
     for pattern in ACCEPTABLE_ERROR_PATTERNS:
         if pattern.match(error.headline):
@@ -256,10 +266,15 @@ def is_acceptable_error(error: DiagError) -> bool:
     return False
 
 
-def validate_diag_log_content(content: str, entry_id: str, log_path: str) -> DiagLogValidation:
+def validate_diag_log_content(
+    content: str,
+    entry_id: str,
+    log_path: str,
+    entry_status: str | None = None,
+) -> DiagLogValidation:
     result = DiagLogValidation(entry_id=entry_id, log_path=log_path)
     for error in parse_diag_log(content):
-        if is_acceptable_error(error):
+        if is_acceptable_error(error, entry_status=entry_status):
             result.acceptable_errors.append(error)
         else:
             result.unexpected_errors.append(error)

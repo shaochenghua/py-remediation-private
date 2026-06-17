@@ -63,7 +63,7 @@ on re-upload / release. Seen in the Jun 2026 batch:
 
 | Item / category | Typical message | OneDep handling |
 |-----------------|-----------------|-----------------|
-| `_database_PDB_rev.num` | Key item has invalid value `"."` | Revision block updated on release |
+| `_database_PDB_rev.num` | Key item has invalid value `"."` | Revision block updated on release; **acceptable only when entry status is not `REL`** |
 | `_audit_contact_author.name` | Key item has invalid value `"."` | Author metadata refreshed |
 | `audit_contact_author` (legacy) | Item `type` / `country` / `last_name` not defined in reference | Obsolete category in archive model; replaced on processing |
 | `_pdbx_contact_author.email` | Mandatory item invalid value `"?"` | Contact author refreshed from deposition |
@@ -135,7 +135,7 @@ From 439 `*_MMCIF.cif.NEW-diag.log` files (all entries had diag output; none wer
 | `pdbx_validate_close_contact:atom_site:2` | 48 |
 | `pdbx_validate_close_contact:atom_site:1` | 22 |
 | `struct_conn:atom_site:1` | 16 |
-| `_database_PDB_rev.num` key error | 47 entries |
+| `_database_PDB_rev.num` key error | 47 entries (all non-`REL`: HPUB/AUTH/WAIT/PROC/REPL) |
 | `struct_mon_prot_cis:atom_site:*` | 1 entry each (two links) |
 | `audit_contact_author` / `_pdbx_contact_author.email` | handful of entries |
 
