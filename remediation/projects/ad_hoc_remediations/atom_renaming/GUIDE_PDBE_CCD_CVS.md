@@ -72,6 +72,7 @@ Review `data/cvs_commit_logs/`. Tell other sites when they can sync CCD CVS and 
 After a successful batch, copy `atom_mapping_applied.csv` (if pt1 ran only on OneDep) and other summaries/logs from OneDep to your laptop, then:
 
 ```bash
+cd remediation/projects/ad_hoc_remediations/atom_renaming
 python archive_remediation_run.py --label <comp_id_or_batch>
 git add data/mapping_archive/ data/output_summaries/atom_mapping_applied.csv
 git commit -m "Archive atom renaming mapping <label>"
