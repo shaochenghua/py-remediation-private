@@ -8,15 +8,18 @@ After pt3, continue with [GUIDE_ENTRY_UPDATES.md](GUIDE_ENTRY_UPDATES.md) on PDB
 
 ## 0. Prepare mapping (laptop or OneDep)
 
-1. Receive rename spreadsheet(s) from the annotator (CSV).
-2. Ensure columns: `comp_id`, `atom_id`, `new_atom_id` (rename `chem_comp_id` → `comp_id` if needed).
-3. Back up the current full mapping if replacing:
+1. Receive rename spreadsheet(s) from the annotator (CSV), usually one file per `comp_id` in a folder.
+2. Back up the current pending mapping if it still has rows you might need:
    ```bash
    cp data/atom_mapping.csv data/atom_mapping_full.csv
    ```
-4. Add new rows to `data/atom_mapping.csv` (merge), or replace for a new batch.
-5. **Smoke test:** use a small subset first (e.g. one `comp_id`), then restore full file for production.
-6. Deploy code + data to OneDep (`scp` the `remediation` tree; git is not required on production).
+3. Merge into `data/atom_mapping.csv` on your laptop (from this directory):
+   ```bash
+   python local_dev/merge_atom_mapping.py --source-dir "/path/to/folder"
+   ```
+   Replaces the pending mapping. Use `--append` to add rows without removing existing ones. The script renames `chem_comp_id` → `comp_id`, strips whitespace, and writes `comp_id`, `atom_id`, `new_atom_id` only.
+4. **Smoke test:** use a small subset first (e.g. one `comp_id`), then restore full file for production.
+5. Deploy code + data to OneDep (`scp` the `remediation` tree; git is not required on production).
 
 ---
 
@@ -73,9 +76,12 @@ After a successful batch, copy `atom_mapping_applied.csv` (if pt1 ran only on On
 
 ```bash
 cd remediation/projects/ad_hoc_remediations/atom_renaming
-python archive_remediation_run.py --label <comp_id_or_batch>
+python archive_remediation_run.py --label <date_or_batch>
 git add data/mapping_archive/ data/output_summaries/atom_mapping_applied.csv
 git commit -m "Archive atom renaming mapping <label>"
 ```
+
+Example:
+python archive_remediation_run.py --label 2026-06-17
 
 Saves `data/mapping_archive/atom_mapping_<label>.csv` (+ `.meta.txt`), then **removes rows** for comp_ids in `atom_mapping_applied.csv` from `data/atom_mapping.csv` (conflicted comp_ids are kept). Use `--keep-mapping` to skip the trim.
