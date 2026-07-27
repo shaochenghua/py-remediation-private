@@ -1,0 +1,267 @@
+data_VKZ
+# 
+_chem_comp.id                                    VKZ 
+_chem_comp.name                                  "4-[2-(4'-azanyl-1-chloranyl-2,3,4,5,6-pentamethyl-7'-oxidanylidene-spiro[1$l^{8}-iridapentacyclo[2.2.0.0^{1,3}.0^{1,5}.0^{2,6}]hexane-1,9'-8-aza-1-azonia-9$l^{8}-iridabicyclo[4.3.0]nona-1,3,5-triene]-8'-yl)ethyl]benzenesulfonamide" 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C24 H30 Cl Ir N4 O3 S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2021-05-26 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        682.255 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7ONM 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+VKZ O1  O1  O  0  1 N N N N N N -1.127 11.359 20.294 -1.872 11.605 19.377 O1  VKZ 1  
+VKZ C13 C1  C  0  1 N N N N N N -5.374 1.841  20.787 -5.446 2.474  20.796 C13 VKZ 2  
+VKZ C14 C2  C  0  1 N N N N N N -4.722 1.776  22.136 -4.941 2.238  22.105 C14 VKZ 3  
+VKZ C21 C3  C  0  1 N N N N N N -4.443 2.920  23.096 -4.530 3.256  23.135 C21 VKZ 4  
+VKZ C15 C4  C  0  1 N N N N N N -4.425 0.343  22.418 -4.886 0.837  22.312 C15 VKZ 5  
+VKZ C20 C5  C  0  1 N N N N N N -3.821 -0.232 23.695 -4.395 0.215  23.592 C20 VKZ 6  
+VKZ C16 C6  C  0  1 N N N N N N -4.883 -0.441 21.255 -5.364 0.201  21.129 C16 VKZ 7  
+VKZ C19 C7  C  0  1 N N N N N N -4.793 -1.937 21.176 -5.485 -1.281 20.890 C19 VKZ 8  
+VKZ C22 C8  C  0  1 N N N N N N -5.894 3.099  20.094 -5.745 3.784  20.116 C22 VKZ 9  
+VKZ C17 C9  C  -1 1 N N N N N N -5.457 0.472  20.234 -5.708 1.219  20.196 C17 VKZ 10 
+VKZ C18 C10 C  0  1 N N N N N N -6.091 0.090  18.882 -6.278 1.040  18.814 C18 VKZ 11 
+VKZ IR1 IR1 IR ?  0 N N N N N N -3.381 0.996  20.647 -3.580 1.350  20.658 IR1 VKZ 12 
+VKZ CL1 CL1 CL -1 0 N N N N N N -2.641 0.254  18.437 -3.076 0.460  18.485 CL1 VKZ 13 
+VKZ N1  N1  N  0  1 Y N N N N N -1.590 0.244  21.027 -1.847 0.199  21.146 N1  VKZ 14 
+VKZ C1  C11 C  0  1 Y N N N N N -1.256 -0.923 21.447 -1.829 -1.082 21.547 C1  VKZ 15 
+VKZ C2  C12 C  0  1 Y N N N N N 0.035  -1.264 21.607 -0.688 -1.822 21.675 C2  VKZ 16 
+VKZ C5  C13 C  0  1 Y N N N N N -0.576 1.181  20.742 -0.672 0.772  20.856 C5  VKZ 17 
+VKZ N4  N2  N  0  1 N N N N N N 2.518  -0.867 21.549 1.715  -1.934 21.477 N4  VKZ 18 
+VKZ C3  C14 C  0  1 Y N N N N N 1.085  -0.441 21.346 0.537  -1.236 21.370 C3  VKZ 19 
+VKZ C4  C15 C  0  1 Y N N N N N 0.848  0.798  20.925 0.531  0.090  20.949 C4  VKZ 20 
+VKZ S1  S1  S  0  1 N N N N N N -0.627 10.415 19.330 -0.797 10.760 18.972 S1  VKZ 21 
+VKZ C10 C16 C  0  1 Y N N N N N -1.224 8.906  19.669 -1.147 9.118  19.537 C10 VKZ 22 
+VKZ O2  O2  O  0  1 N N N N N N 0.791  10.274 19.258 0.526  11.092 19.390 O2  VKZ 23 
+VKZ C11 C17 C  0  1 Y N N N N N -0.382 7.830  20.158 -0.113 8.206  19.699 C11 VKZ 24 
+VKZ C12 C18 C  0  1 Y N N N N N -0.933 6.612  20.455 -0.395 6.926  20.139 C12 VKZ 25 
+VKZ C9  C19 C  0  1 Y N N N N N -2.630 8.545  19.520 -2.455 8.738  19.804 C9  VKZ 26 
+VKZ C8  C20 C  0  1 Y N N N N N -3.066 7.297  19.769 -2.716 7.453  20.241 C8  VKZ 27 
+VKZ C23 C21 C  0  1 N N N N N N -2.643 4.051  19.662 -2.128 4.097  19.779 C23 VKZ 28 
+VKZ C24 C22 C  0  1 N N N N N N -2.785 5.101  20.515 -2.001 5.119  20.896 C24 VKZ 29 
+VKZ N3  N3  N  0  1 N N N N N N -1.028 10.944 18.020 -0.792 10.743 17.371 N3  VKZ 30 
+VKZ C7  C23 C  0  1 Y N N N N N -2.248 6.335  20.239 -1.697 6.522  20.415 C7  VKZ 31 
+VKZ N2  N4  N  -1 1 N N N N N N -2.380 2.756  20.177 -1.933 2.734  20.265 N2  VKZ 32 
+VKZ C6  C24 C  0  1 N N N N N N -1.003 2.507  20.259 -0.709 2.206  20.393 C6  VKZ 33 
+VKZ O3  O3  O  0  1 N N N N N N -0.098 3.304  20.030 0.347  2.809  20.156 O3  VKZ 34 
+VKZ H1  H1  H  0  1 N N N N N N -3.952 2.530  24.000 -4.986 3.080  23.974 H1  VKZ 35 
+VKZ H2  H2  H  0  1 N N N N N N -3.784 3.654  22.609 -4.760 4.149  22.837 H2  VKZ 36 
+VKZ H3  H3  H  0  1 N N N N N N -5.391 3.405  23.374 -3.570 3.206  23.276 H3  VKZ 37 
+VKZ H4  H4  H  0  1 N N N N N N -3.725 -1.323 23.597 -4.490 -0.749 23.556 H4  VKZ 38 
+VKZ H5  H5  H  0  1 N N N N N N -2.827 0.210  23.862 -4.915 0.551  24.341 H5  VKZ 39 
+VKZ H6  H6  H  0  1 N N N N N N -4.475 0.003  24.548 -3.459 0.437  23.725 H6  VKZ 40 
+VKZ H7  H7  H  0  1 N N N N N N -5.198 -2.279 20.212 -6.252 -1.465 20.324 H7  VKZ 41 
+VKZ H8  H8  H  0  1 N N N N N N -3.741 -2.246 21.261 -5.603 -1.745 21.733 H8  VKZ 42 
+VKZ H9  H9  H  0  1 N N N N N N -5.374 -2.383 21.997 -4.680 -1.606 20.455 H9  VKZ 43 
+VKZ H10 H10 H  0  1 N N N N N N -6.319 2.830  19.116 -5.347 3.796  19.231 H10 VKZ 44 
+VKZ H11 H11 H  0  1 N N N N N N -6.672 3.565  20.716 -5.381 4.521  20.630 H11 VKZ 45 
+VKZ H12 H12 H  0  1 N N N N N N -5.065 3.808  19.951 -6.706 3.895  20.036 H12 VKZ 46 
+VKZ H13 H13 H  0  1 N N N N N N -6.009 -0.997 18.732 -6.195 0.116  18.531 H13 VKZ 47 
+VKZ H14 H14 H  0  1 N N N N N N -7.152 0.382  18.879 -5.797 1.599  18.182 H14 VKZ 48 
+VKZ H15 H15 H  0  1 N N N N N N -5.565 0.613  18.070 -7.217 1.290  18.814 H15 VKZ 49 
+VKZ H16 H16 H  0  1 N N N N N N -2.027 -1.644 21.676 -2.646 -1.495 21.760 H16 VKZ 50 
+VKZ H17 H17 H  0  1 N N N N N N 0.252  -2.259 21.967 -0.727 -2.715 21.962 H17 VKZ 51 
+VKZ H18 H18 H  0  1 N N N N N N 3.128  -0.115 21.299 2.483  -1.547 21.279 H18 VKZ 52 
+VKZ H19 H19 H  0  1 N N N N N N 2.661  -1.107 22.509 1.711  -2.774 21.744 H19 VKZ 53 
+VKZ H20 H20 H  0  1 N N N N N N 1.651  1.492  20.726 1.344  0.516  20.735 H20 VKZ 54 
+VKZ H21 H21 H  0  1 N N N N N N 0.678  7.990  20.288 0.771  8.457  19.518 H21 VKZ 55 
+VKZ H22 H22 H  0  1 N N N N N N -0.301 5.844  20.876 0.313  6.311  20.249 H22 VKZ 56 
+VKZ H23 H23 H  0  1 N N N N N N -3.337 9.297  19.202 -3.157 9.347  19.693 H23 VKZ 57 
+VKZ H24 H24 H  0  1 N N N N N N -4.103 7.059  19.587 -3.607 7.202  20.424 H24 VKZ 58 
+VKZ H25 H25 H  0  1 N N N N N N -3.577 3.981  19.085 -1.465 4.295  19.082 H25 VKZ 59 
+VKZ H26 H26 H  0  1 N N N N N N -1.812 4.300  18.986 -3.010 4.172  19.368 H26 VKZ 60 
+VKZ H27 H27 H  0  1 N N N N N N -3.867 5.255  20.638 -1.291 4.830  21.506 H27 VKZ 61 
+VKZ H28 H28 H  0  1 N N N N N N -2.349 4.782  21.473 -2.836 5.128  21.404 H28 VKZ 62 
+VKZ H29 H29 H  0  1 N N N N N N -0.708 10.329 17.299 -1.523 10.445 17.030 H29 VKZ 63 
+VKZ H30 H30 H  0  1 N N N N N N -2.025 11.014 17.980 -0.062 10.436 17.035 H30 VKZ 64 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+VKZ O1  S1  DOUB N N 1  N N 
+VKZ C13 C14 DOUB N N 2  N N 
+VKZ C13 C22 SING N N 3  N N 
+VKZ C13 C17 SING N N 4  N N 
+VKZ C13 IR1 SING N N 5  Y Y 
+VKZ C14 C21 SING N N 6  N N 
+VKZ C14 C15 SING N N 7  N N 
+VKZ C14 IR1 SING N N 8  Y Y 
+VKZ C15 C20 SING N N 9  N N 
+VKZ C15 C16 DOUB N N 10 N N 
+VKZ C15 IR1 SING N N 11 Y Y 
+VKZ C16 C19 SING N N 12 N N 
+VKZ C16 C17 SING N N 13 N N 
+VKZ C16 IR1 SING N N 14 Y Y 
+VKZ C17 C18 SING N N 15 N N 
+VKZ C17 IR1 SING N N 16 Y Y 
+VKZ IR1 N1  SING N N 17 Y N 
+VKZ IR1 N2  SING N N 18 Y N 
+VKZ N1  C1  DOUB Y N 19 N N 
+VKZ N1  C5  SING Y N 20 N N 
+VKZ C1  C2  SING Y N 21 N N 
+VKZ C2  C3  DOUB Y N 22 N N 
+VKZ C5  C4  DOUB Y N 23 N N 
+VKZ C5  C6  SING N N 24 N N 
+VKZ N4  C3  SING N N 25 N N 
+VKZ C3  C4  SING Y N 26 N N 
+VKZ S1  C10 SING N N 27 N N 
+VKZ S1  O2  DOUB N N 28 N N 
+VKZ S1  N3  SING N N 29 N N 
+VKZ C10 C11 DOUB Y N 30 N N 
+VKZ C10 C9  SING Y N 31 N N 
+VKZ C11 C12 SING Y N 32 N N 
+VKZ C12 C7  DOUB Y N 33 N N 
+VKZ C9  C8  DOUB Y N 34 N N 
+VKZ C8  C7  SING Y N 35 N N 
+VKZ C23 C24 SING N N 36 N N 
+VKZ C23 N2  SING N N 37 N N 
+VKZ C24 C7  SING N N 38 N N 
+VKZ N2  C6  SING N N 39 N N 
+VKZ C6  O3  DOUB N N 40 N N 
+VKZ IR1 CL1 SING N N 41 Y N 
+VKZ C21 H1  SING N N 42 N N 
+VKZ C21 H2  SING N N 43 N N 
+VKZ C21 H3  SING N N 44 N N 
+VKZ C20 H4  SING N N 45 N N 
+VKZ C20 H5  SING N N 46 N N 
+VKZ C20 H6  SING N N 47 N N 
+VKZ C19 H7  SING N N 48 N N 
+VKZ C19 H8  SING N N 49 N N 
+VKZ C19 H9  SING N N 50 N N 
+VKZ C22 H10 SING N N 51 N N 
+VKZ C22 H11 SING N N 52 N N 
+VKZ C22 H12 SING N N 53 N N 
+VKZ C18 H13 SING N N 54 N N 
+VKZ C18 H14 SING N N 55 N N 
+VKZ C18 H15 SING N N 56 N N 
+VKZ C1  H16 SING N N 57 N N 
+VKZ C2  H17 SING N N 58 N N 
+VKZ N4  H18 SING N N 59 N N 
+VKZ N4  H19 SING N N 60 N N 
+VKZ C4  H20 SING N N 61 N N 
+VKZ C11 H21 SING N N 62 N N 
+VKZ C12 H22 SING N N 63 N N 
+VKZ C9  H23 SING N N 64 N N 
+VKZ C8  H24 SING N N 65 N N 
+VKZ C23 H25 SING N N 66 N N 
+VKZ C23 H26 SING N N 67 N N 
+VKZ C24 H27 SING N N 68 N N 
+VKZ C24 H28 SING N N 69 N N 
+VKZ N3  H29 SING N N 70 N N 
+VKZ N3  H30 SING N N 71 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+VKZ SMILES           ACDLabs              14.52   'NS(=O)(=O)c1ccc(cc1)CCN1C(=O)c2cc(N)cc[n+]2[Ir]11234(Cl)C5(C)=C1(C)C2(C)=C3(C)C54C'                                                                                                           
+VKZ InChI            InChI                1.06    'InChI=1S/C14H16N4O3S.C10H15.ClH.Ir/c15-11-6-8-17-13(9-11)14(19)18-7-5-10-1-3-12(4-2-10)22(16,20)21;1-6-7(2)9(4)10(5)8(6)3;;/h1-4,6,8-9H,5,7H2,(H5,15,16,17,18,19,20,21);1-5H3;1H;/q;;;+3/p-2' 
+VKZ InChIKey         InChI                1.06    OZNKLFOMSCDAEE-UHFFFAOYSA-L                                                                                                                                                                    
+VKZ SMILES_CANONICAL CACTVS               3.385   'CC1=C(C)C(C)(C(=C1C)C)[Ir]2(Cl)N(CCc3ccc(cc3)[S](N)(=O)=O)C(=O)c4cc(N)cc[n+]24'                                                                                                               
+VKZ SMILES           CACTVS               3.385   'CC1=C(C)C(C)(C(=C1C)C)[Ir]2(Cl)N(CCc3ccc(cc3)[S](N)(=O)=O)C(=O)c4cc(N)cc[n+]24'                                                                                                               
+VKZ SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC12=C3([Ir]1456(C2(=C4(C53C)C)C)([n+]7ccc(cc7C(=O)N6CCc8ccc(cc8)S(=O)(=O)N)N)Cl)C'                                                                                                           
+VKZ SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC12=C3([Ir]1456(C2(=C4(C53C)C)C)([n+]7ccc(cc7C(=O)N6CCc8ccc(cc8)S(=O)(=O)N)N)Cl)C'                                                                                                           
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+VKZ 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 2.0.7 "4-[2-(4'-azanyl-1-chloranyl-2,3,4,5,6-pentamethyl-7'-oxidanylidene-spiro[1$l^{8}-iridapentacyclo[2.2.0.0^{1,3}.0^{1,5}.0^{2,6}]hexane-1,9'-8-aza-1-azonia-9$l^{8}-iridabicyclo[4.3.0]nona-1,3,5-triene]-8'-yl)ethyl]benzenesulfonamide" 
+VKZ 'SYSTEMATIC NAME' ACDLabs              14.52 '[N-(4-aminopyridine-2--kappaNcarbonyl)-2-(4-sulfamoylphenyl)ethan-1-aminido-kappaN]chlorido[(1,2,3,4,5-eta)-pentamethylcyclopentadienyl]iridium(1+)'                                                                                    
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            VKZ 
+_pdbx_chem_comp_pcm.modified_residue_id                VI3 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Covalent chemical modification' 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               N4 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   SG 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       7ONM 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   VKZ 
+_pdbx_chem_comp_atom_coordination.atom_id                   IR1 
+_pdbx_chem_comp_atom_coordination.number                    8 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       sandwich_5_3 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'sandwich 5 3' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SAN 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   7ONV 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   VKZ 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   IR1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SAN{Ir,C,C,C,C,C,Cl,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7ONV 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+VKZ 'Create component'   2021-05-26 PDBE JT  ?                                                                                                                               
+VKZ 'Initial release'    2021-12-01 RCSB ?   ?                                                                                                                               
+VKZ 'Modify PCM'         2024-09-27 PDBE MGB 'PTM remediation'                                                                                                               
+VKZ 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+VKZ 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

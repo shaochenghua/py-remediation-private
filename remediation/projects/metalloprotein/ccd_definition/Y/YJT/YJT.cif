@@ -1,0 +1,235 @@
+data_YJT
+# 
+_chem_comp.id                                    YJT 
+_chem_comp.name                                  '6,8-bis(4-fluorophenyl)-1,5-bis($l^{3}-oxidanyl)-2,4-dioxa-6$l^{4},8-diaza-1$l^{4},5$l^{4}-diruthenabicyclo[3.3.0]oct-6-en-3-one' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C14 H13 F2 N2 O5 Ru2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-06-19 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        529.400 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8PFT 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YJT C2  C1  C  0  1 Y N N N N N -26.725 3.033  6.511  2.511  0.244  -0.142 C2  YJT 1  
+YJT C4  C2  C  0  1 Y N N N N N -28.205 4.906  6.617  4.316  -0.891 0.985  C4  YJT 2  
+YJT O4  O1  O  0  1 N N N N N N -23.016 -0.350 7.095  -1.248 3.438  -0.617 O4  YJT 3  
+YJT C5  C3  C  0  1 Y N N N N N -28.545 4.670  5.298  5.200  -0.195 0.216  C5  YJT 4  
+YJT C6  C4  C  0  1 Y N N N N N -28.019 3.647  4.565  4.803  0.707  -0.726 C6  YJT 5  
+YJT N2  N1  N  -1 1 N N N N N N -25.282 0.650  8.707  -1.200 0.605  -0.068 N2  YJT 6  
+YJT C3  C5  C  0  1 Y N N N N N -27.277 4.076  7.243  2.964  -0.675 0.802  C3  YJT 7  
+YJT O3  O2  O  0  1 N N N N N N -23.434 0.936  5.590  1.044  2.937  -2.023 O3  YJT 8  
+YJT C1  C6  C  0  1 N N N N N N -25.639 1.854  8.268  0.025  0.149  0.264  C1  YJT 9  
+YJT O1  O3  O  -1 1 N N N N N N -27.378 -0.005 5.711  0.458  1.073  -4.177 O1  YJT 10 
+YJT RU1 RU1 RU ?  0 N N N N N N -25.438 0.600  5.632  0.931  0.786  -2.138 RU1 YJT 11 
+YJT RU2 RU2 RU ?  0 N N N N N N -24.961 -0.809 7.375  -1.333 1.464  -1.581 RU2 YJT 12 
+YJT F1  F1  F  0  1 N N N N N N -29.449 5.495  4.701  6.532  -0.409 0.395  F1  YJT 13 
+YJT F2  F2  F  0  1 N N N N N N -23.577 -0.400 13.835 -6.278 -0.448 1.865  F2  YJT 14 
+YJT O2  O4  O  -1 1 N N N N N N -26.917 -1.405 7.475  -1.278 2.285  -3.508 O2  YJT 15 
+YJT N1  N2  N  0  1 N N N N N N -25.766 2.083  6.974  1.135  0.523  -0.406 N1  YJT 16 
+YJT C7  C7  C  0  1 Y N N N N N -27.107 2.839  5.187  3.451  0.919  -0.912 C7  YJT 17 
+YJT C14 C8  C  0  1 N N N N N N -27.745 -0.896 6.615  -0.771 1.411  -4.295 C14 YJT 18 
+YJT C11 C9  C  0  1 Y N N N N N -23.978 -0.128 12.582 -5.022 -0.205 1.402  C11 YJT 19 
+YJT C8  C10 C  0  1 Y N N N N N -24.836 0.414  10.045 -2.483 0.294  0.476  C8  YJT 20 
+YJT C10 C11 C  0  1 Y N N N N N -23.361 0.845  11.876 -4.829 0.840  0.548  C10 YJT 21 
+YJT C9  C12 C  0  1 Y N N N N N -23.768 1.122  10.592 -3.556 1.082  0.073  C9  YJT 22 
+YJT C12 C13 C  0  1 Y N N N N N -25.007 -0.847 12.058 -4.006 -1.017 1.810  C12 YJT 23 
+YJT C13 C14 C  0  1 Y N N N N N -25.436 -0.584 10.784 -2.730 -0.772 1.339  C13 YJT 24 
+YJT O7  O5  O  0  1 N N N N N N -28.949 -1.197 6.591  -1.494 0.873  -5.199 O7  YJT 25 
+YJT H1  H1  H  0  1 N N N N N N -28.654 5.726  7.157  4.620  -1.507 1.628  H1  YJT 26 
+YJT H2  H2  H  0  1 N N N N N N -22.485 -0.820 7.727  -1.953 3.604  -0.150 H2  YJT 27 
+YJT H3  H3  H  0  1 N N N N N N -28.310 3.482  3.538  5.437  1.172  -1.243 H3  YJT 28 
+YJT H4  H4  H  0  1 N N N N N N -26.994 4.240  8.272  2.346  -1.149 1.328  H4  YJT 29 
+YJT H5  H5  H  0  1 N N N N N N -23.271 1.863  5.463  0.304  3.282  -2.302 H5  YJT 30 
+YJT H6  H6  H  0  1 N N N N N N -25.826 2.649  8.975  0.108  -0.446 0.992  H6  YJT 31 
+YJT H8  H8  H  0  1 N N N N N N -26.669 2.023  4.632  3.168  1.541  -1.555 H8  YJT 32 
+YJT H9  H9  H  0  1 N N N N N N -22.550 1.404  12.319 -5.551 1.383  0.284  H9  YJT 33 
+YJT H10 H10 H  0  1 N N N N N N -23.264 1.882  10.013 -3.411 1.803  -0.510 H10 YJT 34 
+YJT H11 H11 H  0  1 N N N N N N -25.483 -1.620 12.643 -4.169 -1.731 2.401  H11 YJT 35 
+YJT H12 H12 H  0  1 N N N N N N -26.245 -1.159 10.358 -2.022 -1.324 1.616  H12 YJT 36 
+YJT H7  H7  H  0  1 N N N N N N -23.049 0.656  6.412  1.671  3.218  -2.545 H7  YJT 37 
+YJT H13 H13 H  0  1 N N N N N N -22.755 -0.599 6.216  -0.571 3.469  -0.083 H13 YJT 38 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+YJT C6  C7  DOUB Y N 1  N N 
+YJT C6  C5  SING Y N 2  N N 
+YJT F1  C5  SING N N 3  N N 
+YJT C7  C2  SING Y N 4  N N 
+YJT C5  C4  DOUB Y N 5  N N 
+YJT O3  RU1 SING N N 6  Y N 
+YJT RU1 O1  SING N N 7  Y N 
+YJT RU1 N1  SING N N 8  Y N 
+YJT RU1 RU2 SING N N 9  Y N 
+YJT O1  C14 SING N N 10 N N 
+YJT C2  N1  SING N N 11 N N 
+YJT C2  C3  DOUB Y N 12 N N 
+YJT O7  C14 DOUB N N 13 N N 
+YJT C14 O2  SING N N 14 N N 
+YJT C4  C3  SING Y N 15 N N 
+YJT N1  C1  DOUB N N 16 N N 
+YJT O4  RU2 SING N N 17 Y N 
+YJT RU2 O2  SING N N 18 Y N 
+YJT RU2 N2  SING N N 19 Y N 
+YJT C1  N2  SING N N 20 N N 
+YJT N2  C8  SING N N 21 N N 
+YJT C8  C9  DOUB Y N 22 N N 
+YJT C8  C13 SING Y N 23 N N 
+YJT C9  C10 SING Y N 24 N N 
+YJT C13 C12 DOUB Y N 25 N N 
+YJT C10 C11 DOUB Y N 26 N N 
+YJT C12 C11 SING Y N 27 N N 
+YJT C11 F2  SING N N 28 N N 
+YJT C4  H1  SING N N 29 N N 
+YJT O4  H2  SING N N 30 N N 
+YJT C6  H3  SING N N 31 N N 
+YJT C3  H4  SING N N 32 N N 
+YJT O3  H5  SING N N 33 N N 
+YJT C1  H6  SING N N 34 N N 
+YJT C7  H8  SING N N 35 N N 
+YJT C10 H9  SING N N 36 N N 
+YJT C9  H10 SING N N 37 N N 
+YJT C12 H11 SING N N 38 N N 
+YJT C13 H12 SING N N 39 N N 
+YJT H7  O3  SING N N 40 N N 
+YJT H13 O4  SING N N 41 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YJT SMILES           ACDLabs              14.52   '[OH2][Ru]12OC(=O)O[Ru]2([OH2])N(=CN1c1ccc(F)cc1)c1ccc(F)cc1'                                                                              
+YJT InChI            InChI                1.06    'InChI=1S/C13H9F2N2.CH2O3.2H2O.2Ru/c14-10-1-5-12(6-2-10)16-9-17-13-7-3-11(15)4-8-13;2-1(3)4;;;;/h1-9H;(H2,2,3,4);2*1H2;;/q-1;;;;+1;+2/p-2' 
+YJT InChIKey         InChI                1.06    VAQMYLUBZKKWBN-UHFFFAOYSA-L                                                                                                                
+YJT SMILES_CANONICAL CACTVS               3.385   'O.O.Fc1ccc(cc1)N=CN([Ru]OC(=O)O[Ru])c2ccc(F)cc2'                                                                                          
+YJT SMILES           CACTVS               3.385   'O.O.Fc1ccc(cc1)N=CN([Ru]OC(=O)O[Ru])c2ccc(F)cc2'                                                                                          
+YJT SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'c1cc(ccc1[N]2=CN([Ru]3([Ru]2(OC(=O)O3)[OH2])[OH2])c4ccc(cc4)F)F'                                                                          
+YJT SMILES           'OpenEye OEToolkits' 3.1.0.0 'c1cc(ccc1[N]2=CN([Ru]3([Ru]2(OC(=O)O3)[OH2])[OH2])c4ccc(cc4)F)F'                                                                          
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+YJT 'SYSTEMATIC NAME' ACDLabs              14.52   "diaqua(mu-carbonato-kappaO:kappaO')-[mu-(4-fluoro-N-{[(4-fluorophenyl)imino-kappaN]methyl}benzen-1-aminido-kappaN)]diruthenium(Ru-Ru)" 
+YJT 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 '6,8-bis(4-fluorophenyl)-1,5-bis($l^{3}-oxidanyl)-2,4-dioxa-6$l^{4},8-diaza-1$l^{4},5$l^{4}-diruthenabicyclo[3.3.0]oct-6-en-3-one'      
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 YJT RU1 4 'square plane'   'square planar'    SPL FindGeo    8PFT 
+1 YJT RU1 4 square-planar    'square planar'    SPL MetalCoord 8PFT 
+2 YJT RU1 5 'square pyramid' 'square pyramidal' SPY FindGeo    8PFX 
+2 YJT RU1 5 square-pyramid   'square pyramidal' SQP MetalCoord 8PFX 
+3 YJT RU2 4 square-planar    'square planar'    SPL MetalCoord 8PFT 
+4 YJT RU2 5 'square pyramid' 'square pyramidal' SPY FindGeo    8PFX 
+4 YJT RU2 5 square-pyramid   'square pyramidal' SQP MetalCoord 8PFX 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 YJT RU1 '@SPL{Ru,N,O,O,O}'   MetalCoord 8PFT 
+2 2 YJT RU1 '@SQP{Ru,N,O,O,O,O}' MetalCoord 8PFX 
+3 3 YJT RU2 '@SPL{Ru,N,O,O,O}'   MetalCoord 8PFT 
+4 4 YJT RU2 '@SQP{Ru,N,O,O,O,O}' MetalCoord 8PFX 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1  YJT ARG None 'Metal coordination' 'Any position' RU1 NH1 ? ? 8PFX 'Amino-acid side chain' 
+2  YJT ASN None 'Metal coordination' 'Any position' RU1 OD1 ? ? 8PFU 'Amino-acid side chain' 
+3  YJT ASN None 'Metal coordination' 'Any position' RU2 OD1 ? ? 8PFU 'Amino-acid side chain' 
+4  YJT ASN None 'Metal coordination' 'Any position' RU2 ND2 ? ? 8PFU 'Amino-acid side chain' 
+5  YJT ASP None 'Metal coordination' 'Any position' RU1 OD2 ? ? 8PFX 'Amino-acid side chain' 
+6  YJT ASP None 'Metal coordination' 'Any position' RU1 OD1 ? ? 8PFU 'Amino-acid side chain' 
+7  YJT ASP None 'Metal coordination' 'Any position' RU2 OD1 ? ? 8PFX 'Amino-acid side chain' 
+8  YJT ASP None 'Metal coordination' 'Any position' RU2 OD2 ? ? 8PFU 'Amino-acid side chain' 
+9  YJT LEU None 'Metal coordination' 'Any position' RU1 O   ? ? 8PFU 'Amino-acid backbone'   
+10 YJT LEU None 'Metal coordination' 'Any position' RU2 O   ? ? 8PFU 'Amino-acid backbone'   
+11 YJT LEU None 'Metal coordination' 'Any position' RU2 OXT ? ? 8PFU 'Amino-acid backbone'   
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YJT 'Create component'   2023-06-19 PDBE SUE ?                                                                                                                               
+YJT 'Initial release'    2023-07-19 RCSB ?   ?                                                                                                                               
+YJT 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+YJT 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

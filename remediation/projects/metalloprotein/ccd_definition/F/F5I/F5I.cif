@@ -1,0 +1,207 @@
+data_F5I
+# 
+_chem_comp.id                                    F5I 
+_chem_comp.name                                  
+;cis-bis(mi2-acetato-O, O')-tetraaquo-dirhodium(II)
+;
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C4 H14 O8 Rh2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-01-19 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        395.960 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7QPW 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+F5I C2  C1  C  0  1 N N N N N N 38.282 -6.960  3.264  38.265 -7.028  3.932  C2  F5I 1  
+F5I O2  O1  O  -1 1 N N N N N N 38.987 -9.248  2.699  37.555 -8.974  2.797  O2  F5I 2  
+F5I C4  C2  C  0  1 N N N N N N 37.482 -9.863  -1.694 37.310 -11.189 -1.924 C4  F5I 3  
+F5I O4  O2  O  0  1 N N N N N N 41.315 -11.831 0.350  34.651 -9.316  -0.212 O4  F5I 4  
+F5I RH1 RH1 RH ?  0 N N N N N N 41.184 -8.751  0.454  37.295 -7.443  -0.041 RH1 F5I 5  
+F5I RH2 RH2 RH ?  0 N N N N N N 40.130 -10.608 1.572  36.129 -9.113  1.263  RH2 F5I 6  
+F5I O1  O3  O  0  1 N N N N N N 39.914 -7.649  1.703  38.777 -7.521  1.671  O1  F5I 7  
+F5I O3  O4  O  0  1 N N N N N N 42.376 -9.964  -0.780 35.835 -7.315  -1.815 O3  F5I 8  
+F5I O5  O5  O  0  1 N N N N N N 41.766 -10.359 2.859  34.966 -7.645  2.196  O5  F5I 9  
+F5I O6  O6  O  0  1 N N N N N N 42.682 -8.794  1.943  36.332 -5.565  0.874  O6  F5I 10 
+F5I O7  O7  O  0  1 N N N N N N 39.552 -9.005  -0.841 38.315 -9.257  -0.992 O7  F5I 11 
+F5I O8  O8  O  -1 1 N N N N N N 38.577 -10.706 0.179  37.262 -10.639 0.372  O8  F5I 12 
+F5I C1  C3  C  0  1 N N N N N N 39.089 -8.036  2.524  38.194 -7.903  2.710  C1  F5I 13 
+F5I C3  C4  C  0  1 N N N N N N 38.649 -9.841  -0.697 37.654 -10.295 -0.765 C3  F5I 14 
+F5I H1  H1  H  0  1 N N N N N N 38.594 -5.964  2.917  38.793 -6.239  3.739  H1  F5I 15 
+F5I H2  H2  H  0  1 N N N N N N 37.210 -7.101  3.060  38.676 -7.519  4.659  H2  F5I 16 
+F5I H3  H3  H  0  1 N N N N N N 38.464 -7.045  4.346  37.371 -6.760  4.192  H3  F5I 17 
+F5I H4  H4  H  0  1 N N N N N N 37.628 -9.075  -2.447 37.645 -10.802 -2.747 H4  F5I 18 
+F5I H5  H5  H  0  1 N N N N N N 37.444 -10.843 -2.192 36.348 -11.287 -1.985 H5  F5I 19 
+F5I H6  H6  H  0  1 N N N N N N 36.538 -9.687  -1.157 37.712 -12.061 -1.793 H6  F5I 20 
+F5I H7  H7  H  0  1 N N N N N N 42.158 -11.972 0.765  34.385 -10.136 -0.243 H7  F5I 21 
+F5I H8  H8  H  0  1 N N N N N N 43.248 -10.034 -0.409 35.165 -6.815  -1.600 H8  F5I 22 
+F5I H9  H9  H  0  1 N N N N N N 41.706 -10.983 3.573  34.166 -7.946  2.316  H9  F5I 23 
+F5I H10 H10 H  0  1 N N N N N N 43.306 -8.096  1.785  35.538 -5.756  1.152  H10 F5I 24 
+F5I H11 H11 H  0  1 N N N N N N 41.988 -10.829 -0.843 36.230 -6.942  -2.485 H11 F5I 25 
+F5I H12 H12 H  0  1 N N N N N N 40.881 -12.667 0.223  34.977 -9.120  -0.987 H12 F5I 26 
+F5I H13 H13 H  0  1 N N N N N N 42.572 -10.505 2.378  35.294 -7.468  2.974  H13 F5I 27 
+F5I H14 H14 H  0  1 N N N N N N 42.283 -8.675  2.797  36.791 -5.312  1.560  H14 F5I 28 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+F5I C4  C3  SING N N 1  N N 
+F5I O7  C3  DOUB N N 2  N N 
+F5I O7  RH1 SING N N 3  Y N 
+F5I O3  RH1 SING N N 4  Y N 
+F5I C3  O8  SING N N 5  N N 
+F5I O8  RH2 SING N N 6  Y N 
+F5I O4  RH2 SING N N 7  Y N 
+F5I RH1 RH2 SING N N 8  Y N 
+F5I RH1 O1  SING N N 9  Y N 
+F5I RH1 O6  SING N N 10 Y N 
+F5I RH2 O2  SING N N 11 Y N 
+F5I RH2 O5  SING N N 12 Y N 
+F5I O1  C1  DOUB N N 13 N N 
+F5I C1  O2  SING N N 14 N N 
+F5I C1  C2  SING N N 15 N N 
+F5I C2  H1  SING N N 16 N N 
+F5I C2  H2  SING N N 17 N N 
+F5I C2  H3  SING N N 18 N N 
+F5I C4  H4  SING N N 19 N N 
+F5I C4  H5  SING N N 20 N N 
+F5I C4  H6  SING N N 21 N N 
+F5I O4  H7  SING N N 22 N N 
+F5I O3  H8  SING N N 23 N N 
+F5I O5  H9  SING N N 24 N N 
+F5I O6  H10 SING N N 25 N N 
+F5I H11 O3  SING N N 26 N N 
+F5I H12 O4  SING N N 27 N N 
+F5I H13 O5  SING N N 28 N N 
+F5I H14 O6  SING N N 29 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+F5I InChI            InChI                1.06    'InChI=1S/2C2H4O2.4H2O.2Rh/c2*1-2(3)4;;;;;;/h2*1H3,(H,3,4);4*1H2;;/q;;;;;;+1;+3/p-2' 
+F5I InChIKey         InChI                1.06    YVEPVXBEXRTWQB-UHFFFAOYSA-L                                                          
+F5I SMILES_CANONICAL CACTVS               3.385   'O.O.O.O.[Rh+].CC(=O)O[Rh+]OC(=O)C'                                                  
+F5I SMILES           CACTVS               3.385   'O.O.O.O.[Rh+].CC(=O)O[Rh+]OC(=O)C'                                                  
+F5I SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC1=O[Rh+]2(O=C(O[Rh+]2(O1)([OH2])[OH2])C)([OH2])[OH2]'                             
+F5I SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC1=O[Rh+]2(O=C(O[Rh+]2(O1)([OH2])[OH2])C)([OH2])[OH2]'                             
+# 
+_pdbx_chem_comp_identifier.comp_id           F5I 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        '3,7-dimethyl-1,1,5,5-tetrakis(oxidanyl)-2,4,6,8-tetraoxa-1$l^{5},5$l^{5}-dirhodabicyclo[3.3.0]octane' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 F5I RH1 4 'square plane'   'square planar'    SPL FindGeo    7QPY 
+1 F5I RH1 4 square-planar    'square planar'    SPL MetalCoord 7QPY 
+2 F5I RH1 5 'square pyramid' 'square pyramidal' SPY FindGeo    7QPW 
+2 F5I RH1 5 square-pyramid   'square pyramidal' SQP MetalCoord 7QPW 
+3 F5I RH2 5 'square pyramid' 'square pyramidal' SPY FindGeo    7QPW 
+3 F5I RH2 5 square-pyramid   'square pyramidal' SQP MetalCoord 7QPW 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 F5I RH1 '@SPL{Rh,O,O,O,O}'   MetalCoord 7QPY 
+2 2 F5I RH1 '@SQP{Rh,O,O,O,O,N}' MetalCoord 7QPW 
+3 2 F5I RH1 '@SQP{Rh,O,O,O,O,O}' MetalCoord 7QPZ 
+4 3 F5I RH2 '@SQP{Rh,O,O,O,O,O}' MetalCoord 7QPW 
+5 3 F5I RH2 '@SQP{Rh,O,O,O,O,N}' MetalCoord 7QPY 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 F5I HIS None 'Metal coordination' 'Any position' RH1 ND1 ? ? 7QPW 'Amino-acid side chain' 
+2 F5I HIS None 'Metal coordination' 'Any position' RH2 NE2 ? ? 7QPY 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+F5I 'Create component'   2022-01-19 PDBE DG ?                                                                                                                               
+F5I 'Modify synonyms'    2022-02-16 PDBE GE ?                                                                                                                               
+F5I 'Modify name'        2022-02-16 PDBE GE ?                                                                                                                               
+F5I 'Modify charge'      2022-02-16 PDBE GE ?                                                                                                                               
+F5I 'Modify synonyms'    2022-02-17 PDBE GE ?                                                                                                                               
+F5I 'Initial release'    2022-03-02 RCSB ?  ?                                                                                                                               
+F5I 'Modify descriptor'  2022-08-22 RCSB CS ?                                                                                                                               
+F5I 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+F5I 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

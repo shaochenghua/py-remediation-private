@@ -1,0 +1,236 @@
+data_YOK
+# 
+_chem_comp.id                                    YOK 
+_chem_comp.name                                  "[[2,2'-[4-CARBOXYETHYL-1,2-PHENYLENEBIS(NITRILOMETHYLIDYNE)]BIS[PHENOLATO]](2-)-N,N',O,O']-IRON" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C23 H18 Fe N2 O4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'SALOPHEN-10-PROPIONATE IRON CHELATE' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2005-03-09 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        442.245 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     YOK 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1WZD 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YOK O1A  O1A  O  0  1 N N N N N N -24.489 29.309 4.016  3.601  7.111  -0.414 O1A  YOK 1  
+YOK CGA  CGA  C  0  1 N N N N N N -24.299 29.340 2.730  3.814  5.863  -0.017 CGA  YOK 2  
+YOK O2A  O2A  O  0  1 N N N N N N -25.238 29.699 2.007  4.935  5.420  0.152  O2A  YOK 3  
+YOK CBA  CBA  C  0  1 N N N N N N -23.026 28.957 2.224  2.575  5.041  0.207  CBA  YOK 4  
+YOK CAA  CAA  C  0  1 N N N N N N -22.047 28.551 3.373  1.965  4.462  -1.062 CAA  YOK 5  
+YOK CC5  CC5  C  0  1 Y N N N N N -20.708 28.202 2.776  0.960  3.357  -0.811 CC5  YOK 6  
+YOK CC4  CC4  C  0  1 Y N N N N N -20.131 26.953 3.155  -0.397 3.639  -0.641 CC4  YOK 7  
+YOK CC3  CC3  C  0  1 Y N N N N N -18.872 26.604 2.631  -1.322 2.641  -0.389 CC3  YOK 8  
+YOK CC2  CC2  C  0  1 Y N N N N N -18.246 27.507 1.742  -0.915 1.307  -0.403 CC2  YOK 9  
+YOK NB   NB   N  0  1 N N N N N N -16.967 27.202 1.220  -1.604 0.110  -0.111 NB   YOK 10 
+YOK FE   FE   FE ?  0 N N R N N N -15.912 29.059 0.760  -0.633 -1.523 1.421  FE   YOK 11 
+YOK OB   OB   O  -1 1 N N N N N N -14.278 27.979 0.714  -2.086 -2.023 2.400  OB   YOK 12 
+YOK CB2  CB2  C  0  1 Y N N N N N -14.059 26.655 0.539  -2.950 -2.381 1.549  CB2  YOK 13 
+YOK CB1  CB1  C  0  1 Y N N N N N -15.126 25.682 0.670  -3.178 -1.526 0.466  CB1  YOK 14 
+YOK CB6  CB6  C  0  1 Y N N N N N -14.825 24.325 0.467  -4.103 -1.868 -0.535 CB6  YOK 15 
+YOK CB5  CB5  C  0  1 Y N N N N N -13.534 23.937 0.121  -4.676 -3.123 -0.552 CB5  YOK 16 
+YOK CB4  CB4  C  0  1 Y N N N N N -12.506 24.884 -0.014 -4.381 -4.022 0.449  CB4  YOK 17 
+YOK CB3  CB3  C  0  1 Y N N N N N -12.747 26.260 0.188  -3.513 -3.680 1.473  CB3  YOK 18 
+YOK CB   CB   C  0  1 N N N N N N -16.460 26.033 1.013  -2.617 -0.203 0.572  CB   YOK 19 
+YOK OA   OA   O  -1 1 N N N N N N -15.908 29.476 -1.100 0.741  -2.678 1.774  OA   YOK 20 
+YOK CA2  CA2  C  0  1 Y N N N N N -16.450 30.518 -1.787 1.069  -3.342 0.752  CA2  YOK 21 
+YOK CA3  CA3  C  0  1 Y N N N N N -15.701 31.140 -2.837 0.902  -4.736 0.561  CA3  YOK 22 
+YOK CA4  CA4  C  0  1 Y N N N N N -16.299 32.238 -3.512 1.210  -5.328 -0.654 CA4  YOK 23 
+YOK CA5  CA5  C  0  1 Y N N N N N -17.591 32.718 -3.164 1.635  -4.567 -1.723 CA5  YOK 24 
+YOK CA6  CA6  C  0  1 Y N N N N N -18.329 32.079 -2.116 1.757  -3.199 -1.580 CA6  YOK 25 
+YOK CA1  CA1  C  0  1 Y N N N N N -17.769 30.976 -1.400 1.392  -2.586 -0.371 CA1  YOK 26 
+YOK CA   CA   C  0  1 N N N N N N -18.492 30.320 -0.350 1.570  -1.182 -0.117 CA   YOK 27 
+YOK NA   NA   N  0  1 N N N N N N -17.990 29.466 0.500  0.643  -0.384 -0.406 NA   YOK 28 
+YOK CC1  CC1  C  0  1 Y N N N N N -18.831 28.742 1.381  0.446  1.011  -0.496 CC1  YOK 29 
+YOK CC6  CC6  C  0  1 Y N N N N N -20.083 29.109 1.908  1.364  2.025  -0.745 CC6  YOK 30 
+YOK H1A  H1A  H  0  1 N N N N N N -25.377 29.585 4.212  2.766  7.366  -0.518 H1A  YOK 31 
+YOK HBA1 1HBA H  0  0 N N N N N N -22.594 29.817 1.691  1.915  5.588  0.655  HBA1 YOK 32 
+YOK HBA2 2HBA H  0  0 N N N N N N -23.157 28.097 1.551  2.798  4.315  0.807  HBA2 YOK 33 
+YOK HAA1 1HAA H  0  0 N N N N N N -22.450 27.683 3.915  2.686  4.115  -1.632 HAA1 YOK 34 
+YOK HAA2 2HAA H  0  0 N N N N N N -21.931 29.391 4.074  1.526  5.186  -1.561 HAA2 YOK 35 
+YOK HC4  HC4  H  0  1 N N N N N N -20.650 26.289 3.830  -0.689 4.535  -0.685 HC4  YOK 36 
+YOK HC3  HC3  H  0  1 N N N N N N -18.398 25.672 2.901  -2.240 2.849  -0.300 HC3  YOK 37 
+YOK HB6  HB6  H  0  1 N N N N N N -15.599 23.580 0.580  -4.299 -1.249 -1.218 HB6  YOK 38 
+YOK HB5  HB5  H  0  1 N N N N N N -13.320 22.892 -0.046 -5.268 -3.364 -1.247 HB5  YOK 39 
+YOK HB4  HB4  H  0  1 N N N N N N -11.512 24.553 -0.277 -4.772 -4.881 0.440  HB4  YOK 40 
+YOK HB3  HB3  H  0  1 N N N N N N -11.956 26.987 0.078  -3.320 -4.302 2.151  HB3  YOK 41 
+YOK HB   HB   H  0  1 N N N N N N -17.146 25.205 1.115  -3.010 0.425  1.154  HB   YOK 42 
+YOK HA3  HA3  H  0  1 N N N N N N -14.716 30.787 -3.106 0.614  -5.266 1.283  HA3  YOK 43 
+YOK HA4  HA4  H  0  1 N N N N N N -15.757 32.721 -4.311 1.127  -6.264 -0.747 HA4  YOK 44 
+YOK HA5  HA5  H  0  1 N N N N N N -18.015 33.562 -3.688 1.841  -4.978 -2.546 HA5  YOK 45 
+YOK HA6  HA6  H  0  1 N N N N N N -19.318 32.434 -1.864 2.043  -2.671 -2.306 HA6  YOK 46 
+YOK HA   HA   H  0  1 N N N N N N -19.542 30.552 -0.254 2.374  -0.869 0.262  HA   YOK 47 
+YOK HC6  HC6  H  0  1 N N N N N N -20.544 30.052 1.654  2.273  1.805  -0.853 HC6  YOK 48 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+YOK O1A CGA  SING N N 1  N N 
+YOK O1A H1A  SING N N 2  N N 
+YOK CGA O2A  DOUB N N 3  N N 
+YOK CGA CBA  SING N N 4  N N 
+YOK CBA CAA  SING N N 5  N N 
+YOK CBA HBA1 SING N N 6  N N 
+YOK CBA HBA2 SING N N 7  N N 
+YOK CAA CC5  SING N N 8  N N 
+YOK CAA HAA1 SING N N 9  N N 
+YOK CAA HAA2 SING N N 10 N N 
+YOK CC5 CC4  DOUB Y N 11 N N 
+YOK CC5 CC6  SING Y N 12 N N 
+YOK CC4 CC3  SING Y N 13 N N 
+YOK CC4 HC4  SING N N 14 N N 
+YOK CC3 CC2  DOUB Y N 15 N N 
+YOK CC3 HC3  SING N N 16 N N 
+YOK CC2 NB   SING N N 17 N N 
+YOK CC2 CC1  SING Y N 18 N N 
+YOK NB  FE   SING N N 19 Y N 
+YOK NB  CB   DOUB N N 20 N N 
+YOK FE  OB   SING N N 21 Y N 
+YOK FE  OA   SING N N 22 Y N 
+YOK FE  NA   SING N N 23 Y N 
+YOK OB  CB2  SING N N 24 N N 
+YOK CB2 CB1  SING Y N 25 N N 
+YOK CB2 CB3  DOUB Y N 26 N N 
+YOK CB1 CB6  DOUB Y N 27 N N 
+YOK CB1 CB   SING N N 28 N N 
+YOK CB6 CB5  SING Y N 29 N N 
+YOK CB6 HB6  SING N N 30 N N 
+YOK CB5 CB4  DOUB Y N 31 N N 
+YOK CB5 HB5  SING N N 32 N N 
+YOK CB4 CB3  SING Y N 33 N N 
+YOK CB4 HB4  SING N N 34 N N 
+YOK CB3 HB3  SING N N 35 N N 
+YOK CB  HB   SING N N 36 N N 
+YOK OA  CA2  SING N N 37 N N 
+YOK CA2 CA3  DOUB Y N 38 N N 
+YOK CA2 CA1  SING Y N 39 N N 
+YOK CA3 CA4  SING Y N 40 N N 
+YOK CA3 HA3  SING N N 41 N N 
+YOK CA4 CA5  DOUB Y N 42 N N 
+YOK CA4 HA4  SING N N 43 N N 
+YOK CA5 CA6  SING Y N 44 N N 
+YOK CA5 HA5  SING N N 45 N N 
+YOK CA6 CA1  DOUB Y N 46 N N 
+YOK CA6 HA6  SING N N 47 N N 
+YOK CA1 CA   SING N N 48 N N 
+YOK CA  NA   DOUB N N 49 N N 
+YOK CA  HA   SING N N 50 N N 
+YOK NA  CC1  SING N N 51 N N 
+YOK CC1 CC6  DOUB Y N 52 N N 
+YOK CC6 HC6  SING N N 53 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YOK SMILES           ACDLabs              10.04 'O=C(O)CCc6cc1c([N+]4=Cc5ccccc5O[Fe]24Oc3c(C=[N+]12)cccc3)cc6'                                                                                                                     
+YOK SMILES_CANONICAL CACTVS               3.341 'OC(=O)CCc1ccc2c(c1)[N+]3=Cc4ccccc4O[Fe]35Oc6ccccc6C=[N+]25'                                                                                                                       
+YOK SMILES           CACTVS               3.341 'OC(=O)CCc1ccc2c(c1)[N+]3=Cc4ccccc4O[Fe]35Oc6ccccc6C=[N+]25'                                                                                                                       
+YOK SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'c1ccc2c(c1)C=[N+]3c4ccc(cc4[N+]5=Cc6ccccc6O[Fe@]35O2)CCC(=O)O'                                                                                                                    
+YOK SMILES           'OpenEye OEToolkits' 1.5.0 'c1ccc2c(c1)C=[N+]3c4ccc(cc4[N+]5=Cc6ccccc6O[Fe]35O2)CCC(=O)O'                                                                                                                     
+YOK InChI            InChI                1.03  'InChI=1S/C23H20N2O4.Fe/c26-21-7-3-1-5-17(21)14-24-19-11-9-16(10-12-23(28)29)13-20(19)25-15-18-6-2-4-8-22(18)27;/h1-9,11,13-15,26-27H,10,12H2,(H,28,29);/q;+4/p-2/b24-14+,25-15+;' 
+YOK InChIKey         InChI                1.03  WYZUQFGBWINJOI-KVUHSHOZSA-L                                                                                                                                                        
+# 
+_pdbx_chem_comp_identifier.comp_id           YOK 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   10.04 
+_pdbx_chem_comp_identifier.identifier        '{3-[3,4-bis({[2-(hydroxy-kappaO)phenyl]methylidene}amino-kappaN)phenyl]propanoato(2-)}iron(2+)' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      YOK 
+_pdbx_chem_comp_synonyms.name         'SALOPHEN-10-PROPIONATE IRON CHELATE' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   YOK 
+_pdbx_chem_comp_atom_coordination.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_generic          octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             OCT 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   1WZD 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   YOK 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Fe,N,N,O,O,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   1WZD 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 YOK GLU None 'Metal coordination' 'Any position' FE OE2 ? ? 1WZD 'Amino-acid side chain' 
+2 YOK HIS None 'Metal coordination' 'Any position' FE NE2 ? ? 1WZD 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YOK 'Create component'   2005-03-09 RCSB ?   ?                                                                                                                               
+YOK 'Modify descriptor'  2011-06-04 RCSB ?   ?                                                                                                                               
+YOK 'Modify synonyms'    2020-06-05 PDBE JMB ?                                                                                                                               
+YOK 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

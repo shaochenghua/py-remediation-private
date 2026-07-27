@@ -1,0 +1,221 @@
+data_ADW
+# 
+_chem_comp.id                                    ADW 
+_chem_comp.name                                  "ADENOSINE-5'-DITUNGSTATE" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C10 H15 N5 O10 W2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        732.934 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ADW 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1KPE 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ADW WB     WB   W ?  1 N N N N N N 43.619 31.959 48.997 -1.557 -0.243 3.984  WB     ADW 1  
+ADW O1B    O1B  O -2 1 N N N N N N 44.336 33.058 50.086 -3.015 -1.146 3.545  O1B    ADW 2  
+ADW O2B    O2B  O -1 1 N N N N N N 44.094 32.352 47.396 -0.540 -1.241 5.033  O2B    ADW 3  
+ADW O3B    O3B  O -1 1 N N N N N N 44.162 30.390 49.396 -2.015 1.237  4.840  O3B    ADW 4  
+ADW WA     WA   W ?  1 N N N N N N 40.074 32.831 50.072 0.857  0.621  1.498  WA     ADW 5  
+ADW O1A    O1A  O -2 1 N N N N N N 39.055 31.672 49.388 0.539  2.446  1.821  O1A    ADW 6  
+ADW O2A    O2A  O -1 1 N N N N N N 40.311 34.331 49.290 1.967  -0.367 2.672  O2A    ADW 7  
+ADW O3A    O3A  O -2 1 N N N N N N 41.813 32.080 49.173 -0.661 0.175  2.516  O3A    ADW 8  
+ADW "O5'"  O5*  O -1 1 N N N N N N 40.753 32.491 51.626 0.102  -0.214 -0.016 "O5'"  ADW 9  
+ADW "C5'"  C5*  C 0  1 N N N N N N 40.728 31.478 52.472 1.117  -0.365 -1.014 "C5'"  ADW 10 
+ADW "C4'"  C4*  C 0  1 N N R N N N 41.263 32.398 53.627 0.686  -1.385 -1.994 "C4'"  ADW 11 
+ADW "O4'"  O4*  O 0  1 N N N N N N 40.750 31.470 54.661 -0.459 -0.857 -2.715 "O4'"  ADW 12 
+ADW "C3'"  C3*  C 0  1 N N S N N N 42.833 32.154 53.505 1.677  -1.801 -3.084 "C3'"  ADW 13 
+ADW "O3'"  O3*  O 0  1 N N N N N N 43.622 33.330 53.806 2.492  -2.862 -2.597 "O3'"  ADW 14 
+ADW "C2'"  C2*  C 0  1 N N R N N N 43.083 31.004 54.568 0.761  -2.217 -4.246 "C2'"  ADW 15 
+ADW "O2'"  O2*  O 0  1 N N N N N N 44.327 31.056 55.278 0.359  -3.572 -4.173 "O2'"  ADW 16 
+ADW "C1'"  C1*  C 0  1 N N R N N N 41.885 31.191 55.548 -0.435 -1.273 -4.078 "C1'"  ADW 17 
+ADW N9     N9   N 0  1 Y N N N N N 41.475 30.059 56.430 -0.369 -0.090 -4.940 N9     ADW 18 
+ADW C8     C8   C 0  1 Y N N N N N 41.142 28.774 56.039 0.177  1.140  -4.668 C8     ADW 19 
+ADW N7     N7   N 0  1 Y N N N N N 40.788 27.954 57.026 0.077  1.993  -5.658 N7     ADW 20 
+ADW C5     C5   C 0  1 Y N N N N N 40.899 28.820 58.156 -0.577 1.277  -6.651 C5     ADW 21 
+ADW C6     C6   C 0  1 Y N N N N N 40.710 28.587 59.610 -0.980 1.629  -7.953 C6     ADW 22 
+ADW N6     N6   N 0  1 N N N N N N 40.501 27.345 60.086 -0.774 2.830  -8.494 N6     ADW 23 
+ADW N1     N1   N 0  1 Y N N N N N 40.765 29.704 60.375 -1.611 0.679  -8.687 N1     ADW 24 
+ADW C2     C2   C 0  1 Y N N N N N 41.244 30.893 59.950 -1.814 -0.524 -8.139 C2     ADW 25 
+ADW N3     N3   N 0  1 Y N N N N N 41.333 31.232 58.636 -1.481 -0.964 -6.930 N3     ADW 26 
+ADW C4     C4   C 0  1 Y N N N N N 41.237 30.110 57.798 -0.857 -0.006 -6.222 C4     ADW 27 
+ADW HOB2   2HOB H 0  0 N N N N N N 43.694 31.739 46.789 -1.042 -1.745 5.527  HOB2   ADW 28 
+ADW HOB3   3HOB H 0  0 N N N N N N 43.762 29.777 48.789 -2.878 1.284  4.894  HOB3   ADW 29 
+ADW HOA2   2HOA H 0  0 N N N N N N 40.884 34.983 49.674 1.483  -0.772 3.264  HOA2   ADW 30 
+ADW "H5'1" 1H5* H 0  0 N N N N N N 39.782 30.904 52.617 1.964  -0.648 -0.584 "H5'1" ADW 31 
+ADW "H5'2" 2H5* H 0  0 N N N N N N 41.270 30.536 52.221 1.264  0.498  -1.476 "H5'2" ADW 32 
+ADW "H4'"  H4*  H 0  1 N N N N N N 41.025 33.483 53.717 0.406  -2.180 -1.478 "H4'"  ADW 33 
+ADW "H3'"  H3*  H 0  1 N N N N N N 43.140 31.892 52.465 2.250  -1.038 -3.360 "H3'"  ADW 34 
+ADW "HO3'" *HO3 H 0  0 N N N N N N 44.558 33.184 53.733 3.117  -3.027 -3.137 "HO3'" ADW 35 
+ADW "H2'"  H2*  H 0  1 N N N N N N 43.148 30.014 54.058 1.210  -2.037 -5.111 "H2'"  ADW 36 
+ADW "HO2'" *HO2 H 0  0 N N N N N N 44.476 30.367 55.914 -0.014 -3.810 -4.890 "HO2'" ADW 37 
+ADW "H1'"  H1*  H 0  1 N N N N N N 42.202 31.972 56.277 -1.290 -1.783 -4.279 "H1'"  ADW 38 
+ADW H8     H8   H 0  1 N N N N N N 41.157 28.421 54.994 0.584  1.349  -3.845 H8     ADW 39 
+ADW HN61   1HN6 H 0  0 N N N N N N 40.371 27.184 61.085 -1.045 3.001  -9.314 HN61   ADW 40 
+ADW HN62   2HN6 H 0  0 N N N N N N 41.263 26.748 59.764 -0.364 3.457  -8.029 HN62   ADW 41 
+ADW H2     H2   H 0  1 N N N N N N 41.577 31.619 60.709 -2.259 -1.151 -8.691 H2     ADW 42 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+ADW WB    O1B    DOUB N N 1  Y N 
+ADW WB    O2B    SING N N 2  Y N 
+ADW WB    O3B    SING N N 3  Y N 
+ADW WB    O3A    SING N N 4  Y N 
+ADW O2B   HOB2   SING N N 5  N N 
+ADW O3B   HOB3   SING N N 6  N N 
+ADW WA    O1A    DOUB N N 7  Y N 
+ADW WA    O2A    SING N N 8  Y N 
+ADW WA    O3A    SING N N 9  Y N 
+ADW WA    "O5'"  SING N N 10 Y N 
+ADW O2A   HOA2   SING N N 11 N N 
+ADW "O5'" "C5'"  SING N N 12 N N 
+ADW "C5'" "C4'"  SING N N 13 N N 
+ADW "C5'" "H5'1" SING N N 14 N N 
+ADW "C5'" "H5'2" SING N N 15 N N 
+ADW "C4'" "O4'"  SING N N 16 N N 
+ADW "C4'" "C3'"  SING N N 17 N N 
+ADW "C4'" "H4'"  SING N N 18 N N 
+ADW "O4'" "C1'"  SING N N 19 N N 
+ADW "C3'" "O3'"  SING N N 20 N N 
+ADW "C3'" "C2'"  SING N N 21 N N 
+ADW "C3'" "H3'"  SING N N 22 N N 
+ADW "O3'" "HO3'" SING N N 23 N N 
+ADW "C2'" "O2'"  SING N N 24 N N 
+ADW "C2'" "C1'"  SING N N 25 N N 
+ADW "C2'" "H2'"  SING N N 26 N N 
+ADW "O2'" "HO2'" SING N N 27 N N 
+ADW "C1'" N9     SING N N 28 N N 
+ADW "C1'" "H1'"  SING N N 29 N N 
+ADW N9    C8     SING Y N 30 N N 
+ADW N9    C4     SING Y N 31 N N 
+ADW C8    N7     DOUB Y N 32 N N 
+ADW C8    H8     SING N N 33 N N 
+ADW N7    C5     SING Y N 34 N N 
+ADW C5    C6     SING Y N 35 N N 
+ADW C5    C4     DOUB Y N 36 N N 
+ADW C6    N6     SING N N 37 N N 
+ADW C6    N1     DOUB Y N 38 N N 
+ADW N6    HN61   SING N N 39 N N 
+ADW N6    HN62   SING N N 40 N N 
+ADW N1    C2     SING Y N 41 N N 
+ADW C2    N3     DOUB Y N 42 N N 
+ADW C2    H2     SING N N 43 N N 
+ADW N3    C4     SING Y N 44 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ADW SMILES_CANONICAL CACTVS               3.341 'Nc1ncnc2n(cnc12)[C@@H]3O[C@H](CO[W](O)(=O)O[W](O)(O)=O)[C@@H](O)[C@H]3O'                                                                                                                               
+ADW SMILES           CACTVS               3.341 'Nc1ncnc2n(cnc12)[CH]3O[CH](CO[W](O)(=O)O[W](O)(O)=O)[CH](O)[CH]3O'                                                                                                                                     
+ADW SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[W@@](=O)(O)O[W](=O)(O)O)O)O)N'                                                                                                                       
+ADW SMILES           'OpenEye OEToolkits' 1.5.0 'c1nc(c2c(n1)n(cn2)C3C(C(C(O3)CO[W](=O)(O)O[W](=O)(O)O)O)O)N'                                                                                                                                           
+ADW InChI            InChI                1.03  'InChI=1S/C10H12N5O4.3H2O.3O.2W/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(18)6(17)4(1-16)19-10;;;;;;;;/h2-4,6-7,10,17-18H,1H2,(H2,11,12,13);3*1H2;;;;;/q-1;;;;;;;2*+2/p-3/t4-,6-,7-,10-;;;;;;;;/m1......../s1' 
+ADW InChIKey         InChI                1.03  OIACDJFRUAAXOT-FXLVZJRTSA-K                                                                                                                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           ADW 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   1.5.0 
+_pdbx_chem_comp_identifier.identifier        '[[(2R,3S,4R,5R)-5-(6-aminopurin-9-yl)-3,4-dihydroxy-oxolan-2-yl]methoxy-hydroxy-oxo-tungstenio]oxy-dihydroxy-oxo-tungsten' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 ADW WA 5 'trigonal bipyramid' 'trigonal bipyramidal' TBP FindGeo    1KPE 
+1 ADW WA 5 trigonal-bipyramid   'trigonal bipyramidal' TBP MetalCoord 1KPE 
+2 ADW WB 4 tetrahedron          tetrahedral            TET FindGeo    1KPE 
+2 ADW WB 4 tetrahedral          tetrahedral            TET MetalCoord 1KPE 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 ADW WA '@TBP{W,O,O,O,N,O}' MetalCoord 1KPE 
+2 2 ADW WB '@TET{W,O,O,O,O}'   MetalCoord 1KPE 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 ADW HIS None 'Metal coordination' 'Any position' WA NE2 ? ? 1KPE 'Amino-acid side chain' 
+2 ADW SER None 'Metal coordination' 'Any position' WB OG  ? ? 1KPE 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ADW 'Create component'   1999-07-08 RCSB ?  ?                                                                                                                               
+ADW 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+ADW 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

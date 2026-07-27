@@ -1,0 +1,255 @@
+data_SMU
+# 
+_chem_comp.id                                    SMU 
+_chem_comp.name                                  '[5,15-diphenylporphyrinato(2-)-kappa~4~N~21~,N~22~,N~23~,N~24~]manganese' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C32 H20 Mn N4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2020-08-13 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        515.466 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     SMU 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7JRQ 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+SMU C1  C1  C  0  1 Y N N N N N 6.473 -20.015 12.388 1.185  2.829  0.460  C1  SMU 1  
+SMU C10 C2  C  0  1 N N N N N N 5.612 -14.209 9.863  0.130  -3.217 1.370  C10 SMU 2  
+SMU C11 C3  C  0  1 N N N N N N 5.444 -15.124 8.799  -1.152 -2.691 1.045  C11 SMU 3  
+SMU C12 C4  C  0  1 N N N N N N 5.044 -14.721 7.473  -2.283 -3.442 1.020  C12 SMU 4  
+SMU C13 C5  C  0  1 N N N N N N 5.000 -15.849 6.723  -3.296 -2.640 0.677  C13 SMU 5  
+SMU C14 C6  C  0  1 N N N N N N 5.365 -16.959 7.594  -2.801 -1.345 0.520  C14 SMU 6  
+SMU C15 C7  C  0  1 N N N N N N 5.449 -18.339 7.206  -3.488 -0.144 0.142  C15 SMU 7  
+SMU C16 C8  C  0  1 N N N N N N 5.682 -19.397 8.102  -2.887 1.151  0.245  C16 SMU 8  
+SMU C17 C9  C  0  1 N N N N N N 5.741 -20.816 7.738  -3.515 2.398  0.301  C17 SMU 9  
+SMU C18 C10 C  0  1 N N N N N N 5.969 -21.513 8.896  -2.569 3.339  0.390  C18 SMU 10 
+SMU C19 C11 C  0  1 N N N N N N 6.058 -20.548 9.953  -1.362 2.714  0.388  C19 SMU 11 
+SMU C2  C12 C  0  1 Y N N N N N 6.658 -20.375 13.780 2.323  3.559  0.334  C2  SMU 12 
+SMU C20 C13 C  0  1 N N N N N N 6.298 -20.895 11.299 -0.118 3.399  0.456  C20 SMU 13 
+SMU C21 C14 C  0  1 Y N N N N N 7.138 -16.396 15.284 4.988  0.111  0.055  C21 SMU 14 
+SMU C22 C15 C  0  1 Y N N N N N 8.409 -16.597 15.790 5.373  -0.821 -0.909 C22 SMU 15 
+SMU C23 C16 C  0  1 Y N N N N N 8.751 -16.257 17.094 6.689  -0.904 -1.335 C23 SMU 16 
+SMU C24 C17 C  0  1 Y N N N N N 7.797 -15.706 17.895 7.657  -0.126 -0.748 C24 SMU 17 
+SMU C25 C18 C  0  1 Y N N N N N 6.508 -15.489 17.415 7.313  0.749  0.252  C25 SMU 18 
+SMU C26 C19 C  0  1 Y N N N N N 6.163 -15.828 16.105 5.998  0.840  0.678  C26 SMU 19 
+SMU C27 C20 C  0  1 Y N N N N N 5.253 -18.651 5.765  -4.964 -0.149 -0.185 C27 SMU 20 
+SMU C28 C21 C  0  1 Y N N N N N 6.226 -18.356 4.805  -5.899 -0.791 0.623  C28 SMU 21 
+SMU C29 C22 C  0  1 Y N N N N N 6.042 -18.640 3.428  -7.242 -0.810 0.285  C29 SMU 22 
+SMU C3  C23 C  0  1 Y N N N N N 6.789 -19.230 14.492 3.357  2.711  0.353  C3  SMU 23 
+SMU C30 C24 C  0  1 Y N N N N N 4.876 -19.239 3.036  -7.666 -0.252 -0.897 C30 SMU 24 
+SMU C31 C25 C  0  1 Y N N N N N 3.898 -19.550 3.968  -6.755 0.339  -1.737 C31 SMU 25 
+SMU C32 C26 C  0  1 Y N N N N N 4.095 -19.253 5.315  -5.411 0.364  -1.402 C32 SMU 26 
+SMU C4  C27 C  0  1 Y N N N N N 6.689 -18.133 13.531 2.859  1.415  0.478  C4  SMU 27 
+SMU C5  C28 C  0  1 N N N N N N 6.777 -16.758 13.858 3.564  0.173  0.556  C5  SMU 28 
+SMU C6  C29 C  0  1 N N N N N N 6.534 -15.697 12.985 2.922  -1.058 0.869  C6  SMU 29 
+SMU C7  C30 C  0  1 N N N N N N 6.670 -14.280 13.298 3.530  -2.208 1.364  C7  SMU 30 
+SMU C8  C31 C  0  1 N N N N N N 6.347 -13.581 12.208 2.579  -3.125 1.577  C8  SMU 31 
+SMU C9  C32 C  0  1 N N N N N N 6.012 -14.537 11.170 1.382  -2.552 1.275  C9  SMU 32 
+SMU N1  N1  N  -1 1 Y N N N N N 6.498 -18.654 12.266 1.479  1.501  0.534  N1  SMU 33 
+SMU N2  N2  N  0  1 N N R N N N 6.138 -15.804 11.682 1.563  -1.267 0.863  N2  SMU 34 
+SMU N3  N3  N  -1 1 N N R N N N 5.628 -16.475 8.851  -1.436 -1.394 0.735  N3  SMU 35 
+SMU N4  N4  N  0  1 N N S N N N 5.884 -19.285 9.444  -1.527 1.365  0.303  N4  SMU 36 
+SMU MN1 MN1 MN ?  0 N N S N N N 6.166 -17.494 10.531 0.026  0.039  0.498  MN1 SMU 37 
+SMU H1  H1  H  0  1 N N N N N N 5.416 -13.168 9.654  0.152  -4.111 1.685  H1  SMU 38 
+SMU H2  H2  H  0  1 N N N N N N 4.823 -13.717 7.143  -2.349 -4.367 1.190  H2  SMU 39 
+SMU H3  H3  H  0  1 N N N N N N 4.743 -15.913 5.676  -4.194 -2.906 0.584  H3  SMU 40 
+SMU H4  H4  H  0  1 N N N N N N 5.627 -21.232 6.748  -4.445 2.553  0.290  H4  SMU 41 
+SMU H5  H5  H  0  1 N N N N N N 6.064 -22.584 8.994  -2.723 4.268  0.443  H5  SMU 42 
+SMU H6  H6  H  0  1 N N N N N N 6.686 -21.378 14.179 2.386  4.497  0.255  H6  SMU 43 
+SMU H7  H7  H  0  1 N N N N N N 6.354 -21.951 11.520 -0.162 4.345  0.506  H7  SMU 44 
+SMU H8  H8  H  0  1 N N N N N N 9.162 -17.033 15.150 4.718  -1.346 -1.335 H8  SMU 45 
+SMU H9  H9  H  0  1 N N N N N N 9.752 -16.426 17.464 6.922  -1.506 -2.022 H9  SMU 46 
+SMU H10 H10 H  0  1 N N N N N N 8.042 -15.435 18.911 8.555  -0.194 -1.031 H10 SMU 47 
+SMU H11 H11 H  0  1 N N N N N N 5.764 -15.052 18.065 7.975  1.284  0.657  H11 SMU 48 
+SMU H12 H12 H  0  1 N N N N N N 5.163 -15.654 15.735 5.775  1.454  1.356  H12 SMU 49 
+SMU H13 H13 H  0  1 N N N N N N 7.150 -17.896 5.123  -5.626 -1.161 1.445  H13 SMU 50 
+SMU H14 H14 H  0  1 N N N N N N 6.805 -18.389 2.705  -7.866 -1.216 0.863  H14 SMU 51 
+SMU H15 H15 H  0  1 N N N N N N 6.938 -19.145 15.558 4.264  2.953  0.291  H15 SMU 52 
+SMU H16 H16 H  0  1 N N N N N N 4.716 -19.471 1.993  -8.581 -0.276 -1.131 H16 SMU 53 
+SMU H17 H17 H  0  1 N N N N N N 2.981 -20.024 3.649  -7.043 0.722  -2.549 H17 SMU 54 
+SMU H18 H18 H  0  1 N N N N N N 3.321 -19.500 6.026  -4.798 0.783  -1.981 H18 SMU 55 
+SMU H19 H19 H  0  1 N N N N N N 6.979 -13.867 14.247 4.457  -2.331 1.487  H19 SMU 56 
+SMU H20 H20 H  0  1 N N N N N N 6.337 -12.505 12.116 2.722  -4.002 1.891  H20 SMU 57 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+SMU C30 C29 DOUB Y N 1  N N 
+SMU C30 C31 SING Y N 2  N N 
+SMU C29 C28 SING Y N 3  N N 
+SMU C31 C32 DOUB Y N 4  N N 
+SMU C28 C27 DOUB Y N 5  N N 
+SMU C32 C27 SING Y N 6  N N 
+SMU C27 C15 SING N N 7  N N 
+SMU C13 C12 DOUB N N 8  N N 
+SMU C13 C14 SING N N 9  N N 
+SMU C15 C14 DOUB N N 10 N N 
+SMU C15 C16 SING N N 11 N N 
+SMU C12 C11 SING N N 12 N N 
+SMU C14 N3  SING N N 13 N N 
+SMU C17 C16 SING N N 14 N N 
+SMU C17 C18 DOUB N N 15 N N 
+SMU C16 N4  DOUB N N 16 N N 
+SMU C11 N3  SING N N 17 N N 
+SMU C11 C10 DOUB N N 18 N N 
+SMU N3  MN1 SING N N 19 Y N 
+SMU C18 C19 SING N N 20 N N 
+SMU N4  C19 SING N N 21 N N 
+SMU N4  MN1 SING N N 22 Y N 
+SMU C10 C9  SING N N 23 N N 
+SMU C19 C20 DOUB N N 24 N N 
+SMU MN1 N2  SING N N 25 Y N 
+SMU MN1 N1  SING N N 26 Y N 
+SMU C9  N2  DOUB N N 27 N N 
+SMU C9  C8  SING N N 28 N N 
+SMU C20 C1  SING N N 29 N N 
+SMU N2  C6  SING N N 30 N N 
+SMU C8  C7  DOUB N N 31 N N 
+SMU N1  C1  SING Y N 32 N N 
+SMU N1  C4  SING Y N 33 N N 
+SMU C1  C2  DOUB Y N 34 N N 
+SMU C6  C7  SING N N 35 N N 
+SMU C6  C5  DOUB N N 36 N N 
+SMU C4  C5  SING N N 37 N N 
+SMU C4  C3  DOUB Y N 38 N N 
+SMU C2  C3  SING Y N 39 N N 
+SMU C5  C21 SING N N 40 N N 
+SMU C21 C22 DOUB Y N 41 N N 
+SMU C21 C26 SING Y N 42 N N 
+SMU C22 C23 SING Y N 43 N N 
+SMU C26 C25 DOUB Y N 44 N N 
+SMU C23 C24 DOUB Y N 45 N N 
+SMU C25 C24 SING Y N 46 N N 
+SMU C10 H1  SING N N 47 N N 
+SMU C12 H2  SING N N 48 N N 
+SMU C13 H3  SING N N 49 N N 
+SMU C17 H4  SING N N 50 N N 
+SMU C18 H5  SING N N 51 N N 
+SMU C2  H6  SING N N 52 N N 
+SMU C20 H7  SING N N 53 N N 
+SMU C22 H8  SING N N 54 N N 
+SMU C23 H9  SING N N 55 N N 
+SMU C24 H10 SING N N 56 N N 
+SMU C25 H11 SING N N 57 N N 
+SMU C26 H12 SING N N 58 N N 
+SMU C28 H13 SING N N 59 N N 
+SMU C29 H14 SING N N 60 N N 
+SMU C3  H15 SING N N 61 N N 
+SMU C30 H16 SING N N 62 N N 
+SMU C31 H17 SING N N 63 N N 
+SMU C32 H18 SING N N 64 N N 
+SMU C7  H19 SING N N 65 N N 
+SMU C8  H20 SING N N 66 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+SMU SMILES           ACDLabs              12.01 'c45ccc6C(c1ccccc1)=C7C=CC=8C=C2N9C(C=C2)=C(C3=[N+](C(C=C3)=C4)[Mn]9(n56)[N+]7=8)c%10ccccc%10'                                                                                                                           
+SMU InChI            InChI                1.03  'InChI=1S/C32H20N4.Mn/c1-3-7-21(8-4-1)31-27-15-11-23(33-27)19-25-13-17-29(35-25)32(22-9-5-2-6-10-22)30-18-14-26(36-30)20-24-12-16-28(31)34-24;/h1-20H;/q-2;+4/b23-19-,24-20-,25-19-,26-20-,31-27-,31-28-,32-29-,32-30-;' 
+SMU InChIKey         InChI                1.03  DJKZAHBUCCSCPB-RIEOGESVSA-N                                                                                                                                                                                              
+SMU SMILES_CANONICAL CACTVS               3.385 'c1ccc(cc1)C2=C3C=CC4=[N@+]3[Mn@@]56n7c(ccc27)C=C8C=CC(=[N@+]58)C(=C9C=CC(=C4)[N@@]69)c%10ccccc%10'                                                                                                                      
+SMU SMILES           CACTVS               3.385 'c1ccc(cc1)C2=C3C=CC4=[N+]3[Mn]56n7c(ccc27)C=C8C=CC(=[N+]58)C(=C9C=CC(=C4)[N]69)c%10ccccc%10'                                                                                                                            
+SMU SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'c1ccc(cc1)c2c3ccc4n3[Mn]56n7c(ccc7c(c8[n+]5c(c4)C=C8)c9ccccc9)cc1[n+]6c2C=C1'                                                                                                                                           
+SMU SMILES           'OpenEye OEToolkits' 2.0.7 'c1ccc(cc1)c2c3ccc4n3[Mn]56n7c(ccc7c(c8[n+]5c(c4)C=C8)c9ccccc9)cc1[n+]6c2C=C1'                                                                                                                                           
+# 
+_pdbx_chem_comp_identifier.comp_id           SMU 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '[5,15-diphenylporphyrinato(2-)-kappa~4~N~21~,N~22~,N~23~,N~24~]manganese(2+)' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 SMU MN1 6 octahedron       octahedral         OCT FindGeo    7JRQ 
+1 SMU MN1 6 octahedral       octahedral         OCT MetalCoord 7JRQ 
+2 SMU MN1 5 'square pyramid' 'square pyramidal' SPY FindGeo    7JRQ 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   SMU 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   MN1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Mn,N,N,N,N,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7JRQ 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 SMU GLU None 'Metal coordination' 'Any position' MN1 OE1 ? ? 7JRQ 'Amino-acid side chain' 
+2 SMU HIS None 'Metal coordination' 'Any position' MN1 NE2 ? ? 7JRQ 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+SMU 'Create component'   2020-08-13 RCSB MRS ?                                                                                                                               
+SMU 'Initial release'    2021-01-13 RCSB ?   ?                                                                                                                               
+SMU 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

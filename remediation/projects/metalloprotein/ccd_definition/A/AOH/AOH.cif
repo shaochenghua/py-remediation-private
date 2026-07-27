@@ -1,0 +1,357 @@
+data_AOH
+# 
+_chem_comp.id                                    AOH 
+_chem_comp.name                                  '8(1)-OH-Chlorophyll aF' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C50 H60 Mg N4 O6' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2017-08-11 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        837.340 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     AOH 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5V8K 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+AOH C1   C1  C  0  1 N N N N N N 143.988 75.039 -15.555 3.675   -0.555 -2.309 C1   AOH 1   
+AOH C2   C2  C  0  1 N N N N N N 144.208 75.895 -14.337 4.964   -1.270 -2.048 C2   AOH 2   
+AOH C3   C3  C  0  1 N N N N N N 143.666 77.094 -14.168 6.085   -1.297 -2.785 C3   AOH 3   
+AOH C4   C4  C  0  1 N N N N N N 142.798 77.705 -15.194 6.299   -0.640 -4.133 C4   AOH 4   
+AOH C5   C5  C  0  1 N N N N N N 144.013 77.857 -12.925 7.291   -2.053 -2.252 C5   AOH 5   
+AOH C6   C6  C  0  1 N N N N N N 145.161 78.828 -13.175 8.050   -1.387 -1.080 C6   AOH 6   
+AOH C7   C7  C  0  1 N N N N N N 145.184 79.719 -11.954 8.722   -0.069 -1.386 C7   AOH 7   
+AOH C8   C8  C  0  1 N N N N N N 146.057 80.711 -11.820 9.494   0.717  -0.613 C8   AOH 8   
+AOH C9   C9  C  0  1 N N N N N N 147.094 80.910 -12.885 9.917   0.404  0.808  C9   AOH 9   
+AOH C10  C10 C  0  1 N N N N N N 146.072 81.513 -10.543 9.995   2.050  -1.140 C10  AOH 10  
+AOH C11  C11 C  0  1 N N N N N N 145.114 82.663 -10.342 11.159  1.963  -2.149 C11  AOH 11  
+AOH C15  C12 C  0  1 N N N N N N 143.998 85.195 -9.309  13.658  0.565  -3.550 C15  AOH 12  
+AOH C14  C13 C  0  1 N N N N N N 145.502 85.001 -7.213  14.793  0.747  -1.234 C14  AOH 13  
+AOH C13  C14 C  0  1 N N N N N N 145.044 84.450 -8.541  13.564  1.011  -2.093 C13  AOH 14  
+AOH C12  C15 C  0  1 N N N N N N 145.541 83.296 -9.026  12.498  1.603  -1.548 C12  AOH 15  
+AOH NB   N1  N  0  1 N N R N N N 139.683 76.030 -8.876  -4.866  2.244  1.884  NB   AOH 16  
+AOH ND   N2  N  0  1 N N S N N N 138.181 72.263 -9.117  -5.828  -1.285 0.021  ND   AOH 17  
+AOH C1A  C16 C  0  1 N N N N N N 140.610 72.453 -10.979 -2.691  -1.382 0.705  C1A  AOH 18  
+AOH C1B  C17 C  0  1 N N N N N N 140.805 76.512 -9.452  -3.645  2.656  2.314  C1B  AOH 19  
+AOH C1C  C18 C  0  1 Y N N N N N 137.180 75.817 -7.205  -7.863  2.215  1.074  C1C  AOH 20  
+AOH C1D  C19 C  0  1 N N N N N N 137.107 71.709 -8.537  -7.008  -1.737 -0.536 C1D  AOH 21  
+AOH C2A  C20 C  0  1 N N S N N N 141.629 72.464 -12.083 -1.204  -1.458 1.019  C2A  AOH 22  
+AOH C2B  C21 C  0  1 N N N N N N 141.086 77.818 -9.058  -3.727  3.969  2.709  C2B  AOH 23  
+AOH C2C  C22 C  0  1 Y N N N N N 135.969 75.844 -6.527  -9.215  2.245  0.802  C2C  AOH 24  
+AOH C2D  C23 C  0  1 N N N N N N 136.962 70.390 -8.927  -6.763  -2.966 -1.198 C2D  AOH 25  
+AOH C3A  C24 C  0  1 N N S N N N 142.331 73.762 -11.682 -1.061  -0.324 2.084  C3A  AOH 26  
+AOH C3B  C25 C  0  1 N N N N N N 140.036 78.151 -8.209  -5.025  4.366  2.533  C3B  AOH 27  
+AOH C3C  C26 C  0  1 Y N N N N N 135.457 74.564 -6.607  -9.560  1.039  0.200  C3C  AOH 28  
+AOH C3D  C27 C  0  1 N N N N N N 138.011 70.140 -9.806  -5.391  -3.257 -0.998 C3D  AOH 29  
+AOH C4A  C28 C  0  1 N N N N N N 141.422 74.437 -10.687 -2.342  0.471  1.853  C4A  AOH 30  
+AOH C4B  C29 C  0  1 N N N N N N 139.185 77.049 -8.147  -5.720  3.284  2.022  C4B  AOH 31  
+AOH C4C  C30 C  0  1 Y N N N N N 136.417 73.851 -7.344  -8.373  0.295  0.113  C4C  AOH 32  
+AOH C4D  C31 C  0  1 N N N N N N 138.736 71.322 -9.944  -4.862  -2.216 -0.255 C4D  AOH 33  
+AOH CAA  C32 C  0  1 N N N N N N 140.972 72.439 -13.455 -0.283  -1.317 -0.214 CAA  AOH 34  
+AOH CAB  C33 C  0  1 N N N N N N 140.050 79.458 -7.574  -5.591  5.733  2.831  CAB  AOH 35  
+AOH CAC  C34 C  0  1 N N S N N N 134.154 74.155 -6.070  -10.940 0.625  -0.261 CAC  AOH 36  
+AOH CAD  C35 C  0  1 N N N N N N 138.573 69.224 -10.837 -4.315  -4.213 -1.281 CAD  AOH 37  
+AOH CBA  C36 C  0  1 N N N N N N 141.982 72.053 -14.537 1.026   -2.106 -0.141 CBA  AOH 38  
+AOH CBB  C37 C  0  1 N N N N N N 139.381 79.843 -6.528  -5.593  6.646  1.613  CBB  AOH 39  
+AOH CBC  C38 C  0  1 N N N N N N 134.177 72.922 -5.227  -11.584 -0.367 0.681  CBC  AOH 40  
+AOH CBD  C39 C  0  1 N N R N N N 139.768 69.883 -11.446 -3.042  -3.697 -0.502 CBD  AOH 41  
+AOH CED  C40 C  0  1 N N N N N N 142.935 68.405 -9.795  -0.999  -6.133 1.462  CED  AOH 42  
+AOH CGA  C41 C  0  1 N N N N N N 142.457 73.212 -15.362 1.872   -1.988 -1.372 CGA  AOH 43  
+AOH CGD  C42 C  0  1 N N N N N N 141.007 69.061 -11.197 -2.718  -4.691 0.601  CGD  AOH 44  
+AOH CHA  C43 C  0  1 N N N N N N 139.817 71.214 -10.820 -3.455  -2.335 0.039  CHA  AOH 45  
+AOH CHB  C44 C  0  1 N N N N N N 141.657 75.714 -10.372 -2.488  1.787  2.319  CHB  AOH 46  
+AOH CHC  C45 C  0  1 N N N N N N 137.990 77.020 -7.319  -7.082  3.224  1.676  CHC  AOH 47  
+AOH CHD  C46 C  0  1 N N N N N N 136.201 72.445 -7.632  -8.189  -1.002 -0.426 CHD  AOH 48  
+AOH CMA  C47 C  0  1 N N N N N N 143.696 73.526 -11.048 -0.923  -0.843 3.520  CMA  AOH 49  
+AOH CMB  C48 C  0  1 N N N N N N 142.256 78.698 -9.435  -2.607  4.820  3.249  CMB  AOH 50  
+AOH CMC  C49 C  0  1 N N N N N N 135.320 77.028 -5.868  -10.180 3.363  1.110  CMC  AOH 51  
+AOH CMD  C50 C  0  1 N N N N N N 135.877 69.478 -8.429  -7.716  -3.835 -1.951 CMD  AOH 52  
+AOH NA   N3  N  -1 1 N N R N N N 140.484 73.571 -10.269 -3.285  -0.225 1.183  NA   AOH 53  
+AOH NC   N4  N  -1 1 Y N N N N N 137.479 74.601 -7.679  -7.349  1.025  0.660  NC   AOH 54  
+AOH O1   O1  O  0  1 N N N N N N 133.216 73.921 -7.150  -10.861 0.132  -1.592 O1   AOH 55  
+AOH O1A  O2  O  0  1 N N N N N N 141.683 74.050 -15.807 1.834   -2.753 -2.310 O1A  AOH 56  
+AOH O1D  O3  O  0  1 N N N N N N 141.474 68.332 -12.055 -3.491  -4.987 1.474  O1D  AOH 57  
+AOH O2A  O4  O  0  1 N N N N N N 143.732 73.723 -15.078 2.693   -0.914 -1.300 O2A  AOH 58  
+AOH O2D  O5  O  0  1 N N N N N N 141.688 69.124 -9.926  -1.471  -5.180 0.474  O2D  AOH 59  
+AOH OBD  O6  O  0  1 N N N N N N 138.244 67.987 -10.808 -4.317  -5.236 -1.950 OBD  AOH 60  
+AOH MG   MG1 MG 2  0 N N N N N N 139.104 74.056 -8.846  -5.387  0.334  1.215  MG   AOH 61  
+AOH H12  H1  H  0  1 N N N N N N 143.127 75.410 -16.130 3.335   -0.792 -3.199 H12  AOH 62  
+AOH H11  H2  H  0  1 N N N N N N 144.885 75.045 -16.192 3.826   0.415  -2.282 H11  AOH 63  
+AOH H2   H3  H  0  1 N N N N N N 144.845 75.510 -13.554 4.971   -1.773 -1.248 H2   AOH 64  
+AOH H43  H4  H  0  1 N N N N N N 142.461 78.693 -14.849 5.488   -0.210 -4.436 H43  AOH 65  
+AOH H41  H5  H  0  1 N N N N N N 143.362 77.817 -16.132 6.560   -1.310 -4.784 H41  AOH 66  
+AOH H42  H6  H  0  1 N N N N N N 141.924 77.059 -15.367 7.001   0.025  -4.063 H42  AOH 67  
+AOH H52  H7  H  0  1 N N N N N N 143.130 78.423 -12.594 7.927   -2.199 -2.983 H52  AOH 68  
+AOH H51  H8  H  0  1 N N N N N N 144.309 77.147 -12.139 6.991   -2.938 -1.956 H51  AOH 69  
+AOH H61  H9  H  0  1 N N N N N N 146.112 78.285 -13.277 8.726   -2.014 -0.752 H61  AOH 70  
+AOH H62  H10 H  0  1 N N N N N N 144.977 79.420 -14.084 7.428   -1.257 -0.337 H62  AOH 71  
+AOH H71  H11 H  0  1 N N N N N N 144.467 79.543 -11.165 8.573   0.245  -2.272 H71  AOH 72  
+AOH H92  H12 H  0  1 N N N N N N 147.731 81.767 -12.621 9.598   -0.468 1.077  H92  AOH 73  
+AOH H91  H13 H  0  1 N N N N N N 147.713 80.004 -12.968 9.553   1.072  1.410  H91  AOH 74  
+AOH H93  H14 H  0  1 N N N N N N 146.598 81.104 -13.848 10.885  0.415  0.870  H93  AOH 75  
+AOH H101 H15 H  0  0 N N N N N N 145.886 80.803 -9.724  10.278  2.610  -0.387 H101 AOH 76  
+AOH H102 H16 H  0  0 N N N N N N 147.086 81.928 -10.445 9.247   2.511  -1.574 H102 AOH 77  
+AOH H112 H17 H  0  0 N N N N N N 145.198 83.387 -11.166 11.242  2.823  -2.609 H112 AOH 78  
+AOH H111 H18 H  0  0 N N N N N N 144.078 82.298 -10.279 10.927  1.308  -2.835 H111 AOH 79  
+AOH H151 H19 H  0  0 N N N N N N 143.781 84.662 -10.246 14.529  0.184  -3.742 H151 AOH 80  
+AOH H1   H20 H  0  1 N N N N N N 143.081 85.265 -8.706  13.512  1.326  -4.131 H1   AOH 81  
+AOH H5   H21 H  0  1 N N N N N N 144.363 86.207 -9.539  12.977  -0.102 -3.728 H5   AOH 82  
+AOH H141 H22 H  0  0 N N N N N N 146.268 84.337 -6.785  15.484  0.297  -1.743 H141 AOH 83  
+AOH H142 H23 H  0  0 N N N N N N 145.927 86.005 -7.360  14.546  0.191  -0.480 H142 AOH 84  
+AOH H143 H24 H  0  0 N N N N N N 144.645 85.063 -6.527  15.143  1.588  -0.904 H143 AOH 85  
+AOH H121 H25 H  0  0 N N N N N N 146.293 82.786 -8.442  12.587  1.856  -0.632 H121 AOH 86  
+AOH HAA2 H26 H  0  0 N N N N N N 140.153 71.705 -13.449 -0.068  -0.364 -0.349 HAA2 AOH 87  
+AOH HAA1 H27 H  0  0 N N N N N N 140.568 73.437 -13.679 -0.781  -1.618 -1.009 HAA1 AOH 88  
+AOH H6   H28 H  0  1 N N N N N N 141.104 79.629 -7.310  -5.070  6.160  3.549  H6   AOH 89  
+AOH H3   H29 H  0  1 N N N N N N 139.753 80.158 -8.369  -6.514  5.639  3.160  H3   AOH 90  
+AOH HAC  H30 H  0  1 N N N N N N 133.768 74.977 -5.450  -11.525 1.419  -0.287 HAC  AOH 91  
+AOH HBA2 H31 H  0  0 N N N N N N 142.854 71.594 -14.049 0.819   -3.054 0.007  HBA2 AOH 92  
+AOH HBA1 H32 H  0  0 N N N N N N 141.509 71.321 -15.208 1.544   -1.794 0.633  HBA1 AOH 93  
+AOH H4   H33 H  0  1 N N N N N N 139.619 80.894 -6.306  -5.969  7.513  1.855  H4   AOH 94  
+AOH HBB1 H34 H  0  0 N N N N N N 138.303 79.745 -6.726  -6.133  6.246  0.906  HBB1 AOH 95  
+AOH H7   H35 H  0  1 N N N N N N 139.655 79.216 -5.667  -4.680  6.766  1.293  H7   AOH 96  
+AOH HBC1 H36 H  0  0 N N N N N N 133.159 72.699 -4.874  -11.077 -1.187 0.681  HBC1 AOH 97  
+AOH HBC3 H37 H  0  0 N N N N N N 134.551 72.077 -5.824  -12.486 -0.547 0.390  HBC3 AOH 98  
+AOH HBC2 H38 H  0  0 N N N N N N 134.838 73.081 -4.362  -11.601 0.000  1.572  HBC2 AOH 99  
+AOH HBD  H39 H  0  1 N N N N N N 139.615 69.988 -12.530 -2.255  -3.591 -1.102 HBD  AOH 100 
+AOH HED3 H40 H  0  0 N N N N N N 143.334 68.545 -8.780  -1.021  -5.724 2.342  HED3 AOH 101 
+AOH HED1 H41 H  0  0 N N N N N N 142.761 67.334 -9.977  -0.089  -6.395 1.249  HED1 AOH 102 
+AOH HED2 H42 H  0  0 N N N N N N 143.658 68.789 -10.529 -1.573  -6.917 1.453  HED2 AOH 103 
+AOH HHB  H43 H  0  1 N N N N N N 142.518 76.195 -10.812 -1.716  2.169  2.705  HHB  AOH 104 
+AOH HHC2 H44 H  0  0 N N N N N N 137.698 77.908 -6.778  -7.561  4.009  1.895  HHC2 AOH 105 
+AOH HHD1 H45 H  0  0 N N N N N N 135.367 71.930 -7.179  -8.963  -1.449 -0.736 HHD1 AOH 106 
+AOH HMA3 H46 H  0  0 N N N N N N 144.149 74.492 -10.782 -0.840  -0.091 4.135  HMA3 AOH 107 
+AOH HMA2 H47 H  0  0 N N N N N N 143.578 72.915 -10.141 -0.129  -1.404 3.596  HMA2 AOH 108 
+AOH HMA1 H48 H  0  0 N N N N N N 144.346 73.000 -11.763 -1.711  -1.366 3.762  HMA1 AOH 109 
+AOH HMB3 H49 H  0  0 N N N N N N 142.156 79.674 -8.938  -2.706  5.736  2.942  HMB3 AOH 110 
+AOH HMB2 H50 H  0  0 N N N N N N 143.193 78.218 -9.116  -1.752  4.482  2.940  HMB2 AOH 111 
+AOH HMB1 H51 H  0  0 N N N N N N 142.270 78.842 -10.525 -2.626  4.804  4.220  HMB1 AOH 112 
+AOH HMC3 H52 H  0  0 N N N N N N 134.683 77.551 -6.597  -10.767 3.514  0.353  HMC3 AOH 113 
+AOH HMC1 H53 H  0  0 N N N N N N 134.705 76.686 -5.023  -9.700  4.184  1.293  HMC1 AOH 114 
+AOH HMC2 H54 H  0  0 N N N N N N 136.097 77.715 -5.501  -10.713 3.125  1.887  HMC2 AOH 115 
+AOH HMD1 H55 H  0  0 N N N N N N 135.988 68.487 -8.894  -7.234  -4.327 -2.637 HMD1 AOH 116 
+AOH HMD3 H56 H  0  0 N N N N N N 135.953 69.381 -7.336  -8.399  -3.284 -2.369 HMD3 AOH 117 
+AOH HMD2 H57 H  0  0 N N N N N N 134.895 69.898 -8.693  -8.137  -4.463 -1.340 HMD2 AOH 118 
+AOH H8   H58 H  0  1 N N N N N N 132.377 73.657 -6.790  -11.638 0.109  -1.950 H8   AOH 119 
+AOH H2A  H59 H  0  1 N N N N N N 142.319 71.614 -11.977 -1.031  -2.348 1.428  H2A  AOH 120 
+AOH H3A  H60 H  0  1 N N N N N N 142.446 74.402 -12.569 -0.268  0.255  1.929  H3A  AOH 121 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+AOH C1  C2   SING N N 1   N N 
+AOH C1  O2A  SING N N 2   N N 
+AOH C2  C3   DOUB N E 3   N N 
+AOH C3  C4   SING N N 4   N N 
+AOH C3  C5   SING N N 5   N N 
+AOH C5  C6   SING N N 6   N N 
+AOH C6  C7   SING N N 7   N N 
+AOH C7  C8   DOUB N E 8   N N 
+AOH C8  C9   SING N N 9   N N 
+AOH C8  C10  SING N N 10  N N 
+AOH C10 C11  SING N N 11  N N 
+AOH C11 C12  SING N N 12  N N 
+AOH C15 C13  SING N N 13  N N 
+AOH C14 C13  SING N N 14  N N 
+AOH C13 C12  DOUB N N 15  N N 
+AOH NB  C1B  DOUB N N 16  N N 
+AOH NB  C4B  SING N N 17  N N 
+AOH NB  MG   SING N N 18  Y N 
+AOH ND  C1D  SING N N 19  N N 
+AOH ND  C4D  DOUB N N 20  N N 
+AOH ND  MG   SING N N 21  Y N 
+AOH C1A C2A  SING N N 22  N N 
+AOH C1A CHA  DOUB N N 23  N N 
+AOH C1A NA   SING N N 24  N N 
+AOH C1B C2B  SING N N 25  N N 
+AOH C1B CHB  SING N N 26  N N 
+AOH C1C C2C  DOUB Y N 27  N N 
+AOH C1C CHC  SING N N 28  N N 
+AOH C1C NC   SING Y N 29  N N 
+AOH C1D C2D  SING N N 30  N N 
+AOH C1D CHD  DOUB N N 31  N N 
+AOH C2A C3A  SING N N 32  N N 
+AOH C2A CAA  SING N N 33  N N 
+AOH C2B C3B  DOUB N N 34  N N 
+AOH C2B CMB  SING N N 35  N N 
+AOH C2C C3C  SING Y N 36  N N 
+AOH C2C CMC  SING N N 37  N N 
+AOH C2D C3D  DOUB N N 38  N N 
+AOH C2D CMD  SING N N 39  N N 
+AOH C3A C4A  SING N N 40  N N 
+AOH C3A CMA  SING N N 41  N N 
+AOH C3B C4B  SING N N 42  N N 
+AOH C3B CAB  SING N N 43  N N 
+AOH C3C C4C  DOUB Y N 44  N N 
+AOH C3C CAC  SING N N 45  N N 
+AOH C3D C4D  SING N N 46  N N 
+AOH C3D CAD  SING N N 47  N N 
+AOH C4A CHB  DOUB N N 48  N N 
+AOH C4A NA   SING N N 49  N N 
+AOH C4B CHC  DOUB N N 50  N N 
+AOH C4C CHD  SING N N 51  N N 
+AOH C4C NC   SING Y N 52  N N 
+AOH C4D CHA  SING N N 53  N N 
+AOH CAA CBA  SING N N 54  N N 
+AOH CAB CBB  SING N N 55  N N 
+AOH CAC CBC  SING N N 56  N N 
+AOH CAC O1   SING N N 57  N N 
+AOH CAD CBD  SING N N 58  N N 
+AOH CAD OBD  DOUB N N 59  N N 
+AOH CBA CGA  SING N N 60  N N 
+AOH CBD CGD  SING N N 61  N N 
+AOH CBD CHA  SING N N 62  N N 
+AOH CED O2D  SING N N 63  N N 
+AOH CGA O1A  DOUB N N 64  N N 
+AOH CGA O2A  SING N N 65  N N 
+AOH CGD O1D  DOUB N N 66  N N 
+AOH CGD O2D  SING N N 67  N N 
+AOH NA  MG   SING N N 68  Y N 
+AOH NC  MG   SING N N 69  Y N 
+AOH C1  H12  SING N N 70  N N 
+AOH C1  H11  SING N N 71  N N 
+AOH C2  H2   SING N N 72  N N 
+AOH C4  H43  SING N N 73  N N 
+AOH C4  H41  SING N N 74  N N 
+AOH C4  H42  SING N N 75  N N 
+AOH C5  H52  SING N N 76  N N 
+AOH C5  H51  SING N N 77  N N 
+AOH C6  H61  SING N N 78  N N 
+AOH C6  H62  SING N N 79  N N 
+AOH C7  H71  SING N N 80  N N 
+AOH C9  H92  SING N N 81  N N 
+AOH C9  H91  SING N N 82  N N 
+AOH C9  H93  SING N N 83  N N 
+AOH C10 H101 SING N N 84  N N 
+AOH C10 H102 SING N N 85  N N 
+AOH C11 H112 SING N N 86  N N 
+AOH C11 H111 SING N N 87  N N 
+AOH C15 H151 SING N N 88  N N 
+AOH C15 H1   SING N N 89  N N 
+AOH C15 H5   SING N N 90  N N 
+AOH C14 H141 SING N N 91  N N 
+AOH C14 H142 SING N N 92  N N 
+AOH C14 H143 SING N N 93  N N 
+AOH C12 H121 SING N N 94  N N 
+AOH CAA HAA2 SING N N 95  N N 
+AOH CAA HAA1 SING N N 96  N N 
+AOH CAB H6   SING N N 97  N N 
+AOH CAB H3   SING N N 98  N N 
+AOH CAC HAC  SING N N 99  N N 
+AOH CBA HBA2 SING N N 100 N N 
+AOH CBA HBA1 SING N N 101 N N 
+AOH CBB H4   SING N N 102 N N 
+AOH CBB HBB1 SING N N 103 N N 
+AOH CBB H7   SING N N 104 N N 
+AOH CBC HBC1 SING N N 105 N N 
+AOH CBC HBC3 SING N N 106 N N 
+AOH CBC HBC2 SING N N 107 N N 
+AOH CBD HBD  SING N N 108 N N 
+AOH CED HED3 SING N N 109 N N 
+AOH CED HED1 SING N N 110 N N 
+AOH CED HED2 SING N N 111 N N 
+AOH CHB HHB  SING N N 112 N N 
+AOH CHC HHC2 SING N N 113 N N 
+AOH CHD HHD1 SING N N 114 N N 
+AOH CMA HMA3 SING N N 115 N N 
+AOH CMA HMA2 SING N N 116 N N 
+AOH CMA HMA1 SING N N 117 N N 
+AOH CMB HMB3 SING N N 118 N N 
+AOH CMB HMB2 SING N N 119 N N 
+AOH CMB HMB1 SING N N 120 N N 
+AOH CMC HMC3 SING N N 121 N N 
+AOH CMC HMC1 SING N N 122 N N 
+AOH CMC HMC2 SING N N 123 N N 
+AOH CMD HMD1 SING N N 124 N N 
+AOH CMD HMD3 SING N N 125 N N 
+AOH CMD HMD2 SING N N 126 N N 
+AOH O1  H8   SING N N 127 N N 
+AOH C2A H2A  SING N N 128 N N 
+AOH C3A H3A  SING N N 129 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+AOH InChI            InChI                1.03  'InChI=1S/C50H61N4O6.Mg/c1-12-34-29(6)36-23-37-30(7)35(19-20-42(56)60-22-21-28(5)18-14-17-27(4)16-13-15-26(2)3)47(53-37)45-46(50(58)59-11)49(57)44-32(9)39(54-48(44)45)25-41-43(33(10)55)31(8)38(52-41)24-40(34)51-36;/h15,17,21,23-25,30,33,35,46,55H,12-14,16,18-20,22H2,1-11H3,(H-,51,52,53,54,57);/q-1;/p-1/b27-17+,28-21+;/t30-,33-,35-,46+;/m0./s1' 
+AOH InChIKey         InChI                1.03  RSDQAIDZUXTOBN-UZWLNIDASA-M                                                                                                                                                                                                                                                                                                                               
+AOH SMILES_CANONICAL CACTVS               3.385 'CCC1=C(C)C2=[N@@-]3C1=Cc4n5c(C=C6C(=C7C(=O)[C@H](C(=O)OC)C8=C9[C@@H](CCC(=O)OC\C=C(/C)CC\C=C(/C)CCC=C(C)C)[C@H](C)C(=C2)[N@]9[Mg]35[N@-]6=C78)C)c([C@H](C)O)c4C'                                                                                                                                                                                         
+AOH SMILES           CACTVS               3.385 'CCC1=C(C)C2=[N-]3C1=Cc4n5c(C=C6C(=C7C(=O)[CH](C(=O)OC)C8=C9[CH](CCC(=O)OCC=C(C)CCC=C(C)CCC=C(C)C)[CH](C)C(=C2)[N]9[Mg]35[N-]6=C78)C)c([CH](C)O)c4C'                                                                                                                                                                                                      
+AOH SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.6 'CCC1=C(C2=[N-]3C1=Cc4c(c(c5n4[Mg]36[N-]7=C8C(=C9N6C(=C2)[C@H]([C@@H]9CCC(=O)OC/C=C(\C)/CC/C=C(\C)/CCC=C(C)C)C)[C@H](C(=O)C8=C(C7=C5)C)C(=O)OC)[C@H](C)O)C)C'                                                                                                                                                                                             
+AOH SMILES           'OpenEye OEToolkits' 2.0.6 'CCC1=C(C2=[N-]3C1=Cc4c(c(c5n4[Mg]36[N-]7=C8C(=C9N6C(=C2)C(C9CCC(=O)OCC=C(C)CCC=C(C)CCC=C(C)C)C)C(C(=O)C8=C(C7=C5)C)C(=O)OC)C(C)O)C)C'                                                                                                                                                                                                                    
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 AOH MG 5 'square pyramid' 'square pyramidal' SPY FindGeo    5V8K 
+1 AOH MG 5 square-pyramid   'square pyramidal' SQP MetalCoord 5V8K 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   AOH 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   MG 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Mg,N,N,N,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   5V8K 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+AOH 'Create component'   2017-08-11 RCSB LT ?                                                                                                                               
+AOH 'Initial release'    2017-09-06 RCSB ?  ?                                                                                                                               
+AOH 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

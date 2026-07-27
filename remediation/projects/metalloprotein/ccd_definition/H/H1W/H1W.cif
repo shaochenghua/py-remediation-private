@@ -1,0 +1,156 @@
+data_H1W
+# 
+_chem_comp.id                                    H1W 
+_chem_comp.name                                  'pentakis(oxidanyl)vanadium' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'H5 O5 V' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2018-11-05 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        135.978 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     H1W 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6HWR 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+H1W O09 O1 O -1 1 N N N N N N -34.168 -28.081 -7.608 0.172  1.648  -0.388 O09 H1W 1  
+H1W O10 O2 O -1 1 N N N N N N -36.440 -26.982 -8.148 -1.977 0.146  -0.220 O10 H1W 2  
+H1W O11 O3 O -1 1 N N N N N N -36.309 -27.054 -5.456 0.118  -1.049 -1.309 O11 H1W 3  
+H1W O12 O4 O -1 1 N N N N N N -34.900 -25.072 -7.426 -0.252 -0.468 1.446  O12 H1W 4  
+H1W O15 O5 O -1 1 N N N N N N -34.014 -26.526 -5.306 1.971  -0.095 0.326  O15 H1W 5  
+H1W V01 V1 V ?  1 N N N N N N -35.202 -26.682 -6.927 0.017  0.043  -0.089 V01 H1W 6  
+H1W H1  H1 H 0  1 N N N N N N -33.369 -28.160 -7.101 -0.420 1.897  -0.969 H1  H1W 7  
+H1W H2  H2 H 0  1 N N N N N N -37.153 -26.364 -8.036 -2.326 -0.576 0.108  H2  H1W 8  
+H1W H3  H3 H 0  1 N N N N N N -35.815 -26.947 -4.652 -0.566 -1.579 -1.280 H3  H1W 9  
+H1W H4  H4 H 0  1 N N N N N N -34.227 -24.690 -6.875 -0.679 0.146  1.884  H4  H1W 10 
+H1W H5  H5 H 0  1 N N N N N N -33.229 -26.042 -5.534 2.114  -0.755 0.869  H5  H1W 11 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+H1W O10 V01 SING N N 1  Y N 
+H1W O09 V01 SING N N 2  Y N 
+H1W O12 V01 SING N N 3  Y N 
+H1W V01 O11 SING N N 4  Y N 
+H1W V01 O15 SING N N 5  Y N 
+H1W O09 H1  SING N N 6  N N 
+H1W O10 H2  SING N N 7  N N 
+H1W O11 H3  SING N N 8  N N 
+H1W O12 H4  SING N N 9  N N 
+H1W O15 H5  SING N N 10 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+H1W InChI            InChI                1.03  InChI=1S/5H2O.V/h5*1H2;/q;;;;;+5/p-5 
+H1W InChIKey         InChI                1.03  QKDGGEBMABOMMW-UHFFFAOYSA-I          
+H1W SMILES_CANONICAL CACTVS               3.385 'O[V](O)(O)(O)O'                     
+H1W SMILES           CACTVS               3.385 'O[V](O)(O)(O)O'                     
+H1W SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.6 'O[V](O)(O)(O)O'                     
+H1W SMILES           'OpenEye OEToolkits' 2.0.6 'O[V](O)(O)(O)O'                     
+# 
+_pdbx_chem_comp_identifier.comp_id           H1W 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.6 
+_pdbx_chem_comp_identifier.identifier        'pentakis(oxidanyl)vanadium' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 H1W V01 6 octahedron           octahedral             OCT FindGeo    8AJ3 
+1 H1W V01 6 octahedral           octahedral             OCT MetalCoord 8AJ3 
+2 H1W V01 5 'trigonal bipyramid' 'trigonal bipyramidal' TBP FindGeo    6HWR 
+2 H1W V01 5 trigonal-bipyramid   'trigonal bipyramidal' TBP MetalCoord 6HWR 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 H1W V01 '@OCT{V,O,O,O,O,O,O}' MetalCoord 8AJ3 
+2 2 H1W V01 '@TBP{V,O,O,O,O,O}'   MetalCoord 6HWR 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 H1W ASN None 'Metal coordination' 'Any position' V01 OD1 ? ? 8AJ3 'Amino-acid side chain' 
+2 H1W ASP None 'Metal coordination' 'Any position' V01 OD2 ? ? 8PTE 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+H1W 'Create component'   2018-11-05 EBI  MJC ?                                                                                                                               
+H1W 'Initial release'    2019-04-03 RCSB ?   ?                                                                                                                               
+H1W 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

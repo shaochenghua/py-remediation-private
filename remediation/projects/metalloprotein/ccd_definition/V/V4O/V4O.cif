@@ -1,0 +1,173 @@
+data_V4O
+# 
+_chem_comp.id                                    V4O 
+_chem_comp.name                                  CYCLO-TETRAMETAVANADATE 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'O12 V4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2000-07-20 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        395.759 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     V4O 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1L7V 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+V4O V1  V1  V ?  1 N N N N N N 87.276 53.347 59.604 87.218 53.185 59.629 V1  V4O 1  
+V4O O0  O1  O -2 1 N N N N N N 87.665 54.802 59.128 87.476 54.740 59.215 O0  V4O 2  
+V4O O1  O2  O -2 1 N N N N N N 88.527 52.429 59.108 88.412 52.255 59.024 O1  V4O 3  
+V4O V2  V2  V ?  1 N N N N N N 84.243 51.980 58.896 84.316 51.994 59.110 V2  V4O 4  
+V4O O2  O3  O -2 1 N N N N N N 82.968 52.985 58.668 83.174 53.081 58.696 O2  V4O 5  
+V4O O3  O4  O -2 1 N N N N N N 85.749 52.798 58.842 85.786 52.692 59.025 O3  V4O 6  
+V4O O4  O5  O -2 1 N N N N N N 84.199 50.878 57.717 84.256 50.726 58.088 O4  V4O 7  
+V4O V3  V3  V ?  1 N N N N N N 83.943 51.198 62.281 84.019 51.359 62.258 V3  V4O 8  
+V4O O5  O6  O -2 1 N N N N N N 82.692 52.117 62.778 82.828 52.300 62.852 O5  V4O 9  
+V4O O6  O7  O -2 1 N N N N N N 84.071 51.236 60.533 84.047 51.478 60.633 O6  V4O 10 
+V4O O7  O8  O -2 1 N N N N N N 83.553 49.743 62.758 83.751 49.808 62.685 O7  V4O 11 
+V4O V4  V4  V ?  1 N N N N N N 86.974 52.564 62.989 86.919 52.552 62.780 V4  V4O 12 
+V4O O8  O9  O -2 1 N N N N N N 85.470 51.747 63.044 85.452 51.848 62.864 O8  V4O 13 
+V4O O9  O10 O -2 1 N N N N N N 87.147 53.308 61.354 87.196 53.052 61.254 O9  V4O 14 
+V4O O10 O11 O -2 1 N N N N N N 87.019 53.667 64.169 86.965 53.833 63.788 O10 V4O 15 
+V4O O11 O12 O -2 1 N N N N N N 88.250 51.560 63.216 88.064 51.477 63.216 O11 V4O 16 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+V4O O4 V2  SING N N 1  Y N 
+V4O O2 V2  DOUB N N 2  Y N 
+V4O O3 V2  SING N N 3  Y N 
+V4O O3 V1  SING N N 4  Y N 
+V4O V2 O6  SING N N 5  Y N 
+V4O O1 V1  SING N N 6  Y N 
+V4O O0 V1  DOUB N N 7  Y N 
+V4O V1 O9  SING N N 8  Y N 
+V4O O6 V3  SING N N 9  Y N 
+V4O O9 V4  SING N N 10 Y N 
+V4O V3 O7  SING N N 11 Y N 
+V4O V3 O5  DOUB N N 12 Y N 
+V4O V3 O8  SING N N 13 Y N 
+V4O V4 O8  SING N N 14 Y N 
+V4O V4 O11 SING N N 15 Y N 
+V4O V4 O10 DOUB N N 16 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+V4O InChI            InChI                1.06    InChI=1S/12O.4V/q;;;;;;;;4*-1;;;;                          
+V4O InChIKey         InChI                1.06    ACTPEXQBEHJTBO-UHFFFAOYSA-N                                
+V4O SMILES_CANONICAL CACTVS               3.385   '[O-][V]1(=O)O[V]([O-])(=O)O[V]([O-])(=O)O[V]([O-])(=O)O1' 
+V4O SMILES           CACTVS               3.385   '[O-][V]1(=O)O[V]([O-])(=O)O[V]([O-])(=O)O[V]([O-])(=O)O1' 
+V4O SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 '[O-][V]1(=O)O[V](=O)(O[V](=O)(O[V](=O)(O1)[O-])[O-])[O-]' 
+V4O SMILES           'OpenEye OEToolkits' 3.1.0.0 '[O-][V]1(=O)O[V](=O)(O[V](=O)(O[V](=O)(O1)[O-])[O-])[O-]' 
+# 
+_pdbx_chem_comp_identifier.comp_id           V4O 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        '2,4,6,8-tetrakis(oxidanidyl)-1,3,5,7-tetraoxa-2$l^{5},4$l^{5},6$l^{5},8$l^{5}-tetravanadacyclooctane 2,4,6,8-tetraoxide' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 V4O V1 4 tetrahedron tetrahedral TET FindGeo    7ZU6 
+1 V4O V1 4 tetrahedral tetrahedral TET MetalCoord 7ZU6 
+2 V4O V2 4 tetrahedron tetrahedral TET FindGeo    7ZU6 
+2 V4O V2 4 tetrahedral tetrahedral TET MetalCoord 7ZU6 
+3 V4O V3 4 tetrahedron tetrahedral TET FindGeo    1UZI 
+3 V4O V3 4 tetrahedral tetrahedral TET MetalCoord 1UZI 
+4 V4O V4 4 tetrahedron tetrahedral TET FindGeo    7ZU6 
+4 V4O V4 4 tetrahedral tetrahedral TET MetalCoord 7ZU6 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 V4O V1 '@TET{V,O,O,O,O}' MetalCoord 7ZU6 
+2 2 V4O V2 '@TET{V,O,O,O,O}' MetalCoord 7ZU6 
+3 3 V4O V3 '@TET{V,O,O,O,O}' MetalCoord 1UZI 
+4 4 V4O V4 '@TET{V,O,O,O,O}' MetalCoord 7ZU6 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            V4O 
+_pdbx_chem_comp_pcm.modified_residue_id                SER 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               V3 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   OG 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       7ZU6 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+V4O 'Create component'   2000-07-20 RCSB ?  ?                                                                                                                               
+V4O 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+V4O 'Modify descriptor'  2011-06-07 RCSB ?  ?                                                                                                                               
+V4O 'Modify identifier'  2011-06-07 RCSB ?  ?                                                                                                                               
+V4O 'Other modification' 2025-11-10 RCSB CS 're-extract with complete coordinates'                                                                                          
+V4O 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

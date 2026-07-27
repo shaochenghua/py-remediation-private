@@ -1,0 +1,278 @@
+data_HEG
+# 
+_chem_comp.id                                    HEG 
+_chem_comp.name                                  'PROTOPORPHYRIN IX CONTAINING MG' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C34 H32 Mg N4 O4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    -2 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        584.947 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     HEG 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1QSI 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+HEG MG   MG    MG 2  0 N N N N N N -1.748 4.648  23.968 -0.634 -0.382 -0.285 MG   HEG 1  
+HEG CHA  CHA   C  0  1 N N N N N N -2.584 3.760  20.753 2.432  0.986  0.345  CHA  HEG 2  
+HEG CHB  CHB   C  0  1 N N N N N N -3.927 2.210  25.147 0.837  -3.423 -0.768 CHB  HEG 3  
+HEG CHC  CHC   C  0  1 N N N N N N -1.682 6.025  27.157 -3.706 -1.762 -0.832 CHC  HEG 4  
+HEG CHD  CHD   C  0  1 N N N N N N -0.225 7.493  22.793 -2.078 2.687  0.160  CHD  HEG 5  
+HEG NA   'N A' N  0  1 N N S N N N -2.995 3.231  23.136 1.338  -1.111 -0.218 NA   HEG 6  
+HEG C1A  C1A   C  0  1 N N N N N N -3.191 3.027  21.761 2.453  -0.386 0.050  C1A  HEG 7  
+HEG C2A  C2A   C  0  1 N N N N N N -4.183 1.966  21.602 3.558  -1.214 -0.026 C2A  HEG 8  
+HEG C3A  C3A   C  0  1 N N N N N N -4.564 1.552  22.784 3.103  -2.466 -0.335 C3A  HEG 9  
+HEG C4A  C4A   C  0  1 N N N N N N -3.848 2.382  23.774 1.735  -2.388 -0.457 C4A  HEG 10 
+HEG CMA  CMA   C  0  1 N N N N N N -5.587 0.484  23.208 3.964  -3.690 -0.517 CMA  HEG 11 
+HEG CAA  CAA   C  0  1 N N N N N N -4.674 1.520  20.192 4.994  -0.813 0.203  CAA  HEG 12 
+HEG CBA  CBA   C  0  1 N N N N N N -3.610 0.663  19.510 5.443  -0.898 1.659  CBA  HEG 13 
+HEG CGA  CGA   C  0  1 N N N N N N -4.008 0.113  18.160 6.881  -0.450 1.906  CGA  HEG 14 
+HEG O1A  O1A   O  0  1 N N N N N N -5.134 0.488  17.715 7.098  0.771  2.047  O1A  HEG 15 
+HEG O2A  O2A   O  -1 1 N N N N N N -3.183 -0.674 17.652 7.768  -1.329 1.954  O2A  HEG 16 
+HEG NB   'N B' N  -1 1 N N S N N N -2.670 4.244  25.770 -1.327 -2.318 -0.736 NB   HEG 17 
+HEG C1B  C1B   C  0  1 N N N N N N -3.402 3.110  26.082 -0.565 -3.431 -0.875 C1B  HEG 18 
+HEG C2B  C2B   C  0  1 N N N N N N -3.576 2.993  27.514 -1.387 -4.529 -1.122 C2B  HEG 19 
+HEG C3B  C3B   C  0  1 N N N N N N -2.968 4.067  28.059 -2.729 -4.081 -1.122 C3B  HEG 20 
+HEG C4B  C4B   C  0  1 N N N N N N -2.421 4.852  26.972 -2.653 -2.704 -0.906 C4B  HEG 21 
+HEG CMB  CMB   C  0  1 N N N N N N -4.385 1.886  28.207 -0.958 -5.959 -1.320 CMB  HEG 22 
+HEG CAB  CAB   C  0  1 N N N N N N -2.790 4.501  29.548 -3.893 -4.977 -1.382 CAB  HEG 23 
+HEG CBB  CBB   C  0  1 N N N N N N -3.793 4.679  30.353 -5.187 -4.849 -1.204 CBB  HEG 24 
+HEG NC   'N C' N  0  1 N N R N N N -1.073 6.390  24.810 -2.607 0.349  -0.333 NC   HEG 25 
+HEG C1C  C1C   C  0  1 N N N N N N -1.182 6.786  26.114 -3.725 -0.386 -0.547 C1C  HEG 26 
+HEG C2C  C2C   C  0  1 N N N N N N -0.554 8.097  26.311 -4.847 0.433  -0.432 C2C  HEG 27 
+HEG C3C  C3C   C  0  1 N N N N N N -0.142 8.508  25.104 -4.408 1.740  -0.117 C3C  HEG 28 
+HEG C4C  C4C   C  0  1 N N N N N N -0.496 7.456  24.159 -3.014 1.658  -0.094 C4C  HEG 29 
+HEG CMC  CMC   C  0  1 N N N N N N -0.515 8.866  27.648 -6.289 0.023  -0.572 CMC  HEG 30 
+HEG CAC  CAC   C  0  1 N N N N N N 0.563  9.835  24.745 -5.330 2.900  0.056  CAC  HEG 31 
+HEG CBC  CBC   C  0  1 N N N N N N 0.292  10.978 25.448 -5.185 4.100  0.569  CBC  HEG 32 
+HEG ND   'N D' N  -1 1 Y N N N N N -1.537 5.493  22.145 0.067  1.546  0.181  ND   HEG 33 
+HEG C1D  C1D   C  0  1 Y N N N N N -0.780 6.596  21.880 -0.683 2.671  0.327  C1D  HEG 34 
+HEG C2D  C2D   C  0  1 Y N N N N N -0.678 6.792  20.439 0.142  3.717  0.672  C2D  HEG 35 
+HEG C3D  C3D   C  0  1 Y N N N N N -1.304 5.743  19.877 1.419  3.238  0.725  C3D  HEG 36 
+HEG C4D  C4D   C  0  1 Y N N N N N -1.843 4.913  20.911 1.361  1.891  0.415  C4D  HEG 37 
+HEG CMD  CMD   C  0  1 N N N N N N 0.076  7.965  19.779 -0.250 5.149  0.935  CMD  HEG 38 
+HEG CAD  CAD   C  0  1 N N N N N N -1.501 5.533  18.359 2.660  4.032  1.049  CAD  HEG 39 
+HEG CBD  CBD   C  0  1 N N N N N N -2.673 6.412  17.808 3.359  4.621  -0.173 CBD  HEG 40 
+HEG CGD  CGD   C  0  1 N N N N N N -2.684 6.299  16.294 4.510  5.570  0.150  CGD  HEG 41 
+HEG O1D  O1D   O  0  1 N N N N N N -2.521 7.340  15.608 5.670  5.107  0.145  O1D  HEG 42 
+HEG O2D  O2D   O  -1 1 N N N N N N -2.700 5.146  15.815 4.233  6.762  0.403  O2D  HEG 43 
+HEG HHA  HHA   H  0  1 N N N N N N -2.703 3.392  19.745 3.280  1.363  0.529  HHA  HEG 44 
+HEG HHB  HHB   H  0  1 N N N N N N -4.425 1.327  25.519 1.248  -4.251 -0.966 HHB  HEG 45 
+HEG HHC  HHC   H  0  1 N N N N N N -1.491 6.355  28.168 -4.545 -2.123 -1.068 HHC  HEG 46 
+HEG HHD  HHD   H  0  1 N N N N N N 0.447  8.253  22.423 -2.463 3.549  0.158  HHD  HEG 47 
+HEG HMA1 HMA1  H  0  0 N N N N N N -5.625 0.427  24.306 3.446  -4.492 -0.349 HMA1 HEG 48 
+HEG HMA2 HMA2  H  0  0 N N N N N N -6.580 0.754  22.820 4.708  -3.670 0.106  HMA2 HEG 49 
+HEG HMA3 HMA3  H  0  0 N N N N N N -5.287 -0.493 22.801 4.307  -3.714 -1.425 HMA3 HEG 50 
+HEG HAA1 HAA1  H  0  0 N N N N N N -5.599 0.935  20.298 5.130  0.107  -0.113 HAA1 HEG 51 
+HEG HAA2 HAA2  H  0  0 N N N N N N -4.872 2.411  19.578 5.587  -1.376 -0.342 HAA2 HEG 52 
+HEG HBA1 HBA1  H  0  0 N N N N N N -2.709 1.279  19.376 5.348  -1.829 1.966  HBA1 HEG 53 
+HEG HBA2 HBA2  H  0  0 N N N N N N -3.379 -0.186 20.171 4.843  -0.342 2.208  HBA2 HEG 54 
+HEG H2A  H2A   H  0  1 N N N N N N -3.517 -0.992 16.821 -7.543 -2.094 0.677  H2A  HEG 55 
+HEG HMB1 HMB1  H  0  0 N N N N N N -3.719 1.048  28.461 -1.597 -6.557 -0.899 HMB1 HEG 56 
+HEG HMB2 HMB2  H  0  0 N N N N N N -4.839 2.285  29.126 -0.087 -6.107 -0.920 HMB2 HEG 57 
+HEG HMB3 HMB3  H  0  0 N N N N N N -5.177 1.533  27.530 -0.913 -6.155 -2.270 HMB3 HEG 58 
+HEG HAB  HAB   H  0  1 N N N N N N -1.790 4.660  29.924 -3.684 -5.805 -1.786 HAB  HEG 59 
+HEG HBB1 HBB1  H  0  0 N N N N N N -3.618 4.980  31.375 -5.769 -5.535 -1.488 HBB1 HEG 60 
+HEG HBB2 HBB2  H  0  0 N N N N N N -4.802 4.526  30.000 -5.535 -4.094 -0.761 HBB2 HEG 61 
+HEG HMC1 HMC1  H  0  0 N N N N N N 0.017  9.818  27.508 -6.836 0.509  0.066  HMC1 HEG 62 
+HEG HMC2 HMC2  H  0  0 N N N N N N -1.543 9.067  27.986 -6.387 -0.927 -0.400 HMC2 HEG 63 
+HEG HMC3 HMC3  H  0  0 N N N N N N 0.008  8.261  28.404 -6.597 0.219  -1.472 HMC3 HEG 64 
+HEG HAC  HAC   H  0  1 N N N N N N 1.275  9.861  23.933 -6.199 2.781  -0.294 HAC  HEG 65 
+HEG HBC1 HBC1  H  0  0 N N N N N N 0.789  11.901 25.190 -5.900 4.713  0.536  HBC1 HEG 66 
+HEG HBC2 HBC2  H  0  0 N N N N N N -0.419 10.956 26.260 -4.383 4.339  1.002  HBC2 HEG 67 
+HEG HMD1 HMD1  H  0  0 N N N N N N 1.130  7.687  19.630 0.158  5.456  1.760  HMD1 HEG 68 
+HEG HMD2 HMD2  H  0  0 N N N N N N -0.384 8.195  18.807 -1.213 5.228  1.018  HMD2 HEG 69 
+HEG HMD3 HMD3  H  0  0 N N N N N N 0.019  8.850  20.430 0.053  5.708  0.201  HMD3 HEG 70 
+HEG HAD1 HAD1  H  0  0 N N N N N N -0.572 5.806  17.836 3.298  3.459  1.527  HAD1 HEG 71 
+HEG HAD2 HAD2  H  0  0 N N N N N N -1.729 4.474  18.171 2.437  4.762  1.667  HAD2 HEG 72 
+HEG HBD1 HBD1  H  0  0 N N N N N N -3.630 6.053  18.215 2.695  5.108  -0.714 HBD1 HEG 73 
+HEG HBD2 HBD2  H  0  0 N N N N N N -2.521 7.461  18.101 3.707  3.884  -0.725 HBD2 HEG 74 
+HEG H2D  H2D   H  0  1 N N N N N N -2.572 5.191  14.875 -7.306 2.368  -0.846 H2D  HEG 75 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+HEG MG  NA   SING N N 1  Y N 
+HEG MG  NB   SING N N 2  Y N 
+HEG MG  NC   SING N N 3  Y N 
+HEG MG  ND   SING N N 4  Y N 
+HEG CHA C1A  DOUB N N 5  N N 
+HEG CHA C4D  SING N N 6  N N 
+HEG CHA HHA  SING N N 7  N N 
+HEG CHB C4A  SING N N 8  N N 
+HEG CHB C1B  DOUB N N 9  N N 
+HEG CHB HHB  SING N N 10 N N 
+HEG CHC C4B  DOUB N N 11 N N 
+HEG CHC C1C  SING N N 12 N N 
+HEG CHC HHC  SING N N 13 N N 
+HEG CHD C4C  DOUB N N 14 N N 
+HEG CHD C1D  SING N N 15 N N 
+HEG CHD HHD  SING N N 16 N N 
+HEG NA  C1A  SING N N 17 N N 
+HEG NA  C4A  DOUB N N 18 N N 
+HEG C1A C2A  SING N N 19 N N 
+HEG C2A C3A  DOUB N N 20 N N 
+HEG C2A CAA  SING N N 21 N N 
+HEG C3A C4A  SING N N 22 N N 
+HEG C3A CMA  SING N N 23 N N 
+HEG CMA HMA1 SING N N 24 N N 
+HEG CMA HMA2 SING N N 25 N N 
+HEG CMA HMA3 SING N N 26 N N 
+HEG CAA CBA  SING N N 27 N N 
+HEG CAA HAA1 SING N N 28 N N 
+HEG CAA HAA2 SING N N 29 N N 
+HEG CBA CGA  SING N N 30 N N 
+HEG CBA HBA1 SING N N 31 N N 
+HEG CBA HBA2 SING N N 32 N N 
+HEG CGA O1A  DOUB N N 33 N N 
+HEG CGA O2A  SING N N 34 N N 
+HEG O2A H2A  SING N N 35 N N 
+HEG NB  C1B  SING N N 36 N N 
+HEG NB  C4B  SING N N 37 N N 
+HEG C1B C2B  SING N N 38 N N 
+HEG C2B C3B  DOUB N N 39 N N 
+HEG C2B CMB  SING N N 40 N N 
+HEG C3B C4B  SING N N 41 N N 
+HEG C3B CAB  SING N N 42 N N 
+HEG CMB HMB1 SING N N 43 N N 
+HEG CMB HMB2 SING N N 44 N N 
+HEG CMB HMB3 SING N N 45 N N 
+HEG CAB CBB  DOUB N N 46 N N 
+HEG CAB HAB  SING N N 47 N N 
+HEG CBB HBB1 SING N N 48 N N 
+HEG CBB HBB2 SING N N 49 N N 
+HEG NC  C1C  DOUB N N 50 N N 
+HEG NC  C4C  SING N N 51 N N 
+HEG C1C C2C  SING N N 52 N N 
+HEG C2C C3C  DOUB N N 53 N N 
+HEG C2C CMC  SING N N 54 N N 
+HEG C3C C4C  SING N N 55 N N 
+HEG C3C CAC  SING N N 56 N N 
+HEG CMC HMC1 SING N N 57 N N 
+HEG CMC HMC2 SING N N 58 N N 
+HEG CMC HMC3 SING N N 59 N N 
+HEG CAC CBC  DOUB N N 60 N N 
+HEG CAC HAC  SING N N 61 N N 
+HEG CBC HBC1 SING N N 62 N N 
+HEG CBC HBC2 SING N N 63 N N 
+HEG ND  C1D  SING Y N 64 N N 
+HEG ND  C4D  SING Y N 65 N N 
+HEG C1D C2D  DOUB Y N 66 N N 
+HEG C2D C3D  SING Y N 67 N N 
+HEG C2D CMD  SING N N 68 N N 
+HEG C3D C4D  DOUB Y N 69 N N 
+HEG C3D CAD  SING N N 70 N N 
+HEG CMD HMD1 SING N N 71 N N 
+HEG CMD HMD2 SING N N 72 N N 
+HEG CMD HMD3 SING N N 73 N N 
+HEG CAD CBD  SING N N 74 N N 
+HEG CAD HAD1 SING N N 75 N N 
+HEG CAD HAD2 SING N N 76 N N 
+HEG CBD CGD  SING N N 77 N N 
+HEG CBD HBD1 SING N N 78 N N 
+HEG CBD HBD2 SING N N 79 N N 
+HEG CGD O1D  DOUB N N 80 N N 
+HEG CGD O2D  SING N N 81 N N 
+HEG O2D H2D  SING N N 82 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+HEG InChI            InChI                1.06  'InChI=1S/C34H34N4O4.Mg/c1-7-21-17(3)25-13-26-19(5)23(9-11-33(39)40)31(37-26)16-32-24(10-12-34(41)42)20(6)28(38-32)15-30-22(8-2)18(4)27(36-30)14-29(21)35-25;/h7-8,13-16H,1-2,9-12H2,3-6H3,(H4,35,36,37,38,39,40,41,42);/q;+4/p-2/b25-13-,26-13-,27-14-,28-15-,29-14-,30-15-,31-16-,32-16-;' 
+HEG InChIKey         InChI                1.06  WRTULUUAJAPTAR-RGGAHWMASA-L                                                                                                                                                                                                                                                                  
+HEG SMILES_CANONICAL CACTVS               3.385 'Cc1c(CCC(O)=O)c2C=C3C(=C(C)C4=[N@@+]3[Mg]56n2c1C=C7C(=C(C)C(=[N@@+]57)C=C8[N@@]6C(=C4)C(=C8C=C)C)C=C)CCC(O)=O'                                                                                                                                                                              
+HEG SMILES           CACTVS               3.385 'Cc1c(CCC(O)=O)c2C=C3C(=C(C)C4=[N+]3[Mg]56n2c1C=C7C(=C(C)C(=[N+]57)C=C8[N]6C(=C4)C(=C8C=C)C)C=C)CCC(O)=O'                                                                                                                                                                                    
+HEG SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'Cc1c2cc3[n+]4c(cc5c(c(c6n5[Mg@]47n2c(c1CCC(=O)O)cc8[n+]7c(c6)C(=C8CCC(=O)O)C)C)C=C)C(=C3C=C)C'                                                                                                                                                                                              
+HEG SMILES           'OpenEye OEToolkits' 2.0.7 'Cc1c2cc3[n+]4c(cc5c(c(c6n5[Mg]47n2c(c1CCC(=O)O)cc8[n+]7c(c6)C(=C8CCC(=O)O)C)C)C=C)C(=C3C=C)C'                                                                                                                                                                                               
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 HEG MG 5 'square pyramid' 'square pyramidal' SPY FindGeo    1QSH 
+1 HEG MG 5 square-pyramid   'square pyramidal' SQP MetalCoord 1QSH 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   HEG 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   MG 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Mg,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   1QSH 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            HEG 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               MG 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       1QSH 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+HEG 'Create component'   1999-07-08 RCSB ?  ?                                                                                                                               
+HEG 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+HEG 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

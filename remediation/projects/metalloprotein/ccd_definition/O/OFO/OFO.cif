@@ -1,0 +1,154 @@
+data_OFO
+# 
+_chem_comp.id                                    OFO 
+_chem_comp.name                                  'HYDROXY DIIRON-OXO MOIETY' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Fe2 H O2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        144.697 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     OFO 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1A7E 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+OFO FE1 FE1 FE ?  0 N N N N N N 21.944 45.048 11.891 1.908  0.653  -0.754 FE1 OFO 1 
+OFO O   O   O  -2 1 N N N N N N 20.987 46.213 12.935 0.803  -0.533 0.004  O   OFO 2 
+OFO FE2 FE2 FE ?  0 N N N N N N 19.598 45.781 14.015 -0.292 0.904  0.813  FE2 OFO 3 
+OFO OH  OH  O  -1 1 N N N N N N 18.761 47.693 13.352 0.337  0.345  2.660  OH  OFO 4 
+OFO HO  HO  H  0  1 N N N N N N 19.241 48.506 13.509 -0.350 0.193  3.165  HO  OFO 5 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+OFO FE1 O   SING N N 1 Y N 
+OFO O   FE2 SING N N 2 Y N 
+OFO FE2 OH  SING N N 3 Y N 
+OFO OH  HO  SING N N 4 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+OFO SMILES_CANONICAL CACTVS               3.341 'O[Fe]O[Fe]'                          
+OFO SMILES           CACTVS               3.341 'O[Fe]O[Fe]'                          
+OFO SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'O[Fe]O[Fe]'                          
+OFO SMILES           'OpenEye OEToolkits' 1.5.0 'O[Fe]O[Fe]'                          
+OFO InChI            InChI                1.03  InChI=1S/2Fe.H2O.O/h;;1H2;/q;+1;;/p-1 
+OFO InChIKey         InChI                1.03  HLBQEWFJZLSCMX-UHFFFAOYSA-M           
+# 
+_pdbx_chem_comp_identifier.comp_id           OFO 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   1.5.0 
+_pdbx_chem_comp_identifier.identifier        hydroxyferriooxyiron 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 OFO FE1 6 octahedron           octahedral             OCT FindGeo    1A7E 
+2 OFO FE1 4 tetrahedral          tetrahedral            TET MetalCoord 4XGS 
+3 OFO FE2 6 octahedron           octahedral             OCT FindGeo    1A7E 
+4 OFO FE2 5 'trigonal bipyramid' 'trigonal bipyramidal' TBP FindGeo    4XGS 
+4 OFO FE2 5 trigonal-bipyramid   'trigonal bipyramidal' TBP MetalCoord 4XGS 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 OFO FE1 '@TET{Fe,O,O,O,O}'   MetalCoord 4XGS 
+2 2 OFO FE1 '@TET{Fe,O,O,O,O}'   MetalCoord 4XGS 
+3 2 OFO FE2 '@TBP{Fe,N,O,O,O,O}' MetalCoord 4XGS 
+4 4 OFO FE2 '@TBP{Fe,N,O,O,O,O}' MetalCoord 4XGS 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 OFO ASP None 'Metal coordination' 'Any position' FE1 OD1 ? ? 1A7E 'Amino-acid side chain' 
+2 OFO ASP None 'Metal coordination' 'Any position' FE2 OD2 ? ? 1A7E 'Amino-acid side chain' 
+3 OFO GLU None 'Metal coordination' 'Any position' FE1 OE1 ? ? 1A7E 'Amino-acid side chain' 
+4 OFO GLU None 'Metal coordination' 'Any position' FE1 OE2 ? ? 4XGS 'Amino-acid side chain' 
+5 OFO GLU None 'Metal coordination' 'Any position' FE2 OE2 ? ? 1A7E 'Amino-acid side chain' 
+6 OFO GLU None 'Metal coordination' 'Any position' FE2 OE1 ? ? 4XGS 'Amino-acid side chain' 
+7 OFO HIS None 'Metal coordination' 'Any position' FE1 NE2 ? ? 1A7E 'Amino-acid side chain' 
+8 OFO HIS None 'Metal coordination' 'Any position' FE2 NE2 ? ? 1A7E 'Amino-acid side chain' 
+9 OFO HIS None 'Metal coordination' 'Any position' FE2 ND1 ? ? 4XGS 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+OFO 'Create component'   1999-07-08 RCSB ?  ?                                                                                                                               
+OFO 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+OFO 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

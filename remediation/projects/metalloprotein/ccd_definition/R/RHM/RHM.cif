@@ -1,0 +1,253 @@
+data_RHM
+# 
+_chem_comp.id                                    RHM 
+_chem_comp.name                                  'DELTA-ALPHA-RH[2R,9R-DIAMINO-4,7-DIAZADECANE]9,10-PHENANTHRENEQUINONE DIIMINE' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C22 H32 N6 Rh' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'RH(ME2TRIEN)PHI' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        483.435 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        454D 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+RHM N1   N1   N  0 1 N N N N N N 72.186 -5.258 104.024 -1.762 -0.696 -1.847 N1   RHM 1  
+RHM N12  N12  N  0 1 N N N N N N 73.275 -8.678 106.227 1.352  2.023  -2.706 N12  RHM 2  
+RHM C2   C2   C  0 1 N N N N N N 71.336 -5.626 101.966 -4.066 -0.818 -2.978 C2   RHM 3  
+RHM C11  C11  C  0 1 N N N N N N 75.069 -8.729 107.540 2.740  1.630  -4.801 C11  RHM 4  
+RHM C10  C10  C  0 1 N N R N N N 74.768 -8.553 106.103 2.598  1.452  -3.281 C10  RHM 5  
+RHM C3   C3   C  0 1 N N R N N N 72.355 -6.206 102.871 -2.769 -0.035 -2.722 C3   RHM 6  
+RHM C9   C9   C  0 1 N N N N N N 75.430 -7.190 105.741 2.784  -0.020 -2.862 C9   RHM 7  
+RHM C4   C4   C  0 1 N N N N N N 71.784 -7.661 102.981 -2.084 0.428  -4.013 C4   RHM 8  
+RHM N5   N5   N  0 1 N N N N N N 72.838 -8.401 103.767 -0.624 0.229  -3.958 N5   RHM 9  
+RHM C6   C6   C  0 1 N N N N N N 74.040 -8.383 102.893 -0.029 -0.990 -4.552 C6   RHM 10 
+RHM C7   C7   C  0 1 N N N N N N 75.101 -7.363 103.400 0.957  -1.666 -3.624 C7   RHM 11 
+RHM N13  N13  N  0 1 N N N N N N 72.516 -5.786 106.833 1.296  0.958  -0.251 N13  RHM 12 
+RHM RH   RH   RH ? 0 N N N N N N 72.648 -6.936 105.197 0.057  0.537  -1.969 RH   RHM 13 
+RHM C16  C16  C  0 1 Y N N N N N 68.522 -8.441 107.097 -2.828 0.060  1.919  C16  RHM 14 
+RHM C17  C17  C  0 1 Y N N N N N 67.323 -8.715 107.734 -3.563 -0.462 2.941  C17  RHM 15 
+RHM C19  C19  C  0 1 Y N N N N N 67.585 -6.848 109.294 -1.555 -1.152 4.045  C19  RHM 16 
+RHM C20  C20  C  0 1 Y N N N N N 68.803 -6.496 108.647 -0.763 -0.631 2.999  C20  RHM 17 
+RHM C24  C24  C  0 1 N N N N N N 71.326 -5.964 107.435 0.730  0.431  0.863  C24  RHM 18 
+RHM C25  C25  C  0 1 N N N N N N 70.505 -7.015 106.944 -0.640 0.532  0.845  C25  RHM 19 
+RHM C27  C27  C  0 1 Y N N N N N 70.032 -3.493 110.543 2.821  -1.386 4.039  C27  RHM 20 
+RHM C18  C18  C  0 1 Y N N N N N 66.869 -7.945 108.776 -2.921 -1.077 4.015  C18  RHM 21 
+RHM C28  C28  C  0 1 Y N N N N N 71.202 -3.175 109.888 3.529  -0.851 2.965  C28  RHM 22 
+RHM C26  C26  C  0 1 Y N N N N N 69.170 -4.530 110.153 1.453  -1.321 4.058  C26  RHM 23 
+RHM C21  C21  C  0 1 Y N N N N N 69.251 -7.296 107.570 -1.429 -0.014 1.917  C21  RHM 24 
+RHM C23  C23  C  0 1 Y N N N N N 70.875 -5.145 108.536 1.458  -0.185 1.930  C23  RHM 25 
+RHM C29  C29  C  0 1 Y N N N N N 71.631 -3.983 108.840 2.857  -0.267 1.935  C29  RHM 26 
+RHM C22  C22  C  0 1 Y N N N N N 69.571 -5.352 109.060 0.726  -0.717 3.009  C22  RHM 27 
+RHM N8   N8   N  0 1 N N N N N N 74.621 -6.629 104.597 1.520  -0.754 -2.610 N8   RHM 28 
+RHM N14  N14  N  0 1 N N N N N N 70.949 -7.716 105.871 -1.143 1.155  -0.296 N14  RHM 29 
+RHM HN1  HN1  H  0 1 N N N N N N 72.850 -4.511 104.065 -2.106 -0.805 -1.040 HN1  RHM 30 
+RHM H12  H12  H  0 1 N N N N N N 72.937 -9.509 105.785 1.550  2.503  -1.992 H12  RHM 31 
+RHM H21  1H2  H  0 1 N N N N N N 71.305 -6.203 101.030 -4.669 -0.284 -3.525 H21  RHM 32 
+RHM H22  2H2  H  0 1 N N N N N N 70.350 -5.664 102.452 -4.496 -1.019 -2.130 H22  RHM 33 
+RHM H23  3H2  H  0 1 N N N N N N 71.596 -4.580 101.744 -3.861 -1.647 -3.441 H23  RHM 34 
+RHM H111 1H11 H  0 0 N N N N N N 76.156 -8.672 107.697 3.604  1.292  -5.093 H111 RHM 35 
+RHM H112 2H11 H  0 0 N N N N N N 74.573 -7.936 108.118 2.674  2.574  -5.022 H112 RHM 36 
+RHM H113 3H11 H  0 0 N N N N N N 74.701 -9.710 107.874 2.033  1.144  -5.256 H113 RHM 37 
+RHM H10  H10  H  0 1 N N N N N N 75.191 -9.365 105.493 3.339  1.971  -2.887 H10  RHM 38 
+RHM H3   H3   H  0 1 N N N N N N 73.371 -6.193 102.449 -3.066 0.769  -2.239 H3   RHM 39 
+RHM H91  1H9  H  0 1 N N N N N N 75.398 -6.508 106.603 3.316  -0.032 -2.037 H91  RHM 40 
+RHM H92  2H9  H  0 1 N N N N N N 76.475 -7.342 105.433 3.307  -0.492 -3.548 H92  RHM 41 
+RHM H41  1H4  H  0 1 N N N N N N 70.822 -7.665 103.514 -2.272 1.383  -4.141 H41  RHM 42 
+RHM H42  2H4  H  0 1 N N N N N N 71.653 -8.107 101.984 -2.459 -0.055 -4.784 H42  RHM 43 
+RHM HN5  HN5  H  0 1 N N N N N N 72.571 -9.282 104.159 -0.266 0.939  -4.429 HN5  RHM 44 
+RHM H61  1H6  H  0 1 N N N N N N 74.488 -9.388 102.881 0.432  -0.749 -5.382 H61  RHM 45 
+RHM H62  2H6  H  0 1 N N N N N N 73.736 -8.105 101.873 -0.734 -1.631 -4.781 H62  RHM 46 
+RHM H71  1H7  H  0 1 N N N N N N 76.023 -7.905 103.659 1.679  -2.058 -4.157 H71  RHM 47 
+RHM H72  2H7  H  0 1 N N N N N N 75.313 -6.640 102.599 0.500  -2.401 -3.165 H72  RHM 48 
+RHM H16  H16  H  0 1 N N N N N N 68.890 -9.055 106.288 -3.275 0.468  1.200  H16  RHM 49 
+RHM H17  H17  H  0 1 N N N N N N 66.731 -9.555 107.403 -4.505 -0.404 2.923  H17  RHM 50 
+RHM H19  H19  H  0 1 N N N N N N 67.224 -6.296 110.149 -1.149 -1.578 4.778  H19  RHM 51 
+RHM H27  H27  H  0 1 N N N N N N 69.762 -2.908 111.410 3.284  -1.794 4.754  H27  RHM 52 
+RHM H18  H18  H  0 1 N N N N N N 65.916 -8.192 109.220 -3.429 -1.436 4.726  H18  RHM 53 
+RHM H28  H28  H  0 1 N N N N N N 71.778 -2.311 110.184 4.472  -0.896 2.950  H28  RHM 54 
+RHM H26  H26  H  0 1 N N N N N N 68.234 -4.699 110.664 1.000  -1.689 4.795  H26  RHM 55 
+RHM H29  H29  H  0 1 N N N N N N 72.515 -3.733 108.273 3.350  0.092  1.220  H29  RHM 56 
+RHM H1   H1   H  0 1 N N N N N N 71.264 -4.891 104.145 -1.593 -1.520 -2.119 H1   RHM 57 
+RHM H4   H4   H  0 1 N N N N N N 74.729 -5.639 104.509 1.676  -1.277 -1.858 H4   RHM 58 
+RHM H2   H2   H  0 1 N N N N N N 72.982 -8.666 107.183 0.915  2.561  -3.260 H2   RHM 59 
+RHM H5   H5   H  0 1 N N N N N N 73.233 -5.168 107.156 2.150  1.106  -0.268 H5   RHM 60 
+RHM H6   H6   H  0 1 N N N N N N 70.488 -8.511 105.476 -1.963 1.446  -0.314 H6   RHM 61 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+RHM N1  C3   SING N N 1  N N 
+RHM N1  RH   SING N N 2  Y N 
+RHM N1  HN1  SING N N 3  N N 
+RHM N12 C10  SING N N 4  N N 
+RHM N12 RH   SING N N 5  Y N 
+RHM N12 H12  SING N N 6  N N 
+RHM C2  C3   SING N N 7  N N 
+RHM C2  H21  SING N N 8  N N 
+RHM C2  H22  SING N N 9  N N 
+RHM C2  H23  SING N N 10 N N 
+RHM C11 C10  SING N N 11 N N 
+RHM C11 H111 SING N N 12 N N 
+RHM C11 H112 SING N N 13 N N 
+RHM C11 H113 SING N N 14 N N 
+RHM C10 C9   SING N N 15 N N 
+RHM C10 H10  SING N N 16 N N 
+RHM C3  C4   SING N N 17 N N 
+RHM C3  H3   SING N N 18 N N 
+RHM C9  N8   SING N N 19 N N 
+RHM C9  H91  SING N N 20 N N 
+RHM C9  H92  SING N N 21 N N 
+RHM C4  N5   SING N N 22 N N 
+RHM C4  H41  SING N N 23 N N 
+RHM C4  H42  SING N N 24 N N 
+RHM N5  C6   SING N N 25 N N 
+RHM N5  HN5  SING N N 26 N N 
+RHM C6  C7   SING N N 27 N N 
+RHM C6  H61  SING N N 28 N N 
+RHM C6  H62  SING N N 29 N N 
+RHM C7  N8   SING N N 30 N N 
+RHM C7  H71  SING N N 31 N N 
+RHM C7  H72  SING N N 32 N N 
+RHM N13 RH   SING N N 33 Y N 
+RHM N13 C24  DOUB N N 34 N N 
+RHM RH  N8   SING N N 35 Y N 
+RHM RH  N14  SING N N 36 Y N 
+RHM C16 C17  DOUB Y N 37 N N 
+RHM C16 C21  SING Y N 38 N N 
+RHM C16 H16  SING N N 39 N N 
+RHM C17 C18  SING Y N 40 N N 
+RHM C17 H17  SING N N 41 N N 
+RHM C19 C20  SING Y N 42 N N 
+RHM C19 C18  DOUB Y N 43 N N 
+RHM C19 H19  SING N N 44 N N 
+RHM C20 C21  DOUB Y N 45 N N 
+RHM C20 C22  SING N N 46 N N 
+RHM C24 C25  SING N N 47 N N 
+RHM C24 C23  SING N N 48 N N 
+RHM C25 C21  SING N N 49 N N 
+RHM C25 N14  DOUB N N 50 N N 
+RHM C27 C28  SING Y N 51 N N 
+RHM C27 C26  DOUB Y N 52 N N 
+RHM C27 H27  SING N N 53 N N 
+RHM C18 H18  SING N N 54 N N 
+RHM C28 C29  DOUB Y N 55 N N 
+RHM C28 H28  SING N N 56 N N 
+RHM C26 C22  SING Y N 57 N N 
+RHM C26 H26  SING N N 58 N N 
+RHM C23 C29  SING Y N 59 N N 
+RHM C23 C22  DOUB Y N 60 N N 
+RHM C29 H29  SING N N 61 N N 
+RHM N5  RH   SING N N 62 Y N 
+RHM H1  N1   SING N N 63 N N 
+RHM N8  H4   SING N N 64 N N 
+RHM H2  N12  SING N N 65 N N 
+RHM H5  N13  SING N N 66 N N 
+RHM H6  N14  SING N N 67 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+RHM SMILES           ACDLabs              14.52   'CC1[NH2][Rh+2]234([NH2]C(C)C[NH]3CC[NH]4C1)[NH]=C1c3ccccc3c3ccccc3C1=[NH]2'                                                                                                
+RHM InChI            InChI                1.06    'InChI=1S/C14H10N2.C8H22N4.Rh/c15-13-11-7-3-1-5-9(11)10-6-2-4-8-12(10)14(13)16;1-7(9)5-11-3-4-12-6-8(2)10;/h1-8,15-16H;7-8,11-12H,3-6,9-10H2,1-2H3;/q;;+2/t;7-,8-;/m.1./s1' 
+RHM InChIKey         InChI                1.06    IOTBARVFMMGVJL-IEPZTSNKSA-N                                                                                                                                                 
+RHM SMILES_CANONICAL CACTVS               3.385   '[Rh++].C[C@@H](N)CNCCNC[C@@H](C)N.N=C1C(=N)c2ccccc2c3ccccc13'                                                                                                              
+RHM SMILES           CACTVS               3.385   '[Rh++].C[CH](N)CNCCNC[CH](C)N.N=C1C(=N)c2ccccc2c3ccccc13'                                                                                                                  
+RHM SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C[C@@H]1C[NH]2CC[NH]3[Rh+2]24([NH2]1)([NH2][C@@H](C3)C)[NH]=C5c6ccccc6-c7ccccc7C5=[NH]4'                                                                                   
+RHM SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC1C[NH]2CC[NH]3[Rh+2]24([NH2]1)([NH2]C(C3)C)[NH]=C5c6ccccc6-c7ccccc7C5=[NH]4'                                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           RHM 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        "(N~1~R,N~1~R,2R,2'R)-N~1~,N~1'~-(ethane-1,2-diyl)di(propane-1,2-diamine-kappa~2~N,N')(phenanthrene-9,10-diimine-kappa~2~N,N')rhodium(2+)" 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      RHM 
+_pdbx_chem_comp_synonyms.name         'RH(ME2TRIEN)PHI' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 RHM RH 6 octahedron octahedral OCT FindGeo    454D 
+1 RHM RH 6 octahedral octahedral OCT MetalCoord 454D 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   RHM 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RH 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Rh,N,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   454D 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+RHM 'Create component'   1999-07-08 RCSB ?   ?                                                                                                                               
+RHM 'Modify descriptor'  2011-06-04 RCSB ?   ?                                                                                                                               
+RHM 'Modify synonyms'    2020-06-05 PDBE JMB ?                                                                                                                               
+RHM 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+RHM 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

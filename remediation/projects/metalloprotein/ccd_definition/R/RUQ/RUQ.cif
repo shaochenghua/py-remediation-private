@@ -1,0 +1,151 @@
+data_RUQ
+# 
+_chem_comp.id                                    RUQ 
+_chem_comp.name                                  'dicupriosulfonio(sulfanyl)copper' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Cu3 H S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2020-10-20 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        255.776 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7AQA 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+RUQ S1  S1  S  -2 1 N N N N N N 17.944 30.173 20.416 -0.464 1.303  1.688  S1  RUQ 1 
+RUQ S2  S2  S  -1 1 N N N N N N 14.484 29.255 21.198 -3.270 -0.472 -0.423 S2  RUQ 2 
+RUQ CU2 CU1 CU ?  0 N N N N N N 19.385 28.584 20.914 1.320  0.330  0.795  CU2 RUQ 3 
+RUQ CU3 CU2 CU ?  0 N N N N N N 17.908 28.882 18.600 0.425  2.762  0.271  CU3 RUQ 4 
+RUQ CU4 CU3 CU ?  0 N N N N N N 16.657 28.387 21.203 -1.151 0.194  -0.132 CU4 RUQ 5 
+RUQ H1  H1  H  0  1 N N N N N N 13.790 28.248 21.638 -4.031 0.408  -0.039 H1  RUQ 6 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+RUQ S1 CU2 SING N N 1 Y N 
+RUQ S1 CU3 SING N N 2 Y N 
+RUQ S1 CU4 SING N N 3 Y N 
+RUQ S2 CU4 SING N N 4 Y N 
+RUQ S2 H1  SING N N 5 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+RUQ InChI            InChI                1.06    InChI=1S/3Cu.H2S.S/h;;;1H2;/q;;+1;;+1/p-1 
+RUQ InChIKey         InChI                1.06    GESPGIVOECOYJT-UHFFFAOYSA-M               
+RUQ SMILES_CANONICAL CACTVS               3.385   'S[Cu][S+]([Cu])[Cu]'                     
+RUQ SMILES           CACTVS               3.385   'S[Cu][S+]([Cu])[Cu]'                     
+RUQ SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'S[Cu][S+]([Cu])[Cu]'                     
+RUQ SMILES           'OpenEye OEToolkits' 3.1.0.0 'S[Cu][S+]([Cu])[Cu]'                     
+# 
+_pdbx_chem_comp_identifier.comp_id           RUQ 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        'dicupriosulfonio(sulfanyl)copper' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 RUQ CU2 3 trigonal-planar 'trigonal planar' TPL MetalCoord 7AQA 
+2 RUQ CU3 3 trigonal-planar 'trigonal planar' TPL MetalCoord 7AQA 
+3 RUQ CU4 3 trigonal-planar 'trigonal planar' TPL MetalCoord 7AQA 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 RUQ CU2 '@TPL{Cu,N,N,S}' MetalCoord 7AQA 
+2 2 RUQ CU3 '@TPL{Cu,N,N,S}' MetalCoord 7AQA 
+3 3 RUQ CU4 '@TPL{Cu,N,S,S}' MetalCoord 7AQA 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 RUQ HIS None 'Metal coordination' 'Any position' CU2 ND1 ? ? 7AQA 'Amino-acid side chain' 
+2 RUQ HIS None 'Metal coordination' 'Any position' CU2 NE2 ? ? 7AQA 'Amino-acid side chain' 
+3 RUQ HIS None 'Metal coordination' 'Any position' CU3 NE2 ? ? 7AQA 'Amino-acid side chain' 
+4 RUQ HIS None 'Metal coordination' 'Any position' CU4 ND1 ? ? 7AQA 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+RUQ 'Create component'   2020-10-20 PDBE DG ?                                                                                                                               
+RUQ 'Initial release'    2021-01-27 RCSB ?  ?                                                                                                                               
+RUQ 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+RUQ 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

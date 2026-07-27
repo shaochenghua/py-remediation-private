@@ -1,0 +1,193 @@
+data_CJI
+# 
+_chem_comp.id                                    CJI 
+_chem_comp.name                                  
+;cis-mi2-acetato-(O, O')-N-imidazyl-pentaaqua-dirhodium(II, II)
+;
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C5 H14 N2 O6 Rh2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2021-12-14 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        403.985 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7QHR 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+CJI O9  O1  O  0  1 N N N N N N 31.382 -10.574 13.730 2.380  1.229  -2.232 O9  CJI 1  
+CJI RH3 RH1 RH ?  0 N N N N N N 29.672 -11.063 14.874 1.081  0.815  -0.378 RH3 CJI 2  
+CJI O12 O2  O  0  1 N N N N N N 28.657 -9.773  13.592 1.176  -1.478 -0.756 O12 CJI 3  
+CJI O14 O3  O  0  1 N N N N N N 30.666 -12.343 16.193 0.968  3.072  0.023  O14 CJI 4  
+CJI O15 O4  O  0  1 N N N N N N 31.886 -8.942  14.590 5.285  0.995  -1.917 O15 CJI 5  
+CJI RH4 RH2 RH ?  0 N N N N N N 30.303 -8.997  15.980 3.457  0.527  -0.604 RH4 CJI 6  
+CJI O11 O5  O  -1 1 N N N N N N 29.279 -7.880  14.547 3.155  -1.442 -1.735 O11 CJI 7  
+CJI O10 O6  O  0  1 N N N N N N 31.296 -10.356 17.269 3.766  2.495  0.526  O10 CJI 8  
+CJI C1  C1  C  0  1 N N N N N N 28.633 -8.541  13.720 1.942  -1.746 -1.709 C1  CJI 9  
+CJI C2  C2  C  0  1 N N N N N N 27.709 -7.788  12.768 1.377  -2.482 -2.892 C2  CJI 10 
+CJI N1  N1  N  -1 1 Y N N N N N 27.962 -11.511 16.008 -0.133 0.449  1.291  N1  CJI 11 
+CJI N2  N2  N  0  1 Y N N N N N 26.071 -11.871 16.993 -0.908 0.391  3.382  N2  CJI 12 
+CJI C3  C3  C  0  1 Y N N N N N 26.653 -11.200 15.993 0.091  0.806  2.574  C3  CJI 13 
+CJI C4  C4  C  0  1 Y N N N N N 27.006 -12.587 17.609 -1.793 -0.252 2.562  C4  CJI 14 
+CJI C5  C5  C  0  1 Y N N N N N 28.174 -12.369 16.971 -1.327 -0.217 1.306  C5  CJI 15 
+CJI HO9 H1  H  0  1 N N N N N N 32.136 -11.040 14.072 1.881  1.240  -2.936 HO9 CJI 16 
+CJI H1  H2  H  0  1 N N N N N N 30.047 -12.691 16.824 0.172  3.356  -0.152 H1  CJI 17 
+CJI H2  H3  H  0  1 N N N N N N 32.633 -9.413  14.941 5.039  1.469  -2.595 H2  CJI 18 
+CJI H3  H4  H  0  1 N N N N N N 30.743 -10.545 18.018 3.114  2.615  1.078  H3  CJI 19 
+CJI H5  H6  H  0  1 N N N N N N 27.203 -8.504  12.104 0.440  -2.677 -2.739 H5  CJI 20 
+CJI H6  H7  H  0  1 N N N N N N 26.958 -7.233  13.349 1.860  -3.312 -3.020 H6  CJI 21 
+CJI H7  H8  H  0  1 N N N N N N 28.300 -7.083  12.164 1.464  -1.935 -3.687 H7  CJI 22 
+CJI H8  H9  H  0  1 N N N N N N 26.163 -10.532 15.301 0.847  1.282  2.867  H8  CJI 23 
+CJI H9  H10 H  0  1 N N N N N N 26.857 -13.228 18.466 -2.599 -0.654 2.837  H9  CJI 24 
+CJI H10 H11 H  0  1 N N N N N N 29.122 -12.825 17.214 -1.752 -0.590 0.553  H10 CJI 25 
+CJI H4  H4  H  0  1 N N N N N N 31.239 -10.824 12.825 2.742  2.009  -2.161 H4  CJI 26 
+CJI H11 H11 H  0  1 N N N N N N 31.479 -11.161 16.800 4.492  2.449  0.990  H11 CJI 27 
+CJI H12 H12 H  0  1 N N N N N N 31.057 -13.058 15.705 1.512  3.485  -0.504 H12 CJI 28 
+CJI H13 H13 H  0  1 N N N N N N 31.608 -9.349  13.778 5.851  1.465  -1.466 H13 CJI 29 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+CJI O9  RH3 SING N N 1  Y N 
+CJI RH3 O12 SING N N 2  Y N 
+CJI RH3 O14 SING N N 3  Y N 
+CJI RH3 N1  SING N N 4  Y N 
+CJI O12 C1  DOUB N N 5  N N 
+CJI O15 RH4 SING N N 6  Y N 
+CJI RH4 O11 SING N N 7  Y N 
+CJI RH4 O10 SING N N 8  Y N 
+CJI O11 C1  SING N N 9  N N 
+CJI C1  C2  SING N N 10 N N 
+CJI N1  C3  SING Y N 11 N N 
+CJI N1  C5  SING Y N 12 N N 
+CJI N2  C3  DOUB Y N 13 N N 
+CJI N2  C4  SING Y N 14 N N 
+CJI C4  C5  DOUB Y N 15 N N 
+CJI O9  HO9 SING N N 16 N N 
+CJI O14 H1  SING N N 17 N N 
+CJI O15 H2  SING N N 18 N N 
+CJI O10 H3  SING N N 19 N N 
+CJI C2  H5  SING N N 20 N N 
+CJI C2  H6  SING N N 21 N N 
+CJI C2  H7  SING N N 22 N N 
+CJI C3  H8  SING N N 23 N N 
+CJI C4  H9  SING N N 24 N N 
+CJI C5  H10 SING N N 25 N N 
+CJI RH3 RH4 SING N N 26 Y N 
+CJI H4  O9  SING N N 27 N N 
+CJI H11 O10 SING N N 28 N N 
+CJI H12 O14 SING N N 29 N N 
+CJI H13 O15 SING N N 30 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+CJI InChI            InChI                1.06    'InChI=1S/C3H3N2.C2H4O2.4H2O.2Rh/c1-2-5-3-4-1;1-2(3)4;;;;;;/h1-3H;1H3,(H,3,4);4*1H2;;/q-1;;;;;;2*+1/p-1' 
+CJI InChIKey         InChI                1.06    ARXFDDPQXSLTRX-UHFFFAOYSA-M                                                                              
+CJI SMILES_CANONICAL CACTVS               3.385   'O.O.O.O.CC(=O)O[Rh].[Rh]n1ccnc1'                                                                        
+CJI SMILES           CACTVS               3.385   'O.O.O.O.CC(=O)O[Rh].[Rh]n1ccnc1'                                                                        
+CJI SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC1=O[Rh]([Rh](O1)([OH2])[OH2])(n2ccnc2)([OH2])[OH2]'                                                   
+CJI SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC1=O[Rh]([Rh](O1)([OH2])[OH2])(n2ccnc2)([OH2])[OH2]'                                                   
+# 
+_pdbx_chem_comp_identifier.comp_id           CJI 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        '1-[2,2,3,3-tetrakis($l^{3}-oxidanyl)-5-methyl-1$l^{3},4-dioxa-2$l^{5},3$l^{4}-dirhodacyclopent-5-en-2-yl]imidazole' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   CJI 
+_pdbx_chem_comp_atom_coordination.atom_id                   RH4 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       square-pyramid 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SQP 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   7QHR 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   CJI 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RH4 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Rh,N,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7QHR 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 CJI HIS None 'Metal coordination' 'Any position' RH4 NE2 ? ? 7QHR 'Amino-acid side chain' 
+2 CJI TYR None 'Metal coordination' 'Any position' RH4 O   ? ? 7QHR 'Amino-acid backbone'   
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+CJI 'Create component'   2021-12-14 PDBE JT ?                                                                                                                               
+CJI 'Modify coordinates' 2022-03-29 PDBE RG 'Modified according to depositors request'                                                                                      
+CJI 'Initial release'    2022-06-08 RCSB ?  ?                                                                                                                               
+CJI 'Modify descriptor'  2022-08-22 RCSB CS ?                                                                                                                               
+CJI 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+CJI 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

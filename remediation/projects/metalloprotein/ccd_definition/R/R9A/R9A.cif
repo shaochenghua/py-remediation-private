@@ -1,0 +1,353 @@
+data_R9A
+# 
+_chem_comp.id                                    R9A 
+_chem_comp.name                                  'RUTHENIUM WIRE, 9 CARBON LINKER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C49 H51 N7 O Ru' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         
+;BIS[1H,1'H-2,2'-BIPYRIDINATO(2-)-KAPPA~2~N~1~,N~1'~][3-{[9-(1,10-DIHYDRO-1,10-PHENANTHROLIN-4-YL-KAPPA~2~N~1~,N~10~)NON
+YL]OXY}-N,N-DIMETHYLANILINATO(2-)]RUTHENIUM
+;
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2006-02-27 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        855.046 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+R9A CM2  CM2  C  0 1 N N N N N N 4.377  -0.751 25.834 -9.476  -1.121 -1.944 CM2  R9A 1   
+R9A NNG  NNG  N  0 1 N N N N N N 3.760  -0.312 24.589 -8.546  -0.149 -1.344 NNG  R9A 2   
+R9A CM1  CM1  C  0 1 N N N N N N 2.546  -0.979 24.127 -8.633  1.222  -1.876 CM1  R9A 3   
+R9A CNE  CNE  C  0 1 Y N N N N N 4.323  0.742  23.848 -7.640  -0.507 -0.332 CNE  R9A 4   
+R9A CNF  CNF  C  0 1 Y N N N N N 5.423  1.452  24.352 -6.752  0.433  0.250  CNF  R9A 5   
+R9A CNA  CNA  C  0 1 Y N N N N N 5.986  2.500  23.632 -5.859  0.077  1.254  CNA  R9A 6   
+R9A CNB  CNB  C  0 1 Y N N N N N 5.461  2.850  22.392 -5.808  -1.233 1.713  CNB  R9A 7   
+R9A CNC  CNC  C  0 1 Y N N N N N 4.379  2.149  21.874 -6.655  -2.167 1.167  CNC  R9A 8   
+R9A CND  CND  C  0 1 Y N N N N N 3.801  1.096  22.595 -7.552  -1.832 0.171  CND  R9A 9   
+R9A OL5  OL5  O  0 1 N N N N N N 7.052  3.199  24.153 -5.103  1.163  1.657  OL5  R9A 10  
+R9A CL4  CL4  C  0 1 N N N N N N 6.903  3.944  25.370 -4.141  1.063  2.732  CL4  R9A 11  
+R9A CL3  CL3  C  0 1 N N N N N N 6.848  5.445  25.092 -3.461  2.405  2.946  CL3  R9A 12  
+R9A CL2  CL2  C  0 1 N N N N N N 6.869  6.284  26.371 -2.015  2.522  2.450  CL2  R9A 13  
+R9A CL1  CL1  C  0 1 N N N N N N 5.760  7.331  26.462 -1.203  3.718  2.962  CL1  R9A 14  
+R9A CAK  CAK  C  0 1 Y N N N N N 8.992  12.151 23.445 4.749   0.780  1.467  CAK  R9A 15  
+R9A CAJ  CAJ  C  0 1 Y N N N N N 9.040  10.835 22.952 5.951   1.469  1.075  CAJ  R9A 16  
+R9A CAB  CAB  C  0 1 Y N N N N N 8.832  13.246 22.487 4.328   -0.343 0.713  CAB  R9A 17  
+R9A CAC  CAC  C  0 1 Y N N N N N 8.733  12.942 21.071 5.116   -0.752 -0.436 CAC  R9A 18  
+R9A CAH  CAH  C  0 1 Y N N N N N 8.787  11.555 20.610 6.283   -0.037 -0.777 CAH  R9A 19  
+R9A CA0  CA0  C  0 1 Y N N N N N 9.088  12.593 24.863 3.946   1.169  2.602  CA0  R9A 20  
+R9A CAI  CAI  C  0 1 Y N N N N N 8.940  10.547 21.572 6.677   1.077  0.013  CAI  R9A 21  
+R9A CAG  CAG  C  0 1 Y N N N N N 8.680  11.373 19.232 7.013   -0.470 -1.894 CAG  R9A 22  
+R9A CAF  CAF  C  0 1 Y N N N N N 8.533  12.495 18.396 6.586   -1.541 -2.606 CAF  R9A 23  
+R9A CAE  CAE  C  0 1 Y N N N N N 8.487  13.809 18.899 5.416   -2.192 -2.196 CAE  R9A 24  
+R9A NAD  NAD  N  0 1 Y N N N N N 8.577  14.026 20.221 4.678   -1.807 -1.166 NAD  R9A 25  
+R9A NAA  NAA  N  0 1 Y N N N N N 8.774  14.597 22.837 3.198   -1.047 1.007  NAA  R9A 26  
+R9A CAN  CAN  C  0 1 Y N N N N N 8.862  14.946 24.132 2.498   -0.674 2.069  CAN  R9A 27  
+R9A CAM  CAM  C  0 1 Y N N N N N 9.015  13.970 25.139 2.819   0.429  2.874  CAM  R9A 28  
+R9A RU   RU   RU ? 0 N N N N N N 8.554  15.849 21.201 2.630   -2.005 -0.828 RU   R9A 29  
+R9A NCL  NCL  N  0 1 Y N N N N N 8.394  17.107 19.575 2.074   -0.130 -1.645 NCL  R9A 30  
+R9A CCK  CCK  C  0 1 Y N N N N N 7.280  17.765 19.234 1.768   1.010  -0.989 CCK  R9A 31  
+R9A CCJ  CCJ  C  0 1 Y N N N N N 7.292  18.590 18.107 1.189   2.105  -1.575 CCJ  R9A 32  
+R9A CCI  CCI  C  0 1 Y N N N N N 8.456  18.724 17.346 0.902   2.049  -2.909 CCI  R9A 33  
+R9A CCG  CCG  C  0 1 Y N N N N N 9.576  17.218 18.834 1.816   -0.173 -2.969 CCG  R9A 34  
+R9A CCH  CCH  C  0 1 Y N N N N N 9.614  18.035 17.707 1.198   0.904  -3.617 CCH  R9A 35  
+R9A CCF  CCF  C  0 1 Y N N N N N 10.716 16.403 19.376 2.140   -1.465 -3.661 CCF  R9A 36  
+R9A CCE  CCE  C  0 1 Y N N N N N 12.045 16.389 18.732 2.249   -1.565 -5.051 CCE  R9A 37  
+R9A CCD  CCD  C  0 1 Y N N N N N 12.979 15.636 19.292 2.536   -2.783 -5.624 CCD  R9A 38  
+R9A CCC  CCC  C  0 1 Y N N N N N 12.608 14.893 20.492 2.684   -3.885 -4.824 CCC  R9A 39  
+R9A CCB  CCB  C  0 1 Y N N N N N 11.365 14.992 20.979 2.537   -3.734 -3.466 CCB  R9A 40  
+R9A NCA  NCA  N  0 1 Y N N N N N 10.473 15.720 20.429 2.283   -2.557 -2.865 NCA  R9A 41  
+R9A NBL  NBL  N  0 1 Y N N N N N 8.588  17.655 22.198 3.072   -4.035 0.053  NBL  R9A 42  
+R9A CBK  CBK  C  0 1 Y N N N N N 9.652  18.470 22.223 4.155   -4.308 0.787  CBK  R9A 43  
+R9A CL0  CL0  C  0 1 N N N N N N 5.807  8.430  25.399 0.243   3.494  3.427  CL0  R9A 44  
+R9A CBJ  CBJ  C  0 1 Y N N N N N 9.583  19.676 22.922 4.119   -4.479 2.154  CBJ  R9A 45  
+R9A CBI  CBI  C  0 1 Y N N N N N 8.412  20.038 23.594 2.904   -4.393 2.792  CBI  R9A 46  
+R9A CL6  CL6  C  0 1 N N N N N N 7.560  9.815  26.665 2.690   4.450  3.393  CL6  R9A 47  
+R9A CL7  CL7  C  0 1 N N N N N N 7.862  11.309 26.582 3.964   3.742  2.919  CL7  R9A 48  
+R9A CL5  CL5  C  0 1 N N N N N N 7.120  9.212  25.330 1.372   4.184  2.654  CL5  R9A 49  
+R9A CBG  CBG  C  0 1 Y N N N N N 7.406  17.996 22.860 1.903   -3.935 0.685  CBG  R9A 50  
+R9A CL8  CL8  C  0 1 N N N N N N 9.244  11.605 25.997 4.256   2.353  3.498  CL8  R9A 51  
+R9A CBH  CBH  C  0 1 Y N N N N N 7.305  19.191 23.566 1.773   -4.136 2.048  CBH  R9A 52  
+R9A CBF  CBF  C  0 1 Y N N N N N 6.337  16.965 22.714 0.734   -3.690 -0.184 CBF  R9A 53  
+R9A CBE  CBE  C  0 1 Y N N N N N 5.003  17.107 23.329 0.278   -4.645 -1.075 CBE  R9A 54  
+R9A CBD  CBD  C  0 1 Y N N N N N 4.146  16.118 23.124 -0.749  -4.311 -1.933 CBD  R9A 55  
+R9A CBC  CBC  C  0 1 Y N N N N N 4.602  14.993 22.315 -1.160  -3.003 -2.001 CBC  R9A 56  
+R9A CBB  CBB  C  0 1 Y N N N N N 5.842  14.993 21.815 -0.554  -2.086 -1.171 CBB  R9A 57  
+R9A NBA  NBA  N  0 1 Y N N N N N 6.658  15.949 22.018 0.457   -2.399 -0.356 NBA  R9A 58  
+R9A HM23 3HM2 H  0 0 N N N N N N 5.275  -0.147 26.032 -10.038 -0.706 -2.622 HM23 R9A 59  
+R9A HM22 2HM2 H  0 0 N N N N N N 3.662  -0.627 26.661 -10.055 -1.490 -1.254 HM22 R9A 60  
+R9A HM21 1HM2 H  0 0 N N N N N N 4.660  -1.811 25.749 -8.973  -1.841 -2.363 HM21 R9A 61  
+R9A HM13 3HM1 H  0 0 N N N N N N 2.217  -0.527 23.180 -9.309  1.293  -2.573 HM13 R9A 62  
+R9A HM12 2HM1 H  0 0 N N N N N N 2.752  -2.048 23.971 -7.775  1.481  -2.257 HM12 R9A 63  
+R9A HM11 1HM1 H  0 0 N N N N N N 1.755  -0.865 24.882 -8.868  1.838  -1.160 HM11 R9A 64  
+R9A HNF  HNF  H  0 1 N N N N N N 5.838  1.181  25.312 -6.767  1.324  -0.043 HNF  R9A 65  
+R9A HNB  HNB  H  0 1 N N N N N N 5.894  3.666  21.833 -5.203  -1.487 2.392  HNB  R9A 66  
+R9A HNC  HNC  H  0 1 N N N N N N 3.980  2.418  20.907 -6.622  -3.054 1.479  HNC  R9A 67  
+R9A HND  HND  H  0 1 N N N N N N 2.957  0.559  22.188 -8.112  -2.503 -0.173 HND  R9A 68  
+R9A HL91 1HL9 H  0 0 N N N N N N 5.972  3.636  25.868 -3.474  0.372  2.515  HL91 R9A 69  
+R9A HL92 2HL9 H  0 0 N N N N N N 7.758  3.732  26.028 -4.600  0.792  3.558  HL92 R9A 70  
+R9A HL81 1HL8 H  0 0 N N N N N N 7.717  5.721  24.476 -3.477  2.600  3.909  HL81 R9A 71  
+R9A HL82 2HL8 H  0 0 N N N N N N 5.922  5.667  24.541 -3.995  3.100  2.502  HL82 R9A 72  
+R9A HL71 1HL7 H  0 0 N N N N N N 6.770  5.604  27.230 -2.033  2.567  1.469  HL71 R9A 73  
+R9A HL72 2HL7 H  0 0 N N N N N N 7.837  6.804  26.425 -1.539  1.695  2.686  HL72 R9A 74  
+R9A HL61 1HL6 H  0 0 N N N N N N 4.795  6.812  26.371 -1.690  4.122  3.714  HL61 R9A 75  
+R9A HL62 2HL6 H  0 0 N N N N N N 5.826  7.811  27.450 -1.198  4.396  2.250  HL62 R9A 76  
+R9A HAJ  HAJ  H  0 1 N N N N N N 9.157  10.019 23.650 6.247   2.204  1.574  HAJ  R9A 77  
+R9A HAI  HAI  H  0 1 N N N N N N 8.983  9.518  21.248 7.459   1.549  -0.216 HAI  R9A 78  
+R9A HAG  HAG  H  0 1 N N N N N N 8.710  10.379 18.810 7.799   -0.018 -2.145 HAG  R9A 79  
+R9A HAF  HAF  H  0 1 N N N N N N 8.453  12.343 17.330 7.065   -1.843 -3.357 HAF  R9A 80  
+R9A HAE  HAE  H  0 1 N N N N N N 8.379  14.643 18.221 5.125   -2.929 -2.695 HAE  R9A 81  
+R9A HAN  HAN  H  0 1 N N N N N N 8.815  15.990 24.406 1.711   -1.160 2.273  HAN  R9A 82  
+R9A HAM  HAM  H  0 1 N N N N N N 9.079  14.295 26.167 2.273   0.659  3.608  HAM  R9A 83  
+R9A HCK  HCK  H  0 1 N N N N N N 6.381  17.659 19.824 1.962   1.060  -0.076 HCK  R9A 84  
+R9A HCJ  HCJ  H  0 1 N N N N N N 6.399  19.126 17.823 0.995   2.876  -1.068 HCJ  R9A 85  
+R9A HCI  HCI  H  0 1 N N N N N N 8.459  19.363 16.475 0.502   2.785  -3.342 HCI  R9A 86  
+R9A HCH  HCH  H  0 1 N N N N N N 10.519 18.133 17.126 1.001   0.862  -4.536 HCH  R9A 87  
+R9A HCE  HCE  H  0 1 N N N N N N 12.246 16.968 17.843 2.157   -0.803 -5.596 HCE  R9A 88  
+R9A HCD  HCD  H  0 1 N N N N N N 13.974 15.574 18.878 2.624   -2.857 -6.560 HCD  R9A 89  
+R9A HCC  HCC  H  0 1 N N N N N N 13.334 14.265 20.986 2.875   -4.730 -5.197 HCC  R9A 90  
+R9A HCB  HCB  H  0 1 N N N N N N 11.108 14.436 21.869 2.650   -4.493 -2.916 HCB  R9A 91  
+R9A HBK  HBK  H  0 1 N N N N N N 10.559 18.195 21.705 4.989   -4.355 0.348  HBK  R9A 92  
+R9A HL51 1HL5 H  0 0 N N N N N N 5.637  7.962  24.418 0.429   2.529  3.426  HL51 R9A 93  
+R9A HL52 2HL5 H  0 0 N N N N N N 4.997  9.143  25.610 0.294   3.781  4.366  HL52 R9A 94  
+R9A HBJ  HBJ  H  0 1 N N N N N N 10.440 20.334 22.944 4.907   -4.658 2.639  HBJ  R9A 95  
+R9A HBI  HBI  H  0 1 N N N N N N 8.365  20.972 24.134 2.844   -4.513 3.726  HBI  R9A 96  
+R9A HL31 1HL3 H  0 0 N N N N N N 8.468  9.293  27.001 2.860   5.416  3.345  HL31 R9A 97  
+R9A HL32 2HL3 H  0 0 N N N N N N 6.756  9.662  27.399 2.564   4.246  4.346  HL32 R9A 98  
+R9A HL21 1HL2 H  0 0 N N N N N N 7.102  11.786 25.946 4.727   4.326  3.122  HL21 R9A 99  
+R9A HL22 2HL2 H  0 0 N N N N N N 7.811  11.734 27.595 3.936   3.673  1.938  HL22 R9A 100 
+R9A HL41 1HL4 H  0 0 N N N N N N 7.910  8.530  24.982 1.038   5.049  2.329  HL41 R9A 101 
+R9A HL42 2HL4 H  0 0 N N N N N N 6.997  10.030 24.605 1.564   3.643  1.856  HL42 R9A 102 
+R9A HL11 1HL1 H  0 0 N N N N N N 9.693  10.675 25.619 5.209   2.322  3.718  HL11 R9A 103 
+R9A HL12 2HL1 H  0 0 N N N N N N 9.892  12.034 26.776 3.798   2.248  4.358  HL12 R9A 104 
+R9A HBH  HBH  H  0 1 N N N N N N 6.392  19.456 24.079 0.928   -4.066 2.464  HBH  R9A 105 
+R9A HBE  HBE  H  0 1 N N N N N N 4.739  17.974 23.917 0.550   -5.545 -0.986 HBE  R9A 106 
+R9A HBD  HBD  H  0 1 N N N N N N 3.149  16.144 23.539 -1.146  -4.968 -2.481 HBD  R9A 107 
+R9A HBC  HBC  H  0 1 N N N N N N 3.940  14.162 22.120 -1.843  -2.739 -2.596 HBC  R9A 108 
+R9A HBB  HBB  H  0 1 N N N N N N 6.163  14.152 21.218 -0.824  -1.183 -1.220 HBB  R9A 109 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+R9A CM2 NNG  SING N N 1   N N 
+R9A CM2 HM23 SING N N 2   N N 
+R9A CM2 HM22 SING N N 3   N N 
+R9A CM2 HM21 SING N N 4   N N 
+R9A NNG CM1  SING N N 5   N N 
+R9A NNG CNE  SING N N 6   N N 
+R9A CM1 HM13 SING N N 7   N N 
+R9A CM1 HM12 SING N N 8   N N 
+R9A CM1 HM11 SING N N 9   N N 
+R9A CNE CNF  SING Y N 10  N N 
+R9A CNE CND  DOUB Y N 11  N N 
+R9A CNF CNA  DOUB Y N 12  N N 
+R9A CNF HNF  SING N N 13  N N 
+R9A CNA CNB  SING Y N 14  N N 
+R9A CNA OL5  SING N N 15  N N 
+R9A CNB CNC  DOUB Y N 16  N N 
+R9A CNB HNB  SING N N 17  N N 
+R9A CNC CND  SING Y N 18  N N 
+R9A CNC HNC  SING N N 19  N N 
+R9A CND HND  SING N N 20  N N 
+R9A OL5 CL4  SING N N 21  N N 
+R9A CL4 CL3  SING N N 22  N N 
+R9A CL4 HL91 SING N N 23  N N 
+R9A CL4 HL92 SING N N 24  N N 
+R9A CL3 CL2  SING N N 25  N N 
+R9A CL3 HL81 SING N N 26  N N 
+R9A CL3 HL82 SING N N 27  N N 
+R9A CL2 CL1  SING N N 28  N N 
+R9A CL2 HL71 SING N N 29  N N 
+R9A CL2 HL72 SING N N 30  N N 
+R9A CL1 CL0  SING N N 31  N N 
+R9A CL1 HL61 SING N N 32  N N 
+R9A CL1 HL62 SING N N 33  N N 
+R9A CAK CAJ  SING Y N 34  N N 
+R9A CAK CAB  SING Y N 35  N N 
+R9A CAK CA0  DOUB Y N 36  N N 
+R9A CAJ CAI  DOUB Y N 37  N N 
+R9A CAJ HAJ  SING N N 38  N N 
+R9A CAB CAC  SING Y N 39  N N 
+R9A CAB NAA  DOUB Y N 40  N N 
+R9A CAC CAH  SING Y N 41  N N 
+R9A CAC NAD  DOUB Y N 42  N N 
+R9A CAH CAI  SING Y N 43  N N 
+R9A CAH CAG  DOUB Y N 44  N N 
+R9A CA0 CAM  SING Y N 45  N N 
+R9A CA0 CL8  SING N N 46  N N 
+R9A CAI HAI  SING N N 47  N N 
+R9A CAG CAF  SING Y N 48  N N 
+R9A CAG HAG  SING N N 49  N N 
+R9A CAF CAE  DOUB Y N 50  N N 
+R9A CAF HAF  SING N N 51  N N 
+R9A CAE NAD  SING Y N 52  N N 
+R9A CAE HAE  SING N N 53  N N 
+R9A NAD RU   SING N N 54  Y N 
+R9A NAA CAN  SING Y N 55  N N 
+R9A NAA RU   SING N N 56  Y N 
+R9A CAN CAM  DOUB Y N 57  N N 
+R9A CAN HAN  SING N N 58  N N 
+R9A CAM HAM  SING N N 59  N N 
+R9A RU  NCL  SING N N 60  Y N 
+R9A RU  NCA  SING N N 61  Y N 
+R9A RU  NBL  SING N N 62  Y N 
+R9A RU  NBA  SING N N 63  Y N 
+R9A NCL CCK  SING Y N 64  N N 
+R9A NCL CCG  DOUB Y N 65  N N 
+R9A CCK CCJ  DOUB Y N 66  N N 
+R9A CCK HCK  SING N N 67  N N 
+R9A CCJ CCI  SING Y N 68  N N 
+R9A CCJ HCJ  SING N N 69  N N 
+R9A CCI CCH  DOUB Y N 70  N N 
+R9A CCI HCI  SING N N 71  N N 
+R9A CCG CCH  SING Y N 72  N N 
+R9A CCG CCF  SING N N 73  N N 
+R9A CCH HCH  SING N N 74  N N 
+R9A CCF CCE  SING Y N 75  N N 
+R9A CCF NCA  DOUB Y N 76  N N 
+R9A CCE CCD  DOUB Y N 77  N N 
+R9A CCE HCE  SING N N 78  N N 
+R9A CCD CCC  SING Y N 79  N N 
+R9A CCD HCD  SING N N 80  N N 
+R9A CCC CCB  DOUB Y N 81  N N 
+R9A CCC HCC  SING N N 82  N N 
+R9A CCB NCA  SING Y N 83  N N 
+R9A CCB HCB  SING N N 84  N N 
+R9A NBL CBK  SING Y N 85  N N 
+R9A NBL CBG  DOUB Y N 86  N N 
+R9A CBK CBJ  DOUB Y N 87  N N 
+R9A CBK HBK  SING N N 88  N N 
+R9A CL0 CL5  SING N N 89  N N 
+R9A CL0 HL51 SING N N 90  N N 
+R9A CL0 HL52 SING N N 91  N N 
+R9A CBJ CBI  SING Y N 92  N N 
+R9A CBJ HBJ  SING N N 93  N N 
+R9A CBI CBH  DOUB Y N 94  N N 
+R9A CBI HBI  SING N N 95  N N 
+R9A CL6 CL7  SING N N 96  N N 
+R9A CL6 CL5  SING N N 97  N N 
+R9A CL6 HL31 SING N N 98  N N 
+R9A CL6 HL32 SING N N 99  N N 
+R9A CL7 CL8  SING N N 100 N N 
+R9A CL7 HL21 SING N N 101 N N 
+R9A CL7 HL22 SING N N 102 N N 
+R9A CL5 HL41 SING N N 103 N N 
+R9A CL5 HL42 SING N N 104 N N 
+R9A CBG CBH  SING Y N 105 N N 
+R9A CBG CBF  SING N N 106 N N 
+R9A CL8 HL11 SING N N 107 N N 
+R9A CL8 HL12 SING N N 108 N N 
+R9A CBH HBH  SING N N 109 N N 
+R9A CBF CBE  SING Y N 110 N N 
+R9A CBF NBA  DOUB Y N 111 N N 
+R9A CBE CBD  DOUB Y N 112 N N 
+R9A CBE HBE  SING N N 113 N N 
+R9A CBD CBC  SING Y N 114 N N 
+R9A CBD HBD  SING N N 115 N N 
+R9A CBC CBB  DOUB Y N 116 N N 
+R9A CBC HBC  SING N N 117 N N 
+R9A CBB NBA  SING Y N 118 N N 
+R9A CBB HBB  SING N N 119 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+R9A SMILES           ACDLabs              14.52   'CN(C)c1cccc(c1)OCCCCCCCCCc1ccn2c3c4c(ccc31)cccn4[Ru]212(n3ccccc3c3ccccn31)n1ccccc1c1ccccn12'                                                                                                                         
+R9A InChI            InChI                1.06    'InChI=1S/C29H35N3O.2C10H8N2.Ru/c1-32(2)25-14-10-15-26(22-25)33-21-9-7-5-3-4-6-8-12-23-18-20-31-29-27(23)17-16-24-13-11-19-30-28(24)29;2*1-3-7-11-9(5-1)10-6-2-4-8-12-10;/h10-11,13-20,22H,3-9,12,21H2,1-2H3;2*1-8H;' 
+R9A InChIKey         InChI                1.06    MTOHZTSKEQFVDU-UHFFFAOYSA-N                                                                                                                                                                                           
+R9A SMILES_CANONICAL CACTVS               3.385   '[Ru].CN(C)c1cccc(OCCCCCCCCCc2ccnc3c2ccc4cccnc34)c1.c5ccc(nc5)c6ccccn6.c7ccc(nc7)c8ccccn8'                                                                                                                            
+R9A SMILES           CACTVS               3.385   '[Ru].CN(C)c1cccc(OCCCCCCCCCc2ccnc3c2ccc4cccnc34)c1.c5ccc(nc5)c6ccccn6.c7ccc(nc7)c8ccccn8'                                                                                                                            
+R9A SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CN(C)c1cccc(c1)OCCCCCCCCCC2=C3C=CC4=CC=C[N]5=C4C3=[N]([Ru]567([N]8=C(C=CC=C8)C9=[N]6C=CC=C9)[N]1=C(C=CC=C1)C1=[N]7C=CC=C1)C=C2'                                                                                      
+R9A SMILES           'OpenEye OEToolkits' 3.1.0.0 'CN(C)c1cccc(c1)OCCCCCCCCCC2=C3C=CC4=CC=C[N]5=C4C3=[N]([Ru]567([N]8=C(C=CC=C8)C9=[N]6C=CC=C9)[N]1=C(C=CC=C1)C1=[N]7C=CC=C1)C=C2'                                                                                      
+# 
+_pdbx_chem_comp_identifier.comp_id           R9A 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        "(OC-6-3'3-C)-bis(2,2'-bipyridine-kappa~2~N~1~,N~1'~)(N,N-dimethyl-3-{[9-(1,10-phenanthrolin-4-yl-kappa~2~N~1~,N~10~)nonyl]oxy}aniline)ruthenium" 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      R9A 
+_pdbx_chem_comp_synonyms.name         "BIS[1H,1'H-2,2'-BIPYRIDINATO(2-)-KAPPA~2~N~1~,N~1'~][3-{[9-(1,10-DIHYDRO-1,10-PHENANTHROLIN-4-YL-KAPPA~2~N~1~,N~10~)NONYL]OXY}-N,N-DIMETHYLANILINATO(2-)]RUTHENIUM" 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   R9A 
+_pdbx_chem_comp_atom_coordination.atom_id                   RU 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_generic          octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             OCT 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   2CG0 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   R9A 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RU 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Ru,N,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   2CG0 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+R9A 'Create component'   2006-02-27 EBI  ?   ?                                                                                                                               
+R9A 'Modify descriptor'  2011-06-04 RCSB ?   ?                                                                                                                               
+R9A 'Modify synonyms'    2020-06-05 PDBE JMB ?                                                                                                                               
+R9A 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+R9A 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

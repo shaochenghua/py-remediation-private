@@ -1,0 +1,179 @@
+data_E5O
+# 
+_chem_comp.id                                    E5O 
+_chem_comp.name                                  '2-bromanyl-9-ethyl-~{N},~{N},7-trimethyl-3-thia-1$l^{4},5,6$l^{4},10-tetraza-2$l^{4}-cupratricyclo[6.4.0.0^{2,6}]dodeca-1(8),4,6,9,11-pentaen-4-amine' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C11 H16 Br Cu N5 S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2019-10-18 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        393.793 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     E5O 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6L4K 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+E5O C4  C1  C  0  1 Y N N N N N 4.968 9.427  9.791  -2.050 -0.988 0.119  C4  E5O 1  
+E5O N4  N1  N  0  1 Y N N N N N 3.571 9.487  9.441  -2.674 -1.415 -0.975 N4  E5O 2  
+E5O C1  C2  C  0  1 Y N N N N N 2.995 10.614 9.071  -3.975 -1.195 -1.070 C1  E5O 3  
+E5O C2  C3  C  0  1 Y N N N N N 3.733 11.774 8.986  -4.653 -0.522 -0.100 C2  E5O 4  
+E5O N5  N2  N  0  1 Y N N N N N 5.010 11.825 9.267  -4.052 -0.083 1.000  N5  E5O 5  
+E5O C3  C4  C  0  1 Y N N N N N 5.683 10.748 9.672  -2.735 -0.308 1.137  C3  E5O 6  
+E5O C5  C5  C  0  1 N N N N N N 7.065 11.175 9.898  -2.079 0.200  2.392  C5  E5O 7  
+E5O C6  C6  C  0  1 N N N N N N 8.185 10.335 10.362 -2.005 -0.842 3.486  C6  E5O 8  
+E5O C7  C7  C  0  1 N N N N N N 5.490 8.060  10.209 -0.612 -1.342 0.097  C7  E5O 9  
+E5O N1  N3  N  0  1 N N N N N N 4.549 7.142  10.205 0.112  -0.374 -0.292 N1  E5O 10 
+E5O C8  C8  C  0  1 N N N N N N 6.859 7.554  10.642 -0.149 -2.686 0.564  C8  E5O 11 
+E5O N2  N4  N  0  1 N N N N N N 4.718 5.857  10.628 1.493  -0.166 -0.331 N2  E5O 12 
+E5O CU  CU1 CU ?  0 N N R N N N 2.253 7.865  9.544  -1.108 -0.169 -1.830 CU  E5O 13 
+E5O C9  C9  C  0  1 N N N N N N 3.693 5.021  10.643 1.863  0.738  -1.186 C9  E5O 14 
+E5O S   S1  S  -1 1 N N N N N N 2.147 5.542  10.121 0.585  1.158  -2.225 S   E5O 15 
+E5O N3  N5  N  0  1 N N N N N N 3.965 3.848  11.064 3.143  1.258  -1.199 N3  E5O 16 
+E5O C10 C10 C  0  1 N N N N N N 2.953 2.821  11.121 4.208  0.817  -0.256 C10 E5O 17 
+E5O C11 C11 C  0  1 N N N N N N 5.287 3.387  11.513 3.584  2.312  -2.151 C11 E5O 18 
+E5O H1  H1  H  0  1 N N N N N N 1.941 10.628 8.834  -4.432 -1.484 -1.843 H1  E5O 19 
+E5O H2  H2  H  0  1 N N N N N N 3.236 12.681 8.674  -5.576 -0.368 -0.204 H2  E5O 20 
+E5O H3  H3  H  0  1 N N N N N N 7.398 11.584 8.933  -2.579 0.977  2.723  H3  E5O 21 
+E5O H4  H4  H  0  1 N N N N N N 6.994 11.988 10.636 -1.178 0.522  2.179  H4  E5O 22 
+E5O H5  H5  H  0  1 N N N N N N 9.097 10.946 10.433 -1.568 -0.463 4.265  H5  E5O 23 
+E5O H6  H6  H  0  1 N N N N N N 7.945 9.918  11.351 -1.499 -1.607 3.172  H6  E5O 24 
+E5O H7  H7  H  0  1 N N N N N N 8.348 9.514  9.648  -2.902 -1.125 3.725  H7  E5O 25 
+E5O H8  H8  H  0  1 N N N N N N 6.800 6.477  10.860 -0.914 -3.232 0.791  H8  E5O 26 
+E5O H9  H9  H  0  1 N N N N N N 7.585 7.725  9.834  0.412  -2.581 1.343  H9  E5O 27 
+E5O H10 H10 H  0  1 N N N N N N 7.181 8.094  11.545 0.354  -3.116 -0.139 H10 E5O 28 
+E5O H11 H11 H  0  1 N N N N N N 3.394 1.892  11.511 3.872  0.122  0.332  H11 E5O 29 
+E5O H12 H12 H  0  1 N N N N N N 2.138 3.146  11.784 4.502  1.574  0.283  H12 E5O 30 
+E5O H13 H13 H  0  1 N N N N N N 2.555 2.642  10.111 4.966  0.466  -0.759 H13 E5O 31 
+E5O H14 H14 H  0  1 N N N N N N 5.224 2.333  11.820 2.853  2.574  -2.730 H14 E5O 32 
+E5O H15 H15 H  0  1 N N N N N N 6.009 3.486  10.689 4.315  1.972  -2.699 H15 E5O 33 
+E5O H16 H16 H  0  1 N N N N N N 5.618 3.998  12.366 3.891  3.094  -1.655 H16 E5O 34 
+E5O BR1 BR1 BR -1 0 N Y N N N N ?     ?      ?      -2.405 0.275  -3.799 BR1 E5O 35 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+E5O C2  C1  DOUB Y N 1  N N 
+E5O C2  N5  SING Y N 2  N N 
+E5O C1  N4  SING Y N 3  N N 
+E5O N5  C3  DOUB Y N 4  N N 
+E5O N4  CU  SING N N 5  Y N 
+E5O N4  C4  DOUB Y N 6  N N 
+E5O CU  S   SING N N 7  Y N 
+E5O C3  C4  SING Y N 8  N N 
+E5O C3  C5  SING N N 9  N N 
+E5O C4  C7  SING N N 10 N N 
+E5O C5  C6  SING N N 11 N N 
+E5O S   C9  SING N N 12 N N 
+E5O N1  C7  DOUB N N 13 N N 
+E5O N1  N2  SING N N 14 N N 
+E5O C7  C8  SING N N 15 N N 
+E5O N2  C9  DOUB N N 16 N N 
+E5O C9  N3  SING N N 17 N N 
+E5O N3  C10 SING N N 18 N N 
+E5O N3  C11 SING N N 19 N N 
+E5O C1  H1  SING N N 20 N N 
+E5O C2  H2  SING N N 21 N N 
+E5O C5  H3  SING N N 22 N N 
+E5O C5  H4  SING N N 23 N N 
+E5O C6  H5  SING N N 24 N N 
+E5O C6  H6  SING N N 25 N N 
+E5O C6  H7  SING N N 26 N N 
+E5O C8  H8  SING N N 27 N N 
+E5O C8  H9  SING N N 28 N N 
+E5O C8  H10 SING N N 29 N N 
+E5O C10 H11 SING N N 30 N N 
+E5O C10 H12 SING N N 31 N N 
+E5O C10 H13 SING N N 32 N N 
+E5O C11 H14 SING N N 33 N N 
+E5O C11 H15 SING N N 34 N N 
+E5O C11 H16 SING N N 35 N N 
+E5O CU  N1  SING N N 36 Y N 
+E5O CU  BR1 SING N N 37 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+E5O InChI            InChI                1.03  'InChI=1S/C11H17N5S.BrH.Cu/c1-5-9-10(13-7-6-12-9)8(2)14-15-11(17)16(3)4;;/h6-7H,5H2,1-4H3,(H,15,17);1H;/q;;+2/p-2/b14-8+;;' 
+E5O InChIKey         InChI                1.03  NRJWSXGYYTZDRJ-JPMXUBAOSA-L                                                                                                 
+E5O SMILES_CANONICAL CACTVS               3.385 'CCc1ncc[n+]2c1C(=[N+]3N=C(S[Cu@@--]23Br)N(C)C)C'                                                                           
+E5O SMILES           CACTVS               3.385 'CCc1ncc[n+]2c1C(=[N+]3N=C(S[Cu--]23Br)N(C)C)C'                                                                             
+E5O SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CCc1c2[n+](ccn1)[Cu-2]3([N+](=C2C)N=C(S3)N(C)C)Br'                                                                         
+E5O SMILES           'OpenEye OEToolkits' 2.0.7 'CCc1c2[n+](ccn1)[Cu-2]3([N+](=C2C)N=C(S3)N(C)C)Br'                                                                         
+# 
+_pdbx_chem_comp_identifier.comp_id           E5O 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-bromanyl-9-ethyl-~{N},~{N},7-trimethyl-3-thia-1$l^{4},5,6$l^{4},10-tetraza-2$l^{4}-cupratricyclo[6.4.0.0^{2,6}]dodeca-1(8),4,6,9,11-pentaen-4-amine' 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            E5O 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               CU 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       6L4K 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+E5O 'Create component'         2019-10-18 PDBJ JYK ?                                                                                                                               
+E5O 'Initial release'          2020-10-21 RCSB ?   ?                                                                                                                               
+E5O 'Modify leaving atom flag' 2025-11-11 RCSB AB  ?                                                                                                                               
+E5O 'Other modification'       2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

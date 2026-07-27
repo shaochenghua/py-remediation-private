@@ -1,0 +1,273 @@
+data_IHW
+# 
+_chem_comp.id                                    IHW 
+_chem_comp.name                                  'tungstate cluster' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'O58 W16' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-03-21 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        3869.405 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     IHW 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7Z5J 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+IHW W3   W1  W ?  1 N N N N N N 115.954 119.570 160.060 116.139 119.308 159.850 W3   IHW 1  
+IHW W4   W2  W ?  1 N N N N N N 113.456 117.824 159.600 113.508 118.270 159.716 W4   IHW 2  
+IHW W5   W3  W ?  1 N N N N N N 116.538 119.674 156.617 116.233 119.563 156.455 W5   IHW 3  
+IHW W6   W4  W ?  1 N N N N N N 113.732 118.365 156.283 113.741 118.224 156.307 W6   IHW 4  
+IHW W7   W5  W ?  1 N N N N N N 116.118 116.227 162.281 116.193 115.656 162.241 W7   IHW 5  
+IHW W8   W6  W ?  1 N N N N N N 114.662 116.653 153.530 114.707 116.489 153.634 W8   IHW 6  
+IHW O31  O1  O -2 1 N N N N N N 118.542 118.612 161.211 118.978 119.085 161.630 O31  IHW 7  
+IHW O32  O2  O -2 1 N N N N N N 116.140 120.263 158.412 116.071 119.883 158.185 O32  IHW 8  
+IHW O33  O3  O -2 1 N N N N N N 117.012 121.129 160.754 116.652 120.768 160.645 O33  IHW 9  
+IHW O34  O4  O -2 1 N N N N N N 114.229 119.503 160.318 114.438 119.718 160.045 O34  IHW 10 
+IHW O35  O5  O -2 1 N N N N N N 115.450 118.026 159.295 115.198 117.899 159.471 O35  IHW 11 
+IHW O36  O6  O -2 1 N N N N N N 116.407 117.851 160.932 116.542 118.033 161.041 O36  IHW 12 
+IHW O41  O7  O -2 1 N N N N N N 111.630 118.401 159.983 111.916 118.957 159.854 O41  IHW 13 
+IHW O42  O8  O -2 1 N N N N N N 113.218 116.807 156.696 113.292 116.571 156.609 O42  IHW 14 
+IHW O43  O9  O -2 1 N N N N N N 113.314 118.717 157.874 113.405 118.526 157.993 O43  IHW 15 
+IHW O44  O10 O -2 1 N N N N N N 113.482 117.423 161.368 113.541 118.250 161.456 O44  IHW 16 
+IHW O51  O11 O -2 1 N N N N N N 116.851 119.472 154.787 116.557 119.107 154.795 O51  IHW 17 
+IHW O52  O12 O -2 1 N N N N N N 117.339 121.369 156.477 116.676 121.214 156.131 O52  IHW 18 
+IHW O54  O13 O -2 1 N N N N N N 114.473 119.822 156.151 114.521 119.790 156.117 O54  IHW 19 
+IHW O55  O14 O -2 1 N N N N N N 115.299 118.056 156.868 115.450 118.006 156.628 O55  IHW 20 
+IHW O61  O15 O -2 1 N N N N N N 114.074 117.836 154.789 113.981 117.705 154.657 O61  IHW 21 
+IHW O63  O16 O -2 1 N N N N N N 112.062 118.516 156.073 112.139 118.767 155.899 O63  IHW 22 
+IHW O71  O17 O -2 1 N N N N N N 115.852 115.022 163.692 116.028 114.020 163.252 O71  IHW 23 
+IHW O81  O18 O -2 1 N N N N N N 115.501 118.218 152.613 115.646 117.753 152.852 O81  IHW 24 
+IHW W32  W7  W ?  1 N N N N N N 119.140 114.958 160.054 118.786 115.175 159.998 W32  IHW 25 
+IHW W42  W8  W ?  1 N N N N N N 118.599 118.073 159.638 118.740 118.080 159.998 W42  IHW 26 
+IHW W52  W9  W ?  1 N N N N N N 119.178 114.786 156.809 118.979 114.961 156.554 W52  IHW 27 
+IHW W62  W10 W ?  1 N N N N N N 119.178 117.537 156.446 119.114 117.788 156.380 W62  IHW 28 
+IHW W82  W11 W ?  1 N N N N N N 117.297 117.801 153.545 117.182 117.889 153.699 W82  IHW 29 
+IHW O312 O19 O -2 0 N N N N N N 120.381 113.953 161.029 119.951 113.965 160.454 O312 IHW 30 
+IHW O322 O20 O -2 0 N N N N N N 119.966 114.937 158.523 119.237 114.975 158.303 O322 IHW 31 
+IHW O332 O21 O -2 0 N N N N N N 117.538 113.630 159.574 117.616 113.962 159.592 O332 IHW 32 
+IHW O342 O22 O -2 0 N N N N N N 119.649 117.001 160.411 119.807 116.440 160.677 O342 IHW 33 
+IHW O352 O23 O -2 0 N N N N N N 117.903 116.556 159.391 117.827 116.535 159.423 O352 IHW 34 
+IHW O362 O24 O -2 0 N N N N N N 117.721 115.346 161.421 118.147 115.211 161.633 O362 IHW 35 
+IHW O412 O25 O -2 0 N N N N N N 119.825 119.194 159.777 120.344 119.136 159.812 O412 IHW 36 
+IHW O422 O26 O -2 0 N N N N N N 117.591 119.350 159.430 117.823 119.211 159.391 O422 IHW 37 
+IHW O432 O27 O -2 0 N N N N N N 119.264 118.040 158.144 119.488 117.875 158.085 O432 IHW 38 
+IHW O512 O28 O -2 0 N N N N N N 118.742 114.849 154.838 118.475 114.925 154.875 O512 IHW 39 
+IHW O522 O29 O -2 0 N N N N N N 120.241 113.242 156.730 120.179 113.727 156.300 O522 IHW 40 
+IHW O542 O30 O -2 0 N N N N N N 120.243 116.089 156.335 120.061 116.312 156.233 O542 IHW 41 
+IHW O552 O31 O -2 0 N N N N N N 117.971 116.362 156.784 118.036 116.431 156.633 O552 IHW 42 
+IHW O612 O32 O -2 0 N N N N N N 118.671 117.358 154.877 118.600 117.855 154.716 O612 IHW 43 
+IHW O632 O33 O -2 0 N N N N N N 118.080 118.832 156.475 117.884 119.010 156.542 O632 IHW 44 
+IHW O712 O34 O -2 0 N N N N N N 115.169 117.574 163.384 115.060 116.531 163.536 O712 IHW 45 
+IHW O812 O35 O -2 0 N N N N N N 115.372 115.207 152.681 115.634 115.209 152.859 O812 IHW 46 
+IHW W33  W12 W ?  1 N N N N N N 113.363 114.611 160.161 113.516 114.935 159.800 W33  IHW 47 
+IHW W43  W13 W ?  1 N N N N N N 115.865 113.484 159.746 115.943 113.525 159.685 W43  IHW 48 
+IHW W53  W14 W ?  1 N N N N N N 113.447 115.118 156.672 113.614 114.880 156.363 W53  IHW 49 
+IHW W63  W15 W ?  1 N N N N N N 116.174 113.400 156.455 116.014 113.366 156.348 W63  IHW 50 
+IHW W83  W16 W ?  1 N N N N N N 117.315 114.916 153.433 117.160 115.041 153.718 W83  IHW 51 
+IHW O313 O36 O -2 0 N N N N N N 112.143 113.952 161.186 111.913 114.425 160.246 O313 IHW 52 
+IHW O323 O37 O -2 0 N N N N N N 113.231 114.259 158.121 113.316 114.649 158.079 O323 IHW 53 
+IHW O333 O38 O -2 0 N N N N N N 112.769 116.178 159.785 113.034 116.599 159.602 O333 IHW 54 
+IHW O343 O39 O -2 0 N N N N N N 114.318 113.053 160.269 114.227 113.343 160.012 O343 IHW 55 
+IHW O353 O40 O -2 0 N N N N N N 114.897 114.827 159.389 115.204 115.068 159.377 O353 IHW 56 
+IHW O363 O41 O -2 0 N N N N N N 114.288 115.340 161.568 114.020 115.339 161.433 O363 IHW 57 
+IHW O413 O42 O -2 0 N N N N N N 116.683 112.024 159.712 116.385 112.013 160.424 O413 IHW 58 
+IHW O423 O43 O -2 0 N N N N N N 117.661 113.929 156.684 117.664 113.824 156.667 O423 IHW 59 
+IHW O433 O44 O -2 0 N N N N N N 116.126 113.071 158.096 115.834 112.957 158.037 O433 IHW 60 
+IHW O443 O45 O -2 0 N N N N N N 116.215 113.635 161.401 116.176 114.612 161.008 O443 IHW 61 
+IHW O513 O46 O -2 0 N N N N N N 113.663 115.489 154.817 113.902 115.365 154.708 O513 IHW 62 
+IHW O523 O47 O -2 0 N N N N N N 111.741 115.014 156.692 111.966 114.465 155.986 O523 IHW 63 
+IHW O543 O48 O -2 0 N N N N N N 114.155 113.415 156.284 114.277 113.273 156.087 O543 IHW 64 
+IHW O553 O49 O -2 0 N N N N N N 115.109 115.226 156.638 115.349 114.969 156.580 O553 IHW 65 
+IHW O613 O50 O -2 0 N N N N N N 116.388 113.746 154.799 116.403 113.818 154.708 O613 IHW 66 
+IHW O633 O51 O -2 0 N N N N N N 116.459 111.864 156.192 116.358 111.702 155.977 O633 IHW 67 
+IHW O634 O52 O -2 0 N N N N N N 120.565 118.563 155.823 120.415 118.888 156.029 O634 IHW 68 
+IHW O713 O53 O -2 0 N N N N N N 117.637 116.727 163.443 117.304 116.325 163.670 O713 IHW 69 
+IHW O813 O54 O -2 0 N N N N N N 113.416 116.920 152.495 113.384 116.503 152.503 O813 IHW 70 
+IHW O903 O55 O -2 0 N N N N N N 118.258 116.313 152.668 117.833 116.455 152.915 O903 IHW 71 
+IHW O913 O56 O -2 0 N N N N N N 116.061 116.356 154.335 116.329 116.476 154.340 O913 IHW 72 
+IHW O923 O57 O -2 0 N N N N N N 117.503 113.483 152.488 117.861 113.860 152.650 O923 IHW 73 
+IHW O933 O58 O -2 0 N N N N N N 118.525 118.813 152.893 117.889 119.057 152.620 O933 IHW 74 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+IHW W3   O32  SING N N 1  Y N 
+IHW W3   O33  SING N N 2  Y N 
+IHW W3   O34  SING N N 3  Y N 
+IHW W3   O35  SING N N 4  Y N 
+IHW W3   O36  SING N N 5  Y N 
+IHW W3   O422 SING N N 6  Y N 
+IHW W4   O34  SING N N 7  Y N 
+IHW W4   O35  SING N N 8  Y N 
+IHW W4   O41  SING N N 9  Y N 
+IHW W4   O43  SING N N 10 Y N 
+IHW W4   O44  SING N N 11 Y N 
+IHW W4   O333 SING N N 12 Y N 
+IHW W5   O32  SING N N 13 Y N 
+IHW W5   O51  SING N N 14 Y N 
+IHW W5   O52  SING N N 15 Y N 
+IHW W5   O54  SING N N 16 Y N 
+IHW W5   O55  SING N N 17 Y N 
+IHW W5   O632 SING N N 18 Y N 
+IHW W6   O42  SING N N 19 Y N 
+IHW W6   O43  SING N N 20 Y N 
+IHW W6   O54  SING N N 21 Y N 
+IHW W6   O55  SING N N 22 Y N 
+IHW W6   O61  SING N N 23 Y N 
+IHW W6   O63  SING N N 24 Y N 
+IHW W7   O36  SING N N 25 Y N 
+IHW W7   O71  SING N N 26 Y N 
+IHW W7   O362 SING N N 27 Y N 
+IHW W7   O712 SING N N 28 Y N 
+IHW W7   O363 SING N N 29 Y N 
+IHW W7   O443 SING N N 30 Y N 
+IHW W7   O713 SING N N 31 Y N 
+IHW W8   O61  SING N N 32 Y N 
+IHW W8   O81  SING N N 33 Y N 
+IHW W8   O812 SING N N 34 Y N 
+IHW W8   O513 SING N N 35 Y N 
+IHW W8   O813 SING N N 36 Y N 
+IHW W8   O913 SING N N 37 Y N 
+IHW O31  W42  SING N N 38 Y N 
+IHW O36  W42  SING N N 39 Y N 
+IHW O42  W53  SING N N 40 Y N 
+IHW O51  W82  SING N N 41 Y N 
+IHW O81  W82  SING N N 42 Y N 
+IHW W32  O312 SING N N 43 Y N 
+IHW W32  O322 SING N N 44 Y N 
+IHW W32  O332 SING N N 45 Y N 
+IHW W32  O342 SING N N 46 Y N 
+IHW W32  O352 SING N N 47 Y N 
+IHW W32  O362 SING N N 48 Y N 
+IHW W42  O342 SING N N 49 Y N 
+IHW W42  O352 SING N N 50 Y N 
+IHW W42  O412 SING N N 51 Y N 
+IHW W42  O422 SING N N 52 Y N 
+IHW W42  O432 SING N N 53 Y N 
+IHW W52  O322 SING N N 54 Y N 
+IHW W52  O512 SING N N 55 Y N 
+IHW W52  O522 SING N N 56 Y N 
+IHW W52  O542 SING N N 57 Y N 
+IHW W52  O552 SING N N 58 Y N 
+IHW W52  O423 SING N N 59 Y N 
+IHW W62  O432 SING N N 60 Y N 
+IHW W62  O542 SING N N 61 Y N 
+IHW W62  O552 SING N N 62 Y N 
+IHW W62  O612 SING N N 63 Y N 
+IHW W62  O632 SING N N 64 Y N 
+IHW W62  O634 SING N N 65 Y N 
+IHW W82  O612 SING N N 66 Y N 
+IHW W82  O903 SING N N 67 Y N 
+IHW W82  O913 SING N N 68 Y N 
+IHW W82  O933 SING N N 69 Y N 
+IHW O332 W43  SING N N 70 Y N 
+IHW O512 W83  SING N N 71 Y N 
+IHW O812 W83  SING N N 72 Y N 
+IHW W33  O313 SING N N 73 Y N 
+IHW W33  O323 SING N N 74 Y N 
+IHW W33  O333 SING N N 75 Y N 
+IHW W33  O343 SING N N 76 Y N 
+IHW W33  O353 SING N N 77 Y N 
+IHW W33  O363 SING N N 78 Y N 
+IHW W43  O343 SING N N 79 Y N 
+IHW W43  O353 SING N N 80 Y N 
+IHW W43  O413 SING N N 81 Y N 
+IHW W43  O433 SING N N 82 Y N 
+IHW W43  O443 SING N N 83 Y N 
+IHW W53  O323 SING N N 84 Y N 
+IHW W53  O513 SING N N 85 Y N 
+IHW W53  O523 SING N N 86 Y N 
+IHW W53  O543 SING N N 87 Y N 
+IHW W53  O553 SING N N 88 Y N 
+IHW W63  O423 SING N N 89 Y N 
+IHW W63  O433 SING N N 90 Y N 
+IHW W63  O543 SING N N 91 Y N 
+IHW W63  O553 SING N N 92 Y N 
+IHW W63  O613 SING N N 93 Y N 
+IHW W63  O633 SING N N 94 Y N 
+IHW W83  O613 SING N N 95 Y N 
+IHW W83  O903 SING N N 96 Y N 
+IHW W83  O913 SING N N 97 Y N 
+IHW W83  O923 SING N N 98 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+IHW InChI            InChI                1.06  InChI=1S/20H2O.38O.16W/h20*1H2;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;/q;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;13*+1;2*+2;+3/p-20                                                                                                                                               
+IHW InChIKey         InChI                1.06  VFFFMWDLEIJLLW-UHFFFAOYSA-A                                                                                                                                                                                                                                                                                      
+IHW SMILES_CANONICAL CACTVS               3.385 'O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O1[W]2O[W]345O[W]16(O[W]78O[W]9%10(O7)O[W]%11%12%13O[W]%14%15O[W]%16%17%18O[W](O8)(O%11)(O%12)O[W]%19(O6)(O%16)O[W]%20(O3)(O[W](O%14)(O%17)(O%18)O[W]%21%22(O[W]%23(O2)(O4)O[W](O%23)(O9)(O%10)O[W](O%15)(O%13)(O%21)O%22)O%20)O%19)O5'                                 
+IHW SMILES           CACTVS               3.385 'O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O1[W]2O[W]345O[W]16(O[W]78O[W]9%10(O7)O[W]%11%12%13O[W]%14%15O[W]%16%17%18O[W](O8)(O%11)(O%12)O[W]%19(O6)(O%16)O[W]%20(O3)(O[W](O%14)(O%17)(O%18)O[W]%21%22(O[W]%23(O2)(O4)O[W](O%23)(O9)(O%10)O[W](O%15)(O%13)(O%21)O%22)O%20)O%19)O5'                                 
+IHW SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 '[O][W]123(O[W]456(O[W]789(O[W]%10%11(O7)(O[W]7%12%13(O[W]%14%15(O7)(O[W](O4)(O5)(O[W]45(O%14)(O[W]7(O6)(O8)(O4[W](O%10)(O%12)(O7)(O5)[O])[O])[O])(O[W]4(O1)(O2)(O[W]12(O%15)(O4[W]45(O[W]6(O3)(O9)(O[W](O%11)(O6)(O4)(O[W](O%13)(O5)(O1)(O2)[O])[O])[O])([O])([O])[O])([O])[O])[O])[O])[O])[O])[O])[O])[O])[O]' 
+IHW SMILES           'OpenEye OEToolkits' 2.0.7 '[O][W]123(O[W]456(O[W]789(O[W]%10%11(O7)(O[W]7%12%13(O[W]%14%15(O7)(O[W](O4)(O5)(O[W]45(O%14)(O[W]7(O6)(O8)(O4[W](O%10)(O%12)(O7)(O5)[O])[O])[O])(O[W]4(O1)(O2)(O[W]12(O%15)(O4[W]45(O[W]6(O3)(O9)(O[W](O%11)(O6)(O4)(O[W](O%13)(O5)(O1)(O2)[O])[O])[O])([O])([O])[O])([O])[O])[O])[O])[O])[O])[O])[O])[O])[O]' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 IHW W6  6 octahedron octahedral OCT FindGeo 7Z5J 
+2 IHW W62 6 octahedron octahedral OCT FindGeo 7Z5J 
+3 IHW W8  6 octahedron octahedral OCT FindGeo 7Z5J 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+IHW 'Create component'   2022-03-21 PDBE DG ?                                                                                                                               
+IHW 'Initial release'    2022-07-13 RCSB ?  ?                                                                                                                               
+IHW 'Modify descriptor'  2022-08-22 RCSB CS ?                                                                                                                               
+IHW 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

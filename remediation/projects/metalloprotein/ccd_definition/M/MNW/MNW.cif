@@ -1,0 +1,174 @@
+data_MNW
+# 
+_chem_comp.id                                    MNW 
+_chem_comp.name                                  '8,8,8-tris($l^{3}-oxidanyl)-2-methyl-3,9-dioxa-7-oxonia-8$l^{7}-vanadabicyclo[4.3.0]nona-1,4,6-triene 8-oxide' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C6 H11 O7 V' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-07-27 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        246.089 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8AJ3 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+MNW V1  V1  V ?  1 N N N N N N -2.556 -12.893 19.118 -0.182 3.446  -0.352 V1  MNW 1  
+MNW O1  O1  O -2 1 N N N N N N -1.947 -13.757 17.776 0.017  2.875  -1.859 O1  MNW 2  
+MNW O2  O2  O 0  1 N N N N N N -3.365 -11.645 17.946 1.184  4.322  -0.551 O2  MNW 3  
+MNW O10 O3  O 0  1 N N N N N N -3.988 -14.130 19.264 -1.237 4.587  -0.864 O10 MNW 4  
+MNW O11 O4  O 0  1 N N N N N N -3.238 -11.929 20.614 -0.467 4.027  1.144  O11 MNW 5  
+MNW O3  O5  O -1 1 N N N N N N -0.959 -11.821 19.157 0.844  1.852  0.357  O3  MNW 6  
+MNW O4  O6  O 0  1 N N N N N N -1.483 -13.995 20.322 -1.660 2.045  -0.184 O4  MNW 7  
+MNW C3  C1  C 0  1 N N N N N N -0.097 -12.195 20.085 0.193  0.785  0.321  C3  MNW 8  
+MNW C4  C2  C 0  1 N N N N N N -0.412 -13.405 20.732 -1.211 0.901  0.018  C4  MNW 9  
+MNW C5  C3  C 0  1 N N N N N N 0.361  -13.808 21.865 -1.982 -0.303 -0.030 C5  MNW 10 
+MNW C6  C4  C 0  1 N N N N N N 1.387  -13.028 22.260 -1.353 -1.505 0.214  C6  MNW 11 
+MNW O7  O7  O 0  1 N N N N N N 1.687  -11.873 21.629 -0.036 -1.599 0.497  O7  MNW 12 
+MNW C8  C5  C 0  1 N N N N N N 0.956  -11.434 20.538 0.734  -0.471 0.552  C8  MNW 13 
+MNW C9  C6  C 0  1 N N N N N N 1.424  -10.148 19.970 2.163  -0.710 0.872  C9  MNW 14 
+MNW H5  H5  H 0  1 N N N N N N 0.127  -14.720 22.394 -2.899 -0.280 -0.223 H5  MNW 15 
+MNW H7  H7  H 0  1 N N N N N N 2.288  -9.785  20.546 2.263  -1.535 1.364  H7  MNW 16 
+MNW H8  H8  H 0  1 N N N N N N 1.720  -10.297 18.921 2.512  0.013  1.410  H8  MNW 17 
+MNW H9  H9  H 0  1 N N N N N N 0.612  -9.408  20.021 2.682  -0.769 0.059  H9  MNW 18 
+MNW H1  H1  H 0  1 N N N N N N 1.986  -13.336 23.105 -1.822 -2.332 0.194  H1  MNW 19 
+MNW H2  H2  H 0  1 N N N N N N -3.908 -14.789 18.585 -1.976 4.233  -1.134 H2  MNW 20 
+MNW H4  H4  H 0  1 N N N N N N -3.181 -11.889 17.047 1.088  5.149  -0.321 H4  MNW 21 
+MNW H10 H10 H 0  1 N N N N N N -2.542 -11.791 21.246 -1.223 3.756  1.457  H10 MNW 22 
+MNW H3  H3  H 0  1 N N N N N N -4.304 -11.641 18.087 1.833  4.002  -0.082 H3  MNW 23 
+MNW H6  H6  H 0  1 N N N N N N -3.959 -14.548 20.116 -0.932 5.066  -1.515 H6  MNW 24 
+MNW H11 H11 H 0  1 N N N N N N -3.573 -11.089 20.323 0.149  3.773  1.693  H11 MNW 25 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+MNW O1  V1  DOUB N N 1  Y N 
+MNW O2  V1  SING N N 2  Y N 
+MNW V1  O3  SING N N 3  Y N 
+MNW V1  O10 SING N N 4  Y N 
+MNW V1  O4  SING N N 5  Y N 
+MNW V1  O11 SING N N 6  Y N 
+MNW O3  C3  SING N N 7  N N 
+MNW C9  C8  SING N N 8  N N 
+MNW C3  C8  DOUB N N 9  N N 
+MNW C3  C4  SING N N 10 N N 
+MNW O4  C4  DOUB N N 11 N N 
+MNW C8  O7  SING N N 12 N N 
+MNW C4  C5  SING N N 13 N N 
+MNW O7  C6  SING N N 14 N N 
+MNW C5  C6  DOUB N N 15 N N 
+MNW C5  H5  SING N N 16 N N 
+MNW C9  H7  SING N N 17 N N 
+MNW C9  H8  SING N N 18 N N 
+MNW C9  H9  SING N N 19 N N 
+MNW C6  H1  SING N N 20 N N 
+MNW H2  O10 SING N N 21 N N 
+MNW H4  O2  SING N N 22 N N 
+MNW H10 O11 SING N N 23 N N 
+MNW H3  O2  SING N N 24 N N 
+MNW H6  O10 SING N N 25 N N 
+MNW H11 O11 SING N N 26 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+MNW SMILES           ACDLabs              14.52   'CC=1OC=CC2=[O+][V]([OH2])([OH2])([OH2])(=O)OC=12'                                    
+MNW InChI            InChI                1.06    'InChI=1S/C6H6O3.3H2O.O.V/c1-4-6(8)5(7)2-3-9-4;;;;;/h2-3,8H,1H3;3*1H2;;/q;;;;;+2/p-1' 
+MNW InChIKey         InChI                1.06    CPYZSAIYSJHMGK-UHFFFAOYSA-M                                                           
+MNW SMILES_CANONICAL CACTVS               3.385   'O.O.O.CC1=C2O[V](=O)[O+]=C2C=CO1'                                                    
+MNW SMILES           CACTVS               3.385   'O.O.O.CC1=C2O[V](=O)[O+]=C2C=CO1'                                                    
+MNW SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC1=C2C(=[O+][V](=O)(O2)([OH2])([OH2])[OH2])C=CO1'                                   
+MNW SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC1=C2C(=[O+][V](=O)(O2)([OH2])([OH2])[OH2])C=CO1'                                   
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+MNW 'SYSTEMATIC NAME' ACDLabs              14.52   'triaqua[2-methyl-4-(oxo-kappaO)-4H-pyran-3-olato-kappaO~3~](oxido)vanadium(1+)'                                
+MNW 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 '8,8,8-tris($l^{3}-oxidanyl)-2-methyl-3,9-dioxa-7-oxonia-8$l^{7}-vanadabicyclo[4.3.0]nona-1,4,6-triene 8-oxide' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 MNW V1 6 octahedron octahedral OCT FindGeo    8AJ3 
+1 MNW V1 6 octahedral octahedral OCT MetalCoord 8AJ3 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   MNW 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   V1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{V,O,O,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8AJ3 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+MNW 'Create component'   2022-07-27 PDBE JT ?                                                                                                                               
+MNW 'Other modification' 2022-07-28 PDBE JT 'Changed bond order to allow planar rings'                                                                                      
+MNW 'Initial release'    2022-11-23 RCSB ?  ?                                                                                                                               
+MNW 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+MNW 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+MNW 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

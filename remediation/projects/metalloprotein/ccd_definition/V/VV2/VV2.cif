@@ -1,0 +1,150 @@
+data_VV2
+# 
+_chem_comp.id                                    VV2 
+_chem_comp.name                                  'Fe-S cluster' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Fe4 S3' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-04-05 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        319.575 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     VV2 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8ON3 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+VV2 S4  S1  S  -2 1 N N N N N N 98.179 10.164 81.799 97.056 11.022 82.016 S4  VV2 1 
+VV2 S2  S2  S  -2 1 N N N N N N 95.347 7.737  82.407 96.643 8.289  79.743 S2  VV2 2 
+VV2 S3  S3  S  -2 1 N N N N N N 95.698 9.951  79.534 94.330 9.786  81.974 S3  VV2 3 
+VV2 FE2 FE1 FE ?  0 N N N N N N 95.053 9.610  81.921 94.467 8.077  80.445 FE2 VV2 4 
+VV2 FE4 FE2 FE ?  0 N N N N N N 96.563 8.873  80.396 98.279 9.798  80.448 FE4 VV2 5 
+VV2 FE3 FE3 FE ?  0 N N N N N N 96.645 9.501  83.628 96.455 8.768  82.028 FE3 VV2 6 
+VV2 FE5 FE4 FE ?  0 N N N N N N 97.186 11.646 80.217 95.726 10.387 80.338 FE5 VV2 7 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+VV2 S4  FE5 SING N N 1  Y N 
+VV2 S2  FE2 SING N N 2  Y N 
+VV2 S3  FE5 SING N N 3  Y N 
+VV2 S2  FE3 SING N N 4  Y N 
+VV2 S3  FE3 SING N N 5  Y N 
+VV2 FE3 S4  SING N N 6  Y N 
+VV2 FE2 S3  SING N N 7  Y N 
+VV2 S2  FE4 SING N N 8  Y N 
+VV2 S2  FE5 SING N N 9  Y N 
+VV2 S4  FE4 SING N N 10 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+VV2 InChI            InChI                1.06  InChI=1S/4Fe.3S                     
+VV2 InChIKey         InChI                1.06  QQACTBFBZNWJMV-UHFFFAOYSA-N         
+VV2 SMILES_CANONICAL CACTVS               3.385 'S1[Fe][S]2([Fe]1)[Fe]S[Fe]2'       
+VV2 SMILES           CACTVS               3.385 'S1[Fe][S]2([Fe]1)[Fe]S[Fe]2'       
+VV2 SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 '[S]12[Fe]S34[Fe]1[S]([Fe]23)[Fe]4' 
+VV2 SMILES           'OpenEye OEToolkits' 2.0.7 '[S]12[Fe]S34[Fe]1[S]([Fe]23)[Fe]4' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 VV2 FE2 5 square-pyramid 'square pyramidal' SQP MetalCoord 8ON3 
+2 VV2 FE3 4 tetrahedron    tetrahedral        TET FindGeo    8ON3 
+2 VV2 FE3 4 tetrahedral    tetrahedral        TET MetalCoord 8ON3 
+3 VV2 FE4 4 tetrahedron    tetrahedral        TET FindGeo    8ON3 
+3 VV2 FE4 4 tetrahedral    tetrahedral        TET MetalCoord 8ON3 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 VV2 FE2 '@SQP{Fe,O,S,S,S,S}' MetalCoord 8ON3 
+2 2 VV2 FE3 '@TET{Fe,O,S,S,S}'   MetalCoord 8ON3 
+3 3 VV2 FE4 '@TET{Fe,S,S,S,S}'   MetalCoord 8ON3 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 VV2 CYS None 'Metal coordination' 'Any position' FE2 SG ? ? 8ON3 'Amino-acid side chain' 
+2 VV2 CYS None 'Metal coordination' 'Any position' FE3 SG ? ? 8ON3 'Amino-acid side chain' 
+3 VV2 CYS None 'Metal coordination' 'Any position' FE4 SG ? ? 8ON3 'Amino-acid side chain' 
+4 VV2 CYS None 'Metal coordination' 'Any position' FE5 SG ? ? 8ON3 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+VV2 'Create component'   2023-04-05 PDBE SUE ?                                                                                                                               
+VV2 'Initial release'    2023-12-06 RCSB ?   ?                                                                                                                               
+VV2 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

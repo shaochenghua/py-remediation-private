@@ -1,0 +1,219 @@
+data_S5Q
+# 
+_chem_comp.id                                    S5Q 
+_chem_comp.name                                  'FeFe cofactor' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C Fe8 S9' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-12-13 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        747.356 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     S5Q 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8BOQ 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+S5Q S4B S1  S  -2 1 N N N N N N -13.321 1.578  52.755 -13.247 1.589  52.776 S4B S5Q 1  
+S5Q FE8 FE1 FE ?  0 N N N N N N -14.067 1.849  50.550 -14.093 1.855  50.433 FE8 S5Q 2  
+S5Q FE5 FE2 FE ?  0 N N N N N N -15.380 2.305  53.074 -15.370 2.290  53.036 FE5 S5Q 3  
+S5Q S3A S2  S  -2 1 N N N N N N -15.865 3.419  54.975 -15.869 3.431  54.914 S3A S5Q 4  
+S5Q FE7 FE3 FE ?  0 N N N N N N -14.654 -0.166 52.475 -14.680 -0.127 52.512 FE7 S5Q 5  
+S5Q S5A S3  S  -2 1 N N N N N N -14.340 -2.054 53.699 -14.325 -1.983 53.740 S5A S5Q 6  
+S5Q S3B S4  S  -2 1 N N N N N N -15.150 -0.226 50.266 -15.185 -0.398 50.335 S3B S5Q 7  
+S5Q FE6 FE4 FE ?  0 N N N N N N -16.749 0.889  51.306 -16.716 0.910  51.341 FE6 S5Q 8  
+S5Q S2B S5  S  -2 1 N N N N N N -18.816 0.244  51.099 -18.885 0.339  51.117 S2B S5Q 9  
+S5Q S1B S6  S  -2 1 N N N N N N -16.044 2.984  51.044 -16.177 3.081  51.089 S1B S5Q 10 
+S5Q CX  C1  C  -4 1 N N N N N N -16.375 0.584  53.272 -16.361 0.596  53.259 CX  S5Q 11 
+S5Q FE4 FE5 FE ?  0 N N N N N N -16.929 1.473  54.953 -16.913 1.435  54.961 FE4 S5Q 12 
+S5Q S1A S7  S  -2 1 N N N N N N -19.227 1.363  54.868 -19.161 1.413  54.817 S1A S5Q 13 
+S5Q S4A S8  S  -2 1 N N N N N N -16.198 -0.031 56.558 -16.244 -0.072 56.496 S4A S5Q 14 
+S5Q FE1 FE6 FE ?  0 N N N N N N -18.316 -0.533 55.879 -18.375 -0.525 55.767 FE1 S5Q 15 
+S5Q FE3 FE7 FE ?  0 N N N N N N -16.147 -0.988 54.496 -16.222 -0.985 54.437 FE3 S5Q 16 
+S5Q S2A S9  S  -2 1 N N N N N N -18.187 -1.977 54.173 -18.174 -2.048 54.071 S2A S5Q 17 
+S5Q FE2 FE8 FE ?  0 N N N N N N -18.295 0.093  53.250 -18.261 0.053  53.263 FE2 S5Q 18 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+S5Q S4B FE8 SING N N 1  Y N 
+S5Q S4B FE5 SING N N 2  Y N 
+S5Q S4B FE7 SING N N 3  Y N 
+S5Q FE8 S3B SING N N 4  Y N 
+S5Q FE8 S1B SING N N 5  Y N 
+S5Q FE5 S3A SING N N 6  Y N 
+S5Q FE5 S1B SING N N 7  Y N 
+S5Q FE5 CX  SING N N 8  Y N 
+S5Q S3A FE4 SING N N 9  Y N 
+S5Q FE7 S5A SING N N 10 Y N 
+S5Q FE7 S3B SING N N 11 Y N 
+S5Q FE7 CX  SING N N 12 Y N 
+S5Q S5A FE3 SING N N 13 Y N 
+S5Q S3B FE6 SING N N 14 Y N 
+S5Q FE6 S2B SING N N 15 Y N 
+S5Q FE6 S1B SING N N 16 Y N 
+S5Q FE6 CX  SING N N 17 Y N 
+S5Q S2B FE2 SING N N 18 Y N 
+S5Q CX  FE4 SING N N 19 Y N 
+S5Q CX  FE3 SING N N 20 Y N 
+S5Q CX  FE2 SING N N 21 Y N 
+S5Q FE4 S1A SING N N 22 Y N 
+S5Q FE4 S4A SING N N 23 Y N 
+S5Q S1A FE1 SING N N 24 Y N 
+S5Q S1A FE2 SING N N 25 Y N 
+S5Q S4A FE1 SING N N 26 Y N 
+S5Q S4A FE3 SING N N 27 Y N 
+S5Q FE1 S2A SING N N 28 Y N 
+S5Q FE3 S2A SING N N 29 Y N 
+S5Q S2A FE2 SING N N 30 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+S5Q InChI            InChI                1.06    InChI=1S/C.8Fe.9S/q+2;;;;;;;;;;;;6*-1                                                                          
+S5Q InChIKey         InChI                1.06    ARHQIUGQOSHZFD-UHFFFAOYSA-N                                                                                    
+S5Q SMILES_CANONICAL CACTVS               3.385   'S1[Fe]23[S-]4[Fe]5[S-]2[Fe]67S[Fe]89[S-]%10[Fe]%11[S-]%12[Fe]1%10[C++]368%13[Fe]4(S[Fe]%12%13[S-]9%11)[S-]57' 
+S5Q SMILES           CACTVS               3.385   'S1[Fe]23[S-]4[Fe]5[S-]2[Fe]67S[Fe]89[S-]%10[Fe]%11[S-]%12[Fe]1%10[C++]368%13[Fe]4(S[Fe]%12%13[S-]9%11)[S-]57' 
+S5Q SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 '[C+2]12345[Fe]67S[Fe]18[S-]9[Fe]21S[Fe]32[S-]6[Fe]3[S-]7[Fe]4([S-]23)S[Fe]52[S-]8[Fe]9[S-]12'                 
+S5Q SMILES           'OpenEye OEToolkits' 3.1.0.0 '[C+2]12345[Fe]67S[Fe]18[S-]9[Fe]21S[Fe]32[S-]6[Fe]3[S-]7[Fe]4([S-]23)S[Fe]52[S-]8[Fe]9[S-]12'                 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1  S5Q FE1 6 octahedral       octahedral           OCT MetalCoord 8OIE 
+2  S5Q FE1 4 tetrahedral      tetrahedral          TET MetalCoord 8BOQ 
+2  S5Q FE1 4 tetrahedron      tetrahedral          TET FindGeo    8BOQ 
+3  S5Q FE2 4 tetrahedron      tetrahedral          TET FindGeo    9H1L 
+3  S5Q FE2 4 tetrahedral      tetrahedral          TET MetalCoord 8BOQ 
+4  S5Q FE2 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 8BOQ 
+5  S5Q FE3 4 tetrahedron      tetrahedral          TET FindGeo    8BOQ 
+6  S5Q FE3 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 8BOQ 
+7  S5Q FE4 4 tetrahedron      tetrahedral          TET FindGeo    8BOQ 
+8  S5Q FE4 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 8BOQ 
+9  S5Q FE5 4 tetrahedron      tetrahedral          TET FindGeo    8BOQ 
+10 S5Q FE5 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 8BOQ 
+11 S5Q FE6 4 tetrahedral      tetrahedral          TET MetalCoord 8BOQ 
+11 S5Q FE6 4 tetrahedron      tetrahedral          TET FindGeo    9H1L 
+12 S5Q FE6 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 9I0F 
+13 S5Q FE7 4 tetrahedron      tetrahedral          TET FindGeo    8BOQ 
+14 S5Q FE7 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 8BOQ 
+15 S5Q FE8 6 octahedron       octahedral           OCT FindGeo    8BOQ 
+16 S5Q FE8 4 tetrahedral      tetrahedral          TET MetalCoord 9H1L 
+16 S5Q FE8 4 tetrahedron      tetrahedral          TET FindGeo    9H1L 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1  1  S5Q FE1 '@TET{Fe,S,S,S,S}'     MetalCoord 8BOQ 
+2  1  S5Q FE1 '@TET{Fe,N,S,S,S}'     MetalCoord 9H1L 
+3  1  S5Q FE1 '@OCT{Fe,N,O,S,S,O,S}' MetalCoord 8OIE 
+4  10 S5Q FE5 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+5  10 S5Q FE8 '@TET{Fe,N,S,S,S}'     MetalCoord 9H1L 
+6  10 S5Q FE8 '@TET{Fe,S,S,S,S}'     MetalCoord 9H1L 
+7  11 S5Q FE6 '@TET{Fe,C,S,S,S}'     MetalCoord 8BOQ 
+8  12 S5Q FE6 '@TPY{Fe,S,S,S,C}'     MetalCoord 9I0F 
+9  14 S5Q FE7 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+10 16 S5Q FE8 '@TET{Fe,N,S,S,S}'     MetalCoord 9H1L 
+11 16 S5Q FE8 '@TET{Fe,S,S,S,S}'     MetalCoord 9H1L 
+12 2  S5Q FE1 '@TET{Fe,S,S,S,S}'     MetalCoord 8BOQ 
+13 2  S5Q FE1 '@TET{Fe,N,S,S,S}'     MetalCoord 9H1L 
+14 3  S5Q FE2 '@TET{Fe,C,S,S,S}'     MetalCoord 8BOQ 
+15 3  S5Q FE3 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+16 4  S5Q FE2 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+17 4  S5Q FE3 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+18 6  S5Q FE3 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+19 6  S5Q FE5 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+20 7  S5Q FE5 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+21 7  S5Q FE6 '@TET{Fe,C,S,S,S}'     MetalCoord 8BOQ 
+22 8  S5Q FE4 '@TPY{Fe,S,S,S,C}'     MetalCoord 8BOQ 
+23 8  S5Q FE6 '@TET{Fe,C,S,S,S}'     MetalCoord 8BOQ 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 S5Q CYS None 'Metal coordination' 'Any position' FE1 SG  ? ? 8BOQ 'Amino-acid side chain' 
+2 S5Q CYS None 'Metal coordination' 'Any position' FE8 SG  ? ? 9H1L 'Amino-acid side chain' 
+3 S5Q GLN None 'Metal coordination' 'Any position' FE8 OE1 ? ? 9ONK 'Amino-acid side chain' 
+4 S5Q HIS None 'Metal coordination' 'Any position' FE1 NE2 ? ? 9H1L 'Amino-acid side chain' 
+5 S5Q HIS None 'Metal coordination' 'Any position' FE1 ND1 ? ? 8OIE 'Amino-acid side chain' 
+6 S5Q HIS None 'Metal coordination' 'Any position' FE8 ND1 ? ? 8BOQ 'Amino-acid side chain' 
+7 S5Q HIS None 'Metal coordination' 'Any position' FE8 NE2 ? ? 9H1L 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+S5Q 'Create component'   2022-12-13 PDBE DH ?                                                                                                                               
+S5Q 'Initial release'    2023-06-14 RCSB ?  ?                                                                                                                               
+S5Q 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,160 @@
+data_5LN
+# 
+_chem_comp.id                                    5LN 
+_chem_comp.name                                  'chloranyl-bis($l^{3}-oxidanyl)-bis(oxidaniumylidynemethyl)ruthenium' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C2 H4 Cl O4 Ru' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'Ru(CO)2Cl(OH2)2' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2015-10-20 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        228.574 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5E9R 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+5LN C2  C1  C  -1 1 N N N N N N 7.461  -10.290 -4.954 0.855  -0.483 1.823  C2  5LN 1  
+5LN C1  C2  C  -1 1 N N N N N N 8.930  -8.469  -5.964 -0.085 -1.661 -0.402 C1  5LN 2  
+5LN O1  O1  O  0  1 N N N N N N 9.862  -11.272 -6.154 1.644  0.546  -0.678 O1  5LN 3  
+5LN O2  O2  O  0  1 N N N N N N 8.713  -8.159  -3.058 -1.909 -0.345 1.295  O2  5LN 4  
+5LN RU1 RU1 RU ?  0 N N N N N N 9.252  -9.704  -4.598 -0.133 0.100  0.308  RU1 5LN 5  
+5LN OC1 O3  O  1  1 N N N N N N 8.762  -7.771  -6.756 -0.055 -2.793 -0.857 OC1 5LN 6  
+5LN OC2 O4  O  1  1 N N N N N N 6.508  -10.624 -5.242 1.489  -0.858 2.796  OC2 5LN 7  
+5LN CL1 CL1 CL -1 0 N N N N N N 11.541 -8.941  -4.237 -1.349 0.819  -1.557 CL1 5LN 8  
+5LN H5  H5  H  0  1 N N N N N N 10.807 -11.268 -6.255 1.512  1.199  -1.227 H5  5LN 9  
+5LN H6  H6  H  0  1 N N N N N N 9.503  -7.736  -2.743 -2.496 -0.616 0.723  H6  5LN 10 
+5LN H1  H1  H  0  1 N N N N N N 8.140  -7.510  -3.448 -1.775 -0.990 1.852  H1  5LN 11 
+5LN H2  H2  H  0  1 N N N N N N 9.579  -12.132 -5.865 2.234  0.805  -0.105 H2  5LN 12 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+5LN C2  RU1 SING N N 1  Y N 
+5LN C2  OC2 TRIP N N 2  N N 
+5LN C1  RU1 SING N N 3  Y N 
+5LN C1  OC1 TRIP N N 4  N N 
+5LN O1  RU1 SING N N 5  Y N 
+5LN O2  RU1 SING N N 6  Y N 
+5LN RU1 CL1 SING N N 7  Y N 
+5LN O1  H5  SING N N 8  N N 
+5LN O2  H6  SING N N 9  N N 
+5LN H1  O2  SING N N 10 N N 
+5LN H2  O1  SING N N 11 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+5LN InChI            InChI                1.06    InChI=1S/2CO.ClH.2H2O.Ru/c2*1-2;;;;/h;;1H;2*1H2;/q2*+1;;;;+1/p-1 
+5LN InChIKey         InChI                1.06    GVIWXQICGBELKZ-UHFFFAOYSA-M                                      
+5LN SMILES_CANONICAL CACTVS               3.385   'O.O.Cl[Ru](C#[O+])C#[O+]'                                       
+5LN SMILES           CACTVS               3.385   'O.O.Cl[Ru](C#[O+])C#[O+]'                                       
+5LN SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C(#[O+])[Ru](C#[O+])([OH2])([OH2])Cl'                           
+5LN SMILES           'OpenEye OEToolkits' 3.1.0.0 'C(#[O+])[Ru](C#[O+])([OH2])([OH2])Cl'                           
+# 
+_pdbx_chem_comp_identifier.comp_id           5LN 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        'chloranyl-bis($l^{3}-oxidanyl)-bis(oxidaniumylidynemethyl)ruthenium' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      5LN 
+_pdbx_chem_comp_synonyms.name         'Ru(CO)2Cl(OH2)2' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 5LN RU1 6 octahedron octahedral OCT FindGeo    5E9R 
+1 5LN RU1 6 octahedral octahedral OCT MetalCoord 5E9R 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   5LN 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RU1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Ru,C,C,Cl,N,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   5E9R 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            5LN 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               RU1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       5E9R 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+5LN 'Create component'   2015-10-20 EBI  AM  ?                                                                                                                               
+5LN 'Initial release'    2016-10-26 RCSB ?   ?                                                                                                                               
+5LN 'Modify synonyms'    2020-06-05 PDBE JMB ?                                                                                                                               
+5LN 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+5LN 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

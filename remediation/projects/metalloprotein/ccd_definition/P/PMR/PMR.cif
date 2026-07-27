@@ -1,0 +1,273 @@
+data_PMR
+# 
+_chem_comp.id                                    PMR 
+_chem_comp.name                                  Protochlorophyllide 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C35 H32 Mg N4 O5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2008-04-24 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        612.957 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     PMR 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        2ZMG 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+PMR MG   MG   MG 2  0 N N N N N N 51.481 47.536 112.115 -0.617 0.007  -0.441 MG   PMR 1  
+PMR CBB  CBB  C  0  1 N N N N N N 57.377 48.439 112.622 -5.566 -3.651 -2.371 CBB  PMR 2  
+PMR CAB  CAB  C  0  1 N N N N N N 56.500 49.481 112.921 -4.337 -4.021 -2.092 CAB  PMR 3  
+PMR C3B  C3B  C  0  1 N N N N N N 55.105 49.344 112.982 -3.098 -3.303 -1.658 C3B  PMR 4  
+PMR C2B  C2B  C  0  1 N N N N N N 54.267 50.147 113.700 -1.824 -3.921 -1.585 C2B  PMR 5  
+PMR CMB  CMB  C  0  1 N N N N N N 54.689 51.328 114.594 -1.536 -5.348 -1.973 CMB  PMR 6  
+PMR C1B  C1B  C  0  1 N N N N N N 52.976 49.690 113.477 -0.909 -2.976 -1.121 C1B  PMR 7  
+PMR CHB  CHB  C  0  1 N N N N N N 51.821 50.204 114.024 0.472  -3.157 -0.908 CHB  PMR 8  
+PMR NB   NB   N  -1 1 N N S N N N 52.993 48.626 112.634 -1.551 -1.810 -0.890 NB   PMR 9  
+PMR C4B  C4B  C  0  1 N N N N N N 54.297 48.418 112.335 -2.894 -2.001 -1.198 C4B  PMR 10 
+PMR CHC  CHC  C  0  1 N N N N N N 54.714 47.431 111.481 -3.832 -0.949 -1.057 CHC  PMR 11 
+PMR C1C  C1C  C  0  1 N N N N N N 53.978 46.363 111.042 -3.718 0.361  -0.556 C1C  PMR 12 
+PMR NC   NC   N  0  1 N N S N N N 52.638 46.251 111.205 -2.542 0.914  -0.155 NC   PMR 13 
+PMR C2C  C2C  C  0  1 N N N N N N 54.499 45.268 110.369 -4.734 1.271  -0.372 C2C  PMR 14 
+PMR CMC  CMC  C  0  1 N N N N N N 55.982 45.062 110.013 -6.195 1.069  -0.687 CMC  PMR 15 
+PMR C3C  C3C  C  0  1 N N N N N N 53.477 44.409 110.094 -4.178 2.413  0.137  C3C  PMR 16 
+PMR CAC  CAC  C  0  1 N N N N N N 53.503 43.045 109.365 -4.905 3.685  0.495  CAC  PMR 17 
+PMR CBC  CBC  C  0  1 N N N N N N 54.876 42.380 109.294 -5.338 3.724  1.955  CBC  PMR 18 
+PMR C4C  C4C  C  0  1 N N N N N N 52.352 45.050 110.613 -2.823 2.181  0.274  C4C  PMR 19 
+PMR CHD  CHD  C  0  1 N N N N N N 51.081 44.538 110.550 -1.851 3.074  0.767  CHD  PMR 20 
+PMR C1D  C1D  C  0  1 Y N N N N N 49.959 45.294 110.761 -0.482 2.860  0.915  C1D  PMR 21 
+PMR C2D  C2D  C  0  1 Y N N N N N 48.654 44.981 110.397 0.496  3.747  1.413  C2D  PMR 22 
+PMR CMD  CMD  C  0  1 N N N N N N 48.187 43.717 109.645 0.356  5.147  1.913  CMD  PMR 23 
+PMR ND   ND   N  -1 1 Y N N N N N 50.018 46.477 111.415 0.116  1.654  0.560  ND   PMR 24 
+PMR C4D  C4D  C  0  1 Y N N N N N 48.739 46.870 111.428 1.400  1.778  0.809  C4D  PMR 25 
+PMR C3D  C3D  C  0  1 Y N N N N N 47.847 45.997 110.831 1.706  3.036  1.335  C3D  PMR 26 
+PMR CAD  CAD  C  0  1 N N N N N N 46.567 46.521 110.913 3.143  3.106  1.608  CAD  PMR 27 
+PMR OAD  OAD  O  0  1 N N N N N N 45.533 46.005 110.485 3.809  3.988  2.131  OAD  PMR 28 
+PMR CBD  CBD  C  0  1 N N R N N N 46.630 47.856 111.627 3.757  1.810  1.066  CBD  PMR 29 
+PMR CGD  CGD  C  0  1 N N N N N N 46.090 48.950 110.704 4.652  2.155  -0.123 CGD  PMR 30 
+PMR O1D  O1D  O  0  1 N N N N N N 44.951 49.391 110.893 5.848  2.028  -0.105 O1D  PMR 31 
+PMR O2D  O2D  O  0  1 N N N N N N 46.869 49.405 109.683 3.941  2.616  -1.170 O2D  PMR 32 
+PMR C2O  C2O  C  0  1 N N N N N N 46.190 50.386 108.896 4.655  2.984  -2.379 C2O  PMR 33 
+PMR CHA  CHA  C  0  1 N N N N N N 48.134 47.985 111.963 2.577  0.940  0.701  CHA  PMR 34 
+PMR C1A  C1A  C  0  1 N N N N N N 48.850 48.882 112.740 2.506  -0.467 0.291  C1A  PMR 35 
+PMR NA   NA   N  0  1 N N R N N N 50.215 48.861 112.797 1.289  -0.996 -0.129 NA   PMR 36 
+PMR C4A  C4A  C  0  1 N N N N N N 50.533 49.856 113.669 1.495  -2.305 -0.439 C4A  PMR 37 
+PMR C3A  C3A  C  0  1 N N N N N N 49.386 50.459 114.161 2.813  -2.643 -0.216 C3A  PMR 38 
+PMR CMA  CMA  C  0  1 N N N N N N 49.329 51.620 115.174 3.474  -3.986 -0.412 CMA  PMR 39 
+PMR C2A  C2A  C  0  1 N N N N N N 48.307 49.851 113.595 3.482  -1.501 0.255  C2A  PMR 40 
+PMR CAA  CAA  C  0  1 N N N N N N 46.822 50.209 113.850 4.940  -1.430 0.633  CAA  PMR 41 
+PMR CBA  CBA  C  0  1 N N N N N N 46.333 49.765 115.249 5.219  -1.553 2.129  CBA  PMR 42 
+PMR CGA  CGA  C  0  1 N N N N N N 46.279 48.240 115.429 5.065  -2.947 2.673  CGA  PMR 43 
+PMR O1A  O1A  O  0  1 N N N N N N 45.698 47.563 114.555 4.045  -3.360 3.200  O1A  PMR 44 
+PMR O2A  O2A  O  0  1 N N N N N N 46.822 47.780 116.454 6.147  -3.677 2.519  O2A  PMR 45 
+PMR HBB  HBB  H  0  1 N N N N N N 56.992 47.451 112.419 -6.209 -4.301 -2.601 HBB  PMR 46 
+PMR HBBA HBBA H  0  0 N N N N N N 58.441 48.620 112.593 -5.805 -2.740 -2.367 HBBA PMR 47 
+PMR HAB  HAB  H  0  1 N N N N N N 56.921 50.456 113.118 -4.253 -4.958 -2.169 HAB  PMR 48 
+PMR HMB  HMB  H  0  1 N N N N N N 54.706 52.252 113.998 -0.600 -5.451 -2.205 HMB  PMR 49 
+PMR HMBA HMBA H  0  0 N N N N N N 53.971 51.438 115.420 -2.070 -5.596 -2.744 HMBA PMR 50 
+PMR HMBB HMBB H  0  0 N N N N N N 55.692 51.138 115.004 -1.749 -5.936 -1.231 HMBB PMR 51 
+PMR HHB  HHB  H  0  1 N N N N N N 51.933 50.946 114.801 0.769  -4.028 -1.118 HHB  PMR 52 
+PMR HHC  HHC  H  0  1 N N N N N N 55.728 47.503 111.116 -4.690 -1.168 -1.382 HHC  PMR 53 
+PMR HMC  HMC  H  0  1 N N N N N N 56.103 44.107 109.481 -6.744 1.591  -0.082 HMC  PMR 54 
+PMR HMCA HMCA H  0  0 N N N N N N 56.322 45.886 109.368 -6.432 0.133  -0.586 HMCA PMR 55 
+PMR HMCB HMCB H  0  0 N N N N N N 56.582 45.046 110.935 -6.372 1.346  -1.601 HMCB PMR 56 
+PMR HAC  HAC  H  0  1 N N N N N N 52.820 42.363 109.892 -5.700 3.787  -0.076 HAC  PMR 57 
+PMR HACA HACA H  0  0 N N N N N N 53.145 43.200 108.337 -4.319 4.456  0.318  HACA PMR 58 
+PMR HBC  HBC  H  0  1 N N N N N N 54.793 41.422 108.761 -5.803 4.562  2.136  HBC  PMR 59 
+PMR HBCA HBCA H  0  0 N N N N N N 55.575 43.039 108.758 -4.553 3.658  2.530  HBCA PMR 60 
+PMR HBCB HBCB H  0  0 N N N N N N 55.250 42.201 110.313 -5.937 2.976  2.138  HBCB PMR 61 
+PMR HHD  HHD  H  0  1 N N N N N N 50.960 43.489 110.323 -2.153 3.929  1.039  HHD  PMR 62 
+PMR HMD  HMD  H  0  1 N N N N N N 47.943 42.927 110.371 1.051  5.330  2.567  HMD  PMR 63 
+PMR HMDA HMDA H  0  0 N N N N N N 47.294 43.955 109.048 -0.516 5.259  2.329  HMDA PMR 64 
+PMR HMDB HMDB H  0  0 N N N N N N 48.991 43.368 108.980 0.440  5.768  1.170  HMDB PMR 65 
+PMR HBD  HBD  H  0  1 N N N N N N 46.041 47.820 112.555 4.299  1.356  1.751  HBD  PMR 66 
+PMR H2O  H2O  H  0  1 N N N N N N 46.850 50.727 108.085 5.288  3.692  -2.178 H2O  PMR 67 
+PMR H2OA H2OA H  0  0 N N N N N N 45.279 49.944 108.466 4.021  3.295  -3.046 H2OA PMR 68 
+PMR H2OB H2OB H  0  0 N N N N N N 45.918 51.242 109.532 5.131  2.210  -2.721 H2OB PMR 69 
+PMR HMA  HMA  H  0  1 N N N N N N 48.280 51.883 115.372 4.320  -3.875 -0.873 HMA  PMR 70 
+PMR HMAA HMAA H  0  0 N N N N N N 49.813 51.312 116.112 2.910  -4.567 -0.945 HMAA PMR 71 
+PMR HMAB HMAB H  0  0 N N N N N N 49.854 52.493 114.760 3.631  -4.399 0.452  HMAB PMR 72 
+PMR HAA  HAA  H  0  1 N N N N N N 46.703 51.299 113.765 5.314  -0.583 0.315  HAA  PMR 73 
+PMR HAAA HAAA H  0  0 N N N N N N 46.204 49.712 113.087 5.443  -2.129 0.164  HAAA PMR 74 
+PMR HBA  HBA  H  0  1 N N N N N N 47.017 50.180 116.004 4.604  -0.959 2.618  HBA  PMR 75 
+PMR HBAA HBAA H  0  0 N N N N N N 45.323 50.170 115.408 6.137  -1.245 2.309  HBAA PMR 76 
+PMR HO2A HO2A H  0  0 N N N N N N 46.725 46.835 116.467 6.047  -4.488 2.840  HO2A PMR 77 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+PMR MG  NB   SING N N 1  Y N 
+PMR MG  NC   SING N N 2  Y N 
+PMR MG  ND   SING N N 3  Y N 
+PMR MG  NA   SING N N 4  Y N 
+PMR CBB CAB  DOUB N N 5  N N 
+PMR CAB C3B  SING N N 6  N N 
+PMR C3B C2B  DOUB N N 7  N N 
+PMR C3B C4B  SING N N 8  N N 
+PMR C2B CMB  SING N N 9  N N 
+PMR C2B C1B  SING N N 10 N N 
+PMR C1B CHB  DOUB N N 11 N N 
+PMR C1B NB   SING N N 12 N N 
+PMR CHB C4A  SING N N 13 N N 
+PMR NB  C4B  SING N N 14 N N 
+PMR C4B CHC  DOUB N N 15 N N 
+PMR CHC C1C  SING N N 16 N N 
+PMR C1C NC   DOUB N N 17 N N 
+PMR C1C C2C  SING N N 18 N N 
+PMR NC  C4C  SING N N 19 N N 
+PMR C2C CMC  SING N N 20 N N 
+PMR C2C C3C  DOUB N N 21 N N 
+PMR C3C CAC  SING N N 22 N N 
+PMR C3C C4C  SING N N 23 N N 
+PMR CAC CBC  SING N N 24 N N 
+PMR C4C CHD  DOUB N N 25 N N 
+PMR CHD C1D  SING N N 26 N N 
+PMR C1D C2D  DOUB Y N 27 N N 
+PMR C1D ND   SING Y N 28 N N 
+PMR C2D CMD  SING N N 29 N N 
+PMR C2D C3D  SING Y N 30 N N 
+PMR ND  C4D  SING Y N 31 N N 
+PMR C4D C3D  DOUB Y N 32 N N 
+PMR C4D CHA  SING N N 33 N N 
+PMR C3D CAD  SING N N 34 N N 
+PMR CAD OAD  DOUB N N 35 N N 
+PMR CAD CBD  SING N N 36 N N 
+PMR CBD CGD  SING N N 37 N N 
+PMR CBD CHA  SING N N 38 N N 
+PMR CGD O1D  DOUB N N 39 N N 
+PMR CGD O2D  SING N N 40 N N 
+PMR O2D C2O  SING N N 41 N N 
+PMR CHA C1A  DOUB N N 42 N N 
+PMR C1A NA   SING N N 43 N N 
+PMR C1A C2A  SING N N 44 N N 
+PMR NA  C4A  DOUB N N 45 N N 
+PMR C4A C3A  SING N N 46 N N 
+PMR C3A CMA  SING N N 47 N N 
+PMR C3A C2A  DOUB N N 48 N N 
+PMR C2A CAA  SING N N 49 N N 
+PMR CAA CBA  SING N N 50 N N 
+PMR CBA CGA  SING N N 51 N N 
+PMR CGA O1A  DOUB N N 52 N N 
+PMR CGA O2A  SING N N 53 N N 
+PMR CBB HBB  SING N N 54 N N 
+PMR CBB HBBA SING N N 55 N N 
+PMR CAB HAB  SING N N 56 N N 
+PMR CMB HMB  SING N N 57 N N 
+PMR CMB HMBA SING N N 58 N N 
+PMR CMB HMBB SING N N 59 N N 
+PMR CHB HHB  SING N N 60 N N 
+PMR CHC HHC  SING N N 61 N N 
+PMR CMC HMC  SING N N 62 N N 
+PMR CMC HMCA SING N N 63 N N 
+PMR CMC HMCB SING N N 64 N N 
+PMR CAC HAC  SING N N 65 N N 
+PMR CAC HACA SING N N 66 N N 
+PMR CBC HBC  SING N N 67 N N 
+PMR CBC HBCA SING N N 68 N N 
+PMR CBC HBCB SING N N 69 N N 
+PMR CHD HHD  SING N N 70 N N 
+PMR CMD HMD  SING N N 71 N N 
+PMR CMD HMDA SING N N 72 N N 
+PMR CMD HMDB SING N N 73 N N 
+PMR CBD HBD  SING N N 74 N N 
+PMR C2O H2O  SING N N 75 N N 
+PMR C2O H2OA SING N N 76 N N 
+PMR C2O H2OB SING N N 77 N N 
+PMR CMA HMA  SING N N 78 N N 
+PMR CMA HMAA SING N N 79 N N 
+PMR CMA HMAB SING N N 80 N N 
+PMR CAA HAA  SING N N 81 N N 
+PMR CAA HAAA SING N N 82 N N 
+PMR CBA HBA  SING N N 83 N N 
+PMR CBA HBAA SING N N 84 N N 
+PMR O2A HO2A SING N N 85 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+PMR InChI            InChI                1.06  'InChI=1S/C35H34N4O5.Mg/c1-8-19-15(3)22-12-24-17(5)21(10-11-28(40)41)32(38-24)30-31(35(43)44-7)34(42)29-18(6)25(39-33(29)30)14-27-20(9-2)16(4)23(37-27)13-26(19)36-22;/h8,12-14,31H,1,9-11H2,2-7H3,(H3,36,37,38,39,40,41,42);/q;+4/p-2/b22-12-,23-13-,24-12-,25-14-,26-13-,27-14-,32-30-;/t31-;/m1./s1' 
+PMR InChIKey         InChI                1.06  ZHFORNQMLKGQNN-KKNVGXODSA-L                                                                                                                                                                                                                                                                             
+PMR SMILES_CANONICAL CACTVS               3.385 'CCC1=C(C)C2=[N@+]3C1=Cc4n5c6C(=C7C(=C(C)C8=[N@+]7[Mg]35[N@]9C(=C8)C(=C(C=C)C9=C2)C)CCC(O)=O)[C@@H](C(=O)OC)C(=O)c6c4C'                                                                                                                                                                                 
+PMR SMILES           CACTVS               3.385 'CCC1=C(C)C2=[N+]3C1=Cc4n5c6C(=C7C(=C(C)C8=[N+]7[Mg]35[N]9C(=C8)C(=C(C=C)C9=C2)C)CCC(O)=O)[CH](C(=O)OC)C(=O)c6c4C'                                                                                                                                                                                      
+PMR SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CCC1=C(c2cc3c(c(c4n3[Mg]56[n+]2c1cc7n5c8c(c9[n+]6c(c4)C(=C9CCC(=O)O)C)[C@H](C(=O)c8c7C)C(=O)OC)C)C=C)C'                                                                                                                                                                                                
+PMR SMILES           'OpenEye OEToolkits' 2.0.7 'CCC1=C(c2cc3c(c(c4n3[Mg]56[n+]2c1cc7n5c8c(c9[n+]6c(c4)C(=C9CCC(=O)O)C)C(C(=O)c8c7C)C(=O)OC)C)C=C)C'                                                                                                                                                                                                    
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 PMR MG 4 square-non-planar 'square non-planar' SNP MetalCoord 9EFU 
+2 PMR MG 5 'square pyramid'  'square pyramidal'  SPY FindGeo    2YNM 
+2 PMR MG 5 square-pyramid    'square pyramidal'  SQP MetalCoord 2YNM 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 PMR MG '@SNP{Mg,N,N,N,N}'   MetalCoord 9EFU 
+2 2 PMR MG '@SQP{Mg,N,N,N,N,O}' MetalCoord 2YNM 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+PMR 'Create component'   2008-04-24 PDBJ ?  ?                                                                                                                               
+PMR 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+PMR 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

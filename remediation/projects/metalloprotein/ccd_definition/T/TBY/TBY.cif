@@ -1,0 +1,226 @@
+data_TBY
+# 
+_chem_comp.id                                    TBY 
+_chem_comp.name                                  'tributyl(chloro)stannane' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C12 H27 Cl Sn' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         tributyltin 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2008-09-05 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        325.506 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        3E94 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+TBY C11  C11  C  0  1 N N N N N N -1.731 -17.011 33.118 3.034  0.481  0.408  C11  TBY 1  
+TBY C10  C10  C  -1 1 N N N N N N -0.751 -16.279 32.204 1.842  0.865  1.261  C10  TBY 2  
+TBY SN1  SN1  SN ?  0 N N N N N N -0.392 -17.343 30.384 0.024  0.407  0.228  SN1  TBY 3  
+TBY C2   C2   C  -1 1 N N N N N N 1.288  -18.626 30.703 0.010  -1.317 -1.039 C2   TBY 4  
+TBY C3   C3   C  0  1 N N N N N N 1.506  -18.771 32.201 0.031  -2.552 -0.162 C3   TBY 5  
+TBY C4   C4   C  0  1 N N N N N N 0.521  -19.801 32.744 -0.212 -3.861 -0.901 C4   TBY 6  
+TBY C5   C5   C  0  1 N N N N N N 0.616  -19.869 34.249 -0.237 -5.127 -0.065 C5   TBY 7  
+TBY C6   C6   C  -1 1 N N N N N N -2.421 -17.946 30.027 -1.777 0.763  1.328  C6   TBY 8  
+TBY C7   C7   C  0  1 N N N N N N -2.676 -18.058 28.533 -2.979 0.486  0.448  C7   TBY 9  
+TBY C8   C8   C  0  1 N N N N N N -3.879 -17.233 28.109 -4.324 0.732  1.121  C8   TBY 10 
+TBY C9   C9   C  0  1 N N N N N N -3.475 -16.400 26.923 -5.566 0.500  0.282  C9   TBY 11 
+TBY C12  C12  C  0  1 N N N N N N -2.072 -16.137 34.306 4.385  0.748  1.058  C12  TBY 12 
+TBY C13  C13  C  0  1 N N N N N N -3.108 -16.792 35.190 5.619  0.407  0.244  C13  TBY 13 
+TBY H11  H11  H  0  1 N N N N N N -2.650 -17.242 32.559 2.987  0.972  -0.441 H11  TBY 14 
+TBY H11A H11A H  0  0 N N N N N N -1.272 -17.946 33.472 2.972  -0.474 0.189  H11A TBY 15 
+TBY H10  H10  H  0  1 N N N N N N -1.166 -15.290 31.960 1.853  0.382  2.073  H10  TBY 16 
+TBY H10A H10A H  0  0 N N N N N N 0.204  -16.155 32.736 1.858  1.792  1.443  H10A TBY 17 
+TBY H2   H2   H  0  1 N N N N N N 1.091  -19.613 30.259 0.753  -1.324 -1.623 H2   TBY 18 
+TBY H2A  H2A  H  0  1 N N N N N N 2.183  -18.187 30.238 -0.788 -1.287 -1.546 H2A  TBY 19 
+TBY H3   H3   H  0  1 N N N N N N 2.536  -19.107 32.394 -0.647 -2.453 0.541  H3   TBY 20 
+TBY H3A  H3A  H  0  1 N N N N N N 1.338  -17.802 32.694 0.902  -2.605 0.288  H3A  TBY 21 
+TBY H4   H4   H  0  1 N N N N N N -0.501 -19.513 32.457 0.488  -3.956 -1.583 H4   TBY 22 
+TBY H4A  H4A  H  0  1 N N N N N N 0.757  -20.788 32.320 -1.071 -3.787 -1.371 H4A  TBY 23 
+TBY H5   H5   H  0  1 N N N N N N -0.098 -20.614 34.629 -0.421 -5.894 -0.639 H5   TBY 24 
+TBY H5A  H5A  H  0  1 N N N N N N 1.637  -20.158 34.539 -0.934 -5.057 0.615  H5A  TBY 25 
+TBY H5B  H5B  H  0  1 N N N N N N 0.379  -18.883 34.676 0.628  -5.249 0.370  H5B  TBY 26 
+TBY H6   H6   H  0  1 N N N N N N -2.599 -18.922 30.501 -1.781 1.665  1.611  H6   TBY 27 
+TBY H6A  H6A  H  0  1 N N N N N N -3.104 -17.199 30.458 -1.789 0.194  2.083  H6A  TBY 28 
+TBY H7   H7   H  0  1 N N N N N N -1.788 -17.700 27.991 -2.944 -0.449 0.149  H7   TBY 29 
+TBY H7A  H7A  H  0  1 N N N N N N -2.859 -19.113 28.280 -2.919 1.045  -0.356 H7A  TBY 30 
+TBY H8   H8   H  0  1 N N N N N N -4.710 -17.899 27.832 -4.337 1.661  1.438  H8   TBY 31 
+TBY H8A  H8A  H  0  1 N N N N N N -4.193 -16.579 28.935 -4.374 0.152  1.911  H8A  TBY 32 
+TBY H9   H9   H  0  1 N N N N N N -4.330 -15.791 26.594 -6.361 0.690  0.817  H9   TBY 33 
+TBY H9A  H9A  H  0  1 N N N N N N -2.642 -15.740 27.205 -5.591 -0.429 -0.016 H9A  TBY 34 
+TBY H9B  H9B  H  0  1 N N N N N N -3.158 -17.060 26.102 -5.551 1.090  -0.495 H9B  TBY 35 
+TBY H12  H12  H  0  1 N N N N N N -1.159 -15.960 34.894 4.420  0.238  1.897  H12  TBY 36 
+TBY H12A H12A H  0  0 N N N N N N -2.466 -15.177 33.943 4.426  1.701  1.291  H12A TBY 37 
+TBY H13  H13  H  0  1 N N N N N N -3.333 -16.133 36.042 6.420  0.616  0.763  H13  TBY 38 
+TBY H13A H13A H  0  0 N N N N N N -4.026 -16.968 34.610 5.622  0.929  -0.580 H13A TBY 39 
+TBY H13B H13B H  0  0 N N N N N N -2.719 -17.752 35.562 5.615  -0.544 0.025  H13B TBY 40 
+TBY CL1  CL1  CL -1 0 N Y N N N N ?      ?       ?      -0.056 2.186  -1.396 CL1  TBY 41 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+TBY C11 C10  SING N N 1  N N 
+TBY C11 C12  SING N N 2  N N 
+TBY C10 SN1  SING N N 3  Y N 
+TBY SN1 C2   SING N N 4  Y N 
+TBY SN1 C6   SING N N 5  Y N 
+TBY C2  C3   SING N N 6  N N 
+TBY C3  C4   SING N N 7  N N 
+TBY C4  C5   SING N N 8  N N 
+TBY C6  C7   SING N N 9  N N 
+TBY C7  C8   SING N N 10 N N 
+TBY C8  C9   SING N N 11 N N 
+TBY C12 C13  SING N N 12 N N 
+TBY C11 H11  SING N N 13 N N 
+TBY C11 H11A SING N N 14 N N 
+TBY C10 H10  SING N N 15 N N 
+TBY C10 H10A SING N N 16 N N 
+TBY C2  H2   SING N N 17 N N 
+TBY C2  H2A  SING N N 18 N N 
+TBY C3  H3   SING N N 19 N N 
+TBY C3  H3A  SING N N 20 N N 
+TBY C4  H4   SING N N 21 N N 
+TBY C4  H4A  SING N N 22 N N 
+TBY C5  H5   SING N N 23 N N 
+TBY C5  H5A  SING N N 24 N N 
+TBY C5  H5B  SING N N 25 N N 
+TBY C6  H6   SING N N 26 N N 
+TBY C6  H6A  SING N N 27 N N 
+TBY C7  H7   SING N N 28 N N 
+TBY C7  H7A  SING N N 29 N N 
+TBY C8  H8   SING N N 30 N N 
+TBY C8  H8A  SING N N 31 N N 
+TBY C9  H9   SING N N 32 N N 
+TBY C9  H9A  SING N N 33 N N 
+TBY C9  H9B  SING N N 34 N N 
+TBY C12 H12  SING N N 35 N N 
+TBY C12 H12A SING N N 36 N N 
+TBY C13 H13  SING N N 37 N N 
+TBY C13 H13A SING N N 38 N N 
+TBY C13 H13B SING N N 39 N N 
+TBY CL1 SN1  SING N N 40 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+TBY SMILES           ACDLabs              14.52   'CCCC[Sn](Cl)(CCCC)CCCC'                                          
+TBY InChI            InChI                1.06    InChI=1S/3C4H9.ClH.Sn/c3*1-3-4-2;;/h3*1,3-4H2,2H3;1H;/q;;;;+1/p-1 
+TBY InChIKey         InChI                1.06    GCTFWCDSFPMHHS-UHFFFAOYSA-M                                       
+TBY SMILES_CANONICAL CACTVS               3.385   'CCCC[Sn](Cl)(CCCC)CCCC'                                          
+TBY SMILES           CACTVS               3.385   'CCCC[Sn](Cl)(CCCC)CCCC'                                          
+TBY SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CCCC[Sn](CCCC)(CCCC)Cl'                                          
+TBY SMILES           'OpenEye OEToolkits' 3.1.0.0 'CCCC[Sn](CCCC)(CCCC)Cl'                                          
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+TBY 'SYSTEMATIC NAME' ACDLabs              14.52   'tributyl(chloro)stannane'    
+TBY 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 'tributyl(chloranyl)stannane' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      TBY 
+_pdbx_chem_comp_synonyms.name         tributyltin 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 TBY SN1 4 tetrahedron      tetrahedral          TET FindGeo    3E94 
+1 TBY SN1 4 tetrahedral      tetrahedral          TET MetalCoord 3E94 
+2 TBY SN1 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 3WJ4 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 TBY SN1 '@TET{Sn,C,C,C,S}' MetalCoord 3E94 
+2 2 TBY SN1 '@TPY{Sn,C,C,S,C}' MetalCoord 3WJ4 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            TBY 
+_pdbx_chem_comp_pcm.modified_residue_id                CYS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               SN1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   SG 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       3E94 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+TBY 'Create component'   2008-09-05 RCSB ?  ?                                                                                                                               
+TBY 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+TBY 'Modify synonyms'    2021-03-01 PDBE DH ?                                                                                                                               
+TBY 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+TBY 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

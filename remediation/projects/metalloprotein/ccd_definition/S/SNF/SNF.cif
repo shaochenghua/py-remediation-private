@@ -1,0 +1,202 @@
+data_SNF
+# 
+_chem_comp.id                                    SNF 
+_chem_comp.name                                  '(N1E, N2E)-N1, N2-bis(pyridine-2-ylmethylene)propane-1,2-diamine, nickel(II) salt' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C15 H16 N4 Ni' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2013-06-12 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        311.008 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     SNF 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        4KXI 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+SNF C10 C10 C  0 1 Y N N N N N 4.233  22.199 20.094 -3.795 0.565  -1.185 C10 SNF 1  
+SNF C11 C11 C  0 1 Y N N N N N 3.325  21.876 21.090 -4.048 1.854  -1.606 C11 SNF 2  
+SNF C12 C12 C  0 1 Y N N N N N 3.603  22.177 22.426 -3.069 2.807  -1.461 C12 SNF 3  
+SNF C7  C7  C  0 1 Y N N N N N 4.843  22.795 22.684 -1.869 2.441  -0.891 C7  SNF 4  
+SNF N8  N8  N  0 1 Y N N N N N 5.732  23.089 21.613 -1.592 1.198  -0.477 N8  SNF 5  
+SNF C9  C9  C  0 1 Y N N N N N 5.429  22.803 20.350 -2.563 0.282  -0.614 C9  SNF 6  
+SNF C20 C20 C  0 1 N N N N N N 6.240  23.046 19.236 -2.187 -1.055 -0.129 C20 SNF 7  
+SNF N19 N19 N  0 1 N N N N N N 7.643  23.436 19.572 -1.090 -1.204 0.507  N19 SNF 8  
+SNF C18 C18 C  0 1 N N R N N N 8.776  23.159 18.582 -0.537 -2.436 1.090  C18 SNF 9  
+SNF C21 C21 C  0 1 N N N N N N 9.359  21.759 18.323 -1.476 -3.014 2.152  C21 SNF 10 
+SNF C16 C16 C  0 1 N N N N N N 9.690  23.745 19.612 0.813  -2.065 1.678  C16 SNF 11 
+SNF N15 N15 N  0 1 N N N N N N 9.188  23.418 21.021 1.269  -0.808 1.090  N15 SNF 12 
+SNF C14 C14 C  0 1 N N N N N N 9.817  23.977 22.269 2.444  -0.368 1.002  C14 SNF 13 
+SNF C1  C1  C  0 1 Y N N N N N 9.170  23.716 23.487 2.687  0.831  0.185  C1  SNF 14 
+SNF N2  N2  N  0 1 Y N N N N N 8.093  22.934 23.565 1.576  1.340  -0.374 N2  SNF 15 
+SNF C3  C3  C  0 1 Y N N N N N 7.413  22.661 24.783 1.733  2.424  -1.145 C3  SNF 16 
+SNF C4  C4  C  0 1 Y N N N N N 7.900  23.253 25.957 2.950  3.026  -1.382 C4  SNF 17 
+SNF C5  C5  C  0 1 Y N N N N N 9.023  24.073 25.866 4.075  2.490  -0.804 C5  SNF 18 
+SNF C6  C6  C  0 1 Y N N N N N 9.625  24.278 24.643 3.949  1.371  -0.008 C6  SNF 19 
+SNF NI  NI  NI ? 0 N N N N N N 7.526  23.089 21.703 0.009  0.359  0.228  NI  SNF 20 
+SNF H1  H1  H  0 1 N N N N N N 3.983  21.962 19.070 -4.443 -0.101 -1.267 H1  SNF 21 
+SNF H2  H2  H  0 1 N N N N N N 2.396  21.388 20.832 -4.879 2.076  -1.993 H2  SNF 22 
+SNF H3  H3  H  0 1 N N N N N N 2.905  21.948 23.218 -3.215 3.695  -1.745 H3  SNF 23 
+SNF H4  H4  H  0 1 N N N N N N 5.119  23.046 23.697 -1.201 3.098  -0.794 H4  SNF 24 
+SNF H5  H5  H  0 1 N N N N N N 5.883  22.959 18.221 -2.744 -1.799 -0.302 H5  SNF 25 
+SNF H7  H7  H  0 1 N N N N N N 8.702  23.765 17.667 -0.407 -3.102 0.376  H7  SNF 26 
+SNF H8  H8  H  0 1 N N N N N N 10.159 21.828 17.571 -1.050 -3.770 2.592  H8  SNF 27 
+SNF H9  H9  H  0 1 N N N N N N 9.770  21.354 19.260 -2.298 -3.316 1.729  H9  SNF 28 
+SNF H10 H10 H  0 1 N N N N N N 8.565  21.094 17.953 -1.686 -2.331 2.811  H10 SNF 29 
+SNF H11 H11 H  0 1 N N N N N N 10.699 23.327 19.481 1.462  -2.774 1.486  H11 SNF 30 
+SNF H12 H12 H  0 1 N N N N N N 9.726  24.837 19.485 0.750  -1.961 2.652  H12 SNF 31 
+SNF H13 H13 H  0 1 N N N N N N 10.728 24.555 22.229 3.169  -0.780 1.445  H13 SNF 32 
+SNF H15 H15 H  0 1 N N N N N N 6.547  22.016 24.804 0.969  2.796  -1.545 H15 SNF 33 
+SNF H16 H16 H  0 1 N N N N N N 7.417  23.078 26.907 3.008  3.792  -1.930 H16 SNF 34 
+SNF H17 H17 H  0 1 N N N N N N 9.421  24.547 26.751 4.920  2.882  -0.949 H17 SNF 35 
+SNF H18 H18 H  0 1 N N N N N N 10.497 24.913 24.598 4.697  0.986  0.397  H18 SNF 36 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+SNF C21 C18 SING N N 1  N N 
+SNF C18 N19 SING N N 2  N N 
+SNF C18 C16 SING N N 3  N N 
+SNF C20 N19 DOUB N N 4  N N 
+SNF C20 C9  SING N N 5  N N 
+SNF N19 NI  SING N N 6  Y N 
+SNF C16 N15 SING N N 7  N N 
+SNF C10 C9  DOUB Y N 8  N N 
+SNF C10 C11 SING Y N 9  N N 
+SNF C9  N8  SING Y N 10 N N 
+SNF N15 NI  SING N N 11 Y N 
+SNF N15 C14 DOUB N N 12 N N 
+SNF C11 C12 DOUB Y N 13 N N 
+SNF N8  NI  SING N N 14 Y N 
+SNF N8  C7  DOUB Y N 15 N N 
+SNF NI  N2  SING N N 16 Y N 
+SNF C14 C1  SING N N 17 N N 
+SNF C12 C7  SING Y N 18 N N 
+SNF C1  N2  DOUB Y N 19 N N 
+SNF C1  C6  SING Y N 20 N N 
+SNF N2  C3  SING Y N 21 N N 
+SNF C6  C5  DOUB Y N 22 N N 
+SNF C3  C4  DOUB Y N 23 N N 
+SNF C5  C4  SING Y N 24 N N 
+SNF C10 H1  SING N N 25 N N 
+SNF C11 H2  SING N N 26 N N 
+SNF C12 H3  SING N N 27 N N 
+SNF C7  H4  SING N N 28 N N 
+SNF C20 H5  SING N N 29 N N 
+SNF C18 H7  SING N N 30 N N 
+SNF C21 H8  SING N N 31 N N 
+SNF C21 H9  SING N N 32 N N 
+SNF C21 H10 SING N N 33 N N 
+SNF C16 H11 SING N N 34 N N 
+SNF C16 H12 SING N N 35 N N 
+SNF C14 H13 SING N N 36 N N 
+SNF C3  H15 SING N N 37 N N 
+SNF C4  H16 SING N N 38 N N 
+SNF C5  H17 SING N N 39 N N 
+SNF C6  H18 SING N N 40 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+SNF SMILES           ACDLabs              12.01 'c5n2c(C=N3CC(N4=Cc1ccccn1[Ni]234)C)ccc5'                                                                                         
+SNF InChI            InChI                1.03  'InChI=1S/C15H16N4.Ni/c1-13(19-12-15-7-3-5-9-18-15)10-16-11-14-6-2-4-8-17-14;/h2-9,11-13H,10H2,1H3;/b16-11+,19-12+;/t13-;/m1./s1' 
+SNF InChIKey         InChI                1.03  YWFIBUKMYHZULK-UBTITEMDSA-N                                                                                                       
+SNF SMILES_CANONICAL CACTVS               3.385 '[Ni]|1|2|3|N(=Cc4ccccn|14)C[C@@H](C)N|2=Cc5ccccn|35'                                                                             
+SNF SMILES           CACTVS               3.385 '[Ni]|1|2|3|N(=Cc4ccccn|14)C[CH](C)N|2=Cc5ccccn|35'                                                                               
+SNF SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.6 'C[C@@H]1C[N]2=CC3=[N]([Ni]24[N]1=CC5=CC=CC=[N]45)C=CC=C3'                                                                        
+SNF SMILES           'OpenEye OEToolkits' 1.7.6 'CC1C[N]2=CC3=[N]([Ni]24[N]1=CC5=CC=CC=[N]45)C=CC=C3'                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           SNF 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        "{N,N'-propane-1,2-diylbis[1-(pyridin-2-yl-kappaN)methanimine-kappaN]}nickel" 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   SNF 
+_pdbx_chem_comp_atom_coordination.atom_id                   NI 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       square-pyramid 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SQP 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   4KXI 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   SNF 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   NI 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Ni,N,N,N,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   4KXI 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            SNF 
+_pdbx_chem_comp_pcm.modified_residue_id                ASP 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               NI 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   OD2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       4KXI 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+SNF 'Create component'   2013-06-12 PDBJ MC ?                                                                                                                               
+SNF 'Modify formula'     2013-06-28 PDBJ MC 'Modify name per author request'                                                                                                
+SNF 'Initial release'    2014-05-28 RCSB ?  ?                                                                                                                               
+SNF 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,224 @@
+data_UZC
+# 
+_chem_comp.id                                    UZC 
+_chem_comp.name                                  "3,3'-commo-bis(1,2-dicarba-3-ferra-closo-dodecaborane)" 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C4 H22 B18 Fe' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-02-16 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        320.660 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8CKS 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+UZC C1  C1  C  0 1 N N N N N N -37.767 -10.045 2.538  -38.032 -10.430 2.519  C1  UZC 1  
+UZC FE1 FE1 FE ? 0 N N N N N N -39.189 -10.724 1.149  -39.481 -10.524 1.102  FE1 UZC 2  
+UZC B1  B1  B  0 1 N N N N N N -38.512 -8.784  1.692  -38.361 -9.095  1.796  B1  UZC 3  
+UZC B2  B2  B  0 1 N N N N N N -40.267 -9.016  1.899  -39.889 -8.831  1.887  B2  UZC 4  
+UZC B3  B3  B  0 1 N N N N N N -37.970 -9.993  4.248  -38.399 -10.260 4.015  B3  UZC 5  
+UZC B4  B4  B  0 1 N N N N N N -37.776 -8.522  3.299  -37.776 -9.077  3.231  B4  UZC 6  
+UZC B5  B5  B  0 1 N N N N N N -39.378 -7.862  2.940  -38.916 -8.100  2.847  B5  UZC 7  
+UZC B6  B6  B  0 1 N N N N N N -39.045 -8.617  4.517  -38.944 -8.823  4.217  B6  UZC 8  
+UZC C1E C2  C  0 1 N N N N N N -38.848 -11.044 3.200  -39.362 -11.016 3.066  C1E UZC 9  
+UZC C1A C3  C  0 1 N N N N N N -39.889 -10.035 -0.707 -40.403 -10.130 -0.661 C1A UZC 10 
+UZC C1D C4  C  0 1 N N N N N N -40.940 -11.016 0.032  -41.039 -11.333 0.088  C1D UZC 11 
+UZC B1A B7  B  0 1 N N N N N N -38.359 -10.745 -0.787 -38.873 -10.385 -0.737 B1A UZC 12 
+UZC B1D B8  B  0 1 N N N N N N -40.192 -12.461 0.509  -39.886 -12.306 0.460  B1D UZC 13 
+UZC B1E B9  B  0 1 N N N N N N -40.421 -10.520 2.840  -40.494 -10.031 2.665  B1E UZC 14 
+UZC B4E B10 B  0 1 N N N N N N -39.699 -10.262 4.453  -39.927 -10.017 4.107  B4E UZC 15 
+UZC B5E B11 B  0 1 N N N N N N -40.580 -8.948  3.663  -40.246 -8.682  3.388  B5E UZC 16 
+UZC B2A B12 B  0 1 N N N N N N -38.501 -12.366 -0.052 -38.535 -11.739 -0.056 B2A UZC 17 
+UZC B4A B13 B  0 1 N N N N N N -39.422 -10.657 -2.222 -39.769 -10.664 -1.970 B4A UZC 18 
+UZC B3A B14 B  0 1 N N N N N N -41.090 -10.807 -1.672 -41.107 -11.257 -1.458 B3A UZC 19 
+UZC B4D B15 B  0 1 N N N N N N -41.265 -12.391 -0.920 -40.792 -12.606 -0.762 B4D UZC 20 
+UZC B5A B16 B  0 1 N N N N N N -38.578 -12.161 -1.836 -38.632 -11.649 -1.600 B5A UZC 21 
+UZC B5D B17 B  0 1 N N N N N N -39.725 -13.248 -1.017 -39.265 -12.850 -0.852 B5D UZC 22 
+UZC B6D B18 B  0 1 N N N N N N -40.271 -12.198 -2.378 -40.016 -12.193 -2.038 B6D UZC 23 
+UZC H1  H1  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H1  UZC 24 
+UZC H2  H2  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H2  UZC 25 
+UZC H3  H3  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H3  UZC 26 
+UZC H4  H4  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H4  UZC 27 
+UZC H5  H5  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H5  UZC 28 
+UZC H6  H6  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H6  UZC 29 
+UZC H7  H7  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H7  UZC 30 
+UZC H8  H8  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H8  UZC 31 
+UZC H9  H9  H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H9  UZC 32 
+UZC H10 H10 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H10 UZC 33 
+UZC H11 H11 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H11 UZC 34 
+UZC H12 H12 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H12 UZC 35 
+UZC H13 H13 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H13 UZC 36 
+UZC H14 H14 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H14 UZC 37 
+UZC H15 H15 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H15 UZC 38 
+UZC H16 H16 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H16 UZC 39 
+UZC H17 H17 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H17 UZC 40 
+UZC H18 H18 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H18 UZC 41 
+UZC H19 H19 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H19 UZC 42 
+UZC H20 H20 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H20 UZC 43 
+UZC H21 H21 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H21 UZC 44 
+UZC H22 H22 H  0 1 N N N N N N ?       ?       ?      ?       ?       ?      H22 UZC 45 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+UZC C1  FE1 SING N N 1  Y N 
+UZC C1  B1  SING N N 2  N N 
+UZC C1  B3  SING N N 3  N N 
+UZC C1  B4  SING N N 4  N N 
+UZC C1  C1E SING N N 5  N N 
+UZC FE1 B1  SING N N 6  Y N 
+UZC FE1 B2  SING N N 7  Y N 
+UZC FE1 C1E SING N N 8  Y N 
+UZC FE1 C1A SING N N 9  Y N 
+UZC FE1 C1D SING N N 10 Y N 
+UZC FE1 B1A SING N N 11 Y N 
+UZC FE1 B1D SING N N 12 Y N 
+UZC FE1 B1E SING N N 13 Y N 
+UZC FE1 B2A SING N N 14 Y N 
+UZC B1  B2  SING N N 15 N N 
+UZC B1  B4  SING N N 16 N N 
+UZC B1  B5  SING N N 17 N N 
+UZC B2  B5  SING N N 18 N N 
+UZC B2  B1E SING N N 19 N N 
+UZC B2  B5E SING N N 20 N N 
+UZC B3  B4  SING N N 21 N N 
+UZC B3  B6  SING N N 22 N N 
+UZC B3  C1E SING N N 23 N N 
+UZC B3  B4E SING N N 24 N N 
+UZC B4  B5  SING N N 25 N N 
+UZC B4  B6  SING N N 26 N N 
+UZC B5  B6  SING N N 27 N N 
+UZC B5  B5E SING N N 28 N N 
+UZC B6  B4E SING N N 29 N N 
+UZC B6  B5E SING N N 30 N N 
+UZC C1E B1E SING N N 31 N N 
+UZC C1E B4E SING N N 32 N N 
+UZC C1A C1D SING N N 33 N N 
+UZC C1A B1A SING N N 34 N N 
+UZC C1A B4A SING N N 35 N N 
+UZC C1A B3A SING N N 36 N N 
+UZC C1D B1D SING N N 37 N N 
+UZC C1D B3A SING N N 38 N N 
+UZC C1D B4D SING N N 39 N N 
+UZC B1A B2A SING N N 40 N N 
+UZC B1A B4A SING N N 41 N N 
+UZC B1A B5A SING N N 42 N N 
+UZC B1D B2A SING N N 43 N N 
+UZC B1D B4D SING N N 44 N N 
+UZC B1D B5D SING N N 45 N N 
+UZC B1E B4E SING N N 46 N N 
+UZC B1E B5E SING N N 47 N N 
+UZC B4E B5E SING N N 48 N N 
+UZC B2A B5D SING N N 49 N N 
+UZC B4A B3A SING N N 50 N N 
+UZC B4A B5A SING N N 51 N N 
+UZC B4A B6D SING N N 52 N N 
+UZC B3A B4D SING N N 53 N N 
+UZC B3A B6D SING N N 54 N N 
+UZC B4D B5D SING N N 55 N N 
+UZC B4D B6D SING N N 56 N N 
+UZC B5A B5D SING N N 57 N N 
+UZC B5A B6D SING N N 58 N N 
+UZC H1  B1  SING N N 59 N N 
+UZC H2  B2  SING N N 60 N N 
+UZC H3  B3  SING N N 61 N N 
+UZC H4  B4  SING N N 62 N N 
+UZC H5  B5  SING N N 63 N N 
+UZC H6  B6  SING N N 64 N N 
+UZC H7  C1  SING N N 65 N N 
+UZC H8  C1E SING N N 66 N N 
+UZC H9  B1E SING N N 67 N N 
+UZC H10 B4E SING N N 68 N N 
+UZC H11 B5E SING N N 69 N N 
+UZC H12 B1A SING N N 70 N N 
+UZC H13 B2A SING N N 71 N N 
+UZC H14 B3A SING N N 72 N N 
+UZC H15 B4A SING N N 73 N N 
+UZC H16 B5A SING N N 74 N N 
+UZC H17 C1A SING N N 75 N N 
+UZC H18 C1D SING N N 76 N N 
+UZC H19 B6D SING N N 77 N N 
+UZC H20 B4D SING N N 78 N N 
+UZC H21 B5D SING N N 79 N N 
+UZC H22 B1D SING N N 80 N N 
+UZC B6D B5D SING N N 81 N N 
+UZC B5A B2A SING N N 82 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+UZC SMILES           ACDLabs              14.52   '[BH]1234[BH]567[BH]89%10[BH]%11%12%13[BH]585[BH]161[CH]226[CH]%1151[Fe]%1361568%11([BH]%13%14%15[BH]%16%17%18[BH]%13%131[BH]%161%16[BH]%17%17%19[BH]%14%18%14[BH]%15%155[BH]%17%145[BH]1%191[CH]%13%166[CH]%15518)[BH]9%121[BH]37%10[BH]421%11' 
+UZC InChI            InChI                1.06    'InChI=1S/2C2H11B9.Fe/c2*1-2-4-5-3(1)7(1)6(1,2)8(2,4)10(4,5)9(3,5,7)11(6,7,8)10;/h2*1-11H;'                                                                                                                                                      
+UZC InChIKey         InChI                1.06    FPGGZZSBQMPDKN-UHFFFAOYSA-N                                                                                                                                                                                                                      
+UZC SMILES_CANONICAL CACTVS               3.385   '[Fe].[BH]123[BH]45[CH]67[CH]89[BH]1%10[BH]2%11%12[BH]34%13[BH]56%14[BH]78%15[BH]9%10%11[BH]%12%13%14%15.[BH]%16%17%18[BH]%19%20[CH]%21%22[CH]%23%24[BH]%16%25[BH]%17%26%27[BH]%18%19%28[BH]%20%21%29[BH]%22%23%30[BH]%24%25%26[BH]%27%28%29%30' 
+UZC SMILES           CACTVS               3.385   '[Fe].[BH]123[BH]45[CH]67[CH]89[BH]1%10[BH]2%11%12[BH]34%13[BH]56%14[BH]78%15[BH]9%10%11[BH]%12%13%14%15.[BH]%16%17%18[BH]%19%20[CH]%21%22[CH]%23%24[BH]%16%25[BH]%17%26%27[BH]%18%19%28[BH]%20%21%29[BH]%22%23%30[BH]%24%25%26[BH]%27%28%29%30' 
+UZC SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 '[BH]1234[BH]567[BH]189[BH]212[BH]33%10[BH]454[BH]656[BH]787[BH]911[CH]232[CH]4%105[Fe]76121234[BH]567[BH]118[BH]559[BH]66%10[BH]272[BH]667[BH]%1055[BH]911[BH]565[CH]318[CH]4752'                                                               
+UZC SMILES           'OpenEye OEToolkits' 3.1.0.0 '[BH]1234[BH]567[BH]189[BH]212[BH]33%10[BH]454[BH]656[BH]787[BH]911[CH]232[CH]4%105[Fe]76121234[BH]567[BH]118[BH]559[BH]66%10[BH]272[BH]667[BH]%1055[BH]911[BH]565[CH]318[CH]4752'                                                               
+# 
+_pdbx_chem_comp_identifier.comp_id           UZC 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        'Polycyclic part contains more than 20 rings!' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+UZC 'Create component'   2023-02-16 PDBE DG ?                                                                                                                               
+UZC 'Initial release'    2023-03-01 RCSB ?  ?                                                                                                                               
+UZC 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+UZC 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

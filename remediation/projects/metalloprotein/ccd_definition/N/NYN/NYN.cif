@@ -1,0 +1,212 @@
+data_NYN
+# 
+_chem_comp.id                                    NYN 
+_chem_comp.name                                  "(OC-6-23)-chlorido(ethane-1,2-diamine-kappa~2~N,N')(1,4,7-trithionane-kappa~3~S~1~,S~4~,S~7~)ruthenium" 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C8 H20 Cl N2 Ru S3' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2020-01-10 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        376.976 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6TVL 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+NYN N1  N1  N  0  1 N N N N N N 78.988 28.173 51.203 1.346  2.231  0.913  N1  NYN 1  
+NYN C4  C1  C  0  1 N N N N N N 80.722 24.168 50.807 1.556  1.266  -2.700 C4  NYN 2  
+NYN C5  C2  C  0  1 N N N N N N 81.420 25.871 52.835 1.698  -1.557 -2.079 C5  NYN 3  
+NYN C6  C3  C  0  1 N N N N N N 82.009 27.273 52.732 0.573  -2.364 -1.510 C6  NYN 4  
+NYN C7  C4  C  0  1 N N N N N N 83.406 27.118 50.365 -2.010 -1.064 -1.387 C7  NYN 5  
+NYN C8  C5  C  0  1 N N N N N N 83.031 26.749 48.909 -2.143 0.372  -1.790 C8  NYN 6  
+NYN C1  C6  C  0  1 N N N N N N 78.846 29.516 50.652 0.710  2.536  2.201  C1  NYN 7  
+NYN C2  C7  C  0  1 N N N N N N 78.917 29.470 49.122 -0.753 2.160  2.219  C2  NYN 8  
+NYN C3  C8  C  0  1 N N N N N N 81.730 24.403 49.653 0.182  1.861  -2.683 C3  NYN 9  
+NYN N2  N2  N  0  1 N N N N N N 80.012 28.572 48.654 -0.972 0.761  1.831  N2  NYN 10 
+NYN S1  S1  S  0  1 N N N N N N 81.611 25.852 48.846 -0.823 1.485  -1.211 S1  NYN 11 
+NYN S2  S2  S  0  1 N N N N N N 80.291 25.544 51.629 1.927  0.098  -1.355 S2  NYN 12 
+NYN S3  S3  S  0  1 N N N N N N 82.118 27.822 51.162 -0.547 -1.475 -0.384 S3  NYN 13 
+NYN RU  RU1 RU ?  0 N N N N N N 80.304 27.118 50.060 0.448  0.419  0.308  RU  NYN 14 
+NYN H2  H2  H  0  1 N N N N N N 79.811 23.721 50.383 2.204  1.998  -2.661 H2  NYN 15 
+NYN H3  H3  H  0  1 N N N N N N 81.176 23.467 51.523 1.687  0.812  -3.556 H3  NYN 16 
+NYN H4  H4  H  0  1 N N N N N N 80.928 25.768 53.813 2.526  -2.063 -1.959 H4  NYN 17 
+NYN H5  H5  H  0  1 N N N N N N 82.238 25.140 52.757 1.553  -1.464 -3.041 H5  NYN 18 
+NYN H6  H6  H  0  1 N N N N N N 83.018 27.262 53.170 0.049  -2.729 -2.251 H6  NYN 19 
+NYN H7  H7  H  0  1 N N N N N N 81.370 27.964 53.301 0.956  -3.123 -1.028 H7  NYN 20 
+NYN H8  H8  H  0  1 N N N N N N 83.704 26.205 50.901 -2.002 -1.612 -2.196 H8  NYN 21 
+NYN H9  H9  H  0  1 N N N N N N 84.248 27.825 50.350 -2.809 -1.311 -0.881 H9  NYN 22 
+NYN H10 H10 H  0  1 N N N N N N 83.847 26.157 48.469 -2.187 0.415  -2.766 H10 NYN 23 
+NYN H11 H11 H  0  1 N N N N N N 82.895 27.674 48.330 -2.997 0.704  -1.449 H11 NYN 24 
+NYN H12 H12 H  0  1 N N N N N N 79.657 30.153 51.034 1.176  2.046  2.916  H12 NYN 25 
+NYN H13 H13 H  0  1 N N N N N N 77.876 29.934 50.958 0.797  3.497  2.386  H13 NYN 26 
+NYN H14 H14 H  0  1 N N N N N N 79.100 30.486 48.742 -1.110 2.306  3.123  H14 NYN 27 
+NYN H15 H15 H  0  1 N N N N N N 77.958 29.099 48.730 -1.242 2.748  1.602  H15 NYN 28 
+NYN H16 H16 H  0  1 N N N N N N 81.588 23.598 48.917 0.271  2.832  -2.754 H16 NYN 29 
+NYN H17 H17 H  0  1 N N N N N N 82.743 24.339 50.076 -0.297 1.557  -3.479 H17 NYN 30 
+NYN H1  H1  H  0  1 N N N N N N 78.099 27.714 51.200 1.152  2.844  0.309  H1  NYN 31 
+NYN H18 H18 H  0  1 N N N N N N 79.330 28.230 52.141 2.221  2.166  0.991  H18 NYN 32 
+NYN H19 H19 H  0  1 N N N N N N 79.755 28.153 47.783 -0.792 0.213  2.498  H19 NYN 33 
+NYN H20 H20 H  0  1 N N N N N N 80.853 29.100 48.535 -1.800 0.626  1.560  H20 NYN 34 
+NYN CL1 CL1 CL -1 0 N N N N N N ?      ?      ?      1.813  -0.777 1.848  CL1 NYN 35 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+NYN N2  C2  SING N N 1  N N 
+NYN N2  RU  SING N N 2  Y N 
+NYN S1  C8  SING N N 3  N N 
+NYN S1  C3  SING N N 4  N N 
+NYN S1  RU  SING N N 5  Y N 
+NYN C8  C7  SING N N 6  N N 
+NYN C2  C1  SING N N 7  N N 
+NYN C3  C4  SING N N 8  N N 
+NYN RU  S3  SING N N 9  Y N 
+NYN RU  N1  SING N N 10 Y N 
+NYN RU  S2  SING N N 11 Y N 
+NYN C7  S3  SING N N 12 N N 
+NYN C1  N1  SING N N 13 N N 
+NYN C4  S2  SING N N 14 N N 
+NYN S3  C6  SING N N 15 N N 
+NYN S2  C5  SING N N 16 N N 
+NYN C6  C5  SING N N 17 N N 
+NYN C4  H2  SING N N 18 N N 
+NYN C4  H3  SING N N 19 N N 
+NYN C5  H4  SING N N 20 N N 
+NYN C5  H5  SING N N 21 N N 
+NYN C6  H6  SING N N 22 N N 
+NYN C6  H7  SING N N 23 N N 
+NYN C7  H8  SING N N 24 N N 
+NYN C7  H9  SING N N 25 N N 
+NYN C8  H10 SING N N 26 N N 
+NYN C8  H11 SING N N 27 N N 
+NYN C1  H12 SING N N 28 N N 
+NYN C1  H13 SING N N 29 N N 
+NYN C2  H14 SING N N 30 N N 
+NYN C2  H15 SING N N 31 N N 
+NYN C3  H16 SING N N 32 N N 
+NYN C3  H17 SING N N 33 N N 
+NYN H1  N1  SING N N 34 N N 
+NYN H18 N1  SING N N 35 N N 
+NYN H19 N2  SING N N 36 N N 
+NYN H20 N2  SING N N 37 N N 
+NYN CL1 RU  SING N N 38 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+NYN SMILES           ACDLabs              14.52   'Cl[Ru]123([NH2]CC[NH2]1)S1CCS2CCS3CC1'                                                   
+NYN InChI            InChI                1.06    InChI=1S/C6H12S3.C2H8N2.ClH.Ru/c1-2-8-5-6-9-4-3-7-1;3-1-2-4;;/h1-6H2;1-4H2;1H;/q;;;+1/p-1 
+NYN InChIKey         InChI                1.06    DIWXAKQNVSJGAE-UHFFFAOYSA-M                                                               
+NYN SMILES_CANONICAL CACTVS               3.385   'NCCN.Cl[Ru].C1CSCCSCCS1'                                                                 
+NYN SMILES           CACTVS               3.385   'NCCN.Cl[Ru].C1CSCCSCCS1'                                                                 
+NYN SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C1C[NH2][Ru]23([NH2]1)([S]4CC[S]2CC[S]3CC4)Cl'                                           
+NYN SMILES           'OpenEye OEToolkits' 3.1.0.0 'C1C[NH2][Ru]23([NH2]1)([S]4CC[S]2CC[S]3CC4)Cl'                                           
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+NYN 'SYSTEMATIC NAME' ACDLabs              14.52   "(OC-6-23)-chlorido(ethane-1,2-diamine-kappa~2~N,N')(1,4,7-trithionane-kappa~3~S~1~,S~4~,S~7~)ruthenium"                                                    
+NYN 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 "10-chloranylspiro[1$l^{3},4$l^{3},7$l^{3}-trithia-10$l^{6}-ruthenatricyclo[5.2.1.0^{4,10}]decane-10,2'-1$l^{4},3$l^{4}-diaza-2$l^{6}-ruthenacyclopentane]" 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 NYN RU 6 octahedron octahedral OCT FindGeo    6TXG 
+1 NYN RU 6 octahedral octahedral OCT MetalCoord 6TXG 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   NYN 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RU 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Ru,N,N,S,S,O,S}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   6TXG 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 NYN ASP None 'Metal coordination' 'Any position' RU OD1 ? ? 6TXG 'Amino-acid side chain' 
+2 NYN ASP None 'Metal coordination' 'Any position' RU OD2 ? ? 6TVL 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+NYN 'Create component'   2020-01-10 PDBE DH ?                                                                                                                               
+NYN 'Modify name'        2020-01-13 PDBE DH 'Authors provided the IUPAC name'                                                                                               
+NYN 'Modify name'        2020-01-14 PDBE DH 'Authors provided a different IUPAC name'                                                                                       
+NYN 'Initial release'    2020-04-29 RCSB ?  ?                                                                                                                               
+NYN 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+NYN 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

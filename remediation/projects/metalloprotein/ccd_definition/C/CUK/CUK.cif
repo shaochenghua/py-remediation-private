@@ -1,0 +1,165 @@
+data_CUK
+# 
+_chem_comp.id                                    CUK 
+_chem_comp.name                                  '[4Cu:2S] cluster' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Cu4 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2011-06-17 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        318.314 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     CUK 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        3SBP 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+CUK S1  S1  S  -2 1 N N N N N N -45.827 36.136 1.692 -45.632 36.186 1.616 S1  CUK 1 
+CUK CU1 CU1 CU ?  0 N N N N N N -46.031 38.455 2.032 -46.183 38.294 2.134 CU1 CUK 2 
+CUK S2  S2  S  -2 1 N N N N N N -47.905 38.283 3.636 -47.783 38.625 3.664 S2  CUK 3 
+CUK CU2 CU2 CU ?  0 N N N N N N -44.499 36.977 0.170 -44.372 37.174 0.078 CU2 CUK 4 
+CUK CU3 CU3 CU ?  0 N N N N N N -43.932 36.473 2.796 -43.879 36.711 2.872 CU3 CUK 5 
+CUK CU4 CU4 CU ?  0 N N N N N N -47.243 35.745 3.672 -47.380 36.267 3.289 CU4 CUK 6 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+CUK CU2 S1  SING N N 1 Y N 
+CUK S1  CU1 SING N N 2 Y N 
+CUK S1  CU3 SING N N 3 Y N 
+CUK S1  CU4 SING N N 4 Y N 
+CUK CU1 S2  SING N N 5 Y N 
+CUK S2  CU4 SING N N 6 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+CUK InChI            InChI                1.03  InChI=1S/4Cu.2S             
+CUK InChIKey         InChI                1.03  PDBAWKBNXYUXTL-UHFFFAOYSA-N 
+CUK SMILES_CANONICAL CACTVS               3.370 '[Cu][S]1([Cu])[Cu]S[Cu]1'  
+CUK SMILES           CACTVS               3.370 '[Cu][S]1([Cu])[Cu]S[Cu]1'  
+CUK SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.2 'S1[Cu]S([Cu]1)([Cu])[Cu]'  
+CUK SMILES           'OpenEye OEToolkits' 1.7.2 'S1[Cu]S([Cu]1)([Cu])[Cu]'  
+# 
+_pdbx_chem_comp_identifier.comp_id           CUK 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   1.7.2 
+_pdbx_chem_comp_identifier.identifier        '(1-cuprio-1$l^{4},3-dithia-2$l^{2},4$l^{2}-dicupracyclobut-1-yl)copper' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 CUK CU1 3 trigonal-planar                 'trigonal planar' TPL MetalCoord 3SBQ 
+2 CUK CU2 3 'square plane with a vacancy'   't shape'         SPV FindGeo    9F8X 
+2 CUK CU2 3 t-shape                         't shape'         TSH MetalCoord 9F8X 
+3 CUK CU2 3 'trigonal plane'                'trigonal planar' TRI FindGeo    3SBP 
+4 CUK CU3 3 'trigonal plane'                'trigonal planar' TRI FindGeo    9F8X 
+4 CUK CU3 3 trigonal-planar                 'trigonal planar' TPL MetalCoord 9F8X 
+5 CUK CU4 2 'trigonal plane with a vacancy' bent              TRV FindGeo    6RL0 
+6 CUK CU4 3 trigonal-planar                 'trigonal planar' TPL MetalCoord 9F8X 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1  1 CUK CU1 '@TPL{Cu,N,S,S}' MetalCoord 3SBQ 
+2  1 CUK CU2 '@TSH{Cu,N,S,N}' MetalCoord 9F8X 
+3  1 CUK CU2 '@TSH{Cu,C,S,N}' MetalCoord 3SBQ 
+4  2 CUK CU2 '@TSH{Cu,N,S,N}' MetalCoord 9F8X 
+5  2 CUK CU2 '@TSH{Cu,C,S,N}' MetalCoord 3SBQ 
+6  2 CUK CU3 '@TPL{Cu,N,N,S}' MetalCoord 9F8X 
+7  3 CUK CU4 '@TPL{Cu,N,S,S}' MetalCoord 9F8X 
+8  3 CUK CU4 '@TPL{Cu,C,S,S}' MetalCoord 6RL0 
+9  4 CUK CU3 '@TPL{Cu,N,N,S}' MetalCoord 9F8X 
+10 6 CUK CU4 '@TPL{Cu,N,S,S}' MetalCoord 9F8X 
+11 6 CUK CU4 '@TPL{Cu,C,S,S}' MetalCoord 6RL0 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 CUK HIS None 'Metal coordination' 'Any position' CU1 NE2 ? ? 9F8X 'Amino-acid side chain' 
+2 CUK HIS None 'Metal coordination' 'Any position' CU1 ND1 ? ? 3SBQ 'Amino-acid side chain' 
+3 CUK HIS None 'Metal coordination' 'Any position' CU2 ND1 ? ? 9F8X 'Amino-acid side chain' 
+4 CUK HIS None 'Metal coordination' 'Any position' CU2 NE2 ? ? 9F8X 'Amino-acid side chain' 
+5 CUK HIS None 'Metal coordination' 'Any position' CU3 NE2 ? ? 9F8X 'Amino-acid side chain' 
+6 CUK HIS None 'Metal coordination' 'Any position' CU4 ND1 ? ? 9F8X 'Amino-acid side chain' 
+7 CUK HIS None 'Metal coordination' 'Any position' CU4 NE2 ? ? 3SBQ 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+CUK 'Create component'   2011-06-17 RCSB GG ?                                                                                                                               
+CUK 'Other modification' 2011-08-04 RCSB GG ?                                                                                                                               
+CUK 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

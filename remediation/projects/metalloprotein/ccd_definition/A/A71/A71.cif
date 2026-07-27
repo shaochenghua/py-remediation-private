@@ -1,0 +1,186 @@
+data_A71
+# 
+_chem_comp.id                                    A71 
+_chem_comp.name                                  '(6-AMINOHEXYLAMINE)(TRIAMMINE) PLATINUM(II) COMPLEX' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C6 H25 N5 Pt' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2006-10-10 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        362.374 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     A71 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        2DYW 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A71 N1   N1   N  0 1 N N N N N N -4.150 16.280 3.502 -4.090 0.802  0.285  N1   A71 1  
+A71 C2   C2   C  0 1 N N N N N N -4.724 17.280 4.470 -3.019 0.765  -0.722 C2   A71 2  
+A71 C3   C3   C  0 1 N N N N N N -4.852 18.637 3.738 -1.853 -0.139 -0.364 C3   A71 3  
+A71 C4   C4   C  0 1 N N N N N N -5.107 19.778 4.744 -0.719 -0.155 -1.394 C4   A71 4  
+A71 C5   C5   C  0 1 N N N N N N -3.846 20.622 5.002 0.652  -0.609 -0.885 C5   A71 5  
+A71 C6   C6   C  0 1 N N N N N N -4.047 21.748 6.043 1.603  0.495  -0.404 C6   A71 6  
+A71 C7   C7   C  0 1 N N N N N N -2.689 22.217 6.601 2.629  0.060  0.633  C7   A71 7  
+A71 N8   N8   N  0 1 N N N N N N -2.157 23.238 5.658 2.402  0.566  1.999  N8   A71 8  
+A71 N9   N9   N  0 1 N N N N N N -4.045 24.162 3.786 1.360  -1.757 3.193  N9   A71 9  
+A71 N10  N10  N  0 1 N N N N N N -2.671 25.452 7.239 -0.174 1.912  2.426  N10  A71 10 
+A71 PT   PT   PT ? 0 N N N N N N -3.363 24.809 5.500 0.588  0.063  2.758  PT   A71 11 
+A71 N11  N11  N  0 1 N N N N N N -4.464 26.455 5.349 -1.208 -0.474 3.525  N11  A71 12 
+A71 HN11 HN11 H  0 0 N N N N N N -4.058 15.393 3.954 -4.756 1.290  -0.021 HN11 A71 13 
+A71 HN12 HN12 H  0 0 N N N N N N -4.760 16.191 2.714 -3.797 1.186  1.024  HN12 A71 14 
+A71 H21  H21  H  0 1 N N N N N N -5.715 16.944 4.809 -2.696 1.685  -0.849 H21  A71 15 
+A71 H22  H22  H  0 1 N N N N N N -4.056 17.386 5.337 -3.414 0.470  -1.573 H22  A71 16 
+A71 H31  H31  H  0 1 N N N N N N -3.920 18.841 3.190 -2.189 -1.055 -0.258 H31  A71 17 
+A71 H32  H32  H  0 1 N N N N N N -5.691 18.587 3.029 -1.496 0.144  0.506  H32  A71 18 
+A71 H41  H41  H  0 1 N N N N N N -5.895 20.433 4.344 -0.626 0.746  -1.780 H41  A71 19 
+A71 H42  H42  H  0 1 N N N N N N -5.442 19.341 5.697 -0.982 -0.750 -2.130 H42  A71 20 
+A71 H51  H51  H  0 1 N N N N N N -3.050 19.954 5.364 1.097  -1.099 -1.611 H51  A71 21 
+A71 H52  H52  H  0 1 N N N N N N -3.536 21.081 4.051 0.515  -1.253 -0.154 H52  A71 22 
+A71 H61  H61  H  0 1 N N N N N N -4.554 22.598 5.563 1.076  1.234  -0.029 H61  A71 23 
+A71 H62  H62  H  0 1 N N N N N N -4.667 21.370 6.870 2.083  0.849  -1.184 H62  A71 24 
+A71 H71  H71  H  0 1 N N N N N N -2.824 22.659 7.599 3.507  0.394  0.345  H71  A71 25 
+A71 H72  H72  H  0 1 N N N N N N -1.994 21.367 6.667 2.707  -0.920 0.685  H72  A71 26 
+A71 HN81 HN81 H  0 0 N N N N N N -1.265 23.548 5.988 3.020  0.229  2.528  HN81 A71 27 
+A71 HN82 HN82 H  0 0 N N N N N N -2.052 22.820 4.756 2.500  1.442  2.011  HN82 A71 28 
+A71 HN91 HN91 H  0 0 N N N N N N -4.727 24.803 3.435 0.796  -2.245 3.693  HN91 A71 29 
+A71 HN92 HN92 H  0 0 N N N N N N -3.291 24.088 3.134 2.127  -1.675 3.652  HN92 A71 30 
+A71 HN93 HN93 H  0 0 N N N N N N -4.466 23.264 3.913 1.535  -2.220 2.444  HN93 A71 31 
+A71 H101 H101 H  0 0 N N N N N N -3.118 26.314 7.478 -0.981 1.874  2.035  H101 A71 32 
+A71 H102 H102 H  0 0 N N N N N N -2.861 24.771 7.946 0.358  2.409  1.902  H102 A71 33 
+A71 H103 H103 H  0 0 N N N N N N -1.684 25.596 7.172 -0.271 2.347  3.205  H103 A71 34 
+A71 H111 H111 H  0 0 N N N N N N -5.429 26.205 5.271 -1.877 -0.019 3.137  H111 A71 35 
+A71 H112 H112 H  0 0 N N N N N N -4.331 27.020 6.163 -1.236 -0.306 4.407  H112 A71 36 
+A71 H113 H113 H  0 0 N N N N N N -4.186 26.969 4.537 -1.368 -1.349 3.405  H113 A71 37 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+A71 N1  HN11 SING N N 1  N N 
+A71 N1  HN12 SING N N 2  N N 
+A71 N1  C2   SING N N 3  N N 
+A71 C2  H21  SING N N 4  N N 
+A71 C2  H22  SING N N 5  N N 
+A71 C2  C3   SING N N 6  N N 
+A71 C3  H31  SING N N 7  N N 
+A71 C3  H32  SING N N 8  N N 
+A71 C3  C4   SING N N 9  N N 
+A71 C4  H41  SING N N 10 N N 
+A71 C4  H42  SING N N 11 N N 
+A71 C4  C5   SING N N 12 N N 
+A71 C5  H51  SING N N 13 N N 
+A71 C5  H52  SING N N 14 N N 
+A71 C5  C6   SING N N 15 N N 
+A71 C6  H61  SING N N 16 N N 
+A71 C6  H62  SING N N 17 N N 
+A71 C6  C7   SING N N 18 N N 
+A71 C7  H71  SING N N 19 N N 
+A71 C7  H72  SING N N 20 N N 
+A71 C7  N8   SING N N 21 N N 
+A71 N8  HN81 SING N N 22 N N 
+A71 N8  HN82 SING N N 23 N N 
+A71 N8  PT   SING N N 24 Y N 
+A71 N9  PT   SING N N 25 Y N 
+A71 N9  HN91 SING N N 26 N N 
+A71 N9  HN92 SING N N 27 N N 
+A71 N9  HN93 SING N N 28 N N 
+A71 N10 PT   SING N N 29 Y N 
+A71 N10 H101 SING N N 30 N N 
+A71 N10 H102 SING N N 31 N N 
+A71 N10 H103 SING N N 32 N N 
+A71 PT  N11  SING N N 33 Y N 
+A71 N11 H111 SING N N 34 N N 
+A71 N11 H112 SING N N 35 N N 
+A71 N11 H113 SING N N 36 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A71 InChI            InChI                1.06  InChI=1S/C6H16N2.3H3N.Pt/c7-5-3-1-2-4-6-8;;;;/h1-8H2;3*1H3; 
+A71 InChIKey         InChI                1.06  NPOLTTDVOLLEFB-UHFFFAOYSA-N                                 
+A71 SMILES_CANONICAL CACTVS               3.385 'N.N.N.[Pt].NCCCCCCN'                                       
+A71 SMILES           CACTVS               3.385 'N.N.N.[Pt].NCCCCCCN'                                       
+A71 SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(CCC[NH2][Pt]([NH3])([NH3])[NH3])CCN'                     
+A71 SMILES           'OpenEye OEToolkits' 2.0.7 'C(CCC[NH2][Pt]([NH3])([NH3])[NH3])CCN'                     
+# 
+_pdbx_chem_comp_identifier.comp_id           A71 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '(6-azanylhexyl-$l^{4}-azanyl)-tris($l^{4}-azanyl)platinum' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 A71 PT 4 'square plane' 'square planar' SPL FindGeo    2DYW 
+1 A71 PT 4 square-planar  'square planar' SPL MetalCoord 2DYW 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   A71 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   PT 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SPL{Pt,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   2DYW 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A71 'Create component'   2006-10-10 EBI  ?  ?                                                                                                                               
+A71 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+A71 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

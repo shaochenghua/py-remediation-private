@@ -1,0 +1,201 @@
+data_JI6
+# 
+_chem_comp.id                                    JI6 
+_chem_comp.name                                  '(6~{S})-3-$l^{3}-oxidanyl-6-[(1~{R})-1-oxidanylethyl]-2,4-dioxa-7$l^{4}-aza-3$l^{4}-cupratricyclo[7.4.0.0^{3,7}]trideca-1(13),7,9,11-tetraen-5-one' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C11 H13 Cu N O5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-08-16 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        302.771 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7YRK 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+JI6 C1  C1  C  0  1 N N N N N N -7.848  7.515 14.985 -2.347 -1.692 1.338  C1  JI6 1  
+JI6 C2  C2  C  0  1 Y N N N N N -10.463 7.535 19.538 2.456  -0.799 1.108  C2  JI6 2  
+JI6 C3  C3  C  0  1 Y N N N N N -11.091 7.780 20.802 3.783  -0.322 1.253  C3  JI6 3  
+JI6 C4  C4  C  0  1 Y N N N N N -10.865 6.842 21.867 4.249  0.733  0.484  C4  JI6 4  
+JI6 O4  O1  O  0  1 N N N N N N -10.291 6.366 14.423 -2.173 -1.143 -1.716 O4  JI6 5  
+JI6 C5  C5  C  0  1 Y N N N N N -10.031 5.685 21.689 3.420  1.379  -0.410 C5  JI6 6  
+JI6 C6  C6  C  0  1 Y N N N N N -9.421  5.461 20.399 2.108  0.969  -0.543 C6  JI6 7  
+JI6 C11 C7  C  0  1 N N N N N N -9.837  4.214 15.611 -2.985 1.056  -1.376 C11 JI6 8  
+JI6 C10 C8  C  0  1 N N R N N N -9.214  5.456 14.859 -2.857 -0.323 -0.768 C10 JI6 9  
+JI6 C7  C9  C  0  1 Y N N N N N -9.648  6.389 19.335 1.614  -0.062 0.270  C7  JI6 10 
+JI6 C8  C10 C  0  1 N N N N N N -8.955  6.053 18.045 0.279  -0.612 0.149  C8  JI6 11 
+JI6 C9  C11 C  0  1 N N S N N N -8.272  6.296 15.796 -2.177 -0.338 0.617  C9  JI6 12 
+JI6 CU  CU1 CU ?  0 N N N N N N -9.453  8.714 17.016 0.035  -0.885 2.110  CU  JI6 13 
+JI6 N1  N1  N  0  1 N N N N N N -9.010  6.784 16.995 -0.747 0.001  0.574  N1  JI6 14 
+JI6 O1  O2  O  0  1 N N N N N N -7.099  7.361 14.007 -3.512 -2.111 1.548  O1  JI6 15 
+JI6 O2  O3  O  -1 1 N N N N N N -8.304  8.732 15.341 -1.299 -2.280 1.716  O2  JI6 16 
+JI6 O3  O4  O  -1 1 N N N N N N -10.678 8.480 18.564 1.906  -1.704 1.811  O3  JI6 17 
+JI6 H1  H1  H  0  1 N N N N N N -11.718 8.647 20.951 4.361  -0.754 1.857  H1  JI6 18 
+JI6 H2  H2  H  0  1 N N N N N N -11.334 7.011 22.825 5.147  1.011  0.575  H2  JI6 19 
+JI6 H3  H3  H  0  1 N N N N N N -9.913  7.111 13.971 -2.249 -1.985 -1.528 H3  JI6 20 
+JI6 H4  H4  H  0  1 N N N N N N -9.864  4.996 22.504 3.746  2.096  -0.928 H4  JI6 21 
+JI6 H5  H5  H  0  1 N N N N N N -8.795  4.595 20.239 1.532  1.406  -1.148 H5  JI6 22 
+JI6 H6  H6  H  0  1 N N N N N N -9.031  3.538 15.934 -3.484 1.636  -0.775 H6  JI6 23 
+JI6 H7  H7  H  0  1 N N N N N N -10.399 4.562 16.491 -3.456 0.993  -2.224 H7  JI6 24 
+JI6 H8  H8  H  0  1 N N N N N N -10.515 3.677 14.932 -2.100 1.431  -1.527 H8  JI6 25 
+JI6 H9  H9  H  0  1 N N N N N N -8.637  5.099 13.993 -3.773 -0.674 -0.654 H9  JI6 26 
+JI6 H10 H10 H  0  1 N N N N N N -8.377  5.142 18.001 0.175  -1.449 -0.285 H10 JI6 27 
+JI6 H11 H11 H  0  1 N N N N N N -7.396  5.697 16.085 -2.629 0.346  1.181  H11 JI6 28 
+JI6 O5  O5  O  0  1 N Y N N N N ?       ?     ?      0.638  0.712  3.068  O5  JI6 29 
+JI6 H12 H12 H  0  1 N Y N N N N ?       ?     ?      0.034  0.953  3.635  H12 JI6 30 
+JI6 H13 H13 H  0  1 N Y N N N N ?       ?     ?      1.353  0.527  3.514  H13 JI6 31 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+JI6 O1  C1  DOUB N N 1  N N 
+JI6 O4  C10 SING N N 2  N N 
+JI6 C10 C11 SING N N 3  N N 
+JI6 C10 C9  SING N N 4  N N 
+JI6 C1  O2  SING N N 5  N N 
+JI6 C1  C9  SING N N 6  N N 
+JI6 O2  CU  SING N N 7  Y N 
+JI6 C9  N1  SING N N 8  N N 
+JI6 N1  CU  SING N N 9  Y N 
+JI6 N1  C8  DOUB N N 10 N N 
+JI6 CU  O3  SING N N 11 Y N 
+JI6 C8  C7  SING N N 12 N N 
+JI6 O3  C2  SING N N 13 N N 
+JI6 C7  C2  SING Y N 14 N N 
+JI6 C7  C6  DOUB Y N 15 N N 
+JI6 C2  C3  DOUB Y N 16 N N 
+JI6 C6  C5  SING Y N 17 N N 
+JI6 C3  C4  SING Y N 18 N N 
+JI6 C5  C4  DOUB Y N 19 N N 
+JI6 C3  H1  SING N N 20 N N 
+JI6 C4  H2  SING N N 21 N N 
+JI6 O4  H3  SING N N 22 N N 
+JI6 C5  H4  SING N N 23 N N 
+JI6 C6  H5  SING N N 24 N N 
+JI6 C11 H6  SING N N 25 N N 
+JI6 C11 H7  SING N N 26 N N 
+JI6 C11 H8  SING N N 27 N N 
+JI6 C10 H9  SING N N 28 N N 
+JI6 C8  H10 SING N N 29 N N 
+JI6 C9  H11 SING N N 30 N N 
+JI6 O5  CU  SING N N 31 Y N 
+JI6 H12 O5  SING N N 32 N N 
+JI6 H13 O5  SING N N 33 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+JI6 SMILES           ACDLabs              14.52   'CC(O)C1C(=O)O[Cu]2([OH2])Oc3ccccc3C=N12'                                                                                                      
+JI6 InChI            InChI                1.06    'InChI=1S/C11H13NO4.Cu.H2O/c1-7(13)10(11(15)16)12-6-8-4-2-3-5-9(8)14;;/h2-7,10,13-14H,1H3,(H,15,16);;1H2/q;+2;/p-2/b12-6+;;/t7-,10+;;/m1../s1' 
+JI6 InChIKey         InChI                1.06    SJRQWOLLVCIDFM-VYOMDZPOSA-L                                                                                                                    
+JI6 SMILES_CANONICAL CACTVS               3.385   'O.C[C@@H](O)[C@@H]1N=Cc2ccccc2O[Cu]OC1=O'                                                                                                     
+JI6 SMILES           CACTVS               3.385   'O.C[CH](O)[CH]1N=Cc2ccccc2O[Cu]OC1=O'                                                                                                         
+JI6 SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C[C@H]([C@H]1C(=O)O[Cu]2([N]1=Cc3ccccc3O2)[OH2])O'                                                                                            
+JI6 SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC(C1C(=O)O[Cu]2([N]1=Cc3ccccc3O2)[OH2])O'                                                                                                    
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+JI6 'SYSTEMATIC NAME' ACDLabs              14.52   'aqua[(2S,3R)-3-hydroxy-2-({[2-(oxido-kappaO)phenyl]methylidene}amino-kappaN)butanoato-kappaO]copper'                                                
+JI6 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 '(6~{S})-3-$l^{3}-oxidanyl-6-[(1~{R})-1-oxidanylethyl]-2,4-dioxa-7$l^{4}-aza-3$l^{4}-cupratricyclo[7.4.0.0^{3,7}]trideca-1(13),7,9,11-tetraen-5-one' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 JI6 CU 5 'square pyramid' 'square pyramidal' SPY FindGeo    7YRK 
+1 JI6 CU 5 square-pyramid   'square pyramidal' SQP MetalCoord 7YRK 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   JI6 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   CU 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Cu,N,O,N,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7YRK 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 JI6 HIS None 'Metal coordination' 'Any position' CU NE2 ? ? 7YRK 'Amino-acid side chain' 
+2 JI6 THR None 'Metal coordination' 'Any position' CU OG1 ? ? 7YRK 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+JI6 'Create component'   2022-08-16 PDBJ SN ?                                                                                                                               
+JI6 'Initial release'    2023-05-10 RCSB ?  ?                                                                                                                               
+JI6 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+JI6 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

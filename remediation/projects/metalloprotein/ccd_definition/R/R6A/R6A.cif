@@ -1,0 +1,338 @@
+data_R6A
+# 
+_chem_comp.id                                    R6A 
+_chem_comp.name                                  'RUTHENIUM WIRE, 6 CARBON LINKER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C46 H45 N7 O Ru' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         
+;BIS[1H,1'H-2,2'-BIPYRIDINATO(2-)-KAPPA~2~N~1~,N~1'~][3-{[6-(1,10-DIHYDRO-1,10-PHENANTHROLIN-4-YL-KAPPA~2~N~1~,N~10~)HEX
+YL]OXY}-N,N-DIMETHYLANILINATO(2-)]RUTHENIUM
+;
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2006-02-22 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        812.966 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+R6A CM2  CM2  C  0 1 N N N N N N 4.352  -0.766 25.819 8.636  1.301  -1.170 CM2  R6A 1   
+R6A NNG  NNG  N  0 1 N N N N N N 3.768  -0.311 24.562 7.310  1.548  -1.764 NNG  R6A 2   
+R6A CM1  CM1  C  0 1 N N N N N N 2.576  -0.993 24.059 6.974  2.964  -1.992 CM1  R6A 3   
+R6A CNE  CNE  C  0 1 Y N N N N N 4.335  0.772  23.852 6.433  0.503  -2.101 CNE  R6A 4   
+R6A CNF  CNF  C  0 1 Y N N N N N 5.398  1.506  24.398 5.130  0.744  -2.606 CNF  R6A 5   
+R6A CNA  CNA  C  0 1 Y N N N N N 5.967  2.578  23.703 4.266  -0.303 -2.938 CNA  R6A 6   
+R6A CNB  CNB  C  0 1 Y N N N N N 5.467  2.936  22.452 4.674  -1.614 -2.788 CNB  R6A 7   
+R6A CNC  CNC  C  0 1 Y N N N N N 4.418  2.213  21.896 5.932  -1.880 -2.306 CNC  R6A 8   
+R6A CND  CND  C  0 1 Y N N N N N 3.847  1.140  22.590 6.803  -0.862 -1.968 CND  R6A 9   
+R6A OL5  OL5  O  0 1 N N N N N N 6.982  3.310  24.276 2.975  -0.266 -3.437 OL5  R6A 10  
+R6A CL4  CL4  C  0 1 N N N N N N 6.717  3.841  25.590 2.279  0.963  -3.754 CL4  R6A 11  
+R6A CL3  CL3  C  0 1 N N N N N N 7.434  5.134  25.972 1.121  0.629  -4.687 CL3  R6A 12  
+R6A CL2  CL2  C  0 1 N N N N N N 7.828  6.018  24.799 -0.262 0.399  -4.060 CL2  R6A 13  
+R6A CL1  CL1  C  0 1 N N N N N N 8.965  6.935  25.231 -1.262 -0.413 -4.895 CL1  R6A 14  
+R6A CAK  CAK  C  0 1 Y N N N N N 8.918  11.900 25.414 -4.172 -0.635 -1.538 CAK  R6A 15  
+R6A CAJ  CAJ  C  0 1 Y N N N N N 8.874  12.000 26.817 -5.253 0.208  -1.976 CAJ  R6A 16  
+R6A CAB  CAB  C  0 1 Y N N N N N 8.613  13.096 24.629 -3.878 -0.707 -0.153 CAB  R6A 17  
+R6A CAC  CAC  C  0 1 Y N N N N N 8.271  14.333 25.296 -4.662 0.079  0.785  CAC  R6A 18  
+R6A CAH  CAH  C  0 1 Y N N N N N 8.237  14.382 26.758 -5.711 0.889  0.297  CAH  R6A 19  
+R6A CA0  CA0  C  0 1 Y N N N N N 9.247  10.703 24.584 -3.372 -1.428 -2.443 CA0  R6A 20  
+R6A CAI  CAI  C  0 1 Y N N N N N 8.543  13.210 27.470 -5.996 0.909  -1.101 CAI  R6A 21  
+R6A CAG  CAG  C  0 1 Y N N N N N 7.903  15.619 27.304 -6.438 1.643  1.229  CAG  R6A 22  
+R6A CAF  CAF  C  0 1 Y N N N N N 7.627  16.700 26.444 -6.109 1.592  2.544  CAF  R6A 23  
+R6A CAE  CAE  C  0 1 Y N N N N N 7.675  16.589 25.039 -5.039 0.777  2.940  CAE  R6A 24  
+R6A NAD  NAD  N  0 1 Y N N N N N 7.997  15.417 24.465 -4.305 0.059  2.101  NAD  R6A 25  
+R6A NAA  NAA  N  0 1 Y N N N N N 8.620  13.150 23.239 -2.864 -1.468 0.338  NAA  R6A 26  
+R6A CAN  CAN  C  0 1 Y N N N N N 8.918  12.053 22.541 -2.175 -2.202 -0.521 CAN  R6A 27  
+R6A CAM  CAM  C  0 1 Y N N N N N 9.231  10.844 23.183 -2.367 -2.191 -1.906 CAM  R6A 28  
+R6A RU   RU   RU ? 0 N N N N N N 8.124  14.994 22.443 -2.027 -0.574 2.037  RU   R6A 29  
+R6A NCL  NCL  N  0 1 Y N N N N N 7.532  16.834 21.722 -2.440 -2.168 3.433  NCL  R6A 30  
+R6A CCK  CCK  C  0 1 Y N N N N N 8.361  17.776 21.248 -3.450 -2.101 4.321  CCK  R6A 31  
+R6A CCJ  CCJ  C  0 1 Y N N N N N 7.839  18.985 20.784 -3.356 -2.523 5.626  CCJ  R6A 32  
+R6A CCI  CCI  C  0 1 Y N N N N N 6.461  19.214 20.812 -2.184 -3.093 6.043  CCI  R6A 33  
+R6A CCG  CCG  C  0 1 Y N N N N N 6.146  17.035 21.760 -1.314 -2.795 3.825  CCG  R6A 34  
+R6A CCH  CCH  C  0 1 Y N N N N N 5.599  18.233 21.304 -1.142 -3.214 5.151  CCH  R6A 35  
+R6A CCF  CCF  C  0 1 Y N N N N N 5.384  15.867 22.320 -0.207 -2.854 2.818  CCF  R6A 36  
+R6A CCE  CCE  C  0 1 Y N N N N N 3.912  15.835 22.450 0.773  -3.846 2.865  CCE  R6A 37  
+R6A CCD  CCD  C  0 1 Y N N N N N 3.350  14.733 22.932 1.780  -3.849 1.929  CCD  R6A 38  
+R6A CCC  CCC  C  0 1 Y N N N N N 4.234  13.643 23.315 1.830  -2.850 0.993  CCC  R6A 39  
+R6A CCB  CCB  C  0 1 Y N N N N N 5.553  13.790 23.163 0.861  -1.873 1.019  CCB  R6A 40  
+R6A NCA  NCA  N  0 1 Y N N N N N 6.073  14.855 22.683 -0.151 -1.839 1.912  NCA  R6A 41  
+R6A NBL  NBL  N  0 1 Y N N N N N 8.246  14.618 20.418 -1.589 1.569  0.722  NBL  R6A 42  
+R6A CBK  CBK  C  0 1 Y N N N N N 7.193  14.345 19.630 -2.477 2.206  -0.054 CBK  R6A 43  
+R6A CL0  CL0  C  0 1 N N N N N N 8.989  8.219  24.416 -2.769 -0.262 -4.626 CL0  R6A 44  
+R6A CBJ  CBJ  C  0 1 Y N N N N N 7.392  14.106 18.267 -3.275 3.242  0.393  CBJ  R6A 45  
+R6A CBI  CBI  C  0 1 Y N N N N N 8.678  14.151 17.721 -3.086 3.712  1.667  CBI  R6A 46  
+R6A CL5  CL5  C  0 1 N N N N N N 9.591  9.371  25.214 -3.498 -1.434 -3.954 CL5  R6A 47  
+R6A CBG  CBG  C  0 1 Y N N N N N 9.543  14.671 19.895 -1.412 2.051  1.951  CBG  R6A 48  
+R6A CBH  CBH  C  0 1 Y N N N N N 9.771  14.437 18.539 -2.126 3.125  2.454  CBH  R6A 49  
+R6A CBF  CBF  C  0 1 Y N N N N N 10.581 14.990 20.924 -0.328 1.432  2.728  CBF  R6A 50  
+R6A CBE  CBE  C  0 1 Y N N N N N 12.027 15.102 20.620 0.966  1.411  2.231  CBE  R6A 51  
+R6A CBD  CBD  C  0 1 Y N N N N N 12.850 15.389 21.618 1.946  0.778  2.956  CBD  R6A 52  
+R6A CBC  CBC  C  0 1 Y N N N N N 12.258 15.573 22.938 1.582  0.059  4.066  CBC  R6A 53  
+R6A CBB  CBB  C  0 1 Y N N N N N 10.934 15.447 23.090 0.250  0.057  4.440  CBB  R6A 54  
+R6A NBA  NBA  N  0 1 Y N N N N N 10.158 15.168 22.116 -0.724 0.629  3.714  NBA  R6A 55  
+R6A HM23 3HM2 H  0 0 N N N N N N 5.235  -0.155 26.056 9.087  2.134  -0.944 HM23 R6A 56  
+R6A HM22 2HM2 H  0 0 N N N N N N 3.610  -0.666 26.625 9.192  0.812  -1.801 HM22 R6A 57  
+R6A HM21 1HM2 H  0 0 N N N N N N 4.651  -1.820 25.724 8.539  0.780  -0.353 HM21 R6A 58  
+R6A HM13 3HM1 H  0 0 N N N N N N 2.263  -0.534 23.110 7.716  3.549  -1.757 HM13 R6A 59  
+R6A HM12 2HM1 H  0 0 N N N N N N 2.804  -2.056 23.894 6.205  3.209  -1.449 HM12 R6A 60  
+R6A HM11 1HM1 H  0 0 N N N N N N 1.764  -0.902 24.795 6.765  3.104  -2.932 HM11 R6A 61  
+R6A HNF  HNF  H  0 1 N N N N N N 5.783  1.239  25.371 4.839  1.629  -2.712 HNF  R6A 62  
+R6A HNB  HNB  H  0 1 N N N N N N 5.893  3.772  21.917 4.091  -2.322 -3.015 HNB  R6A 63  
+R6A HNC  HNC  H  0 1 N N N N N N 4.040  2.481  20.920 6.206  -2.774 -2.204 HNC  R6A 64  
+R6A HND  HND  H  0 1 N N N N N N 3.026  0.592  22.151 7.654  -1.089 -1.642 HND  R6A 65  
+R6A HL61 1HL6 H  0 0 N N N N N N 5.635  4.028  25.661 2.890  1.592  -4.199 HL61 R6A 66  
+R6A HL62 2HL6 H  0 0 N N N N N N 7.005  3.073  26.323 1.949  1.385  -2.928 HL62 R6A 67  
+R6A HL51 1HL5 H  0 0 N N N N N N 6.768  5.713  26.628 1.366  -0.174 -5.198 HL51 R6A 68  
+R6A HL52 2HL5 H  0 0 N N N N N N 8.349  4.868  26.522 1.037  1.363  -5.334 HL52 R6A 69  
+R6A HL41 1HL4 H  0 0 N N N N N N 8.159  5.390  23.959 -0.659 1.277  -3.866 HL41 R6A 70  
+R6A HL42 2HL4 H  0 0 N N N N N N 6.964  6.623  24.486 -0.144 -0.058 -3.198 HL42 R6A 71  
+R6A HL31 1HL3 H  0 0 N N N N N N 8.835  7.189  26.293 -1.025 -1.362 -4.799 HL31 R6A 72  
+R6A HL32 2HL3 H  0 0 N N N N N N 9.921  6.408  25.094 -1.114 -0.192 -5.841 HL32 R6A 73  
+R6A HAJ  HAJ  H  0 1 N N N N N N 9.100  11.128 27.412 -5.480 0.235  -2.884 HAJ  R6A 74  
+R6A HAI  HAI  H  0 1 N N N N N N 8.525  13.234 28.550 -6.694 1.457  -1.418 HAI  R6A 75  
+R6A HAG  HAG  H  0 1 N N N N N N 7.856  15.748 28.375 -7.150 2.187  0.939  HAG  R6A 76  
+R6A HAF  HAF  H  0 1 N N N N N N 7.368  17.654 26.879 -6.587 2.096  3.179  HAF  R6A 77  
+R6A HAE  HAE  H  0 1 N N N N N N 7.453  17.448 24.423 -4.817 0.747  3.855  HAE  R6A 78  
+R6A HAN  HAN  H  0 1 N N N N N N 8.919  12.095 21.462 -1.483 -2.741 -0.183 HAN  R6A 79  
+R6A HAM  HAM  H  0 1 N N N N N N 9.470  9.984  22.575 -1.821 -2.713 -2.470 HAM  R6A 80  
+R6A HCK  HCK  H  0 1 N N N N N N 9.426  17.600 21.225 -4.254 -1.712 4.044  HCK  R6A 81  
+R6A HCJ  HCJ  H  0 1 N N N N N N 8.503  19.746 20.402 -4.085 -2.428 6.217  HCJ  R6A 82  
+R6A HCI  HCI  H  0 1 N N N N N N 6.063  20.151 20.452 -2.090 -3.399 6.930  HCI  R6A 83  
+R6A HCH  HCH  H  0 1 N N N N N N 4.532  18.398 21.331 -0.330 -3.607 5.428  HCH  R6A 84  
+R6A HCE  HCE  H  0 1 N N N N N N 3.311  16.684 22.161 0.722  -4.538 3.504  HCE  R6A 85  
+R6A HCD  HCD  H  0 1 N N N N N N 2.278  14.649 23.036 2.434  -4.529 1.938  HCD  R6A 86  
+R6A HCC  HCC  H  0 1 N N N N N N 3.829  12.726 23.717 2.518  -2.828 0.349  HCC  R6A 87  
+R6A HCB  HCB  H  0 1 N N N N N N 6.204  12.980 23.456 0.896  -1.189 0.370  HCB  R6A 88  
+R6A HBK  HBK  H  0 1 N N N N N N 6.197  14.310 20.047 -2.637 1.857  -0.916 HBK  R6A 89  
+R6A HL21 1HL2 H  0 0 N N N N N N 9.592  8.057  23.510 -3.210 -0.080 -5.484 HL21 R6A 90  
+R6A HL22 2HL2 H  0 0 N N N N N N 7.960  8.481  24.130 -2.911 0.544  -4.082 HL22 R6A 91  
+R6A HBJ  HBJ  H  0 1 N N N N N N 6.547  13.885 17.632 -3.931 3.621  -0.168 HBJ  R6A 92  
+R6A HBI  HBI  H  0 1 N N N N N N 8.825  13.965 16.667 -3.599 4.432  1.996  HBI  R6A 93  
+R6A HL11 1HL1 H  0 0 N N N N N N 10.685 9.257  25.241 -4.443 -1.396 -4.205 HL11 R6A 94  
+R6A HL12 2HL1 H  0 0 N N N N N N 9.194  9.345  26.240 -3.165 -2.278 -4.324 HL12 R6A 95  
+R6A HBH  HBH  H  0 1 N N N N N N 10.771 14.476 18.132 -1.970 3.432  3.333  HBH  R6A 96  
+R6A HBE  HBE  H  0 1 N N N N N N 12.398 14.954 19.617 1.193  1.939  1.481  HBE  R6A 97  
+R6A HBD  HBD  H  0 1 N N N N N N 13.914 15.483 21.461 2.847  0.813  2.676  HBD  R6A 98  
+R6A HBC  HBC  H  0 1 N N N N N N 12.883 15.809 23.787 2.226  -0.408 4.571  HBC  R6A 99  
+R6A HBB  HBB  H  0 1 N N N N N N 10.507 15.586 24.072 -0.003 -0.453 5.190  HBB  R6A 100 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+R6A CM2 NNG  SING N N 1   N N 
+R6A CM2 HM23 SING N N 2   N N 
+R6A CM2 HM22 SING N N 3   N N 
+R6A CM2 HM21 SING N N 4   N N 
+R6A NNG CM1  SING N N 5   N N 
+R6A NNG CNE  SING N N 6   N N 
+R6A CM1 HM13 SING N N 7   N N 
+R6A CM1 HM12 SING N N 8   N N 
+R6A CM1 HM11 SING N N 9   N N 
+R6A CNE CNF  SING Y N 10  N N 
+R6A CNE CND  DOUB Y N 11  N N 
+R6A CNF CNA  DOUB Y N 12  N N 
+R6A CNF HNF  SING N N 13  N N 
+R6A CNA CNB  SING Y N 14  N N 
+R6A CNA OL5  SING N N 15  N N 
+R6A CNB CNC  DOUB Y N 16  N N 
+R6A CNB HNB  SING N N 17  N N 
+R6A CNC CND  SING Y N 18  N N 
+R6A CNC HNC  SING N N 19  N N 
+R6A CND HND  SING N N 20  N N 
+R6A OL5 CL4  SING N N 21  N N 
+R6A CL4 CL3  SING N N 22  N N 
+R6A CL4 HL61 SING N N 23  N N 
+R6A CL4 HL62 SING N N 24  N N 
+R6A CL3 CL2  SING N N 25  N N 
+R6A CL3 HL51 SING N N 26  N N 
+R6A CL3 HL52 SING N N 27  N N 
+R6A CL2 CL1  SING N N 28  N N 
+R6A CL2 HL41 SING N N 29  N N 
+R6A CL2 HL42 SING N N 30  N N 
+R6A CL1 CL0  SING N N 31  N N 
+R6A CL1 HL31 SING N N 32  N N 
+R6A CL1 HL32 SING N N 33  N N 
+R6A CAK CAJ  SING Y N 34  N N 
+R6A CAK CAB  SING Y N 35  N N 
+R6A CAK CA0  DOUB Y N 36  N N 
+R6A CAJ CAI  DOUB Y N 37  N N 
+R6A CAJ HAJ  SING N N 38  N N 
+R6A CAB CAC  SING Y N 39  N N 
+R6A CAB NAA  DOUB Y N 40  N N 
+R6A CAC CAH  SING Y N 41  N N 
+R6A CAC NAD  DOUB Y N 42  N N 
+R6A CAH CAI  SING Y N 43  N N 
+R6A CAH CAG  DOUB Y N 44  N N 
+R6A CA0 CAM  SING Y N 45  N N 
+R6A CA0 CL5  SING N N 46  N N 
+R6A CAI HAI  SING N N 47  N N 
+R6A CAG CAF  SING Y N 48  N N 
+R6A CAG HAG  SING N N 49  N N 
+R6A CAF CAE  DOUB Y N 50  N N 
+R6A CAF HAF  SING N N 51  N N 
+R6A CAE NAD  SING Y N 52  N N 
+R6A CAE HAE  SING N N 53  N N 
+R6A NAD RU   SING N N 54  Y N 
+R6A NAA CAN  SING Y N 55  N N 
+R6A NAA RU   SING N N 56  Y N 
+R6A CAN CAM  DOUB Y N 57  N N 
+R6A CAN HAN  SING N N 58  N N 
+R6A CAM HAM  SING N N 59  N N 
+R6A RU  NCL  SING N N 60  Y N 
+R6A RU  NCA  SING N N 61  Y N 
+R6A RU  NBL  SING N N 62  Y N 
+R6A RU  NBA  SING N N 63  Y N 
+R6A NCL CCK  SING Y N 64  N N 
+R6A NCL CCG  DOUB Y N 65  N N 
+R6A CCK CCJ  DOUB Y N 66  N N 
+R6A CCK HCK  SING N N 67  N N 
+R6A CCJ CCI  SING Y N 68  N N 
+R6A CCJ HCJ  SING N N 69  N N 
+R6A CCI CCH  DOUB Y N 70  N N 
+R6A CCI HCI  SING N N 71  N N 
+R6A CCG CCH  SING Y N 72  N N 
+R6A CCG CCF  SING N N 73  N N 
+R6A CCH HCH  SING N N 74  N N 
+R6A CCF CCE  SING Y N 75  N N 
+R6A CCF NCA  DOUB Y N 76  N N 
+R6A CCE CCD  DOUB Y N 77  N N 
+R6A CCE HCE  SING N N 78  N N 
+R6A CCD CCC  SING Y N 79  N N 
+R6A CCD HCD  SING N N 80  N N 
+R6A CCC CCB  DOUB Y N 81  N N 
+R6A CCC HCC  SING N N 82  N N 
+R6A CCB NCA  SING Y N 83  N N 
+R6A CCB HCB  SING N N 84  N N 
+R6A NBL CBK  SING Y N 85  N N 
+R6A NBL CBG  DOUB Y N 86  N N 
+R6A CBK CBJ  DOUB Y N 87  N N 
+R6A CBK HBK  SING N N 88  N N 
+R6A CL0 CL5  SING N N 89  N N 
+R6A CL0 HL21 SING N N 90  N N 
+R6A CL0 HL22 SING N N 91  N N 
+R6A CBJ CBI  SING Y N 92  N N 
+R6A CBJ HBJ  SING N N 93  N N 
+R6A CBI CBH  DOUB Y N 94  N N 
+R6A CBI HBI  SING N N 95  N N 
+R6A CL5 HL11 SING N N 96  N N 
+R6A CL5 HL12 SING N N 97  N N 
+R6A CBG CBH  SING Y N 98  N N 
+R6A CBG CBF  SING N N 99  N N 
+R6A CBH HBH  SING N N 100 N N 
+R6A CBF CBE  SING Y N 101 N N 
+R6A CBF NBA  DOUB Y N 102 N N 
+R6A CBE CBD  DOUB Y N 103 N N 
+R6A CBE HBE  SING N N 104 N N 
+R6A CBD CBC  SING Y N 105 N N 
+R6A CBD HBD  SING N N 106 N N 
+R6A CBC CBB  DOUB Y N 107 N N 
+R6A CBC HBC  SING N N 108 N N 
+R6A CBB NBA  SING Y N 109 N N 
+R6A CBB HBB  SING N N 110 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+R6A SMILES           ACDLabs              14.52   'CN(C)c1cccc(c1)OCCCCCCc1ccn2c3c4c(ccc31)cccn4[Ru]212(n3ccccc3c3ccccn31)n1ccccc1c1ccccn12'                                                                                                                
+R6A InChI            InChI                1.06    'InChI=1S/C26H29N3O.2C10H8N2.Ru/c1-29(2)22-11-7-12-23(19-22)30-18-6-4-3-5-9-20-15-17-28-26-24(20)14-13-21-10-8-16-27-25(21)26;2*1-3-7-11-9(5-1)10-6-2-4-8-12-10;/h7-8,10-17,19H,3-6,9,18H2,1-2H3;2*1-8H;' 
+R6A InChIKey         InChI                1.06    HAEMMODCTQIFLL-UHFFFAOYSA-N                                                                                                                                                                               
+R6A SMILES_CANONICAL CACTVS               3.385   '[Ru].CN(C)c1cccc(OCCCCCCc2ccnc3c2ccc4cccnc34)c1.c5ccc(nc5)c6ccccn6.c7ccc(nc7)c8ccccn8'                                                                                                                   
+R6A SMILES           CACTVS               3.385   '[Ru].CN(C)c1cccc(OCCCCCCc2ccnc3c2ccc4cccnc34)c1.c5ccc(nc5)c6ccccn6.c7ccc(nc7)c8ccccn8'                                                                                                                   
+R6A SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CN(C)c1cccc(c1)OCCCCCCC2=C3C=CC4=CC=C[N]5=C4C3=[N]([Ru]567([N]8=C(C=CC=C8)C9=[N]6C=CC=C9)[N]1=C(C=CC=C1)C1=[N]7C=CC=C1)C=C2'                                                                             
+R6A SMILES           'OpenEye OEToolkits' 3.1.0.0 'CN(C)c1cccc(c1)OCCCCCCC2=C3C=CC4=CC=C[N]5=C4C3=[N]([Ru]567([N]8=C(C=CC=C8)C9=[N]6C=CC=C9)[N]1=C(C=CC=C1)C1=[N]7C=CC=C1)C=C2'                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           R6A 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        "(OC-6-3'3-C)-bis(2,2'-bipyridine-kappa~2~N~1~,N~1'~)(N,N-dimethyl-3-{[6-(1,10-phenanthrolin-4-yl-kappa~2~N~1~,N~10~)hexyl]oxy}aniline)ruthenium" 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      R6A 
+_pdbx_chem_comp_synonyms.name         "BIS[1H,1'H-2,2'-BIPYRIDINATO(2-)-KAPPA~2~N~1~,N~1'~][3-{[6-(1,10-DIHYDRO-1,10-PHENANTHROLIN-4-YL-KAPPA~2~N~1~,N~10~)HEXYL]OXY}-N,N-DIMETHYLANILINATO(2-)]RUTHENIUM" 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 R6A RU 6 octahedron octahedral OCT FindGeo    2CFL 
+1 R6A RU 6 octahedral octahedral OCT MetalCoord 2CFL 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   R6A 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RU 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Ru,N,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   2CFL 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+R6A 'Create component'   2006-02-22 EBI  ?   ?                                                                                                                               
+R6A 'Modify descriptor'  2011-06-04 RCSB ?   ?                                                                                                                               
+R6A 'Modify synonyms'    2020-06-05 PDBE JMB ?                                                                                                                               
+R6A 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+R6A 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

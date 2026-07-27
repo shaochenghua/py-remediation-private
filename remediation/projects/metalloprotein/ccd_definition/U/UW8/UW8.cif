@@ -1,0 +1,228 @@
+data_UW8
+# 
+_chem_comp.id                                    UW8 
+_chem_comp.name                                  '2-[3,8,8,12,12-pentakis(2-hydroxy-2-oxoethyl)-2,7,11-tris(oxidanylidene)-1,4,6,9,10,13-hexaoxa-5$l^{6}-titanaspiro[4.4^{5}.4^{5}]tridecan-3-yl]ethanoic acid' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C18 H18 O21 Ti' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2021-03-23 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        618.190 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     UW8 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7NYP 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+UW8 O2     O1  O  -1 1 N N N N N N -60.728 4.436 71.061 0.043  -1.603 0.873  O2     UW8 1  
+UW8 C10    C1  C  0  1 N N N N N N -58.232 1.639 66.972 3.884  -1.876 -2.099 C10    UW8 2  
+UW8 O1     O2  O  -1 1 N N N N N N -62.006 2.264 71.327 0.441  0.415  2.407  O1     UW8 3  
+UW8 C6     C2  C  0  1 N N N N N N -58.477 4.788 72.478 2.298  -2.447 2.525  C6     UW8 4  
+UW8 C4     C3  C  0  1 N N N N N N -61.951 6.437 71.776 -2.040 -3.486 1.353  C4     UW8 5  
+UW8 C2     C4  C  0  1 N N N N N N -60.941 4.220 72.441 -0.215 -1.877 2.266  C2     UW8 6  
+UW8 C1     C5  C  0  1 N N N N N N -61.483 2.816 72.546 -0.060 -0.550 3.038  C1     UW8 7  
+UW8 C3     C6  C  0  1 N N N N N N -61.912 5.337 72.838 -1.651 -2.443 2.373  C3     UW8 8  
+UW8 C5     C7  C  0  1 N N N N N N -59.647 4.239 73.251 0.867  -2.889 2.711  C5     UW8 9  
+UW8 C7     C8  C  0  1 N N N N N N -58.885 2.368 69.755 2.277  0.296  -1.295 C7     UW8 10 
+UW8 C9     C9  C  0  1 N N N N N N -59.200 2.730 67.313 2.406  -2.008 -2.378 C9     UW8 11 
+UW8 C12    C10 C  0  1 N N N N N N -57.958 5.692 69.141 -0.577 -1.157 -3.579 C12    UW8 12 
+UW8 C13    C11 C  0  1 N N N N N N -63.395 1.916 68.163 -0.109 2.713  0.768  C13    UW8 13 
+UW8 C11    C12 C  0  1 N N N N N N -57.731 4.306 68.682 0.622  -0.299 -3.242 C11    UW8 14 
+UW8 C8     C13 C  0  1 N N N N N N -58.935 3.396 68.646 1.502  -0.787 -2.058 C8     UW8 15 
+UW8 C14    C14 C  0  1 N N N N N N -64.081 3.076 68.858 -1.465 2.345  0.135  C14    UW8 16 
+UW8 C15    C15 C  0  1 N N N N N N -64.626 4.164 67.970 -1.569 2.951  -1.295 C15    UW8 17 
+UW8 C17    C16 C  0  1 N N N N N N -65.075 2.497 69.891 -2.684 2.690  1.039  C17    UW8 18 
+UW8 C18    C17 C  0  1 N N N N N N -64.518 1.559 70.972 -2.851 1.823  2.257  C18    UW8 19 
+UW8 O10    O3  O  0  1 N N N N N N -57.982 2.074 70.520 2.839  1.230  -1.921 O10    UW8 20 
+UW8 O11    O4  O  0  1 N N N N N N -57.793 0.878 67.866 4.586  -1.167 -2.970 O11    UW8 21 
+UW8 O12    O5  O  0  1 N N N N N N -57.948 1.538 65.762 4.406  -2.396 -1.130 O12    UW8 22 
+UW8 O13    O6  O  0  1 N N N N N N -57.259 6.144 70.077 -0.382 -2.175 -4.404 O13    UW8 23 
+UW8 O14    O7  O  0  1 N N N N N N -58.841 6.357 68.558 -1.677 -0.925 -3.110 O14    UW8 24 
+UW8 O15    O8  O  -1 1 N N N N N N -62.023 1.768 68.529 0.855  2.024  0.362  O15    UW8 25 
+UW8 O16    O9  O  -1 1 N N N N N N -63.113 3.970 69.420 -1.446 0.901  0.042  O16    UW8 26 
+UW8 O17    O10 O  0  1 N N N N N N -63.890 1.101 67.394 -0.017 3.657  1.596  O17    UW8 27 
+UW8 O19    O11 O  0  1 N N N N N N -66.384 2.963 67.448 0.276  4.057  -2.332 O19    UW8 28 
+UW8 O20    O12 O  0  1 N N N N N N -64.764 1.826 72.174 -3.526 0.723  2.003  O20    UW8 29 
+UW8 O21    O13 O  0  1 N N N N N N -63.849 0.534 70.681 -2.411 2.103  3.360  O21    UW8 30 
+UW8 O3     O14 O  0  1 N N N N N N -61.432 2.129 73.550 -0.418 -0.509 4.245  O3     UW8 31 
+UW8 O4     O15 O  0  1 N N N N N N -61.131 7.381 71.833 -2.286 -3.041 0.130  O4     UW8 32 
+UW8 O5     O16 O  0  1 N N N N N N -62.805 6.377 70.861 -2.122 -4.667 1.635  O5     UW8 33 
+UW8 O6     O17 O  0  1 N N N N N N -58.410 6.024 72.317 2.865  -1.809 3.539  O6     UW8 34 
+UW8 O7     O18 O  0  1 N N N N N N -57.616 3.986 72.051 2.906  -2.671 1.495  O7     UW8 35 
+UW8 O8     O19 O  -1 1 N N N N N N -60.127 1.742 69.916 2.298  0.136  -0.038 O8     UW8 36 
+UW8 O9     O20 O  -1 1 N N N N N N -60.153 4.126 68.700 0.503  -1.101 -1.068 O9     UW8 37 
+UW8 "C16'" C18 C  0  0 N N N N N N -65.104 3.288 66.858 -0.694 4.142  -1.602 "C16'" UW8 38 
+UW8 "O18'" O21 O  0  0 N N N N N N -64.908 4.231 65.956 -1.037 5.285  -1.030 "O18'" UW8 39 
+UW8 TI1    TI1 TI ?  0 N N N N N N -61.415 3.318 69.747 0.421  0.135  0.490  TI1    UW8 40 
+UW8 H3A    H1  H  0  1 N N N N N N -61.587 5.772 73.794 -1.775 -2.828 3.266  H3A    UW8 41 
+UW8 H3B    H2  H  0  1 N N N N N N -62.920 4.912 72.952 -2.286 -1.700 2.306  H3B    UW8 42 
+UW8 H5B    H3  H  0  1 N N N N N N -59.801 4.863 74.144 0.743  -3.723 2.211  H5B    UW8 43 
+UW8 H5A    H4  H  0  1 N N N N N N -59.411 3.210 73.559 0.726  -3.110 3.655  H5A    UW8 44 
+UW8 H9A    H5  H  0  1 N N N N N N -59.147 3.497 66.527 2.073  -2.778 -1.872 H9A    UW8 45 
+UW8 H9B    H6  H  0  1 N N N N N N -60.212 2.299 67.337 2.301  -2.247 -3.324 H9B    UW8 46 
+UW8 H11B   H7  H  0  0 N N N N N N -56.989 3.850 69.354 1.181  -0.215 -4.043 H11B   UW8 47 
+UW8 H11A   H8  H  0  0 N N N N N N -57.321 4.356 67.663 0.300  0.602  -3.036 H11A   UW8 48 
+UW8 H15B   H9  H  0  0 N N N N N N -63.846 4.867 67.643 -1.356 2.249  -1.944 H15B   UW8 49 
+UW8 H15A   H10 H  0  0 N N N N N N -65.446 4.721 68.446 -2.499 3.205  -1.476 H15A   UW8 50 
+UW8 H17B   H11 H  0  0 N N N N N N -65.546 3.347 70.405 -3.507 2.629  0.509  H17B   UW8 51 
+UW8 H17A   H12 H  0  0 N N N N N N -65.840 1.937 69.333 -2.611 3.623  1.331  H17A   UW8 52 
+UW8 H1     H13 H  0  1 N N N N N N -57.221 0.227 67.476 4.131  -0.813 -3.634 H1     UW8 53 
+UW8 H2     H14 H  0  1 N N N N N N -57.510 7.043 70.255 0.428  -2.278 -4.723 H2     UW8 54 
+UW8 H4     H16 H  0  1 N N N N N N -64.378 1.161 72.732 -3.627 0.224  2.716  H4     UW8 55 
+UW8 H5     H17 H  0  1 N N N N N N -61.282 7.977 71.109 -2.203 -2.175 0.007  H5     UW8 56 
+UW8 H6     H18 H  0  1 N N N N N N -57.621 6.238 71.833 2.367  -1.669 4.248  H6     UW8 57 
+UW8 H7     H19 H  0  1 N N N N N N -65.734 4.657 65.759 -1.752 5.263  -0.521 H7     UW8 58 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+UW8 O12    C10    DOUB N N 1  N N 
+UW8 "O18'" "C16'" SING N N 2  N N 
+UW8 "C16'" O19    DOUB N N 3  N N 
+UW8 "C16'" C15    SING N N 4  N N 
+UW8 C10    C9     SING N N 5  N N 
+UW8 C10    O11    SING N N 6  N N 
+UW8 C9     C8     SING N N 7  N N 
+UW8 O17    C13    DOUB N N 8  N N 
+UW8 C15    C14    SING N N 9  N N 
+UW8 C13    O15    SING N N 10 N N 
+UW8 C13    C14    SING N N 11 N N 
+UW8 O15    TI1    SING N N 12 Y N 
+UW8 O14    C12    DOUB N N 13 N N 
+UW8 C8     C11    SING N N 14 N N 
+UW8 C8     O9     SING N N 15 N N 
+UW8 C8     C7     SING N N 16 N N 
+UW8 C11    C12    SING N N 17 N N 
+UW8 O9     TI1    SING N N 18 Y N 
+UW8 C14    O16    SING N N 19 N N 
+UW8 C14    C17    SING N N 20 N N 
+UW8 C12    O13    SING N N 21 N N 
+UW8 O16    TI1    SING N N 22 Y N 
+UW8 TI1    O8     SING N N 23 Y N 
+UW8 TI1    O2     SING N N 24 Y N 
+UW8 TI1    O1     SING N N 25 Y N 
+UW8 C7     O8     SING N N 26 N N 
+UW8 C7     O10    DOUB N N 27 N N 
+UW8 C17    C18    SING N N 28 N N 
+UW8 O21    C18    DOUB N N 29 N N 
+UW8 O5     C4     DOUB N N 30 N N 
+UW8 C18    O20    SING N N 31 N N 
+UW8 O2     C2     SING N N 32 N N 
+UW8 O1     C1     SING N N 33 N N 
+UW8 C4     O4     SING N N 34 N N 
+UW8 C4     C3     SING N N 35 N N 
+UW8 O7     C6     DOUB N N 36 N N 
+UW8 O6     C6     SING N N 37 N N 
+UW8 C2     C1     SING N N 38 N N 
+UW8 C2     C3     SING N N 39 N N 
+UW8 C2     C5     SING N N 40 N N 
+UW8 C6     C5     SING N N 41 N N 
+UW8 C1     O3     DOUB N N 42 N N 
+UW8 C3     H3A    SING N N 43 N N 
+UW8 C3     H3B    SING N N 44 N N 
+UW8 C5     H5B    SING N N 45 N N 
+UW8 C5     H5A    SING N N 46 N N 
+UW8 C9     H9A    SING N N 47 N N 
+UW8 C9     H9B    SING N N 48 N N 
+UW8 C11    H11B   SING N N 49 N N 
+UW8 C11    H11A   SING N N 50 N N 
+UW8 C15    H15B   SING N N 51 N N 
+UW8 C15    H15A   SING N N 52 N N 
+UW8 C17    H17B   SING N N 53 N N 
+UW8 C17    H17A   SING N N 54 N N 
+UW8 O11    H1     SING N N 55 N N 
+UW8 O13    H2     SING N N 56 N N 
+UW8 O20    H4     SING N N 57 N N 
+UW8 O4     H5     SING N N 58 N N 
+UW8 O6     H6     SING N N 59 N N 
+UW8 "O18'" H7     SING N N 60 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+UW8 InChI            InChI                1.03  'InChI=1S/3C6H7O7.Ti/c3*7-3(8)1-6(13,5(11)12)2-4(9)10;/h3*1-2H2,(H,7,8)(H,9,10)(H,11,12);/q3*-1;+6/p-3' 
+UW8 InChIKey         InChI                1.03  MTEIPJBPJJNUGP-UHFFFAOYSA-K                                                                             
+UW8 SMILES_CANONICAL CACTVS               3.385 'OC(=O)CC1(CC(O)=O)O[Ti]23(OC1=O)(OC(=O)C(CC(O)=O)(CC(O)=O)O2)OC(=O)C(CC(O)=O)(CC(O)=O)O3'              
+UW8 SMILES           CACTVS               3.385 'OC(=O)CC1(CC(O)=O)O[Ti]23(OC1=O)(OC(=O)C(CC(O)=O)(CC(O)=O)O2)OC(=O)C(CC(O)=O)(CC(O)=O)O3'              
+UW8 SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(C(=O)O)C1(C(=O)O[Ti]23(O1)(OC(=O)C(O2)(CC(=O)O)CC(=O)O)OC(=O)C(O3)(CC(=O)O)CC(=O)O)CC(=O)O'          
+UW8 SMILES           'OpenEye OEToolkits' 2.0.7 'C(C(=O)O)C1(C(=O)O[Ti]23(O1)(OC(=O)C(O2)(CC(=O)O)CC(=O)O)OC(=O)C(O3)(CC(=O)O)CC(=O)O)CC(=O)O'          
+# 
+_pdbx_chem_comp_identifier.comp_id           UW8 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-[3,8,8,12,12-pentakis(2-hydroxy-2-oxoethyl)-2,7,11-tris(oxidanylidene)-1,4,6,9,10,13-hexaoxa-5$l^{6}-titanaspiro[4.4^{5}.4^{5}]tridecan-3-yl]ethanoic acid' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   UW8 
+_pdbx_chem_comp_atom_coordination.atom_id                   TI1 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_generic          octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             OCT 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   7NYS 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   UW8 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   TI1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Ti,O,O,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7NYS 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+UW8 'Create component'   2021-03-23 PDBE DA ?                                                                                                                               
+UW8 'Initial release'    2022-04-13 RCSB ?  ?                                                                                                                               
+UW8 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

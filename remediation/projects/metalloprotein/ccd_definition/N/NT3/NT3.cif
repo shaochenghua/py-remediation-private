@@ -1,0 +1,143 @@
+data_NT3
+# 
+_chem_comp.id                                    NT3 
+_chem_comp.name                                  'Nitroprusside ion' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAI 
+_chem_comp.formula                               'C5 Fe N6 O' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-09-05 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        215.938 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8AX0 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+NT3 O01 O1  O  1  1 N N N N N N -6.451 -10.495 34.772 3.166  -0.589 0.070  O01 NT3 1  
+NT3 N02 N1  N  0  1 N N N N N N -5.936 -11.131 33.999 2.162  0.001  -0.174 N02 NT3 2  
+NT3 FE2 FE1 FE ?  0 N N N N N N -5.381 -12.180 32.880 0.762  0.825  -0.516 FE2 NT3 3  
+NT3 C04 C1  C  -1 1 N N N N N N -6.438 -13.447 33.824 1.669  2.316  -1.363 C04 NT3 4  
+NT3 N05 N2  N  0  1 N N N N N N -7.138 -14.189 34.356 2.253  3.277  -1.908 N05 NT3 5  
+NT3 C06 C2  C  -1 1 N N N N N N -4.747 -13.623 31.810 -0.706 1.689  -0.874 C06 NT3 6  
+NT3 N07 N3  N  0  1 N N N N N N -4.419 -14.575 31.186 -1.760 2.309  -1.131 N07 NT3 7  
+NT3 C08 C3  C  -1 1 N N N N N N -4.466 -10.906 31.791 -0.397 -0.518 0.269  C08 NT3 8  
+NT3 N09 N4  N  0  1 N N N N N N -3.922 -10.088 31.169 -1.143 -1.383 0.775  N09 NT3 9  
+NT3 C10 C4  C  -1 1 N N N N N N -6.892 -12.031 31.727 0.750  1.800  1.161  C10 NT3 10 
+NT3 N11 N5  N  0  1 N N N N N N -7.792 -11.899 31.004 0.741  2.428  2.242  N11 NT3 11 
+NT3 C12 C5  C  -1 1 N N N N N N -3.833 -12.496 33.931 0.523  -0.002 -2.255 C12 NT3 12 
+NT3 N13 N6  N  0  1 N N N N N N -2.875 -12.641 34.565 0.369  -0.534 -3.375 N13 NT3 13 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+NT3 N11 C10 TRIP N N 1  N N 
+NT3 N09 C08 TRIP N N 2  N N 
+NT3 N07 C06 TRIP N N 3  N N 
+NT3 C10 FE2 SING N N 4  Y N 
+NT3 C08 FE2 SING N N 5  Y N 
+NT3 C06 FE2 SING N N 6  Y N 
+NT3 FE2 C04 SING N N 7  Y N 
+NT3 FE2 C12 SING N N 8  Y N 
+NT3 FE2 N02 SING N N 9  Y N 
+NT3 C04 N05 TRIP N N 10 N N 
+NT3 C12 N13 TRIP N N 11 N N 
+NT3 N02 O01 TRIP N N 12 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+NT3 SMILES           ACDLabs              14.52   'N#[C-][Fe+2]([C-]#N)([C-]#N)([C-]#N)([C-]#N)N#[O+]'     
+NT3 InChI            InChI                1.06    InChI=1S/5CN.Fe.NO/c5*1-2;;1-2/q5*-1;+2;+1               
+NT3 InChIKey         InChI                1.06    YEESUBCSWGVPCE-UHFFFAOYSA-N                              
+NT3 SMILES_CANONICAL CACTVS               3.385   '[Fe++].[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.N#[O+]'       
+NT3 SMILES           CACTVS               3.385   '[Fe++].[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.N#[O+]'       
+NT3 SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 '[C-](#N)[Fe+2]([C-]#N)([C-]#N)([C-]#N)([C-]#N)[N]#[O+]' 
+NT3 SMILES           'OpenEye OEToolkits' 3.1.0.0 '[C-](#N)[Fe+2]([C-]#N)([C-]#N)([C-]#N)([C-]#N)[N]#[O+]' 
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+NT3 'SYSTEMATIC NAME' ACDLabs              14.52   '(OC-6)-pentakis(cyanido-kappaC)[(nitrilo-kappaN)oxidanium]ferrate(2-)' 
+NT3 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 'pentakis(azanylidynemethyl)-(oxidaniumylidyne-$l^{4}-azanyl)iron(2+)'  
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   NT3 
+_pdbx_chem_comp_atom_coordination.atom_id                   FE2 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_generic          octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             OCT 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   8AX0 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   NT3 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE2 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Fe,C,C,C,C,C,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8AX0 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+NT3 'Create component'   2022-09-05 PDBE GE ?                                                                                                                               
+NT3 'Initial release'    2023-03-01 RCSB ?  ?                                                                                                                               
+NT3 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+NT3 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

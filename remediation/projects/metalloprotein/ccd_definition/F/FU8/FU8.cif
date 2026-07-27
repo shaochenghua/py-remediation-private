@@ -1,0 +1,167 @@
+data_FU8
+# 
+_chem_comp.id                                    FU8 
+_chem_comp.name                                  'dicarbonyl[bis(cyanide-kappaC)]-mu-(ethanethiolatato-1kappaS:2kappaS)-mu-(ox omethylidene)diiron(2+)' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C7 H4 Fe2 N2 O3 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2018-07-27 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        339.938 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     FU8 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6H63 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+FU8 O3  O1  O  1  1 N N N N N N -30.606 8.543 41.605 -2.409 4.415  1.300  O3  FU8 1  
+FU8 C4  C1  C  -1 1 N N N N N N -27.346 7.081 42.347 0.776  2.855  2.082  C4  FU8 2  
+FU8 C5  C2  C  -2 1 N N N N N N -29.422 6.169 43.240 -1.026 0.997  1.708  C5  FU8 3  
+FU8 C6  C3  C  -1 1 N N N N N N -31.377 4.339 43.500 -2.404 -0.869 0.431  C6  FU8 4  
+FU8 C7  C4  C  -1 1 N N N N N N -28.807 3.794 44.282 -0.176 -1.341 1.476  C7  FU8 5  
+FU8 O5  O2  O  0  1 N N N N N N -29.810 6.392 44.348 -1.980 1.084  2.471  O5  FU8 6  
+FU8 O7  O3  O  1  1 N N N N N N -28.326 3.388 45.286 0.250  -2.171 2.262  O7  FU8 7  
+FU8 N4  N1  N  0  1 N N N N N N -26.427 7.602 42.946 1.509  3.218  3.027  N4  FU8 8  
+FU8 FE2 FE1 FE ?  0 N N N N N N -29.594 4.243 42.767 -0.791 -0.134 0.337  FE2 FU8 9  
+FU8 N6  N2  N  0  1 N N N N N N -32.474 4.348 43.804 -3.537 -1.393 0.497  N6  FU8 10 
+FU8 S1  S1  S  -1 1 N N N N N N -27.529 4.332 41.707 1.211  0.746  -0.096 S1  FU8 11 
+FU8 S2  S2  S  -1 1 N N N N N N -30.416 4.890 40.727 -1.377 1.431  -1.137 S2  FU8 12 
+FU8 FE1 FE2 FE ?  0 N N N N N N -28.728 6.266 41.472 -0.291 2.325  0.719  FE1 FU8 13 
+FU8 C3  C5  C  -1 1 N N N N N N -29.744 7.677 41.490 -1.561 3.571  1.066  C3  FU8 14 
+FU8 C2  C6  C  0  1 N N N N N N -29.536 3.437 39.900 -0.114 1.323  -2.423 C2  FU8 15 
+FU8 C1  C7  C  0  1 N N N N N N -28.139 3.186 40.389 1.217  0.984  -1.887 C1  FU8 16 
+FU8 H7  H7  H  0  1 N N N N N N -30.130 2.529 40.081 -0.056 2.179  -2.882 H7  FU8 17 
+FU8 H8  H8  H  0  1 N N N N N N -29.490 3.635 38.819 -0.374 0.641  -3.066 H8  FU8 18 
+FU8 H9  H9  H  0  1 N N N N N N -27.460 3.270 39.528 1.525  0.165  -2.314 H9  FU8 19 
+FU8 H10 H10 H  0  1 N N N N N N -28.100 2.162 40.788 1.835  1.702  -2.108 H10 FU8 20 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+FU8 O3  C3  TRIP N N 1  N N 
+FU8 C4  N4  TRIP N N 2  N N 
+FU8 C4  FE1 SING N N 3  Y N 
+FU8 C5  O5  DOUB N N 4  N N 
+FU8 C5  FE2 SING N N 5  Y N 
+FU8 C5  FE1 SING N N 6  Y N 
+FU8 C6  FE2 SING N N 7  Y N 
+FU8 C6  N6  TRIP N N 8  N N 
+FU8 C7  O7  TRIP N N 9  N N 
+FU8 C7  FE2 SING N N 10 Y N 
+FU8 FE2 S1  SING N N 11 Y N 
+FU8 FE2 S2  SING N N 12 Y N 
+FU8 S1  FE1 SING N N 13 Y N 
+FU8 S1  C1  SING N N 14 N N 
+FU8 S2  FE1 SING N N 15 Y N 
+FU8 S2  C2  SING N N 16 N N 
+FU8 FE1 C3  SING N N 17 Y N 
+FU8 C2  C1  SING N N 18 N N 
+FU8 C2  H7  SING N N 19 N N 
+FU8 C2  H8  SING N N 20 N N 
+FU8 C1  H9  SING N N 21 N N 
+FU8 C1  H10 SING N N 22 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+FU8 InChI            InChI                1.03  InChI=1S/C2H4S2.2CN.3CO.2Fe/c3-1-2-4;5*1-2;;/h1-2H2;;;;;;;/q;;;;2*+1;; 
+FU8 InChIKey         InChI                1.03  MZEMAHMYMVUPIF-UHFFFAOYSA-N                                            
+FU8 SMILES_CANONICAL CACTVS               3.385 'O=C1[Fe](SCCS[Fe]1(C#N)C#[O+])(C#N)C#[O+]'                            
+FU8 SMILES           CACTVS               3.385 'O=C1[Fe](SCCS[Fe]1(C#N)C#[O+])(C#N)C#[O+]'                            
+FU8 SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.6 'C1C[S]2[Fe]3([S]1[Fe]2(C3=O)(C#N)C#[O+])(C#N)C#[O+]'                  
+FU8 SMILES           'OpenEye OEToolkits' 2.0.6 'C1C[S]2[Fe]3([S]1[Fe]2(C3=O)(C#N)C#[O+])(C#N)C#[O+]'                  
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 FU8 FE1 6 octahedron     octahedral         OCT FindGeo    6H63 
+1 FU8 FE1 6 octahedral     octahedral         OCT MetalCoord 6H63 
+2 FU8 FE2 5 square-pyramid 'square pyramidal' SQP MetalCoord 6H63 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 FU8 FE1 '@OCT{Fe,C,C,S,S,C,S}' MetalCoord 6H63 
+2 2 FU8 FE2 '@SQP{Fe,C,C,S,S,C}'   MetalCoord 6H63 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            FU8 
+_pdbx_chem_comp_pcm.modified_residue_id                CYS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               FE1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   SG 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       6H63 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+FU8 'Create component'   2018-07-27 EBI  MJC ?                                                                                                                               
+FU8 'Initial release'    2019-09-18 RCSB ?   ?                                                                                                                               
+FU8 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,138 @@
+data_VVB
+# 
+_chem_comp.id                                    VVB 
+_chem_comp.name                                  'bis(oxidanyl)vanadium' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'H2 O2 V' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-05-13 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        84.956 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     VVB 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7ZU6 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+VVB V5  V1 V ?  1 N N N N N N -6.392 17.093 2.117 0.322  1.109  0.311  V5  VVB 1 
+VVB O12 O1 O -1 1 N N N N N N -6.397 18.798 2.444 -0.911 -0.283 0.281  O12 VVB 2 
+VVB O13 O2 O -1 1 N N N N N N -6.622 16.300 3.422 1.159  0.900  -1.337 O13 VVB 3 
+VVB H1  H1 H 0  1 N N N N N N -6.255 19.276 1.636 -1.714 0.042  0.288  H1  VVB 4 
+VVB H2  H2 H 0  1 N N N N N N -6.618 15.369 3.232 0.559  0.822  -1.957 H2  VVB 5 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+VVB V5  O12 SING N N 1 Y N 
+VVB V5  O13 SING N N 2 Y N 
+VVB O12 H1  SING N N 3 N N 
+VVB O13 H2  SING N N 4 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+VVB InChI            InChI                1.06  InChI=1S/2H2O.V/h2*1H2;/q;;+2/p-2 
+VVB InChIKey         InChI                1.06  UVEFAEMXFFXFKB-UHFFFAOYSA-L       
+VVB SMILES_CANONICAL CACTVS               3.385 'O[V]O'                           
+VVB SMILES           CACTVS               3.385 'O[V]O'                           
+VVB SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'O[V]O'                           
+VVB SMILES           'OpenEye OEToolkits' 2.0.7 'O[V]O'                           
+# 
+_pdbx_chem_comp_identifier.comp_id           VVB 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'bis(oxidanyl)vanadium' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   VVB 
+_pdbx_chem_comp_atom_coordination.atom_id                   V5 
+_pdbx_chem_comp_atom_coordination.number                    4 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       trigonal-pyramid 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'trigonal pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             TPY 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   8AJ5 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   VVB 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   V5 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@TPY{V,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8AJ5 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 VVB ASN None 'Metal coordination' 'Any position' V5 OD1 ? ? 9FMY 'Amino-acid side chain' 
+2 VVB ASP None 'Metal coordination' 'Any position' V5 OD2 ? ? 9FMY 'Amino-acid side chain' 
+3 VVB LEU None 'Metal coordination' 'Any position' V5 OXT ? ? 8AJ5 'Amino-acid backbone'   
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+VVB 'Create component'   2022-05-13 PDBE DG ?                                                                                                                               
+VVB 'Modify descriptor'  2022-08-22 RCSB CS ?                                                                                                                               
+VVB 'Initial release'    2022-11-23 RCSB ?  ?                                                                                                                               
+VVB 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

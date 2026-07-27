@@ -1,0 +1,265 @@
+data_QFY
+# 
+_chem_comp.id                                    QFY 
+_chem_comp.name                                  '{N-(2-{bis[(pyridin-2-yl-kappaN)methyl]amino-kappaN}ethyl)-5-[(3aS,4S,6aR)-2-oxohexahydro-1H-thieno[3,4-d]imidazol-4-yl]pentanamide}iron(3+)' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C24 H32 Fe N6 O2 S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2019-10-25 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        524.460 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     QFY 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6UI0 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+QFY C10 C1  C  0 1 N N S N N N 17.527 29.295 -9.705  6.120  1.940  -0.578 C10 QFY 1  
+QFY C15 C2  C  0 1 Y N N N N N 28.639 25.688 -13.586 -3.163 2.303  -3.145 C15 QFY 2  
+QFY C17 C3  C  0 1 N N N N N N 24.203 27.478 -14.613 -4.570 -2.300 0.760  C17 QFY 3  
+QFY C11 C4  C  0 1 N N N N N N 24.475 25.303 -13.536 -3.518 -1.500 -1.319 C11 QFY 4  
+QFY C12 C5  C  0 1 Y N N N N N 25.968 25.404 -13.412 -3.369 -0.163 -2.003 C12 QFY 5  
+QFY C14 C6  C  0 1 Y N N N N N 28.086 25.549 -12.328 -2.761 1.203  -3.862 C14 QFY 6  
+QFY O2  O1  O  0 1 N N N N N N 14.380 29.575 -8.233  9.451  2.869  0.145  O2  QFY 7  
+QFY C9  C7  C  0 1 N N N N N N 15.595 29.486 -8.498  8.380  2.505  -0.363 C9  QFY 8  
+QFY N1  N1  N  0 1 N N N N N N 16.506 29.657 -7.537  8.177  2.218  -1.662 N1  QFY 9  
+QFY N2  N2  N  0 1 N N N N N N 16.059 29.295 -9.694  7.213  2.334  0.286  N2  QFY 10 
+QFY C8  C8  C  0 1 N N R N N N 17.826 29.568 -8.155  6.833  1.765  -1.945 C8  QFY 11 
+QFY C7  C9  C  0 1 N N N N N N 18.587 28.287 -7.620  6.772  0.297  -2.367 C7  QFY 12 
+QFY S1  S1  S  0 1 N N N N N N 18.023 26.900 -8.602  6.575  -0.651 -0.864 S1  QFY 13 
+QFY C6  C10 C  0 1 N N S N N N 18.137 27.934 -10.070 5.405  0.588  -0.224 C6  QFY 14 
+QFY C5  C11 C  0 1 N N N N N N 17.554 27.352 -11.385 5.011  0.318  1.235  C5  QFY 15 
+QFY C4  C12 C  0 1 N N N N N N 18.391 26.202 -11.921 4.062  -0.858 1.511  C4  QFY 16 
+QFY C3  C13 C  0 1 N N N N N N 17.678 25.560 -13.155 2.553  -0.598 1.329  C3  QFY 17 
+QFY C2  C14 C  0 1 N N N N N N 18.501 24.416 -13.731 1.807  -0.025 2.528  C2  QFY 18 
+QFY C1  C15 C  0 1 N N N N N N 19.755 24.915 -14.450 0.342  0.219  2.238  C1  QFY 19 
+QFY C24 C16 C  0 1 N N N N N N 22.090 24.452 -15.056 -1.935 -0.830 2.069  C24 QFY 20 
+QFY O1  O2  O  0 1 N N N N N N 19.806 25.986 -15.104 -0.040 1.334  1.853  O1  QFY 21 
+QFY N6  N3  N  0 1 N N N N N N 20.876 24.166 -14.269 -0.502 -0.820 2.388  N6  QFY 22 
+QFY C23 C17 C  0 1 N N N N N N 22.622 25.804 -14.536 -2.194 -1.575 0.762  C23 QFY 23 
+QFY N3  N4  N  0 1 N N N N N N 23.999 26.018 -14.834 -3.541 -1.409 0.163  N3  QFY 24 
+QFY FE1 FE1 FE ? 0 N N N N N N 25.253 25.376 -16.463 -4.254 0.666  0.694  FE1 QFY 25 
+QFY N4  N5  N  0 1 Y N N N N N 26.495 25.542 -14.614 -3.765 0.908  -1.301 N4  QFY 26 
+QFY C16 C18 C  0 1 Y N N N N N 27.821 25.634 -14.745 -3.658 2.113  -1.879 C16 QFY 27 
+QFY C13 C19 C  0 1 Y N N N N N 26.714 25.335 -12.202 -2.865 -0.051 -3.289 C13 QFY 28 
+QFY N5  N6  N  0 1 Y N N N N N 24.765 27.445 -16.942 -6.037 -0.393 0.538  N5  QFY 29 
+QFY C18 C20 C  0 1 Y N N N N N 24.245 28.152 -15.920 -5.964 -1.726 0.667  C18 QFY 30 
+QFY C22 C21 C  0 1 Y N N N N N 24.851 27.952 -18.214 -7.253 0.164  0.448  C22 QFY 31 
+QFY C21 C22 C  0 1 Y N N N N N 24.444 29.287 -18.436 -8.419 -0.558 0.487  C21 QFY 32 
+QFY C20 C23 C  0 1 Y N N N N N 23.910 30.042 -17.349 -8.339 -1.924 0.621  C20 QFY 33 
+QFY C19 C24 C  0 1 Y N N N N N 23.791 29.494 -16.039 -7.096 -2.522 0.713  C19 QFY 34 
+QFY H1  H1  H  0 1 N N N N N N 17.943 30.102 -10.326 5.458  2.671  -0.629 H1  QFY 35 
+QFY H2  H2  H  0 1 N N N N N N 29.703 25.839 -13.689 -3.103 3.169  -3.513 H2  QFY 36 
+QFY H3  H3  H  0 1 N N N N N N 25.152 27.643 -14.081 -4.550 -3.190 0.315  H3  QFY 37 
+QFY H4  H4  H  0 1 N N N N N N 23.372 27.881 -14.015 -4.367 -2.467 1.717  H4  QFY 38 
+QFY H5  H5  H  0 1 N N N N N N 24.004 25.780 -12.664 -4.351 -1.924 -1.653 H5  QFY 39 
+QFY H6  H6  H  0 1 N N N N N N 24.184 24.243 -13.576 -2.783 -2.102 -1.616 H6  QFY 40 
+QFY H7  H7  H  0 1 N N N N N N 28.711 25.606 -11.449 -2.417 1.301  -4.736 H7  QFY 41 
+QFY H8  H8  H  0 1 N N N N N N 16.318 29.817 -6.568  8.799  2.302  -2.254 H8  QFY 42 
+QFY H9  H9  H  0 1 N N N N N N 15.489 29.164 -10.505 7.147  2.466  1.136  H9  QFY 43 
+QFY H10 H10 H  0 1 N N N N N N 18.430 30.478 -8.022  6.418  2.341  -2.632 H10 QFY 44 
+QFY H11 H11 H  0 1 N N N N N N 18.349 28.121 -6.559  6.007  0.143  -2.976 H11 QFY 45 
+QFY H12 H12 H  0 1 N N N N N N 19.673 28.416 -7.736  7.605  0.036  -2.834 H12 QFY 46 
+QFY H13 H13 H  0 1 N N N N N N 19.215 28.085 -10.227 4.572  0.534  -0.776 H13 QFY 47 
+QFY H14 H14 H  0 1 N N N N N N 17.521 28.150 -12.142 5.834  0.164  1.744  H14 QFY 48 
+QFY H15 H15 H  0 1 N N N N N N 16.534 26.988 -11.191 4.601  1.134  1.596  H15 QFY 49 
+QFY H16 H16 H  0 1 N N N N N N 18.515 25.443 -11.135 4.311  -1.609 0.929  H16 QFY 50 
+QFY H17 H17 H  0 1 N N N N N N 19.378 26.579 -12.225 4.213  -1.167 2.432  H17 QFY 51 
+QFY H18 H18 H  0 1 N N N N N N 17.540 26.329 -13.930 2.430  0.011  0.567  H18 QFY 52 
+QFY H19 H19 H  0 1 N N N N N N 16.697 25.174 -12.842 2.131  -1.449 1.082  H19 QFY 53 
+QFY H20 H20 H  0 1 N N N N N N 17.880 23.858 -14.447 1.888  -0.646 3.283  H20 QFY 54 
+QFY H21 H21 H  0 1 N N N N N N 18.804 23.749 -12.911 2.225  0.823  2.790  H21 QFY 55 
+QFY H22 H22 H  0 1 N N N N N N 21.844 24.523 -16.126 -2.423 -1.268 2.796  H22 QFY 56 
+QFY H23 H23 H  0 1 N N N N N N 22.840 23.662 -14.904 -2.262 0.087  1.998  H23 QFY 57 
+QFY H24 H24 H  0 1 N N N N N N 20.877 23.421 -13.602 -0.179 -1.569 2.710  H24 QFY 58 
+QFY H25 H25 H  0 1 N N N N N N 22.035 26.612 -14.998 -2.030 -2.532 0.916  H25 QFY 59 
+QFY H26 H26 H  0 1 N N N N N N 22.492 25.834 -13.444 -1.520 -1.270 0.116  H26 QFY 60 
+QFY H27 H27 H  0 1 N N N N N N 28.268 25.667 -15.727 -3.933 2.868  -1.385 H27 QFY 61 
+QFY H28 H28 H  0 1 N N N N N N 26.248 25.130 -11.249 -2.598 -0.810 -3.757 H28 QFY 62 
+QFY H29 H29 H  0 1 N N N N N N 25.221 27.345 -19.027 -7.306 1.101  0.357  H29 QFY 63 
+QFY H30 H30 H  0 1 N N N N N N 24.536 29.731 -19.416 -9.255 -0.127 0.422  H30 QFY 64 
+QFY H31 H31 H  0 1 N N N N N N 23.587 31.058 -17.524 -9.124 -2.447 0.650  H31 QFY 65 
+QFY H32 H32 H  0 1 N N N N N N 23.389 30.052 -15.206 -7.019 -3.445 0.803  H32 QFY 66 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+QFY C21 C22 DOUB Y N 1  N N 
+QFY C21 C20 SING Y N 2  N N 
+QFY C22 N5  SING Y N 3  N N 
+QFY C20 C19 DOUB Y N 4  N N 
+QFY N5  FE1 SING N N 5  Y N 
+QFY N5  C18 DOUB Y N 6  N N 
+QFY FE1 N3  SING N N 7  Y N 
+QFY FE1 N4  SING N N 8  Y N 
+QFY C19 C18 SING Y N 9  N N 
+QFY C18 C17 SING N N 10 N N 
+QFY O1  C1  DOUB N N 11 N N 
+QFY C24 C23 SING N N 12 N N 
+QFY C24 N6  SING N N 13 N N 
+QFY N3  C17 SING N N 14 N N 
+QFY N3  C23 SING N N 15 N N 
+QFY N3  C11 SING N N 16 N N 
+QFY C16 N4  DOUB Y N 17 N N 
+QFY C16 C15 SING Y N 18 N N 
+QFY N4  C12 SING Y N 19 N N 
+QFY C1  N6  SING N N 20 N N 
+QFY C1  C2  SING N N 21 N N 
+QFY C2  C3  SING N N 22 N N 
+QFY C15 C14 DOUB Y N 23 N N 
+QFY C11 C12 SING N N 24 N N 
+QFY C12 C13 DOUB Y N 25 N N 
+QFY C3  C4  SING N N 26 N N 
+QFY C14 C13 SING Y N 27 N N 
+QFY C4  C5  SING N N 28 N N 
+QFY C5  C6  SING N N 29 N N 
+QFY C6  C10 SING N N 30 N N 
+QFY C6  S1  SING N N 31 N N 
+QFY C10 N2  SING N N 32 N N 
+QFY C10 C8  SING N N 33 N N 
+QFY N2  C9  SING N N 34 N N 
+QFY S1  C7  SING N N 35 N N 
+QFY C9  O2  DOUB N N 36 N N 
+QFY C9  N1  SING N N 37 N N 
+QFY C8  C7  SING N N 38 N N 
+QFY C8  N1  SING N N 39 N N 
+QFY C10 H1  SING N N 40 N N 
+QFY C15 H2  SING N N 41 N N 
+QFY C17 H3  SING N N 42 N N 
+QFY C17 H4  SING N N 43 N N 
+QFY C11 H5  SING N N 44 N N 
+QFY C11 H6  SING N N 45 N N 
+QFY C14 H7  SING N N 46 N N 
+QFY N1  H8  SING N N 47 N N 
+QFY N2  H9  SING N N 48 N N 
+QFY C8  H10 SING N N 49 N N 
+QFY C7  H11 SING N N 50 N N 
+QFY C7  H12 SING N N 51 N N 
+QFY C6  H13 SING N N 52 N N 
+QFY C5  H14 SING N N 53 N N 
+QFY C5  H15 SING N N 54 N N 
+QFY C4  H16 SING N N 55 N N 
+QFY C4  H17 SING N N 56 N N 
+QFY C3  H18 SING N N 57 N N 
+QFY C3  H19 SING N N 58 N N 
+QFY C2  H20 SING N N 59 N N 
+QFY C2  H21 SING N N 60 N N 
+QFY C24 H22 SING N N 61 N N 
+QFY C24 H23 SING N N 62 N N 
+QFY N6  H24 SING N N 63 N N 
+QFY C23 H25 SING N N 64 N N 
+QFY C23 H26 SING N N 65 N N 
+QFY C16 H27 SING N N 66 N N 
+QFY C13 H28 SING N N 67 N N 
+QFY C22 H29 SING N N 68 N N 
+QFY C21 H30 SING N N 69 N N 
+QFY C20 H31 SING N N 70 N N 
+QFY C19 H32 SING N N 71 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+QFY SMILES           ACDLabs              12.01 'C12NC(=O)NC1CSC2CCCCC(NCC[N+]43Cc6[n+]([Fe]3[n+]5c(C4)cccc5)cccc6)=O'                                                                                                                                                    
+QFY InChI            InChI                1.03  'InChI=1S/C24H32N6O2S.Fe/c31-22(10-2-1-9-21-23-20(17-33-21)28-24(32)29-23)27-13-14-30(15-18-7-3-5-11-25-18)16-19-8-4-6-12-26-19;/h3-8,11-12,20-21,23H,1-2,9-10,13-17H2,(H,27,31)(H2,28,29,32);/q;+3/t20-,21-,23-;/m0./s1' 
+QFY InChIKey         InChI                1.03  WAWFAHHVBQXZAY-XCZLHMEYSA-N                                                                                                                                                                                               
+QFY SMILES_CANONICAL CACTVS               3.385 'O=C(CCCC[C@@H]1SC[C@@H]2NC(=O)N[C@H]12)NCCN3Cc4cccc[n+]4[Fe][n+]5ccccc5C3'                                                                                                                                               
+QFY SMILES           CACTVS               3.385 'O=C(CCCC[CH]1SC[CH]2NC(=O)N[CH]12)NCCN3Cc4cccc[n+]4[Fe][n+]5ccccc5C3'                                                                                                                                                    
+QFY SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'c1cc[n+]2c(c1)C[N+]3([Fe]2[n+]4ccccc4C3)CCNC(=O)CCCC[C@H]5[C@@H]6[C@H](CS5)NC(=O)N6'                                                                                                                                     
+QFY SMILES           'OpenEye OEToolkits' 2.0.7 'c1cc[n+]2c(c1)C[N+]3([Fe]2[n+]4ccccc4C3)CCNC(=O)CCCCC5C6C(CS5)NC(=O)N6'                                                                                                                                                  
+# 
+_pdbx_chem_comp_identifier.comp_id           QFY 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '{N-(2-{bis[(pyridin-2-yl-kappaN)methyl]amino-kappaN}ethyl)-5-[(3aS,4S,6aR)-2-oxohexahydro-1H-thieno[3,4-d]imidazol-4-yl]pentanamide}iron(3+)' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   QFY 
+_pdbx_chem_comp_atom_coordination.atom_id                   FE1 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_generic          octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             OCT 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   6UI0 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   QFY 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Fe,N,N,O,O,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   6UI0 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 QFY GLU None 'Metal coordination' 'Any position' FE1 OE2 ? ? 6UI0 'Amino-acid side chain' 
+2 QFY GLU None 'Metal coordination' 'Any position' FE1 OE1 ? ? 6US6 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+QFY 'Create component'   2019-10-25 RCSB IP ?                                                                                                                               
+QFY 'Initial release'    2020-05-06 RCSB ?  ?                                                                                                                               
+QFY 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

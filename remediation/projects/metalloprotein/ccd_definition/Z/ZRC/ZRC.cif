@@ -1,0 +1,161 @@
+data_ZRC
+# 
+_chem_comp.id                                    ZRC 
+_chem_comp.name                                  'OXO ZIRCONIUM(IV) CLUSTER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'O17 P Zr3' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    -17 
+_chem_comp.pdbx_initial_date                     2004-09-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        576.636 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZRC 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1XC1 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZRC ZR1 ZR1 ZR 4  0 N N N N N N 13.937 50.981 -14.052 1.395  -0.905 -2.586 ZR1 ZRC 1  
+ZRC OP1 OP1 O  -1 1 N N N N N N 13.104 52.745 -15.093 -0.369 -0.262 -0.956 OP1 ZRC 2  
+ZRC O1A O1A O  -2 1 N N N N N N 15.930 51.266 -14.859 1.919  -0.001 -4.387 O1A ZRC 3  
+ZRC O1B O1B O  -2 1 N N N N N N 14.775 52.553 -12.900 3.378  -1.108 -1.990 O1B ZRC 4  
+ZRC ZR2 ZR2 ZR 4  0 N N N N N N 11.869 49.473 -16.501 -1.660 -1.839 -0.920 ZR2 ZRC 5  
+ZRC OP2 OP2 O  -1 1 N N N N N N 11.763 51.718 -16.845 0.604  -1.376 0.248  OP2 ZRC 6  
+ZRC O2A O2A O  -2 1 N N N N N N 9.957  49.610 -17.682 -0.747 -2.580 0.817  O2A ZRC 7  
+ZRC O2B O2B O  -2 1 N N N N N N 13.446 49.530 -18.139 -3.046 -0.749 0.202  O2B ZRC 8  
+ZRC OB2 OB2 O  -2 1 N N N N N N 12.080 47.377 -16.455 -2.808 -3.567 -1.068 OB2 ZRC 9  
+ZRC ZR3 ZR3 ZR 4  0 N N N N N N 10.528 50.772 -13.558 -1.073 1.138  -2.560 ZR3 ZRC 10 
+ZRC OP3 OP3 O  -1 1 N N N N N N 10.676 52.565 -14.838 0.859  1.181  -0.795 OP3 ZRC 11 
+ZRC O3A O3A O  -2 1 N N N N N N 10.254 52.328 -11.869 -1.734 2.066  -0.788 O3A ZRC 12 
+ZRC O3B O3B O  -2 1 N N N N N N 8.403  50.337 -13.570 -0.893 0.565  -4.549 O3B ZRC 13 
+ZRC O12 O12 O  -2 1 N N N N N N 14.116 49.710 -16.073 0.362  -2.342 -1.394 O12 ZRC 14 
+ZRC O23 O23 O  -2 1 N N N N N N 9.897  49.357 -15.358 -2.638 -0.400 -2.376 O23 ZRC 15 
+ZRC O31 O31 O  -2 1 N N N N N N 12.408 51.542 -12.396 1.028  1.238  -2.242 O31 ZRC 16 
+ZRC O00 O00 O  -2 1 N N N N N N 12.261 49.790 -14.389 -0.547 -0.685 -2.172 O00 ZRC 17 
+ZRC P   P   P  0  1 N N N N N N 11.792 52.788 -15.807 0.397  0.150  0.270  P   ZRC 18 
+ZRC OP4 OP4 O  0  1 N N N N N N 11.620 54.111 -16.445 -0.542 0.649  1.384  OP4 ZRC 19 
+ZRC OB1 OB1 O  -2 1 N Y N N N N ?      ?      ?       1.420  -2.672 -3.683 OB1 ZRC 20 
+ZRC OB3 OB3 O  -2 1 N Y N N N N ?      ?      ?       -1.767 2.915  -3.390 OB3 ZRC 21 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+ZRC ZR1 OP1 SING N N 1  Y N 
+ZRC ZR1 O1A SING N N 2  Y N 
+ZRC ZR1 O1B SING N N 3  Y N 
+ZRC ZR1 O12 SING N N 4  Y N 
+ZRC ZR1 O31 SING N N 5  Y N 
+ZRC ZR1 O00 SING N N 6  Y N 
+ZRC ZR1 OB1 SING N N 7  Y N 
+ZRC OP1 P   SING N N 8  N N 
+ZRC ZR2 OP2 SING N N 9  Y N 
+ZRC ZR2 O2A SING N N 10 Y N 
+ZRC ZR2 O2B SING N N 11 Y N 
+ZRC ZR2 OB2 SING N N 12 Y N 
+ZRC ZR2 O12 SING N N 13 Y N 
+ZRC ZR2 O23 SING N N 14 Y N 
+ZRC ZR2 O00 SING N N 15 Y N 
+ZRC OP2 P   SING N N 16 N N 
+ZRC ZR3 OP3 SING N N 17 Y N 
+ZRC ZR3 O3A SING N N 18 Y N 
+ZRC ZR3 O3B SING N N 19 Y N 
+ZRC ZR3 O23 SING N N 20 Y N 
+ZRC ZR3 O31 SING N N 21 Y N 
+ZRC ZR3 O00 SING N N 22 Y N 
+ZRC ZR3 OB3 SING N N 23 Y N 
+ZRC OP3 P   SING N N 24 N N 
+ZRC P   OP4 DOUB N N 25 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZRC InChI            InChI                1.03  'InChI=1S/H3O4P.13O.3Zr/c1-5(2,3)4;;;;;;;;;;;;;;;;/h(H3,1,2,3,4);;;;;;;;;;;;;;;;/q;;;;9*-1;4*+1/p-3' 
+ZRC InChIKey         InChI                1.03  WBTZCCQRTTWINH-UHFFFAOYSA-K                                                                          
+ZRC SMILES_CANONICAL CACTVS               3.370 '[O-][Zr]123([O-])([O-])O[P]4(=O)O[Zr]5([O-])([O-])([O-])(O1)O[Zr]([O-])([O-])([O-])(O4)(O2)[O+]35'  
+ZRC SMILES           CACTVS               3.370 '[O-][Zr]123([O-])([O-])O[P]4(=O)O[Zr]5([O-])([O-])([O-])(O1)O[Zr]([O-])([O-])([O-])(O4)(O2)[O+]35'  
+ZRC SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.2 '[O-][Zr]123(OP4(=O)O[Zr]5(O1)([O+]2[Zr](O4)(O3)(O5)([O-])([O-])[O-])([O-])([O-])[O-])([O-])[O-]'    
+ZRC SMILES           'OpenEye OEToolkits' 1.7.2 '[O-][Zr]123(OP4(=O)O[Zr]5(O1)([O+]2[Zr](O4)(O3)(O5)([O-])([O-])[O-])([O-])([O-])[O-])([O-])[O-]'    
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   ZRC 
+_pdbx_chem_comp_atom_coordination.atom_id                   ZR1 
+_pdbx_chem_comp_atom_coordination.number                    7 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       'pentagonal bipyramid' 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'pentagonal bipyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             PBP 
+_pdbx_chem_comp_atom_coordination.provenance                FindGeo 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   1XC1 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 ZRC TYR None 'Metal coordination' 'Any position' ZR1 OH ? ? 1XC1 'Amino-acid side chain' 
+2 ZRC TYR None 'Metal coordination' 'Any position' ZR3 OH ? ? 1XC1 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZRC 'Create component'         2004-09-08 RCSB ?  ?                                                                                                                               
+ZRC 'Modify descriptor'        2011-06-04 RCSB ?  ?                                                                                                                               
+ZRC 'Modify descriptor'        2011-06-07 RCSB ?  ?                                                                                                                               
+ZRC 'Modify leaving atom flag' 2025-11-11 RCSB AB ?                                                                                                                               
+ZRC 'Other modification'       2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

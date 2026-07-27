@@ -1,0 +1,223 @@
+data_JSC
+# 
+_chem_comp.id                                    JSC 
+_chem_comp.name                                  '{(1,2,3,4,5-eta)-3-[4-({(R)-carboxy[(2R,4S)-4-carboxy-5,5-dimethyl-1,3-thiazolidin-2-yl]methyl}amino)-4-oxobutanoyl]cyclopentadienyl}[(1,2,3,4,5-eta)-cyclopentadienyl]ruthenium' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C22 H26 N2 O6 Ru S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2015-02-18 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        547.587 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        4XXR 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+JSC RU  RU1 RU ?  0 N N N N N N -7.044  13.108 -38.871 3.559  0.613  2.277  RU  JSC 1  
+JSC C11 C1  C  0  1 N N N N N N -6.542  13.596 -36.796 2.948  2.428  3.318  C11 JSC 2  
+JSC C12 C2  C  0  1 N N N N N N -5.386  13.630 -37.546 2.522  1.323  4.067  C12 JSC 3  
+JSC C13 C3  C  0  1 N N N N N N -5.510  14.639 -38.489 1.602  0.603  3.279  C13 JSC 4  
+JSC C14 C4  C  0  1 N N N N N N -6.755  15.222 -38.350 1.475  1.241  2.038  C14 JSC 5  
+JSC C15 C5  C  -1 1 N N N N N N -7.395  14.580 -37.296 2.296  2.379  2.060  C15 JSC 6  
+JSC C16 C6  C  0  1 N N N N N N -6.731  11.245 -40.027 5.675  1.132  2.147  C16 JSC 7  
+JSC C17 C7  C  0  1 N N N N N N -7.710  11.020 -39.072 5.567  -0.251 2.121  C17 JSC 8  
+JSC C18 C8  C  0  1 N N N N N N -8.780  11.872 -39.310 4.829  -0.621 0.991  C18 JSC 9  
+JSC C19 C9  C  0  1 N N N N N N -8.467  12.607 -40.457 4.488  0.537  0.303  C19 JSC 10 
+JSC C20 C10 C  -1 1 N N R N N N -7.194  12.249 -40.866 5.008  1.630  1.008  C20 JSC 11 
+JSC C24 C11 C  0  1 N N N N N N -9.985  11.986 -38.435 4.524  -2.022 0.648  C24 JSC 12 
+JSC C25 C12 C  0  1 N N N N N N -11.040 12.996 -38.845 3.593  -2.423 -0.473 C25 JSC 13 
+JSC C26 C13 C  0  1 N N N N N N -12.059 13.200 -37.728 2.195  -2.812 0.005  C26 JSC 14 
+JSC C27 C14 C  0  1 N N N N N N -11.442 13.999 -36.591 1.079  -2.515 -0.977 C27 JSC 15 
+JSC O28 O1  O  0  1 N N N N N N -10.031 11.365 -37.379 5.046  -2.932 1.273  O28 JSC 16 
+JSC O29 O2  O  0  1 N N N N N N -10.882 15.070 -36.829 0.948  -3.223 -1.989 O29 JSC 17 
+JSC N30 N1  N  0  1 N N N N N N -11.597 13.498 -35.357 0.272  -1.468 -0.703 N30 JSC 18 
+JSC C31 C15 C  0  1 N N R N N N -11.096 14.189 -34.193 -0.915 -1.083 -1.465 C31 JSC 19 
+JSC C32 C16 C  0  1 N N N N N N -9.600  14.121 -34.166 -0.617 0.171  -2.287 C32 JSC 20 
+JSC N33 N2  N  0  1 N N N N N N -13.064 13.906 -32.840 -3.417 -0.854 -1.314 N33 JSC 21 
+JSC C34 C17 C  0  1 N N R N N N -11.651 13.591 -32.914 -2.159 -0.947 -0.548 C34 JSC 22 
+JSC O38 O3  O  0  1 N N N N N N -8.987  13.082 -34.380 0.133  1.057  -1.932 O38 JSC 23 
+JSC S49 S1  S  0  1 N N N N N N -10.882 14.289 -31.437 -2.112 0.530  0.538  S49 JSC 24 
+JSC C50 C18 C  0  1 N N N N N N -12.353 15.096 -30.877 -3.872 0.994  0.193  C50 JSC 25 
+JSC C51 C19 C  0  1 N N S N N N -13.327 15.111 -32.072 -4.047 0.476  -1.285 C51 JSC 26 
+JSC C52 C20 C  0  1 N N N N N N -12.049 16.515 -30.385 -4.759 0.363  1.269  C52 JSC 27 
+JSC C53 C21 C  0  1 N N N N N N -12.962 14.254 -29.742 -3.922 2.520  0.285  C53 JSC 28 
+JSC C63 C22 C  0  1 N N N N N N -14.737 15.223 -31.646 -5.483 0.404  -1.778 C63 JSC 29 
+JSC O64 O4  O  0  1 N N N N N N -15.453 14.231 -31.656 -6.190 -0.579 -1.671 O64 JSC 30 
+JSC O65 O5  O  0  1 N N N N N N -15.207 16.406 -31.275 -5.873 1.532  -2.341 O65 JSC 31 
+JSC O67 O6  O  0  1 N N N N N N -8.916  15.215 -33.859 -1.273 0.181  -3.423 O67 JSC 32 
+JSC H10 H10 H  0  1 N N N N N N -10.552 13.956 -39.068 3.985  -3.184 -0.951 H10 JSC 33 
+JSC H11 H11 H  0  1 N N N N N N -11.559 12.631 -39.744 3.519  -1.682 -1.112 H11 JSC 34 
+JSC H12 H12 H  0  1 N N N N N N -12.928 13.745 -38.125 2.017  -2.350 0.849  H12 JSC 35 
+JSC H13 H13 H  0  1 N N N N N N -12.383 12.220 -37.349 2.198  -3.772 0.192  H13 JSC 36 
+JSC H14 H14 H  0  1 N N N N N N -12.071 12.625 -35.240 0.501  -0.964 -0.024 H14 JSC 37 
+JSC H15 H15 H  0  1 N N N N N N -11.398 15.246 -34.240 -1.132 -1.814 -2.097 H15 JSC 38 
+JSC H16 H16 H  0  1 N N N N N N -13.413 14.035 -33.768 -3.971 -1.517 -1.134 H16 JSC 39 
+JSC H18 H18 H  0  1 N N N N N N -11.477 12.505 -32.888 -2.201 -1.731 0.053  H18 JSC 40 
+JSC H19 H19 H  0  1 N N N N N N -13.081 15.986 -32.692 -3.550 1.064  -1.905 H19 JSC 41 
+JSC H20 H20 H  0  1 N N N N N N -12.979 16.992 -30.043 -4.452 0.637  2.153  H20 JSC 42 
+JSC H21 H21 H  0  1 N N N N N N -11.333 16.468 -29.551 -4.711 -0.608 1.204  H21 JSC 43 
+JSC H22 H22 H  0  1 N N N N N N -11.616 17.103 -31.207 -5.683 0.646  1.144  H22 JSC 44 
+JSC H23 H23 H  0  1 N N N N N N -13.880 14.738 -29.378 -4.824 2.834  0.089  H23 JSC 45 
+JSC H24 H24 H  0  1 N N N N N N -13.203 13.249 -30.120 -3.300 2.910  -0.356 H24 JSC 46 
+JSC H25 H25 H  0  1 N N N N N N -12.239 14.172 -28.917 -3.670 2.806  1.183  H25 JSC 47 
+JSC H26 H26 H  0  1 N N N N N N -16.125 16.324 -31.043 -6.701 1.483  -2.627 H26 JSC 48 
+JSC H27 H27 H  0  1 N N N N N N -7.987  15.016 -33.850 -1.102 0.901  -3.895 H27 JSC 49 
+JSC H1  H1  H  0  1 N N N N N N -6.838  12.790 -36.108 3.560  3.085  3.600  H1  JSC 50 
+JSC H2  H2  H  0  1 N N N N N N -4.608  12.852 -37.551 2.789  1.110  4.944  H2  JSC 51 
+JSC H3  H3  H  0  1 N N N N N N -4.852  14.764 -39.362 1.164  -0.189 3.536  H3  JSC 52 
+JSC H4  H4  H  0  1 N N N N N N -7.238  15.888 -39.080 0.923  0.968  1.326  H4  JSC 53 
+JSC H5  H5  H  0  1 N N N N N N -8.465  14.668 -37.058 2.404  2.996  1.358  H5  JSC 54 
+JSC H6  H6  H  0  1 N N N N N N -5.687  10.905 -39.959 6.120  1.644  2.799  H6  JSC 55 
+JSC H7  H7  H  0  1 N N N N N N -7.552  10.465 -38.135 5.919  -0.847 2.760  H7  JSC 56 
+JSC H8  H8  H  0  1 N N N N N N -9.014  13.498 -40.799 3.994  0.582  -0.498 H8  JSC 57 
+JSC H9  H9  H  0  1 N N N N N N -6.580  12.802 -41.592 4.921  2.536  0.770  H9  JSC 58 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+JSC RU  C11 SING N N 1  Y Y 
+JSC RU  C12 SING N N 2  Y Y 
+JSC RU  C13 SING N N 3  Y Y 
+JSC RU  C14 SING N N 4  Y Y 
+JSC RU  C15 SING N N 5  Y Y 
+JSC RU  C16 SING N N 6  Y Y 
+JSC RU  C17 SING N N 7  Y Y 
+JSC RU  C18 SING N N 8  Y Y 
+JSC RU  C19 SING N N 9  Y Y 
+JSC RU  C20 SING N N 10 Y Y 
+JSC C11 C12 DOUB N N 11 N N 
+JSC C11 C15 SING N N 12 N N 
+JSC C12 C13 SING N N 13 N N 
+JSC C13 C14 DOUB N N 14 N N 
+JSC C14 C15 SING N N 15 N N 
+JSC C16 C17 DOUB N N 16 N N 
+JSC C16 C20 SING N N 17 N N 
+JSC C17 C18 SING N N 18 N N 
+JSC C18 C19 DOUB N N 19 N N 
+JSC C18 C24 SING N N 20 N N 
+JSC C19 C20 SING N N 21 N N 
+JSC C24 C25 SING N N 22 N N 
+JSC C24 O28 DOUB N N 23 N N 
+JSC C25 C26 SING N N 24 N N 
+JSC C26 C27 SING N N 25 N N 
+JSC C27 O29 DOUB N N 26 N N 
+JSC C27 N30 SING N N 27 N N 
+JSC N30 C31 SING N N 28 N N 
+JSC C31 C32 SING N N 29 N N 
+JSC C31 C34 SING N N 30 N N 
+JSC C32 O38 DOUB N N 31 N N 
+JSC C32 O67 SING N N 32 N N 
+JSC N33 C34 SING N N 33 N N 
+JSC N33 C51 SING N N 34 N N 
+JSC C34 S49 SING N N 35 N N 
+JSC S49 C50 SING N N 36 N N 
+JSC C50 C51 SING N N 37 N N 
+JSC C50 C52 SING N N 38 N N 
+JSC C50 C53 SING N N 39 N N 
+JSC C51 C63 SING N N 40 N N 
+JSC C63 O64 DOUB N N 41 N N 
+JSC C63 O65 SING N N 42 N N 
+JSC C25 H10 SING N N 43 N N 
+JSC C25 H11 SING N N 44 N N 
+JSC C26 H12 SING N N 45 N N 
+JSC C26 H13 SING N N 46 N N 
+JSC N30 H14 SING N N 47 N N 
+JSC C31 H15 SING N N 48 N N 
+JSC N33 H16 SING N N 49 N N 
+JSC C34 H18 SING N N 50 N N 
+JSC C51 H19 SING N N 51 N N 
+JSC C52 H20 SING N N 52 N N 
+JSC C52 H21 SING N N 53 N N 
+JSC C52 H22 SING N N 54 N N 
+JSC C53 H23 SING N N 55 N N 
+JSC C53 H24 SING N N 56 N N 
+JSC C53 H25 SING N N 57 N N 
+JSC O65 H26 SING N N 58 N N 
+JSC O67 H27 SING N N 59 N N 
+JSC H1  C11 SING N N 60 N N 
+JSC H2  C12 SING N N 61 N N 
+JSC H3  C13 SING N N 62 N N 
+JSC H4  C14 SING N N 63 N N 
+JSC H5  C15 SING N N 64 N N 
+JSC H6  C16 SING N N 65 N N 
+JSC H7  C17 SING N N 66 N N 
+JSC H8  C19 SING N N 67 N N 
+JSC H9  C20 SING N N 68 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+JSC SMILES           ACDLabs              14.52   'O=C(NC(C1NC(C(=O)O)C(C)(C)S1)C(=O)O)CCC(=O)C=12[CH]3=[CH]4C5[CH]=1[Ru]16784352[CH]2=[CH]1[CH]6=[CH]7C28'                                                                                                  
+JSC InChI            InChI                1.06    'InChI=1S/C17H21N2O6S.C5H5.Ru/c1-17(2)13(16(24)25)19-14(26-17)12(15(22)23)18-11(21)8-7-10(20)9-5-3-4-6-9;1-2-4-5-3-1;/h3-6,12-14,19H,7-8H2,1-2H3,(H,18,21)(H,22,23)(H,24,25);1-5H;/t12-,13-,14+;;/m0../s1' 
+JSC InChIKey         InChI                1.06    DONWCTWXNJLLEK-HTTVLNLHSA-N                                                                                                                                                                                
+JSC SMILES_CANONICAL CACTVS               3.385   'CC1(C)S[C@@H](N[C@H]1C(O)=O)[C@H](NC(=O)CCC(=O)C2=C[C@H]([Ru]C3C=CC=C3)C=C2)C(O)=O'                                                                                                                       
+JSC SMILES           CACTVS               3.385   'CC1(C)S[CH](N[CH]1C(O)=O)[CH](NC(=O)CCC(=O)C2=C[CH]([Ru]C3C=CC=C3)C=C2)C(O)=O'                                                                                                                            
+JSC SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC1([C@@H](N[C@H](S1)[C@@H](C(=O)O)NC(=O)CCC(=O)C23=[CH]4[Ru]2567891([CH]3=[CH]5C64)[CH]2=[CH]7C8[CH]9=[CH]12)C(=O)O)C'                                                                                   
+JSC SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC1(C(NC(S1)C(C(=O)O)NC(=O)CCC(=O)C23=[CH]4[Ru]2567891([CH]3=[CH]5C64)[CH]2=[CH]7C8[CH]9=[CH]12)C(=O)O)C'                                                                                                 
+# 
+_pdbx_chem_comp_identifier.comp_id           JSC 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        '{(1,2,3,4,5-eta)-3-[4-({(R)-carboxy[(2R,4S)-4-carboxy-5,5-dimethyl-1,3-thiazolidin-2-yl]methyl}amino)-4-oxobutanoyl]cyclopentadienyl}[(1,2,3,4,5-eta)-cyclopentadienyl]ruthenium' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+JSC 'Create component'   2015-02-18 RCSB ?  ?                                                                                                                               
+JSC 'Initial release'    2015-03-18 RCSB ?  ?                                                                                                                               
+JSC 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+JSC 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

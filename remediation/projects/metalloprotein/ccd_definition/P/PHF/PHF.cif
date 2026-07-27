@@ -1,0 +1,216 @@
+data_PHF
+# 
+_chem_comp.id                                    PHF 
+_chem_comp.name                                  'HF-OXO-PHOSPHATE CLUSTER PHF' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'H11 Hf5 O23 P' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    -10 
+_chem_comp.pdbx_initial_date                     2002-11-12 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        1302.497 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     PHF 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1O7T 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+PHF HFA  HFA  HF 4  0 N N N N N N -10.501 -11.870 9.645  1.877  0.215  -0.615 HFA  PHF 1  
+PHF O01  O01  O  -2 1 N N N N N N -12.002 -10.296 9.470  1.191  2.037  0.454  O01  PHF 2  
+PHF O02  O02  O  -2 1 N N N N N N -9.956  -9.953  8.205  0.988  1.949  -2.653 O02  PHF 3  
+PHF OAE  OAE  O  -2 1 N N N N N N -12.170 -12.520 11.479 2.939  0.052  2.096  OAE  PHF 4  
+PHF OA1  OA1  O  -1 1 N N N N N N -9.667  -13.395 11.503 2.622  -2.197 -0.232 OA1  PHF 5  
+PHF OAB  OAB  O  -2 1 N N N N N N -9.016  -12.344 7.790  1.428  -1.073 -2.859 OAB  PHF 6  
+PHF HFB  HFB  HF 4  0 N N N N N N -8.403  -10.013 6.328  0.318  0.857  -4.684 HFB  PHF 7  
+PHF OBC  OBC  O  -2 1 N N N N N N -8.343  -8.519  7.275  -0.199 3.325  -4.995 OBC  PHF 8  
+PHF OBD  OBD  O  -2 1 N N N N N N -10.586 -9.832  5.454  -1.942 1.406  -3.719 OBD  PHF 9  
+PHF OB1  OB1  O  -1 1 N N N N N N -8.860  -11.153 4.513  -1.869 -0.151 -3.752 OB1  PHF 10 
+PHF OB2  OB2  O  -1 1 N N N N N N -7.761  -8.191  5.154  0.068  -1.398 -5.804 OB2  PHF 11 
+PHF OB3  OB3  O  -1 1 N N N N N N -6.314  -10.223 5.936  -0.694 1.179  -6.980 OB3  PHF 12 
+PHF HFC  HFC  HF 4  0 N N N N N N -9.716  -7.728  8.810  0.789  4.515  -3.088 HFC  PHF 13 
+PHF OCD  OCD  O  -2 1 N N N N N N -11.589 -8.261  7.690  -1.380 4.365  -1.549 OCD  PHF 14 
+PHF OC1  OC1  O  -1 1 N N N N N N -9.817  -5.539  7.218  -0.361 6.226  -4.553 OC1  PHF 15 
+PHF OC2  OC2  O  -1 1 N N N N N N -11.744 -6.277  9.857  1.288  6.810  -2.149 OC2  PHF 16 
+PHF OC3  OC3  O  -1 1 N N N N N N -11.139 -8.431  10.856 2.340  4.273  -1.167 OC3  PHF 17 
+PHF HFD  HFD  HF 4  0 N N N N N N -12.341 -10.006 7.235  -1.208 1.767  -1.327 HFD  PHF 18 
+PHF ODE  ODE  O  -2 1 N N N N N N -14.617 -9.798  8.255  -2.185 1.974  1.731  ODE  PHF 19 
+PHF OD1  OD1  O  -1 1 N N N N N N -13.816 -9.231  5.783  -3.733 1.621  -1.389 OD1  PHF 20 
+PHF HFE  HFE  HF 4  0 N N N N N N -13.921 -11.199 10.204 0.537  0.402  2.745  HFE  PHF 21 
+PHF OE1  OE1  O  -1 1 N N N N N N -13.239 -9.314  11.836 1.108  2.434  4.141  OE1  PHF 22 
+PHF OE2  OE2  O  -1 1 N N N N N N -16.073 -10.979 10.131 -1.297 -0.200 4.381  OE2  PHF 23 
+PHF OE3  OE3  O  -1 1 N N N N N N -14.661 -12.870 12.026 1.549  -1.041 4.560  OE3  PHF 24 
+PHF P    P    P  0  1 N N R N N N -12.912 -13.507 7.720  -1.189 -1.683 0.221  P    PHF 25 
+PHF O1   O1   O  -1 1 N N N N N N -13.862 -12.789 8.791  -0.093 -2.365 1.035  O1   PHF 26 
+PHF O2   O2   O  -1 1 N N N N N N -12.719 -12.107 6.837  -1.017 -1.712 -1.294 O2   PHF 27 
+PHF O3   O3   O  -1 1 N N N N N N -11.675 -13.469 8.437  -0.954 -0.215 0.514  O3   PHF 28 
+PHF O4   O4   O  0  1 N N N N N N -13.265 -14.826 6.958  -2.596 -2.130 0.653  O4   PHF 29 
+PHF HA11 HA11 H  0  0 N N N N N N -8.982  -13.960 11.166 2.055  -2.737 -0.603 HA11 PHF 30 
+PHF HB11 HB11 H  0  0 N N N N N N -8.146  -11.062 3.893  -1.830 -1.017 -3.794 HB11 PHF 31 
+PHF HB21 HB21 H  0  0 N N N N N N -7.154  -8.451  4.471  -0.763 -1.527 -6.010 HB21 PHF 32 
+PHF HB31 HB31 H  0  0 N N N N N N -6.162  -10.183 4.999  -1.527 0.944  -6.964 HB31 PHF 33 
+PHF HC11 HC11 H  0  0 N N N N N N -9.685  -4.759  7.743  -1.204 6.034  -4.614 HC11 PHF 34 
+PHF HC21 HC21 H  0  0 N N N N N N -11.443 -5.394  10.036 0.545  7.210  -1.953 HC21 PHF 35 
+PHF HC31 HC31 H  0  0 N N N N N N -11.275 -7.679  11.421 1.933  4.498  -0.437 HC31 PHF 36 
+PHF HD11 HD11 H  0  0 N N N N N N -13.479 -9.337  4.901  -4.071 2.310  -0.987 HD11 PHF 37 
+PHF HE11 HE11 H  0  0 N N N N N N -13.884 -9.247  12.531 0.380  2.850  4.356  HE11 PHF 38 
+PHF HE21 HE21 H  0  0 N N N N N N -16.480 -11.666 10.647 -2.068 -0.072 4.010  HE21 PHF 39 
+PHF HE31 HE31 H  0  0 N N N N N N -15.604 -12.977 11.994 0.918  -1.363 5.058  HE31 PHF 40 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+PHF HFA O01  SING N N 1  Y N 
+PHF HFA O02  SING N N 2  Y N 
+PHF HFA OAE  SING N N 3  Y N 
+PHF HFA OA1  SING N N 4  Y N 
+PHF HFA OAB  SING N N 5  Y N 
+PHF HFA O3   SING N N 6  Y N 
+PHF O01 HFD  SING N N 7  Y N 
+PHF O01 HFE  SING N N 8  Y N 
+PHF O02 HFB  SING N N 9  Y N 
+PHF O02 HFC  SING N N 10 Y N 
+PHF O02 HFD  SING N N 11 Y N 
+PHF OAE HFE  SING N N 12 Y N 
+PHF OA1 HA11 SING N N 13 N N 
+PHF OAB HFB  SING N N 14 Y N 
+PHF HFB OBC  SING N N 15 Y N 
+PHF HFB OBD  SING N N 16 Y N 
+PHF HFB OB1  SING N N 17 Y N 
+PHF HFB OB2  SING N N 18 Y N 
+PHF HFB OB3  SING N N 19 Y N 
+PHF OBC HFC  SING N N 20 Y N 
+PHF OBD HFD  SING N N 21 Y N 
+PHF OB1 HB11 SING N N 22 N N 
+PHF OB2 HB21 SING N N 23 N N 
+PHF OB3 HB31 SING N N 24 N N 
+PHF HFC OCD  SING N N 25 Y N 
+PHF HFC OC1  SING N N 26 Y N 
+PHF HFC OC2  SING N N 27 Y N 
+PHF HFC OC3  SING N N 28 Y N 
+PHF OCD HFD  SING N N 29 Y N 
+PHF OC1 HC11 SING N N 30 N N 
+PHF OC2 HC21 SING N N 31 N N 
+PHF OC3 HC31 SING N N 32 N N 
+PHF HFD ODE  SING N N 33 Y N 
+PHF HFD OD1  SING N N 34 Y N 
+PHF HFD O2   SING N N 35 Y N 
+PHF ODE HFE  SING N N 36 Y N 
+PHF OD1 HD11 SING N N 37 N N 
+PHF HFE OE1  SING N N 38 Y N 
+PHF HFE OE2  SING N N 39 Y N 
+PHF HFE OE3  SING N N 40 Y N 
+PHF HFE O1   SING N N 41 Y N 
+PHF OE1 HE11 SING N N 42 N N 
+PHF OE2 HE21 SING N N 43 N N 
+PHF OE3 HE31 SING N N 44 N N 
+PHF P   O1   SING N N 45 N N 
+PHF P   O2   SING N N 46 N N 
+PHF P   O3   SING N N 47 N N 
+PHF P   O4   DOUB N N 48 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+PHF InChI            InChI                1.06  'InChI=1S/5Hf.H3O4P.11H2O.8O/c;;;;;1-5(2,3)4;;;;;;;;;;;;;;;;;;;/h;;;;;(H3,1,2,3,4);11*1H2;;;;;;;;/q2*+2;2*+3;+4;;;;;;;;;;;;;;;;;;;;/p-14' 
+PHF InChIKey         InChI                1.06  YWHPABBSPOVOJT-UHFFFAOYSA-A                                                                                                               
+PHF SMILES_CANONICAL CACTVS               3.385 'O[Hf]123O[P@@]4(=O)O[Hf]5(O)(O)(O)(O1)O[Hf]67(O)(O4)(O[Hf]8(O)(O)(O)O[Hf](O)(O)(O)(O2)(O6)[O]378)O5'                                     
+PHF SMILES           CACTVS               3.385 'O[Hf]123O[P]4(=O)O[Hf]5(O)(O)(O)(O1)O[Hf]67(O)(O4)(O[Hf]8(O)(O)(O)O[Hf](O)(O)(O)(O2)(O6)[O]378)O5'                                       
+PHF SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'O[Hf]12(O[Hf]34(O15[Hf]67(O3)(O[P@@]8(=O)O[Hf]9(O6)(O7[Hf]5(O8)(O2)(O9)(O4)O)(O)(O)O)O)(O)(O)O)(O)O'                                     
+PHF SMILES           'OpenEye OEToolkits' 2.0.7 'O[Hf]12(O[Hf]34(O15[Hf]67(O3)(OP8(=O)O[Hf]9(O6)(O7[Hf]5(O8)(O2)(O9)(O4)O)(O)(O)O)O)(O)(O)O)(O)O'                                         
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 PHF HFD 7 pentagonal-bipyramid   'pentagonal bipyramidal' PBP MetalCoord 1O7T 
+2 PHF HFE 7 'pentagonal bipyramid' 'pentagonal bipyramidal' PBP FindGeo    1O7T 
+2 PHF HFE 7 pentagonal-bipyramid   'pentagonal bipyramidal' PBP MetalCoord 1O7T 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 PHF HFD '@PBP{Hf,O,O,O,O,O,O,O}' MetalCoord 1O7T 
+2 2 PHF HFE '@PBP{Hf,O,O,O,O,O,O,O}' MetalCoord 1O7T 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 PHF TYR None 'Metal coordination' 'Any position' HFA OH ? ? 1O7T 'Amino-acid side chain' 
+2 PHF TYR None 'Metal coordination' 'Any position' HFC OH ? ? 1O7T 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+PHF 'Create component'   2002-11-12 EBI  ?  ?                                                                                                                               
+PHF 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+PHF 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

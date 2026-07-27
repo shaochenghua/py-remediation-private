@@ -1,0 +1,134 @@
+data_J8E
+# 
+_chem_comp.id                                    J8E 
+_chem_comp.name                                  'oxidanyl-[[2,2,4,4,4-pentakis($l^{1}-oxidanyl)-1-(oxidanylmolybdenio)-1$l^{3},3-dioxa-2$l^{5},4$l^{5}-dimolybdacyclobut-2-yl]oxy]molybdenum' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'H2 Mo4 O10' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2019-02-09 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        545.770 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     J8E 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6H8B 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+J8E O11 O1  O  -2 1 N N N N N N 57.069 32.196 13.499 57.650 32.123 13.594 O11 J8E 1  
+J8E O31 O2  O  -2 1 N N N N N N 61.137 30.008 11.066 61.131 29.987 11.267 O31 J8E 2  
+J8E O32 O3  O  -2 1 N N N N N N 62.271 30.326 13.390 61.821 31.139 13.625 O32 J8E 3  
+J8E O33 O4  O  -2 1 N N N N N N 61.771 32.729 11.835 61.313 32.666 11.660 O33 J8E 4  
+J8E O34 O5  O  -2 1 N N N N N N 59.396 30.330 13.515 59.462 30.106 13.463 O34 J8E 5  
+J8E O41 O6  O  -2 1 N N N N N N 58.930 31.847 11.580 58.949 31.660 11.463 O41 J8E 6  
+J8E O44 O7  O  -2 1 N N N N N N 56.566 29.473 13.612 56.713 29.761 13.552 O44 J8E 7  
+J8E O45 O8  O  -2 1 N N N N N N 58.010 28.959 11.570 57.926 29.339 11.360 O45 J8E 8  
+J8E O81 O9  O  -1 1 N N N N N N 58.281 33.726 8.913  57.159 33.442 9.195  O81 J8E 9  
+J8E O91 O10 O  -1 1 N N N N N N 58.305 33.643 16.096 59.177 34.224 15.779 O91 J8E 10 
+J8E MO3 MO1 MO ?  0 N N N N N N 60.896 31.152 12.434 60.547 31.137 12.311 MO3 J8E 11 
+J8E MO4 MO2 MO ?  0 N N N N N N 57.641 30.432 12.533 58.083 30.600 12.677 MO4 J8E 12 
+J8E MO7 MO3 MO ?  0 N N N N N N 58.353 33.683 14.197 57.850 32.829 15.411 MO7 J8E 13 
+J8E MO8 MO4 MO ?  0 N N N N N N 58.360 33.695 10.924 58.881 32.956 9.994  MO8 J8E 14 
+J8E H6  H6  H  0  1 N N N N N N 58.522 32.872 8.573  56.515 33.140 9.690  H6  J8E 15 
+J8E H7  H7  H  0  1 N N N N N N 58.883 34.313 16.442 58.771 34.964 15.975 H7  J8E 16 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+J8E O11 MO4 SING N N 1  Y N 
+J8E O11 MO7 SING N N 2  Y N 
+J8E O31 MO3 SING N N 3  Y N 
+J8E O32 MO3 SING N N 4  Y N 
+J8E O33 MO3 SING N N 5  Y N 
+J8E O34 MO3 SING N N 6  Y N 
+J8E O34 MO4 SING N N 7  Y N 
+J8E O41 MO3 SING N N 8  Y N 
+J8E O41 MO4 SING N N 9  Y N 
+J8E O41 MO8 SING N N 10 Y N 
+J8E O44 MO4 SING N N 11 Y N 
+J8E O45 MO4 SING N N 12 Y N 
+J8E O81 MO8 SING N N 13 Y N 
+J8E O91 MO7 SING N N 14 Y N 
+J8E O81 H6  SING N N 15 N N 
+J8E O91 H7  SING N N 16 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+J8E InChI            InChI                1.03  InChI=1S/4Mo.7H2O.3O/h;;;;7*1H2;;;/q2*+1;+2;+3;;;;;;;;;;/p-7 
+J8E InChIKey         InChI                1.03  DPQAEXIBFYBKAN-UHFFFAOYSA-G                                  
+J8E SMILES_CANONICAL CACTVS               3.385 'O.O.O.O.O.O[Mo]O[Mo]O[Mo]O[Mo]O'                            
+J8E SMILES           CACTVS               3.385 'O.O.O.O.O.O[Mo]O[Mo]O[Mo]O[Mo]O'                            
+J8E SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'O[Mo]O[Mo]1(O[Mo](O1[Mo]O)([O])([O])[O])([O])[O]'           
+J8E SMILES           'OpenEye OEToolkits' 2.0.7 'O[Mo]O[Mo]1(O[Mo](O1[Mo]O)([O])([O])[O])([O])[O]'           
+# 
+_pdbx_chem_comp_identifier.comp_id           J8E 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'oxidanyl-[[2,2,4,4,4-pentakis($l^{1}-oxidanyl)-1-(oxidanylmolybdenio)-1$l^{3},3-dioxa-2$l^{5},4$l^{5}-dimolybdacyclobut-2-yl]oxy]molybdenum' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   J8E 
+_pdbx_chem_comp_atom_coordination.atom_id                   MO4 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       'square pyramid' 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SPY 
+_pdbx_chem_comp_atom_coordination.provenance                FindGeo 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   6H8B 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+J8E 'Create component'   2019-02-09 RCSB MJC ?                                                                                                                               
+J8E 'Initial release'    2019-02-20 RCSB ?   ?                                                                                                                               
+J8E 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

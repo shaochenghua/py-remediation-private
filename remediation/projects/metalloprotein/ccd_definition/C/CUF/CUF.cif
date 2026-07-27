@@ -1,0 +1,297 @@
+data_CUF
+# 
+_chem_comp.id                                    CUF 
+_chem_comp.name                                  
+;[2,2'-{(4,5-difluorobenzene-1,2-diyl)bis[(nitrilo-kappaN)methylylidene]}bis{5-[2-(piperidin-1-yl)ethoxy]phenolato-kappaO}(2-)]copper (II)
+;
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C34 H38 Cu F2 N4 O4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'N,N-Bis[4-[[1-(2-ethyl)piperidine]oxy]salicylidene]-4,5-difluoro-1,2-phenylenediamine-Copper (II)' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2011-03-03 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        668.233 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     CUF 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        3QSC 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+CUF C1  C1  C  0  1 Y N N N N N 19.683 24.529 4.502  19.266 25.143 6.197  C1  CUF 1  
+CUF F1  F1  F  0  1 N N N N N N 27.543 27.876 4.920  26.911 27.896 8.697  F1  CUF 2  
+CUF N1  N1  N  0  1 N N N N N N 22.501 25.623 5.057  22.052 25.824 7.024  N1  CUF 3  
+CUF O1  O1  O  -1 1 N N N N N N 19.574 25.827 4.905  19.408 26.393 6.206  O1  CUF 4  
+CUF CU1 CU1 CU ?  0 N N N N N N 21.135 27.050 5.166  21.152 27.173 6.020  CU1 CUF 5  
+CUF C2  C2  C  0  1 Y N N N N N 18.515 23.815 4.255  18.004 24.622 5.772  C2  CUF 6  
+CUF F2  F2  F  0  1 N N N N N N 27.252 25.144 4.658  26.272 25.388 9.401  F2  CUF 7  
+CUF N2  N2  N  0  1 N N N N N N 22.734 28.238 5.330  22.676 28.282 6.336  N2  CUF 8  
+CUF O2  O2  O  -1 1 N N N N N N 19.809 28.551 5.204  20.507 28.172 4.518  O2  CUF 9  
+CUF C3  C3  C  0  1 Y N N N N N 18.570 22.468 3.911  17.752 23.257 5.737  C3  CUF 10 
+CUF N3  N3  N  0  1 N N N N N N 15.803 19.342 1.613  15.889 19.851 3.340  N3  CUF 11 
+CUF O3  O3  O  0  1 N N N N N N 17.423 21.780 3.656  16.468 23.007 5.281  O3  CUF 12 
+CUF C4  C4  C  0  1 Y N N N N N 19.786 21.805 3.804  18.744 22.373 6.144  C4  CUF 13 
+CUF N4  N4  N  0  1 N N N N N N 16.567 35.895 5.906  17.124 35.010 1.249  N4  CUF 14 
+CUF O4  O4  O  0  1 N N N N N N 18.315 33.061 5.057  18.818 32.016 2.685  O4  CUF 15 
+CUF C5  C5  C  0  1 Y N N N N N 20.979 22.468 4.053  19.962 22.860 6.568  C5  CUF 16 
+CUF C6  C6  C  0  1 Y N N N N N 20.985 23.813 4.411  20.262 24.235 6.621  C6  CUF 17 
+CUF C7  C7  C  0  1 N N N N N N 22.303 24.457 4.631  21.585 24.624 7.077  C7  CUF 18 
+CUF C8  C8  C  0  1 Y N N N N N 23.805 26.135 5.111  23.311 26.288 7.499  C8  CUF 19 
+CUF C9  C9  C  0  1 Y N N N N N 24.911 25.344 4.877  24.213 25.542 8.263  C9  CUF 20 
+CUF C10 C10 C  0  1 Y N N N N N 26.171 25.928 4.831  25.402 26.102 8.654  C10 CUF 21 
+CUF C11 C11 C  0  1 Y N N N N N 26.312 27.312 4.968  25.728 27.382 8.295  C11 CUF 22 
+CUF C12 C12 C  0  1 Y N N N N N 25.179 28.114 5.149  24.873 28.139 7.536  C12 CUF 23 
+CUF C13 C13 C  0  1 Y N N N N N 23.934 27.511 5.239  23.647 27.606 7.128  C13 CUF 24 
+CUF C14 C14 C  0  1 N N N N N N 22.740 29.497 5.211  22.677 29.520 5.980  C14 CUF 25 
+CUF C15 C15 C  0  1 Y N N N N N 21.542 30.379 5.183  21.668 30.135 5.134  C15 CUF 26 
+CUF C16 C16 C  0  1 Y N N N N N 21.748 31.757 5.156  21.719 31.531 4.956  C16 CUF 27 
+CUF C17 C17 C  0  1 Y N N N N N 20.673 32.644 5.120  20.817 32.221 4.175  C17 CUF 28 
+CUF C18 C18 C  0  1 Y N N N N N 19.362 32.173 5.102  19.815 31.527 3.509  C18 CUF 29 
+CUF C19 C19 C  0  1 Y N N N N N 19.103 30.806 5.124  19.732 30.149 3.647  C19 CUF 30 
+CUF C20 C20 C  0  1 Y N N N N N 20.140 29.880 5.163  20.654 29.420 4.459  C20 CUF 31 
+CUF C21 C21 C  0  1 N N N N N N 17.498 20.583 2.876  15.949 21.679 5.072  C21 CUF 32 
+CUF C22 C22 C  0  1 N N N N N N 16.483 20.645 1.735  16.270 21.247 3.658  C22 CUF 33 
+CUF C23 C23 C  0  1 N N N N N N 16.709 18.375 0.957  17.045 18.903 3.247  C23 CUF 34 
+CUF C24 C24 C  0  1 N N N N N N 16.032 17.011 0.865  16.591 17.455 3.072  C24 CUF 35 
+CUF C25 C25 C  0  1 N N N N N N 14.746 17.138 0.073  15.636 17.296 1.894  C25 CUF 36 
+CUF C26 C26 C  0  1 N N N N N N 13.844 18.188 0.686  14.474 18.279 1.988  C26 CUF 37 
+CUF C27 C27 C  0  1 N N N N N N 14.569 19.509 0.812  14.956 19.715 2.176  C27 CUF 38 
+CUF C28 C28 C  0  1 N N N N N N 18.333 34.230 5.872  18.666 33.422 2.425  C28 CUF 39 
+CUF C29 C29 C  0  1 N N N N N N 16.912 34.529 6.353  17.373 33.613 1.672  C29 CUF 40 
+CUF C30 C30 C  0  1 N N N N N N 17.090 36.105 4.537  16.996 35.195 -0.231 C30 CUF 41 
+CUF C31 C31 C  0  1 N N N N N N 16.828 37.557 4.076  16.910 36.669 -0.621 C31 CUF 42 
+CUF C32 C32 C  0  1 N N N N N N 15.331 37.888 4.125  15.800 37.393 0.133  C32 CUF 43 
+CUF C33 C33 C  0  1 N N N N N N 14.750 37.516 5.503  15.923 37.180 1.639  C33 CUF 44 
+CUF C34 C34 C  0  1 N N N N N N 15.101 36.061 5.906  16.025 35.699 1.998  C34 CUF 45 
+CUF H1  H1  H  0  1 N N N N N N 17.558 24.310 4.331  17.339 25.225 5.498  H1  CUF 46 
+CUF H2  H2  H  0  1 N N N N N N 19.803 20.762 3.524  18.595 21.445 6.132  H2  CUF 47 
+CUF H3  H3  H  0  1 N N N N N N 21.914 21.934 3.968  20.622 22.245 6.837  H3  CUF 48 
+CUF H4  H4  H  0  1 N N N N N N 23.178 23.866 4.403  22.135 23.945 7.425  H4  CUF 49 
+CUF H5  H5  H  0  1 N N N N N N 24.798 24.280 4.731  24.002 24.667 8.521  H5  CUF 50 
+CUF H6  H6  H  0  1 N N N N N N 25.274 29.188 5.218  25.110 29.014 7.299  H6  CUF 51 
+CUF H7  H7  H  0  1 N N N N N N 23.704 29.976 5.121  23.369 30.075 6.292  H7  CUF 52 
+CUF H8  H8  H  0  1 N N N N N N 22.756 32.144 5.163  22.390 32.017 5.403  H8  CUF 53 
+CUF H9  H9  H  0  1 N N N N N N 20.859 33.708 5.106  20.890 33.155 4.096  H9  CUF 54 
+CUF H10 H10 H  0  1 N N N N N N 18.081 30.459 5.111  19.055 29.676 3.199  H10 CUF 55 
+CUF H11 H11 H  0  1 N N N N N N 18.511 20.482 2.458  14.985 21.688 5.197  H11 CUF 56 
+CUF H12 H12 H  0  1 N N N N N N 17.275 19.716 3.516  16.336 21.056 5.708  H12 CUF 57 
+CUF H13 H13 H  0  1 N N N N N N 17.003 20.878 0.794  15.809 21.860 3.044  H13 CUF 58 
+CUF H14 H14 H  0  1 N N N N N N 15.740 21.428 1.947  17.234 21.363 3.515  H14 CUF 59 
+CUF H15 H15 H  0  1 N N N N N N 16.951 18.731 -0.055 17.579 18.969 4.060  H15 CUF 60 
+CUF H16 H16 H  0  1 N N N N N N 17.633 18.284 1.546  17.613 19.156 2.495  H16 CUF 61 
+CUF H17 H17 H  0  1 N N N N N N 16.704 16.301 0.361  16.148 17.153 3.894  H17 CUF 62 
+CUF H18 H18 H  0  1 N N N N N N 15.805 16.645 1.877  17.378 16.886 2.930  H18 CUF 63 
+CUF H19 H19 H  0  1 N N N N N N 14.987 17.429 -0.960 15.287 16.381 1.880  H19 CUF 64 
+CUF H20 H20 H  0  1 N N N N N N 14.224 16.169 0.076  16.122 17.444 1.056  H20 CUF 65 
+CUF H21 H21 H  0  1 N N N N N N 12.961 18.323 0.043  13.896 18.030 2.741  H21 CUF 66 
+CUF H22 H22 H  0  1 N N N N N N 13.531 17.853 1.686  13.937 18.224 1.168  H22 CUF 67 
+CUF H23 H23 H  0  1 N N N N N N 13.911 20.237 1.309  15.405 20.015 1.363  H23 CUF 68 
+CUF H24 H24 H  0  1 N N N N N N 14.835 19.873 -0.191 14.181 20.290 2.318  H24 CUF 69 
+CUF H25 H25 H  0  1 N N N N N N 18.988 34.064 6.740  19.414 33.742 1.893  H25 CUF 70 
+CUF H26 H26 H  0  1 N N N N N N 18.711 35.081 5.287  18.636 33.914 3.263  H26 CUF 71 
+CUF H27 H27 H  0  1 N N N N N N 16.863 34.467 7.450  17.391 33.029 0.883  H27 CUF 72 
+CUF H28 H28 H  0  1 N N N N N N 16.207 33.802 5.924  16.637 33.309 2.247  H28 CUF 73 
+CUF H29 H29 H  0  1 N N N N N N 18.173 35.915 4.531  16.200 34.729 -0.549 H29 CUF 74 
+CUF H30 H30 H  0  1 N N N N N N 16.586 35.411 3.848  17.770 34.798 -0.672 H30 CUF 75 
+CUF H31 H31 H  0  1 N N N N N N 17.368 38.246 4.741  16.744 36.737 -1.585 H31 CUF 76 
+CUF H32 H32 H  0  1 N N N N N N 17.186 37.674 3.043  17.770 37.104 -0.434 H32 CUF 77 
+CUF H33 H33 H  0  1 N N N N N N 15.192 38.965 3.952  14.929 37.067 -0.173 H33 CUF 78 
+CUF H34 H34 H  0  1 N N N N N N 14.808 37.316 3.344  15.846 38.351 -0.063 H34 CUF 79 
+CUF H35 H35 H  0  1 N N N N N N 15.167 38.200 6.257  15.139 37.566 2.085  H35 CUF 80 
+CUF H36 H36 H  0  1 N N N N N N 13.655 37.615 5.462  16.718 37.649 1.971  H36 CUF 81 
+CUF H37 H37 H  0  1 N N N N N N 14.652 35.361 5.186  16.190 35.618 2.956  H37 CUF 82 
+CUF H38 H38 H  0  1 N N N N N N 14.707 35.853 6.912  15.175 35.260 1.804  H38 CUF 83 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+CUF C1  O1  SING N N 1  N N 
+CUF C1  C2  DOUB Y N 2  N N 
+CUF C1  C6  SING Y N 3  N N 
+CUF F1  C11 SING N N 4  N N 
+CUF N1  C7  DOUB N N 5  N N 
+CUF N1  C8  SING N N 6  N N 
+CUF C2  C3  SING Y N 7  N N 
+CUF C2  H1  SING N N 8  N N 
+CUF F2  C10 SING N N 9  N N 
+CUF N2  C13 SING N N 10 N N 
+CUF N2  C14 DOUB N N 11 N N 
+CUF O2  C20 SING N N 12 N N 
+CUF C3  O3  SING N N 13 N N 
+CUF C3  C4  DOUB Y N 14 N N 
+CUF N3  C22 SING N N 15 N N 
+CUF N3  C23 SING N N 16 N N 
+CUF N3  C27 SING N N 17 N N 
+CUF O3  C21 SING N N 18 N N 
+CUF C4  C5  SING Y N 19 N N 
+CUF C4  H2  SING N N 20 N N 
+CUF N4  C29 SING N N 21 N N 
+CUF N4  C30 SING N N 22 N N 
+CUF N4  C34 SING N N 23 N N 
+CUF O4  C18 SING N N 24 N N 
+CUF O4  C28 SING N N 25 N N 
+CUF C5  C6  DOUB Y N 26 N N 
+CUF C5  H3  SING N N 27 N N 
+CUF C6  C7  SING N N 28 N N 
+CUF C7  H4  SING N N 29 N N 
+CUF C8  C9  DOUB Y N 30 N N 
+CUF C8  C13 SING Y N 31 N N 
+CUF C9  C10 SING Y N 32 N N 
+CUF C9  H5  SING N N 33 N N 
+CUF C10 C11 DOUB Y N 34 N N 
+CUF C11 C12 SING Y N 35 N N 
+CUF C12 C13 DOUB Y N 36 N N 
+CUF C12 H6  SING N N 37 N N 
+CUF C14 C15 SING N N 38 N N 
+CUF C14 H7  SING N N 39 N N 
+CUF C15 C16 DOUB Y N 40 N N 
+CUF C15 C20 SING Y N 41 N N 
+CUF C16 C17 SING Y N 42 N N 
+CUF C16 H8  SING N N 43 N N 
+CUF C17 C18 DOUB Y N 44 N N 
+CUF C17 H9  SING N N 45 N N 
+CUF C18 C19 SING Y N 46 N N 
+CUF C19 C20 DOUB Y N 47 N N 
+CUF C19 H10 SING N N 48 N N 
+CUF C21 C22 SING N N 49 N N 
+CUF C21 H11 SING N N 50 N N 
+CUF C21 H12 SING N N 51 N N 
+CUF C22 H13 SING N N 52 N N 
+CUF C22 H14 SING N N 53 N N 
+CUF C23 C24 SING N N 54 N N 
+CUF C23 H15 SING N N 55 N N 
+CUF C23 H16 SING N N 56 N N 
+CUF C24 C25 SING N N 57 N N 
+CUF C24 H17 SING N N 58 N N 
+CUF C24 H18 SING N N 59 N N 
+CUF C25 C26 SING N N 60 N N 
+CUF C25 H19 SING N N 61 N N 
+CUF C25 H20 SING N N 62 N N 
+CUF C26 C27 SING N N 63 N N 
+CUF C26 H21 SING N N 64 N N 
+CUF C26 H22 SING N N 65 N N 
+CUF C27 H23 SING N N 66 N N 
+CUF C27 H24 SING N N 67 N N 
+CUF C28 C29 SING N N 68 N N 
+CUF C28 H25 SING N N 69 N N 
+CUF C28 H26 SING N N 70 N N 
+CUF C29 H27 SING N N 71 N N 
+CUF C29 H28 SING N N 72 N N 
+CUF C30 C31 SING N N 73 N N 
+CUF C30 H29 SING N N 74 N N 
+CUF C30 H30 SING N N 75 N N 
+CUF C31 C32 SING N N 76 N N 
+CUF C31 H31 SING N N 77 N N 
+CUF C31 H32 SING N N 78 N N 
+CUF C32 C33 SING N N 79 N N 
+CUF C32 H33 SING N N 80 N N 
+CUF C32 H34 SING N N 81 N N 
+CUF C33 C34 SING N N 82 N N 
+CUF C33 H35 SING N N 83 N N 
+CUF C33 H36 SING N N 84 N N 
+CUF C34 H37 SING N N 85 N N 
+CUF C34 H38 SING N N 86 N N 
+CUF O2  CU1 SING N N 87 Y N 
+CUF O1  CU1 SING N N 88 Y N 
+CUF N1  CU1 SING N N 89 Y N 
+CUF N2  CU1 SING N N 90 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+CUF SMILES           ACDLabs              12.01 'Fc8cc3c(N5=Cc7c(O[Cu]54Oc2cc(OCCN1CCCCC1)ccc2C=N34)cc(OCCN6CCCCC6)cc7)cc8F'                                                                                                                                                    
+CUF SMILES_CANONICAL CACTVS               3.370 'Fc1cc2N|3=Cc4ccc(OCCN5CCCCC5)cc4O[Cu]|6|3Oc7cc(OCCN8CCCCC8)ccc7C=N|6c2cc1F'                                                                                                                                                    
+CUF SMILES           CACTVS               3.370 'Fc1cc2N|3=Cc4ccc(OCCN5CCCCC5)cc4O[Cu]|6|3Oc7cc(OCCN8CCCCC8)ccc7C=N|6c2cc1F'                                                                                                                                                    
+CUF SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.0 'c1cc2c(cc1OCCN3CCCCC3)O[Cu]45[N](=C2)c6cc(c(cc6[N]4=Cc7ccc(cc7O5)OCCN8CCCCC8)F)F'                                                                                                                                              
+CUF SMILES           'OpenEye OEToolkits' 1.7.0 'c1cc2c(cc1OCCN3CCCCC3)O[Cu]45[N](=C2)c6cc(c(cc6[N]4=Cc7ccc(cc7O5)OCCN8CCCCC8)F)F'                                                                                                                                              
+CUF InChI            InChI                1.03  'InChI=1S/C34H40F2N4O4.Cu/c35-29-21-31(37-23-25-7-9-27(19-33(25)41)43-17-15-39-11-3-1-4-12-39)32(22-30(29)36)38-24-26-8-10-28(20-34(26)42)44-18-16-40-13-5-2-6-14-40;/h7-10,19-24,41-42H,1-6,11-18H2;/q;+2/p-2/b37-23+,38-24+;' 
+CUF InChIKey         InChI                1.03  AXRKNIOXRLONLO-OHUAMDITSA-L                                                                                                                                                                                                     
+# 
+_pdbx_chem_comp_identifier.comp_id           CUF 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        "[2,2'-{(4,5-difluorobenzene-1,2-diyl)bis[(nitrilo-kappaN)methylylidene]}bis{5-[2-(piperidin-1-yl)ethoxy]phenolato-kappaO}(2-)]copper" 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      CUF 
+_pdbx_chem_comp_synonyms.name         'N,N-Bis[4-[[1-(2-ethyl)piperidine]oxy]salicylidene]-4,5-difluoro-1,2-phenylenediamine-Copper (II)' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 CUF CU1 4 'square plane' 'square planar' SPL FindGeo    3QSC 
+1 CUF CU1 4 square-planar  'square planar' SPL MetalCoord 3QSC 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   CUF 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   CU1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SPL{Cu,N,O,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   3QSC 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+CUF 'Create component'     2011-03-03 RCSB IP ?                                                                                                                               
+CUF 'Modify aromatic_flag' 2011-06-04 RCSB IP ?                                                                                                                               
+CUF 'Modify descriptor'    2011-06-04 RCSB IP ?                                                                                                                               
+CUF 'Modify synonyms'      2021-03-13 RCSB CS 'copy synonyms from legacy _chem_comp.pdbx_synonyms to the new _pdbx_chem_comp_synonyms category'                               
+CUF 'Other modification'   2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

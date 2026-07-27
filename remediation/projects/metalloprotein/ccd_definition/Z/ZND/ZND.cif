@@ -1,0 +1,271 @@
+data_ZND
+# 
+_chem_comp.id                                    ZND 
+_chem_comp.name                                  'Zinc (II) Deuteroporphyrin IX' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C30 H28 N4 O4 Zn' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2014-07-30 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        573.977 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZND 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        4TWU 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZND O3  O1  O  0  1 N N N N N N -3.907 -7.559 63.534 6.265  3.861  0.426  O3  ZND 1  
+ZND C4  C1  C  0  1 N N N N N N 2.896  1.713  64.854 -5.036 0.528  0.340  C4  ZND 2  
+ZND C5  C2  C  0  1 N N N N N N 1.992  1.271  63.942 -4.335 1.731  0.202  C5  ZND 3  
+ZND C6  C3  C  0  1 N N N N N N 1.215  2.058  62.977 -4.847 3.015  0.205  C6  ZND 4  
+ZND N1  N1  N  -1 1 Y N N N N N 2.670  -3.179 66.054 -0.291 -1.399 -0.187 N1  ZND 5  
+ZND C7  C4  C  0  1 N N N N N N 1.249  3.551  62.818 -6.276 3.462  0.351  C7  ZND 6  
+ZND C8  C5  C  0  1 N N N N N N 0.437  1.199  62.280 -3.804 3.877  0.045  C8  ZND 7  
+ZND N2  N2  N  -1 1 N N R N N N 1.643  -0.088 63.764 -2.981 1.792  0.047  N2  ZND 8  
+ZND C9  C6  C  0  1 N N N N N N 0.668  -0.101 62.773 -2.660 3.106  -0.056 C9  ZND 9  
+ZND C10 C7  C  0  1 N N N N N N -0.033 -1.190 62.329 -1.339 3.628  -0.232 C10 ZND 10 
+ZND C11 C8  C  0  1 N N N N N N 0.099  -2.452 62.802 -0.122 2.937  -0.368 C11 ZND 11 
+ZND C12 C9  C  0  1 N N N N N N 0.700  -4.149 64.037 1.265  1.245  -0.484 C12 ZND 12 
+ZND N3  N3  N  0  1 N N N N N N 3.430  -0.391 66.013 -3.192 -1.125 0.165  N3  ZND 13 
+ZND C13 C10 C  0  1 N N N N N N 1.380  -4.925 64.955 1.736  -0.081 -0.483 C13 ZND 14 
+ZND C14 C11 C  0  1 Y N N N N N 2.211  -4.460 65.965 1.049  -1.304 -0.369 C14 ZND 15 
+ZND C15 C12 C  0  1 Y N N N N N 3.389  -3.061 67.373 -0.602 -2.724 -0.122 C15 ZND 16 
+ZND C29 C13 C  0  1 N N N N N N -2.890 -7.391 64.248 5.769  2.762  0.260  C29 ZND 17 
+ZND O2  O2  O  0  1 N N N N N N -2.408 -8.264 65.001 6.498  1.718  -0.108 O2  ZND 18 
+ZND C28 C14 C  0  1 N N N N N N -2.195 -6.044 64.203 4.299  2.497  0.458  C28 ZND 19 
+ZND C27 C15 C  0  1 N N N N N N -1.043 -5.968 63.212 3.497  2.486  -0.840 C27 ZND 20 
+ZND C24 C16 C  0  1 N N N N N N -0.386 -4.615 63.190 2.005  2.404  -0.635 C24 ZND 21 
+ZND C25 C17 C  0  1 N N N N N N -0.747 -3.558 62.405 1.136  3.457  -0.555 C25 ZND 22 
+ZND C26 C18 C  0  1 N N N N N N -1.789 -3.509 61.327 1.507  4.913  -0.673 C26 ZND 23 
+ZND N   N4  N  0  1 N N N N N N 0.966  -2.819 63.781 -0.039 1.578  -0.313 N   ZND 24 
+ZND C19 C19 C  0  1 Y N N N N N 2.868  -5.301 66.925 1.583  -2.579 -0.424 C19 ZND 25 
+ZND C20 C20 C  0  1 N N N N N N 2.697  -6.796 66.976 3.038  -2.926 -0.611 C20 ZND 26 
+ZND C21 C21 C  0  1 N N N N N N 3.923  -7.540 66.477 3.834  -2.980 0.690  C21 ZND 27 
+ZND C22 C22 C  0  1 N N N N N N 4.371  -7.107 65.095 5.293  -3.301 0.496  C22 ZND 28 
+ZND O1  O3  O  0  1 N N N N N N 3.753  -7.584 64.123 5.745  -4.420 0.654  O1  ZND 29 
+ZND O   O4  O  0  1 N N N N N N 5.316  -6.291 64.989 6.064  -2.282 0.141  O   ZND 30 
+ZND C18 C23 C  0  1 Y N N N N N 3.648  -4.517 67.680 0.550  -3.461 -0.262 C18 ZND 31 
+ZND C23 C24 C  0  1 N N N N N N 4.609  -4.911 68.764 0.670  -4.964 -0.254 C23 ZND 32 
+ZND C16 C25 C  0  1 N N N N N N 4.583  -2.118 67.519 -1.918 -3.197 0.060  C16 ZND 33 
+ZND C17 C26 C  0  1 N N N N N N 4.288  -0.722 67.037 -3.118 -2.483 0.185  C17 ZND 34 
+ZND C3  C27 C  0  1 N N N N N N 3.585  0.959  65.802 -4.506 -0.801 0.310  C3  ZND 35 
+ZND C2  C28 C  0  1 N N N N N N 4.522  1.472  66.715 -5.262 -1.952 0.422  C2  ZND 36 
+ZND C1  C29 C  0  1 N N N N N N 4.947  0.440  67.488 -4.394 -3.000 0.343  C1  ZND 37 
+ZND C   C30 C  0  1 N N N N N N 5.898  0.512  68.632 -4.832 -4.437 0.426  C   ZND 38 
+ZND ZN  ZN1 ZN 2  0 N N N N N N 2.497  -1.666 64.711 -1.590 0.221  0.173  ZN  ZND 39 
+ZND H1  H1  H  0  1 N N N N N N 3.105  2.772  64.843 -5.973 0.575  0.470  H1  ZND 40 
+ZND H2  H2  H  0  1 N N N N N N 1.979  3.979  63.521 -6.862 2.839  -0.108 H2  ZND 41 
+ZND H3  H3  H  0  1 N N N N N N 1.541  3.803  61.788 -6.381 4.347  -0.036 H3  ZND 42 
+ZND H4  H4  H  0  1 N N N N N N 0.252  3.965  63.028 -6.512 3.493  1.292  H4  ZND 43 
+ZND H5  H5  H  0  1 N N N N N N -0.243 1.463  61.484 -3.867 4.826  0.008  H5  ZND 44 
+ZND H6  H6  H  0  1 N N N N N N -0.750 -1.029 61.537 -1.314 4.575  -0.259 H6  ZND 45 
+ZND H7  H7  H  0  1 N N N N N N 1.253  -5.995 64.880 2.676  -0.163 -0.552 H7  ZND 46 
+ZND H8  H8  H  0  1 N N N N N N -2.929 -9.056 64.942 6.077  0.952  -0.212 H8  ZND 47 
+ZND H9  H9  H  0  1 N N N N N N -1.801 -5.826 65.207 4.185  1.631  0.914  H9  ZND 48 
+ZND H10 H10 H  0  1 N N N N N N -2.938 -5.282 63.927 3.936  3.195  1.050  H10 ZND 49 
+ZND H11 H11 H  0  1 N N N N N N -1.429 -6.188 62.206 3.719  3.292  -1.355 H11 ZND 50 
+ZND H12 H12 H  0  1 N N N N N N -0.290 -6.721 63.489 3.792  1.723  -1.384 H12 ZND 51 
+ZND H13 H13 H  0  1 N N N N N N -2.276 -4.492 61.242 2.353  5.078  -0.228 H13 ZND 52 
+ZND H14 H14 H  0  1 N N N N N N -2.541 -2.747 61.579 0.827  5.466  -0.258 H14 ZND 53 
+ZND H15 H15 H  0  1 N N N N N N -1.313 -3.252 60.369 1.586  5.153  -1.611 H15 ZND 54 
+ZND H16 H16 H  0  1 N N N N N N 1.837  -7.074 66.349 3.118  -3.793 -1.065 H16 ZND 55 
+ZND H17 H17 H  0  1 N N N N N N 2.504  -7.093 68.017 3.457  -2.266 -1.207 H17 ZND 56 
+ZND H18 H18 H  0  1 N N N N N N 3.690  -8.615 66.447 3.751  -2.115 1.154  H18 ZND 57 
+ZND H19 H19 H  0  1 N N N N N N 4.749  -7.363 67.182 3.441  -3.669 1.274  H19 ZND 58 
+ZND H20 H20 H  0  1 N N N N N N 5.474  -6.106 64.071 5.674  -1.500 0.043  H20 ZND 59 
+ZND H21 H21 H  0  1 N N N N N N 5.613  -5.045 68.334 -0.059 -5.354 0.253  H21 ZND 60 
+ZND H22 H22 H  0  1 N N N N N N 4.641  -4.122 69.530 1.508  -5.229 0.158  H22 ZND 61 
+ZND H23 H23 H  0  1 N N N N N N 4.277  -5.854 69.223 0.642  -5.297 -1.166 H23 ZND 62 
+ZND H24 H24 H  0  1 N N N N N N 5.537  -2.421 67.925 -2.016 -4.137 0.103  H24 ZND 63 
+ZND H25 H25 H  0  1 N N N N N N 4.845  2.500  66.788 -6.205 -2.017 0.533  H25 ZND 64 
+ZND H26 H26 H  0  1 N N N N N N 6.041  -0.494 69.054 -4.297 -4.977 -0.177 H26 ZND 65 
+ZND H27 H27 H  0  1 N N N N N N 6.864  0.903  68.281 -5.768 -4.507 0.177  H27 ZND 66 
+ZND H28 H28 H  0  1 N N N N N N 5.491  1.180  69.406 -4.716 -4.759 1.335  H28 ZND 67 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+ZND C26 C25 SING N N 1  N N 
+ZND C8  C9  SING N N 2  N N 
+ZND C8  C6  DOUB N N 3  N N 
+ZND C10 C9  DOUB N N 4  N N 
+ZND C10 C11 SING N N 5  N N 
+ZND C25 C11 SING N N 6  N N 
+ZND C25 C24 DOUB N N 7  N N 
+ZND C9  N2  SING N N 8  N N 
+ZND C11 N   DOUB N N 9  N N 
+ZND C7  C6  SING N N 10 N N 
+ZND C6  C5  SING N N 11 N N 
+ZND C24 C27 SING N N 12 N N 
+ZND C24 C12 SING N N 13 N N 
+ZND C27 C28 SING N N 14 N N 
+ZND O3  C29 DOUB N N 15 N N 
+ZND N2  C5  SING N N 16 N N 
+ZND N2  ZN  SING N N 17 Y N 
+ZND N   C12 SING N N 18 N N 
+ZND N   ZN  SING N N 19 Y N 
+ZND C5  C4  DOUB N N 20 N N 
+ZND C12 C13 DOUB N N 21 N N 
+ZND O1  C22 DOUB N N 22 N N 
+ZND C28 C29 SING N N 23 N N 
+ZND C29 O2  SING N N 24 N N 
+ZND ZN  N3  SING N N 25 Y N 
+ZND ZN  N1  SING N N 26 Y N 
+ZND C4  C3  SING N N 27 N N 
+ZND C13 C14 SING N N 28 N N 
+ZND O   C22 SING N N 29 N N 
+ZND C22 C21 SING N N 30 N N 
+ZND C3  N3  DOUB N N 31 N N 
+ZND C3  C2  SING N N 32 N N 
+ZND C14 N1  SING Y N 33 N N 
+ZND C14 C19 DOUB Y N 34 N N 
+ZND N3  C17 SING N N 35 N N 
+ZND N1  C15 SING Y N 36 N N 
+ZND C21 C20 SING N N 37 N N 
+ZND C2  C1  DOUB N N 38 N N 
+ZND C19 C20 SING N N 39 N N 
+ZND C19 C18 SING Y N 40 N N 
+ZND C17 C1  SING N N 41 N N 
+ZND C17 C16 DOUB N N 42 N N 
+ZND C15 C16 SING N N 43 N N 
+ZND C15 C18 DOUB Y N 44 N N 
+ZND C1  C   SING N N 45 N N 
+ZND C18 C23 SING N N 46 N N 
+ZND C4  H1  SING N N 47 N N 
+ZND C7  H2  SING N N 48 N N 
+ZND C7  H3  SING N N 49 N N 
+ZND C7  H4  SING N N 50 N N 
+ZND C8  H5  SING N N 51 N N 
+ZND C10 H6  SING N N 52 N N 
+ZND C13 H7  SING N N 53 N N 
+ZND O2  H8  SING N N 54 N N 
+ZND C28 H9  SING N N 55 N N 
+ZND C28 H10 SING N N 56 N N 
+ZND C27 H11 SING N N 57 N N 
+ZND C27 H12 SING N N 58 N N 
+ZND C26 H13 SING N N 59 N N 
+ZND C26 H14 SING N N 60 N N 
+ZND C26 H15 SING N N 61 N N 
+ZND C20 H16 SING N N 62 N N 
+ZND C20 H17 SING N N 63 N N 
+ZND C21 H18 SING N N 64 N N 
+ZND C21 H19 SING N N 65 N N 
+ZND O   H20 SING N N 66 N N 
+ZND C23 H21 SING N N 67 N N 
+ZND C23 H22 SING N N 68 N N 
+ZND C23 H23 SING N N 69 N N 
+ZND C16 H24 SING N N 70 N N 
+ZND C2  H25 SING N N 71 N N 
+ZND C   H26 SING N N 72 N N 
+ZND C   H27 SING N N 73 N N 
+ZND C   H28 SING N N 74 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZND SMILES           ACDLabs              12.01 'O=C(O)CCc1c(c2C=C5C(=CC=4C=C7C(=CC6=CC8=N3C(=Cc1n2[Zn]3(N=45)N67)C(=C8C)CCC(=O)O)C)C)C'                                                                                                                                                                               
+ZND InChI            InChI                1.03  'InChI=1S/C30H30N4O4.Zn/c1-15-9-20-12-25-17(3)21(5-7-29(35)36)27(33-25)14-28-22(6-8-30(37)38)18(4)26(34-28)13-24-16(2)10-19(32-24)11-23(15)31-20;/h9-14H,5-8H2,1-4H3,(H4,31,32,33,34,35,36,37,38);/q;+2/p-2/b19-11-,20-12-,23-11-,24-13-,25-12-,26-13-,27-14-,28-14-;' 
+ZND InChIKey         InChI                1.03  AWLDATKNAASRNV-RWRCOHKGSA-L                                                                                                                                                                                                                                            
+ZND SMILES_CANONICAL CACTVS               3.385 'CC1=CC2=NC1=Cc3n4[Zn][N@@]5C(=CC6=NC(=Cc4c(CCC(O)=O)c3C)C(=C6C)CCC(O)=O)C=C(C)C5=C2'                                                                                                                                                                                  
+ZND SMILES           CACTVS               3.385 'CC1=CC2=NC1=Cc3n4[Zn][N]5C(=CC6=NC(=Cc4c(CCC(O)=O)c3C)C(=C6C)CCC(O)=O)C=C(C)C5=C2'                                                                                                                                                                                    
+ZND SMILES_CANONICAL 'OpenEye OEToolkits' 1.9.2 'Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Zn]36[N]7=C(C=C(C7=C2)C)C=C8N6C(=C5)C=C8C)C)CCC(=O)O'                                                                                                                                                                            
+ZND SMILES           'OpenEye OEToolkits' 1.9.2 'Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Zn]36[N]7=C(C=C(C7=C2)C)C=C8N6C(=C5)C=C8C)C)CCC(=O)O'                                                                                                                                                                            
+# 
+_pdbx_chem_comp_identifier.comp_id           ZND 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        "[3,3'-(3,7,12,17-tetramethylporphyrin-2,18-diyl-kappa~4~N~21~,N~22~,N~23~,N~24~)dipropanoato(2-)]zinc" 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 ZND ZN 5 'square pyramid' 'square pyramidal' SPY FindGeo    4TWV 
+1 ZND ZN 5 square-pyramid   'square pyramidal' SQP MetalCoord 4TWV 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   ZND 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   ZN 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Zn,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   4TWV 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            ZND 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               ZN 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       4TWV 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZND 'Create component'   2014-07-30 RCSB IP ?                                                                                                                               
+ZND 'Other modification' 2014-07-31 RCSB IP 'stereo flag removed'                                                                                                           
+ZND 'Modify descriptor'  2014-09-05 RCSB ZF 'stereo flag removed'                                                                                                           
+ZND 'Initial release'    2016-05-04 RCSB ?  ?                                                                                                                               
+ZND 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

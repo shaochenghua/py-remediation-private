@@ -1,0 +1,305 @@
+data_KC1
+# 
+_chem_comp.id                                    KC1 
+_chem_comp.name                                  'Chlorophyll c1' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C35 H30 Mg N4 O5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2018-10-17 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        610.941 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6A2W 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+KC1 NB  N1  N  -1 1 N N N N N N -20.359 -0.589 29.393 -1.395 2.280  0.228  NB  KC1 1  
+KC1 ND  N2  N  -1 1 Y N N N N N -17.761 -2.995 31.460 -0.401 -1.680 -0.142 ND  KC1 2  
+KC1 C1A C1  C  0  1 N N N N N N -16.215 -0.262 30.577 2.337  -0.020 -0.282 C1A KC1 3  
+KC1 C1B C2  C  0  1 N N N N N N -20.124 0.632  28.855 -0.551 3.335  0.191  C1B KC1 4  
+KC1 C1C C3  C  0  1 N N N N N N -21.871 -3.086 30.313 -3.942 0.532  0.255  C1C KC1 5  
+KC1 C1D C4  C  0  1 Y N N N N N -17.869 -4.217 32.026 -1.204 -2.817 -0.151 C1D KC1 6  
+KC1 C2A C5  C  0  1 N N N N N N -15.481 0.960  30.230 3.487  0.755  -0.402 C2A KC1 7  
+KC1 C2B C6  C  0  1 N N N N N N -21.367 1.213  28.281 -1.284 4.517  0.258  C2B KC1 8  
+KC1 C2C C7  C  0  1 N N N N N N -22.543 -4.304 30.790 -5.110 -0.197 0.215  C2C KC1 9  
+KC1 C2D C8  C  0  1 Y N N N N N -16.584 -4.603 32.644 -0.392 -3.969 -0.210 C2D KC1 10 
+KC1 C3A C9  C  0  1 N N N N N N -16.497 1.729  29.487 3.053  2.108  -0.339 C3A KC1 11 
+KC1 C3B C10 C  0  1 N N N N N N -22.391 0.185  28.520 -2.656 4.178  0.326  C3B KC1 12 
+KC1 C3C C11 C  0  1 N N N N N N -21.505 -5.089 31.440 -4.770 -1.515 0.080  C3C KC1 13 
+KC1 C3D C12 C  0  1 Y N N N N N -15.696 -3.453 32.373 0.927  -3.486 -0.241 C3D KC1 14 
+KC1 C4A C13 C  0  1 N N N N N N -17.734 0.900  29.442 1.682  2.088  -0.106 C4A KC1 15 
+KC1 C4B C14 C  0  1 N N N N N N -21.663 -0.889 29.233 -2.687 2.783  0.339  C4B KC1 16 
+KC1 C4C C15 C  0  1 N N N N N N -20.314 -4.191 31.282 -3.391 -1.580 0.039  C4C KC1 17 
+KC1 C4D C16 C  0  1 Y N N N N N -16.455 -2.541 31.656 0.844  -2.093 -0.207 C4D KC1 18 
+KC1 CAA C17 C  0  1 N N N N N N -14.132 1.494  30.507 4.819  0.266  -0.712 CAA KC1 19 
+KC1 CAB C18 C  0  1 N N N N N N -23.699 0.617  27.996 -3.754 5.179  0.442  CAB KC1 20 
+KC1 CAC C19 C  0  1 N N N N N N -21.751 -6.430 32.098 -5.721 -2.682 -0.022 CAC KC1 21 
+KC1 CAD C20 C  0  1 N N N N N N -14.330 -2.874 32.512 2.336  -3.880 -0.312 CAD KC1 22 
+KC1 CBA C21 C  0  1 N N N N N N -13.278 1.905  29.586 6.011  0.733  -0.378 CBA KC1 23 
+KC1 CBB C22 C  0  1 N N N N N N -24.519 -0.302 27.529 -5.050 5.111  0.245  CBB KC1 24 
+KC1 CBC C23 C  0  1 N N N N N N -21.573 -7.546 31.090 -6.061 -3.040 -1.462 CBC KC1 25 
+KC1 CBD C24 C  0  1 N N R N N N -14.291 -1.578 31.885 3.160  -2.594 -0.190 CBD KC1 26 
+KC1 CED C25 C  0  1 N N N N N N -12.237 0.457  34.313 6.144  -2.678 2.063  CED KC1 27 
+KC1 CGA C26 C  0  1 N N N N N N -11.982 2.405  30.058 7.306  0.189  -0.833 CGA KC1 28 
+KC1 CGD C27 C  0  1 N N N N N N -13.933 -0.602 32.960 3.934  -2.627 1.122  CGD KC1 29 
+KC1 CHA C28 C  0  1 N N N N N N -15.620 -1.360 31.341 2.152  -1.475 -0.247 CHA KC1 30 
+KC1 CHB C29 C  0  1 N N N N N N -18.899 1.445  28.739 0.845  3.206  0.082  CHB KC1 31 
+KC1 CHC C30 C  0  1 N N N N N N -22.512 -2.003 29.585 -3.810 1.924  0.408  CHC KC1 32 
+KC1 CHD C31 C  0  1 N N N N N N -19.169 -4.896 31.915 -2.594 -2.735 -0.088 CHD KC1 33 
+KC1 CMA C32 C  0  1 N N N N N N -16.359 3.083  28.858 3.912  3.337  -0.480 CMA KC1 34 
+KC1 CMB C33 C  0  1 N N N N N N -21.543 2.540  27.596 -0.741 5.921  0.223  CMB KC1 35 
+KC1 CMC C34 C  0  1 N N N N N N -23.994 -4.670 30.631 -6.517 0.339  0.293  CMC KC1 36 
+KC1 CMD C35 C  0  1 N N N N N N -16.448 -5.921 33.362 -0.779 -5.412 -0.229 CMD KC1 37 
+KC1 NA  N3  N  0  1 N N N N N N -17.586 -0.257 30.096 1.247  0.807  -0.047 NA  KC1 38 
+KC1 NC  N4  N  0  1 N N N N N N -20.583 -2.933 30.548 -2.882 -0.315 0.162  NC  KC1 39 
+KC1 O1A O1  O  0  1 N N N N N N -11.172 2.776  29.190 7.424  -0.774 -1.583 O1A KC1 40 
+KC1 O1D O2  O  0  1 N N N N N N -14.726 0.114  33.554 3.405  -2.638 2.203  O1D KC1 41 
+KC1 O2A O3  O  0  1 N N N N N N -11.707 2.449  31.296 8.332  0.845  -0.350 O2A KC1 42 
+KC1 O2D O4  O  0  1 N N N N N N -12.560 -0.527 33.340 5.262  -2.644 0.910  O2D KC1 43 
+KC1 OBD O5  O  0  1 N N N N N N -13.462 -3.577 33.129 2.846  -4.986 -0.420 OBD KC1 44 
+KC1 MG  MG1 MG 2  0 N N N N N N -18.940 -1.759 30.286 -0.825 0.275  0.358  MG  KC1 45 
+KC1 H1  H1  H  0  1 N N N N N N -13.820 1.553  31.539 4.841  -0.468 -1.293 H1  KC1 46 
+KC1 H2  H2  H  0  1 N N N N N N -23.978 1.660  27.995 -3.492 6.033  0.748  H2  KC1 47 
+KC1 H3  H3  H  0  1 N N N N N N -21.036 -6.567 32.922 -6.554 -2.476 0.461  H3  KC1 48 
+KC1 H4  H4  H  0  1 N N N N N N -22.777 -6.458 32.494 -5.319 -3.468 0.414  H4  KC1 49 
+KC1 H5  H5  H  0  1 N N N N N N -13.523 1.874  28.535 6.063  1.447  0.222  H5  KC1 50 
+KC1 H6  H6  H  0  1 N N N N N N -25.484 -0.016 27.138 -5.591 5.862  0.425  H6  KC1 51 
+KC1 H7  H7  H  0  1 N N N N N N -24.226 -1.341 27.537 -5.436 4.329  -0.113 H7  KC1 52 
+KC1 H8  H8  H  0  1 N N N N N N -21.754 -8.515 31.579 -6.676 -3.797 -1.474 H8  KC1 53 
+KC1 H9  H9  H  0  1 N N N N N N -22.288 -7.412 30.265 -5.246 -3.278 -1.941 H9  KC1 54 
+KC1 H10 H10 H  0  1 N N N N N N -20.547 -7.522 30.693 -6.481 -2.276 -1.898 H10 KC1 55 
+KC1 H11 H11 H  0  1 N N N N N N -13.536 -1.552 31.086 3.790  -2.506 -0.942 H11 KC1 56 
+KC1 H12 H12 H  0  1 N N N N N N -11.158 0.422  34.526 5.989  -1.892 2.611  H12 KC1 57 
+KC1 H13 H13 H  0  1 N N N N N N -12.503 1.453  33.929 7.068  -2.687 1.762  H13 KC1 58 
+KC1 H14 H14 H  0  1 N N N N N N -12.800 0.257  35.237 5.965  -3.478 2.583  H14 KC1 59 
+KC1 H15 H15 H  0  1 N N N N N N -18.863 2.369  28.180 1.312  4.019  0.206  H15 KC1 60 
+KC1 H16 H16 H  0  1 N N N N N N -23.559 -2.030 29.323 -4.601 2.368  0.670  H16 KC1 61 
+KC1 H17 H17 H  0  1 N N N N N N -19.291 -5.901 32.291 -3.046 -3.565 -0.143 H17 KC1 62 
+KC1 H18 H18 H  0  1 N N N N N N -17.310 3.365  28.382 3.385  4.078  -0.818 H18 KC1 63 
+KC1 H19 H19 H  0  1 N N N N N N -16.103 3.822  29.631 4.634  3.165  -1.105 H19 KC1 64 
+KC1 H20 H20 H  0  1 N N N N N N -15.563 3.055  28.099 4.285  3.575  0.384  H20 KC1 65 
+KC1 H21 H21 H  0  1 N N N N N N -21.364 2.423  26.517 -1.369 6.509  -0.227 H21 KC1 66 
+KC1 H22 H22 H  0  1 N N N N N N -22.568 2.904  27.760 0.100  5.942  -0.258 H22 KC1 67 
+KC1 H23 H23 H  0  1 N N N N N N -20.826 3.264  28.010 -0.600 6.238  1.130  H23 KC1 68 
+KC1 H24 H24 H  0  1 N N N N N N -24.180 -5.648 31.100 -7.096 -0.159 -0.306 H24 KC1 69 
+KC1 H25 H25 H  0  1 N N N N N N -24.620 -3.906 31.116 -6.535 1.273  0.032  H25 KC1 70 
+KC1 H26 H26 H  0  1 N N N N N N -24.244 -4.723 29.561 -6.847 0.254  1.202  H26 KC1 71 
+KC1 H27 H27 H  0  1 N N N N N N -16.117 -6.693 32.652 -0.090 -5.926 -0.683 H27 KC1 72 
+KC1 H28 H28 H  0  1 N N N N N N -15.708 -5.824 34.170 -1.623 -5.516 -0.699 H28 KC1 73 
+KC1 H29 H29 H  0  1 N N N N N N -17.420 -6.208 33.789 -0.874 -5.735 0.683  H29 KC1 74 
+KC1 H30 H30 H  0  1 N N N N N N -10.830 2.794  31.414 9.104  0.515  -0.626 H30 KC1 75 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+KC1 NB  C1B SING N N 1  N N 
+KC1 NB  C4B SING N N 2  N N 
+KC1 NB  MG  SING N N 3  Y N 
+KC1 ND  C1D SING Y N 4  N N 
+KC1 ND  C4D SING Y N 5  N N 
+KC1 ND  MG  SING N N 6  Y N 
+KC1 C1A C2A SING N N 7  N N 
+KC1 C1A CHA DOUB N Z 8  N N 
+KC1 C1A NA  SING N N 9  N N 
+KC1 C1B C2B SING N N 10 N N 
+KC1 C1B CHB DOUB N Z 11 N N 
+KC1 C1C C2C SING N N 12 N N 
+KC1 C1C CHC SING N N 13 N N 
+KC1 C1C NC  DOUB N N 14 N N 
+KC1 C1D C2D DOUB Y N 15 N N 
+KC1 C1D CHD SING N N 16 N N 
+KC1 C2A C3A DOUB N N 17 N N 
+KC1 C2A CAA SING N N 18 N N 
+KC1 C2B C3B DOUB N N 19 N N 
+KC1 C2B CMB SING N N 20 N N 
+KC1 C2C C3C DOUB N N 21 N N 
+KC1 C2C CMC SING N N 22 N N 
+KC1 C2D C3D SING Y N 23 N N 
+KC1 C2D CMD SING N N 24 N N 
+KC1 C3A C4A SING N N 25 N N 
+KC1 C3A CMA SING N N 26 N N 
+KC1 C3B C4B SING N N 27 N N 
+KC1 C3B CAB SING N N 28 N N 
+KC1 C3C C4C SING N N 29 N N 
+KC1 C3C CAC SING N N 30 N N 
+KC1 C3D C4D DOUB Y N 31 N N 
+KC1 C3D CAD SING N N 32 N N 
+KC1 C4A CHB SING N N 33 N N 
+KC1 C4A NA  DOUB N N 34 N N 
+KC1 C4B CHC DOUB N Z 35 N N 
+KC1 C4C CHD DOUB N Z 36 N N 
+KC1 C4C NC  SING N N 37 N N 
+KC1 C4D CHA SING N N 38 N N 
+KC1 CAA CBA DOUB N E 39 N N 
+KC1 CAB CBB DOUB N N 40 N N 
+KC1 CAC CBC SING N N 41 N N 
+KC1 CAD CBD SING N N 42 N N 
+KC1 CAD OBD DOUB N N 43 N N 
+KC1 CBA CGA SING N N 44 N N 
+KC1 CBD CGD SING N N 45 N N 
+KC1 CBD CHA SING N N 46 N N 
+KC1 CED O2D SING N N 47 N N 
+KC1 CGA O1A DOUB N N 48 N N 
+KC1 CGA O2A SING N N 49 N N 
+KC1 CGD O1D DOUB N N 50 N N 
+KC1 CGD O2D SING N N 51 N N 
+KC1 CAA H1  SING N N 52 N N 
+KC1 CAB H2  SING N N 53 N N 
+KC1 CAC H3  SING N N 54 N N 
+KC1 CAC H4  SING N N 55 N N 
+KC1 CBA H5  SING N N 56 N N 
+KC1 CBB H6  SING N N 57 N N 
+KC1 CBB H7  SING N N 58 N N 
+KC1 CBC H8  SING N N 59 N N 
+KC1 CBC H9  SING N N 60 N N 
+KC1 CBC H10 SING N N 61 N N 
+KC1 CBD H11 SING N N 62 N N 
+KC1 CED H12 SING N N 63 N N 
+KC1 CED H13 SING N N 64 N N 
+KC1 CED H14 SING N N 65 N N 
+KC1 CHB H15 SING N N 66 N N 
+KC1 CHC H16 SING N N 67 N N 
+KC1 CHD H17 SING N N 68 N N 
+KC1 CMA H18 SING N N 69 N N 
+KC1 CMA H19 SING N N 70 N N 
+KC1 CMA H20 SING N N 71 N N 
+KC1 CMB H21 SING N N 72 N N 
+KC1 CMB H22 SING N N 73 N N 
+KC1 CMB H23 SING N N 74 N N 
+KC1 CMC H24 SING N N 75 N N 
+KC1 CMC H25 SING N N 76 N N 
+KC1 CMC H26 SING N N 77 N N 
+KC1 CMD H27 SING N N 78 N N 
+KC1 CMD H28 SING N N 79 N N 
+KC1 CMD H29 SING N N 80 N N 
+KC1 O2A H30 SING N N 81 N N 
+KC1 NA  MG  SING N N 82 Y N 
+KC1 NC  MG  SING N N 83 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+KC1 SMILES           ACDLabs              12.01 'N16C=3C(=C(C1=CC=7C(=C(C(=Cc2n(c5c(c2C)C(C(C(=O)OC)C5=C4C(=C(C(C=3)=N4)C)\C=C\C(=O)O)=O)[Mg]6)N=7)CC)C)\C=C)C'                                                                                                                                                                                             
+KC1 InChI            InChI                1.03  'InChI=1S/C35H32N4O5.Mg/c1-8-19-15(3)22-12-24-17(5)21(10-11-28(40)41)32(38-24)30-31(35(43)44-7)34(42)29-18(6)25(39-33(29)30)14-27-20(9-2)16(4)23(37-27)13-26(19)36-22;/h8,10-14,31H,1,9H2,2-7H3,(H3,36,37,38,39,40,41,42);/q;+2/p-2/b11-10+,22-12-,23-13-,24-12-,25-14-,26-13-,27-14-,32-30-;/t31-;/m1./s1' 
+KC1 InChIKey         InChI                1.03  DGNIJJSSARBJSH-QIEHNWLWSA-L                                                                                                                                                                                                                                                                                 
+KC1 SMILES_CANONICAL CACTVS               3.385 'CCC\1=C(C)C/2=NC\1=C\c3n4[Mg][N@]/5\C(=C/C6=NC(=C\7[C@@H](C(=O)OC)C(=O)c(c3C)c4\7)/C(=C6C)/C=C/C(O)=O)C(=C(C=C)C/5=C/2)C'                                                                                                                                                                                  
+KC1 SMILES           CACTVS               3.385 'CCC1=C(C)C2=NC1=Cc3n4[Mg][N]5C(=CC6=NC(=C7[CH](C(=O)OC)C(=O)c(c3C)c47)C(=C6C)C=CC(O)=O)C(=C(C=C)C5=C2)C'                                                                                                                                                                                                   
+KC1 SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.6 'CCC\1=C(c2/cc\3/c(c(c4/n3[Mg]n5c(/cc1\n2)c(c6c5/c(c/7\nc(\c4)C(=C7/C=C/C(=O)O)C)/[C@H](C6=O)C(=O)OC)C)C)C=C)C'                                                                                                                                                                                             
+KC1 SMILES           'OpenEye OEToolkits' 2.0.6 'CCC1=C(c2cc3c(c(c4n3[Mg]n5c(cc1n2)c(c6c5c(c7nc(c4)C(=C7C=CC(=O)O)C)C(C6=O)C(=O)OC)C)C)C=C)C'                                                                                                                                                                                                               
+# 
+_pdbx_chem_comp_identifier.comp_id           KC1 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '(2E)-3-[(21R)-9-ethenyl-14-ethyl-21-(methoxycarbonyl)-4,8,13,18-tetramethyl-20-oxo-3,4-didehydrophorbin-3-yl-kappa~2~N~23~,N~25~]prop-2-enoato(2-)magnesium' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 KC1 MG 5 'square pyramid' 'square pyramidal' SPY FindGeo    9UH3 
+1 KC1 MG 5 square-pyramid   'square pyramidal' SQP MetalCoord 6A2W 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 KC1 MG '@SQP{Mg,N,N,N,N,O}' MetalCoord 6A2W 
+2 1 KC1 MG '@SQP{Mg,N,N,N,N,N}' MetalCoord 9YGV 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1  KC1 ALA None 'Metal coordination' 'Any position' MG O   ? ? 6L4U 'Amino-acid backbone'   
+2  KC1 ASN None 'Metal coordination' 'Any position' MG OD1 ? ? 9UH3 'Amino-acid side chain' 
+3  KC1 ASN None 'Metal coordination' 'Any position' MG ND2 ? ? 9KQB 'Amino-acid side chain' 
+4  KC1 ASP None 'Metal coordination' 'Any position' MG OD2 ? ? 9KQB 'Amino-acid side chain' 
+5  KC1 GLN None 'Metal coordination' 'Any position' MG OE1 ? ? 6A2W 'Amino-acid side chain' 
+6  KC1 GLU None 'Metal coordination' 'Any position' MG OE2 ? ? 9UH3 'Amino-acid side chain' 
+7  KC1 GLU None 'Metal coordination' 'Any position' MG O   ? ? 9UH3 'Amino-acid backbone'   
+8  KC1 GLU None 'Metal coordination' 'Any position' MG OE1 ? ? 9UOF 'Amino-acid side chain' 
+9  KC1 GLY None 'Metal coordination' 'Any position' MG O   ? ? 9UH3 'Amino-acid backbone'   
+10 KC1 HIS None 'Metal coordination' 'Any position' MG NE2 ? ? 9UH3 'Amino-acid side chain' 
+11 KC1 ILE None 'Metal coordination' 'Any position' MG O   ? ? 6L4U 'Amino-acid backbone'   
+12 KC1 LEU None 'Metal coordination' 'Any position' MG O   ? ? 9KQB 'Amino-acid backbone'   
+13 KC1 PRO None 'Metal coordination' 'Any position' MG O   ? ? 6L4U 'Amino-acid backbone'   
+14 KC1 SER None 'Metal coordination' 'Any position' MG O   ? ? 6L4U 'Amino-acid backbone'   
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+KC1 'Create component'   2018-10-17 PDBJ MC ?                                                                                                                               
+KC1 'Modify name'        2018-10-19 PDBJ MC ?                                                                                                                               
+KC1 'Initial release'    2019-02-06 RCSB ?  ?                                                                                                                               
+KC1 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

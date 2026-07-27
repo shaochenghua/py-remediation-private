@@ -1,0 +1,114 @@
+data_ZN5
+# 
+_chem_comp.id                                    ZN5 
+_chem_comp.name                                  'Dimethyltin dibromide' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C2 H6 Br2 Sn' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2016-12-16 
+_chem_comp.pdbx_modified_date                    2026-07-12 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        308.587 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZN5 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5U79 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZN5 C1  C1  C  -1 1 N Y N N N N -0.751 -16.279 32.204 -0.512 1.493  -1.736 C1  ZN5 1  
+ZN5 SN1 SN1 SN ?  0 N N N N N N -0.392 -17.343 30.384 -0.151 0.265  -0.021 SN1 ZN5 2  
+ZN5 C2  C2  C  -1 1 N Y N N N N 1.288  -18.626 30.703 -0.083 1.491  1.732  C2  ZN5 3  
+ZN5 BR1 BR1 BR -1 0 N Y N N N N -2.421 -17.946 30.027 -1.999 -1.419 0.207  BR1 ZN5 4  
+ZN5 BR2 BR2 BR -1 0 N Y N N N N 0.188  -16.669 28.923 2.039  -0.929 -0.293 BR2 ZN5 5  
+ZN5 H1  H1  H  0  1 N N N N N N -1.612 -15.608 32.073 -1.443 1.586  -1.867 H1  ZN5 6  
+ZN5 H2  H2  H  0  1 N N N N N N -0.964 -16.995 33.011 -0.126 1.089  -2.499 H2  ZN5 7  
+ZN5 H3  H3  H  0  1 N N N N N N 0.139  -15.687 32.464 -0.126 2.344  -1.601 H3  ZN5 8  
+ZN5 H4  H4  H  0  1 N N N N N N 1.500  -19.190 29.782 -0.964 1.687  2.013  H4  ZN5 9  
+ZN5 H5  H5  H  0  1 N N N N N N 2.166  -18.020 30.972 0.372  2.295  1.536  H5  ZN5 10 
+ZN5 H6  H6  H  0  1 N N N N N N 1.063  -19.328 31.519 0.372  1.030  2.420  H6  ZN5 11 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+ZN5 C1  SN1 SING N N 1  Y N 
+ZN5 C1  H1  SING N N 2  N N 
+ZN5 C1  H2  SING N N 3  N N 
+ZN5 C1  H3  SING N N 4  N N 
+ZN5 SN1 C2  SING N N 5  Y N 
+ZN5 SN1 BR1 SING N N 6  Y N 
+ZN5 SN1 BR2 SING N N 7  Y N 
+ZN5 C2  H4  SING N N 8  N N 
+ZN5 C2  H5  SING N N 9  N N 
+ZN5 C2  H6  SING N N 10 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZN5 InChI            InChI                1.03  InChI=1S/2CH3.2BrH.Sn/h2*1H3;2*1H;/q;;;;+2/p-2 
+ZN5 InChIKey         InChI                1.03  DOHQOGRRQASQAR-UHFFFAOYSA-L                    
+ZN5 SMILES_CANONICAL CACTVS               3.385 'C[Sn](C)(Br)Br'                               
+ZN5 SMILES           CACTVS               3.385 'C[Sn](C)(Br)Br'                               
+ZN5 SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.6 'C[Sn](C)(Br)Br'                               
+ZN5 SMILES           'OpenEye OEToolkits' 1.7.6 'C[Sn](C)(Br)Br'                               
+# 
+_pdbx_chem_comp_identifier.comp_id           ZN5 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   1.7.6 
+_pdbx_chem_comp_identifier.identifier        'bis(bromanyl)-dimethyl-stannane' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZN5 'Create component'   2016-12-16 RCSB MZ 'definition was built by manually manipulating TBY since OpenEye does not seem to support Sn' 
+ZN5 'Other modification' 2017-01-03 RCSB MZ 'chloride ligand changed to bromide per experimental method description inthe manuscript'     
+ZN5 'Initial release'    2017-01-11 RCSB ?  ?                                                                                             
+ZN5 'Other modification' 2026-07-12 RCSB CS 'metallic remediation: update ideal coordinates if applicable'                                
+# 

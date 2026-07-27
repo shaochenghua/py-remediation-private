@@ -1,0 +1,346 @@
+data_UFU
+# 
+_chem_comp.id                                    UFU 
+_chem_comp.name                                  'cobalt Streptavidin' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C41 H50 Co N6 O5 S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-09-05 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        797.871 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8QEX 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+UFU C1  C1  C  0  1 N N N N N N 3.366  23.097 31.926 10.172 -1.520 -1.608 C1  UFU 1   
+UFU C2  C2  C  0  1 N N N N N N 5.304  22.100 34.491 9.471  -3.448 1.104  C2  UFU 2   
+UFU C3  C3  C  0  1 N N R N N N 4.300  21.505 33.401 9.062  -3.130 -0.334 C3  UFU 3   
+UFU C4  C4  C  0  1 N N S N N N 2.805  21.974 33.886 8.220  -1.826 -0.355 C4  UFU 4   
+UFU C5  C5  C  0  1 N N S N N N 2.861  22.331 35.412 7.945  -1.397 1.132  C5  UFU 5   
+UFU C6  C6  C  0  1 N N N N N N 1.755  23.322 35.851 7.573  0.057  1.460  C6  UFU 6   
+UFU C7  C7  C  0  1 N N N N N N 1.664  23.425 37.376 6.140  0.515  1.146  C7  UFU 7   
+UFU C8  C8  C  0  1 N N N N N N 0.712  24.553 37.789 5.969  1.450  -0.071 C8  UFU 8   
+UFU C9  C9  C  0  1 N N N N N N 0.622  24.669 39.311 4.578  1.528  -0.719 C9  UFU 9   
+UFU C10 C10 C  0  1 N N N N N N 0.088  23.387 39.937 3.805  2.780  -0.366 C10 UFU 10  
+UFU C11 C11 C  0  1 N N N N N N 0.118  21.889 41.900 3.388  5.180  -0.970 C11 UFU 11  
+UFU C12 C12 C  0  1 N N N N N N 1.267  20.922 42.195 2.413  5.428  -2.103 C12 UFU 12  
+UFU N1  N1  N  0  1 N N N N N N 4.444  22.161 32.131 10.185 -2.796 -1.182 N1  UFU 13  
+UFU O1  O1  O  0  1 N N N N N N 3.391  23.956 31.002 11.033 -0.978 -2.316 O1  UFU 14  
+UFU S1  S1  S  0  1 N N N N N N 4.495  23.119 35.452 9.480  -1.887 1.976  S1  UFU 15  
+UFU N2  N2  N  0  1 N N N N N N 2.394  22.935 32.940 9.056  -0.936 -1.133 N2  UFU 16  
+UFU O2  O2  O  0  1 N N N N N N -0.715 22.682 39.344 2.974  2.762  0.555  O2  UFU 17  
+UFU N3  N3  N  0  1 N N N N N N 0.554  23.078 41.185 4.058  3.888  -1.088 N3  UFU 18  
+UFU O3  O3  O  0  1 N N N N N N -0.027 18.777 40.978 2.125  3.147  -3.744 O3  UFU 19  
+UFU N4  N4  N  0  1 N N N N N N 0.800  19.724 42.888 1.318  4.464  -2.103 N4  UFU 20  
+UFU O4  O4  O  -1 1 N N N N N N -1.023 11.862 46.660 -3.043 -2.238 0.670  O4  UFU 21  
+UFU N5  N5  N  0  1 N N N N N N -1.337 14.421 45.604 -2.686 -0.615 -1.700 N5  UFU 22  
+UFU O5  O5  O  -1 1 N N N N N N 0.730  11.319 44.789 -4.177 0.191  1.759  O5  UFU 23  
+UFU N6  N6  N  0  1 N N N N N N 0.416  13.926 43.783 -2.806 1.366  -0.505 N6  UFU 24  
+UFU C13 C13 C  0  1 N N N N N N 0.172  18.714 42.186 1.283  3.349  -2.860 C13 UFU 25  
+UFU C14 C14 C  0  1 Y N N N N N -0.260 17.551 43.038 0.230  2.297  -2.566 C14 UFU 26  
+UFU C15 C15 C  0  1 Y N N N N N 0.321  16.283 42.923 -0.777 2.439  -1.609 C15 UFU 27  
+UFU C16 C16 C  0  1 Y N N N N N -1.388 17.718 43.849 0.292  1.094  -3.273 C16 UFU 28  
+UFU C17 C17 C  0  1 Y N N N N N -0.130 15.228 43.729 -1.757 1.445  -1.444 C17 UFU 29  
+UFU C18 C18 C  0  1 Y N N N N N -1.784 16.709 44.712 -0.624 0.082  -3.065 C18 UFU 30  
+UFU C19 C19 C  0  1 Y N N N N N -1.153 15.460 44.672 -1.634 0.234  -2.114 C19 UFU 31  
+UFU C20 C20 C  0  1 N N N N N N -2.110 14.555 46.647 -2.548 -1.858 -1.603 C20 UFU 32  
+UFU C21 C21 C  0  1 N N N N N N 1.182  13.435 42.840 -2.891 1.917  0.619  C21 UFU 33  
+UFU C22 C22 C  0  1 Y N N N N N 1.561  12.075 42.672 -4.168 2.328  1.141  C22 UFU 34  
+UFU C23 C23 C  0  1 Y N N N N N 2.259  11.750 41.476 -4.836 3.489  0.749  C23 UFU 35  
+UFU C24 C24 C  0  1 Y N N N N N 1.372  11.074 43.696 -4.874 1.263  1.685  C24 UFU 36  
+UFU C25 C25 C  0  1 Y N N N N N 2.842  10.522 41.318 -6.096 3.711  1.251  C25 UFU 37  
+UFU C26 C26 C  0  1 Y N N N N N 1.901  9.743  43.463 -6.195 1.420  2.170  C26 UFU 38  
+UFU C27 C27 C  0  1 Y N N N N N 2.679  9.551  42.333 -6.755 2.686  1.909  C27 UFU 39  
+UFU C28 C28 C  0  1 Y N N N N N -2.436 13.561 47.605 -3.650 -2.747 -1.349 C28 UFU 40  
+UFU C29 C29 C  0  1 Y N N N N N -3.360 13.925 48.622 -4.268 -3.542 -2.315 C29 UFU 41  
+UFU C30 C30 C  0  1 Y N N N N N -1.868 12.235 47.568 -3.704 -3.089 -0.011 C30 UFU 42  
+UFU C31 C31 C  0  1 Y N N N N N -3.729 13.023 49.586 -5.171 -4.487 -1.886 C31 UFU 43  
+UFU C32 C32 C  0  1 Y N N N N N -2.273 11.292 48.593 -4.671 -3.988 0.494  C32 UFU 44  
+UFU C33 C33 C  0  1 Y N N N N N -3.174 11.724 49.553 -5.343 -4.699 -0.523 C33 UFU 45  
+UFU C36 C34 C  0  1 N N N N N N -1.702 9.859  48.610 -4.928 -4.367 1.988  C36 UFU 46  
+UFU C37 C35 C  0  1 N N N N N N -2.274 9.054  47.417 -6.450 -4.556 2.338  C37 UFU 47  
+UFU C38 C36 C  0  1 N N N N N N -0.159 9.912  48.537 -4.181 -5.699 2.311  C38 UFU 48  
+UFU C39 C37 C  0  1 N N N N N N -2.075 9.101  49.901 -4.378 -3.304 3.003  C39 UFU 49  
+UFU C40 C38 C  0  1 N N N N N N 1.408  8.550  44.308 -6.994 0.309  2.917  C40 UFU 50  
+UFU C41 C39 C  0  1 N N N N N N 1.643  8.836  45.813 -8.417 0.743  3.462  C41 UFU 51  
+UFU C42 C40 C  0  1 N N N N N N -0.094 8.294  44.033 -6.223 -0.156 4.197  C42 UFU 52  
+UFU C43 C41 C  0  1 N N N N N N 2.169  7.251  43.974 -7.265 -0.867 1.943  C43 UFU 53  
+UFU CO1 CO1 CO ?  0 N N N N N N -0.263 12.890 45.240 -3.335 -0.374 0.070  CO1 UFU 54  
+UFU H1  H1  H  0  1 N N N N N N 5.723  21.280 35.093 10.370 -3.863 1.124  H1  UFU 55  
+UFU H2  H2  H  0  1 N N N N N N 6.120  22.638 33.986 8.824  -4.073 1.517  H2  UFU 56  
+UFU H3  H3  H  0  1 N N N N N N 4.368  20.408 33.348 8.553  -3.880 -0.724 H3  UFU 57  
+UFU H4  H4  H  0  1 N N N N N N 2.162  21.086 33.791 7.367  -1.977 -0.828 H4  UFU 58  
+UFU H5  H5  H  0  1 N N N N N N 2.886  21.430 36.043 7.211  -1.979 1.483  H5  UFU 59  
+UFU H6  H6  H  0  1 N N N N N N 1.982  24.316 35.439 8.201  0.645  0.988  H6  UFU 60  
+UFU H7  H7  H  0  1 N N N N N N 0.788  22.975 35.458 7.725  0.194  2.418  H7  UFU 61  
+UFU H8  H8  H  0  1 N N N N N N 1.291  22.472 37.780 5.785  0.978  1.935  H8  UFU 62  
+UFU H9  H9  H  0  1 N N N N N N 2.665  23.630 37.784 5.574  -0.278 1.012  H9  UFU 63  
+UFU H10 H10 H  0  1 N N N N N N 1.082  25.504 37.378 6.609  1.173  -0.763 H10 UFU 64  
+UFU H11 H11 H  0  1 N N N N N N -0.289 24.344 37.385 6.233  2.354  0.209  H11 UFU 65  
+UFU H12 H12 H  0  1 N N N N N N 1.625  24.873 39.714 4.049  0.746  -0.451 H12 UFU 66  
+UFU H13 H13 H  0  1 N N N N N N -0.052 25.500 39.567 4.685  1.489  -1.694 H13 UFU 67  
+UFU H14 H14 H  0  1 N N N N N N -0.335 22.198 42.853 4.064  5.888  -0.970 H14 UFU 68  
+UFU H15 H15 H  0  1 N N N N N N -0.633 21.367 41.289 2.909  5.226  -0.118 H15 UFU 69  
+UFU H16 H16 H  0  1 N N N N N N 1.736  20.625 41.245 2.890  5.390  -2.956 H16 UFU 70  
+UFU H17 H17 H  0  1 N N N N N N 2.009  21.432 42.826 2.039  6.328  -2.011 H17 UFU 71  
+UFU H18 H18 H  0  1 N N N N N N 5.186  21.993 31.482 10.811 -3.347 -1.403 H18 UFU 72  
+UFU H19 H19 H  0  1 N N N N N N 1.529  23.436 32.981 8.871  -0.109 -1.299 H19 UFU 73  
+UFU H20 H20 H  0  1 N N N N N N 1.216  23.689 41.620 4.694  3.845  -1.690 H20 UFU 74  
+UFU H21 H21 H  0  1 N N N N N N 0.936  19.635 43.875 0.665  4.689  -1.589 H21 UFU 75  
+UFU H22 H22 H  0  1 N N N N N N 1.117  16.117 42.213 -0.870 3.236  -1.126 H22 UFU 76  
+UFU H23 H23 H  0  1 N N N N N N -1.952 18.638 43.802 0.969  0.962  -3.912 H23 UFU 77  
+UFU H24 H24 H  0  1 N N N N N N -2.582 16.887 45.418 -0.562 -0.729 -3.556 H24 UFU 78  
+UFU H25 H25 H  0  1 N N N N N N -2.550 15.530 46.797 -1.687 -2.237 -1.684 H25 UFU 79  
+UFU H26 H26 H  0  1 N N N N N N 1.566  14.137 42.114 -2.114 2.066  1.130  H26 UFU 80  
+UFU H27 H27 H  0  1 N N N N N N 2.330  12.481 40.684 -4.350 4.197  0.362  H27 UFU 81  
+UFU H28 H28 H  0  1 N N N N N N 3.418  10.298 40.432 -6.525 4.542  1.112  H28 UFU 82  
+UFU H29 H29 H  0  1 N N N N N N 3.190  8.606  42.221 -7.633 2.855  2.201  H29 UFU 83  
+UFU H30 H30 H  0  1 N N N N N N -3.775 14.922 48.635 -4.142 -3.370 -3.232 H30 UFU 84  
+UFU H31 H31 H  0  1 N N N N N N -4.432 13.300 50.358 -5.668 -4.990 -2.513 H31 UFU 85  
+UFU H32 H32 H  0  1 N N N N N N -3.470 11.026 50.322 -5.960 -5.362 -0.263 H32 UFU 86  
+UFU H33 H33 H  0  1 N N N N N N -3.372 9.027  47.485 -6.569 -4.652 3.300  H33 UFU 87  
+UFU H34 H34 H  0  1 N N N N N N -1.977 9.536  46.474 -6.795 -5.355 1.903  H34 UFU 88  
+UFU H35 H35 H  0  1 N N N N N N -1.879 8.028  47.445 -6.953 -3.791 2.028  H35 UFU 89  
+UFU H36 H36 H  0  1 N N N N N N 0.229  10.487 49.391 -3.233 -5.599 2.113  H36 UFU 90  
+UFU H37 H37 H  0  1 N N N N N N 0.245  8.889  48.569 -4.542 -6.419 1.765  H37 UFU 91  
+UFU H38 H38 H  0  1 N N N N N N 0.147  10.398 47.599 -4.289 -5.929 3.253  H38 UFU 92  
+UFU H39 H39 H  0  1 N N N N N N -1.684 9.646  50.773 -4.643 -3.530 3.914  H39 UFU 93  
+UFU H40 H40 H  0  1 N N N N N N -3.170 9.025  49.978 -4.724 -2.429 2.775  H40 UFU 94  
+UFU H41 H41 H  0  1 N N N N N N -1.638 8.092  49.873 -3.406 -3.278 2.962  H41 UFU 95  
+UFU H42 H42 H  0  1 N N N N N N 1.289  7.982  46.409 -8.836 0.004  3.942  H42 UFU 96  
+UFU H43 H43 H  0  1 N N N N N N 2.717  8.989  45.994 -8.993 1.001  2.720  H43 UFU 97  
+UFU H44 H44 H  0  1 N N N N N N 1.089  9.741  46.105 -8.324 1.501  4.067  H44 UFU 98  
+UFU H45 H45 H  0  1 N N N N N N -0.438 7.443  44.639 -6.098 0.600  4.799  H45 UFU 99  
+UFU H46 H46 H  0  1 N N N N N N -0.673 9.191  44.299 -5.354 -0.503 3.949  H46 UFU 100 
+UFU H47 H47 H  0  1 N N N N N N -0.238 8.067  42.966 -6.722 -0.855 4.657  H47 UFU 101 
+UFU H48 H48 H  0  1 N N N N N N 1.786  6.430  44.598 -7.765 -1.572 2.394  H48 UFU 102 
+UFU H49 H49 H  0  1 N N N N N N 2.023  7.003  42.912 -6.421 -1.231 1.628  H49 UFU 103 
+UFU H50 H50 H  0  1 N N N N N N 3.241  7.393  44.173 -7.776 -0.550 1.178  H50 UFU 104 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+UFU O1  C1  DOUB N N 1   N N 
+UFU C1  N1  SING N N 2   N N 
+UFU C1  N2  SING N N 3   N N 
+UFU N1  C3  SING N N 4   N N 
+UFU N2  C4  SING N N 5   N N 
+UFU C3  C4  SING N N 6   N N 
+UFU C3  C2  SING N N 7   N N 
+UFU C4  C5  SING N N 8   N N 
+UFU C2  S1  SING N N 9   N N 
+UFU C5  S1  SING N N 10  N N 
+UFU C5  C6  SING N N 11  N N 
+UFU C6  C7  SING N N 12  N N 
+UFU C7  C8  SING N N 13  N N 
+UFU C8  C9  SING N N 14  N N 
+UFU C9  C10 SING N N 15  N N 
+UFU O2  C10 DOUB N N 16  N N 
+UFU C10 N3  SING N N 17  N N 
+UFU O3  C13 DOUB N N 18  N N 
+UFU N3  C11 SING N N 19  N N 
+UFU C25 C23 DOUB Y N 20  N N 
+UFU C25 C27 SING Y N 21  N N 
+UFU C23 C22 SING Y N 22  N N 
+UFU C11 C12 SING N N 23  N N 
+UFU C13 N4  SING N N 24  N N 
+UFU C13 C14 SING N N 25  N N 
+UFU C12 N4  SING N N 26  N N 
+UFU C27 C26 DOUB Y N 27  N N 
+UFU C22 C21 SING N N 28  N N 
+UFU C22 C24 DOUB Y N 29  N N 
+UFU C21 N6  DOUB N N 30  N N 
+UFU C15 C14 DOUB Y N 31  N N 
+UFU C15 C17 SING Y N 32  N N 
+UFU C14 C16 SING Y N 33  N N 
+UFU C26 C24 SING Y N 34  N N 
+UFU C26 C40 SING N N 35  N N 
+UFU C24 O5  SING N N 36  N N 
+UFU C17 N6  SING N N 37  N N 
+UFU C17 C19 DOUB Y N 38  N N 
+UFU N6  CO1 SING N N 39  Y N 
+UFU C16 C18 DOUB Y N 40  N N 
+UFU C43 C40 SING N N 41  N N 
+UFU C42 C40 SING N N 42  N N 
+UFU C40 C41 SING N N 43  N N 
+UFU C19 C18 SING Y N 44  N N 
+UFU C19 N5  SING N N 45  N N 
+UFU O5  CO1 SING N N 46  Y N 
+UFU CO1 N5  SING N N 47  Y N 
+UFU CO1 O4  SING N N 48  Y N 
+UFU N5  C20 DOUB N N 49  N N 
+UFU C20 C28 SING N N 50  N N 
+UFU O4  C30 SING N N 51  N N 
+UFU C37 C36 SING N N 52  N N 
+UFU C30 C28 DOUB Y N 53  N N 
+UFU C30 C32 SING Y N 54  N N 
+UFU C28 C29 SING Y N 55  N N 
+UFU C38 C36 SING N N 56  N N 
+UFU C32 C36 SING N N 57  N N 
+UFU C32 C33 DOUB Y N 58  N N 
+UFU C36 C39 SING N N 59  N N 
+UFU C29 C31 DOUB Y N 60  N N 
+UFU C33 C31 SING Y N 61  N N 
+UFU C2  H1  SING N N 62  N N 
+UFU C2  H2  SING N N 63  N N 
+UFU C3  H3  SING N N 64  N N 
+UFU C4  H4  SING N N 65  N N 
+UFU C5  H5  SING N N 66  N N 
+UFU C6  H6  SING N N 67  N N 
+UFU C6  H7  SING N N 68  N N 
+UFU C7  H8  SING N N 69  N N 
+UFU C7  H9  SING N N 70  N N 
+UFU C8  H10 SING N N 71  N N 
+UFU C8  H11 SING N N 72  N N 
+UFU C9  H12 SING N N 73  N N 
+UFU C9  H13 SING N N 74  N N 
+UFU C11 H14 SING N N 75  N N 
+UFU C11 H15 SING N N 76  N N 
+UFU C12 H16 SING N N 77  N N 
+UFU C12 H17 SING N N 78  N N 
+UFU N1  H18 SING N N 79  N N 
+UFU N2  H19 SING N N 80  N N 
+UFU N3  H20 SING N N 81  N N 
+UFU N4  H21 SING N N 82  N N 
+UFU C15 H22 SING N N 83  N N 
+UFU C16 H23 SING N N 84  N N 
+UFU C18 H24 SING N N 85  N N 
+UFU C20 H25 SING N N 86  N N 
+UFU C21 H26 SING N N 87  N N 
+UFU C23 H27 SING N N 88  N N 
+UFU C25 H28 SING N N 89  N N 
+UFU C27 H29 SING N N 90  N N 
+UFU C29 H30 SING N N 91  N N 
+UFU C31 H31 SING N N 92  N N 
+UFU C33 H32 SING N N 93  N N 
+UFU C37 H33 SING N N 94  N N 
+UFU C37 H34 SING N N 95  N N 
+UFU C37 H35 SING N N 96  N N 
+UFU C38 H36 SING N N 97  N N 
+UFU C38 H37 SING N N 98  N N 
+UFU C38 H38 SING N N 99  N N 
+UFU C39 H39 SING N N 100 N N 
+UFU C39 H40 SING N N 101 N N 
+UFU C39 H41 SING N N 102 N N 
+UFU C41 H42 SING N N 103 N N 
+UFU C41 H43 SING N N 104 N N 
+UFU C41 H44 SING N N 105 N N 
+UFU C42 H45 SING N N 106 N N 
+UFU C42 H46 SING N N 107 N N 
+UFU C42 H47 SING N N 108 N N 
+UFU C43 H48 SING N N 109 N N 
+UFU C43 H49 SING N N 110 N N 
+UFU C43 H50 SING N N 111 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+UFU SMILES           ACDLabs              14.52   'O=C1NC2C(CCCCC(=O)NCCNC(=O)c3ccc4N5=Cc6cccc(c6O[Co]55Oc6c(cccc6C=N5c4c3)C(C)(C)C)C(C)(C)C)SCC2N1'                                                                                                                                                                                                                                           
+UFU InChI            InChI                1.06    'InChI=1S/C41H52N6O5S.Co/c1-40(2,3)28-13-9-11-26(36(28)49)22-44-30-18-17-25(21-31(30)45-23-27-12-10-14-29(37(27)50)41(4,5)6)38(51)43-20-19-42-34(48)16-8-7-15-33-35-32(24-53-33)46-39(52)47-35;/h9-14,17-18,21-23,32-33,35,49-50H,7-8,15-16,19-20,24H2,1-6H3,(H,42,48)(H,43,51)(H2,46,47,52);/q;+2/p-2/b44-22+,45-23+;/t32-,33-,35-;/m0./s1' 
+UFU InChIKey         InChI                1.06    KPYLJUCKLKOFGZ-NUQQRJLFSA-L                                                                                                                                                                                                                                                                                                                  
+UFU SMILES_CANONICAL CACTVS               3.385   'CC(C)(C)c1cccc2C=Nc3ccc(cc3N=Cc4cccc(c4O[Co]Oc12)C(C)(C)C)C(=O)NCCNC(=O)CCCC[C@@H]5SC[C@@H]6NC(=O)N[C@H]56'                                                                                                                                                                                                                                 
+UFU SMILES           CACTVS               3.385   'CC(C)(C)c1cccc2C=Nc3ccc(cc3N=Cc4cccc(c4O[Co]Oc12)C(C)(C)C)C(=O)NCCNC(=O)CCCC[CH]5SC[CH]6NC(=O)N[CH]56'                                                                                                                                                                                                                                      
+UFU SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC(C)(C)c1cccc2c1O[Co]34[N](=C2)c5ccc(cc5[N]3=Cc6cccc(c6O4)C(C)(C)C)C(=O)NCCNC(=O)CCCC[C@H]7[C@@H]8[C@H](CS7)NC(=O)N8'                                                                                                                                                                                                                      
+UFU SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC(C)(C)c1cccc2c1O[Co]34[N](=C2)c5ccc(cc5[N]3=Cc6cccc(c6O4)C(C)(C)C)C(=O)NCCNC(=O)CCCCC7C8C(CS7)NC(=O)N8'                                                                                                                                                                                                                                   
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+UFU 'SYSTEMATIC NAME' ACDLabs              14.52   "(SP-4-4)-[2,2'-({4-[(2-{5-[(3aS,4S,6aR)-2-oxohexahydro-1H-thieno[3,4-d]imidazol-4-yl]pentanamido}ethyl)carbamoyl]-1,2-phenylene}bis[(azanylylidene-kappaN)methanylylidene])bis(6-tert-butylphenolato-kappaO)]cobalt"                                                                                                                           
+UFU 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 '~{N}-[2-[5-[(3~{a}~{S},4~{S},6~{a}~{R})-2-oxidanylidene-1,3,3~{a},4,6,6~{a}-hexahydrothieno[3,4-d]imidazol-4-yl]pentanoylamino]ethyl]-4,23-di~{tert}-butyl-2,25-dioxa-10$l^{4},17$l^{4}-diaza-1$l^{4}-cobaltahexacyclo[15.8.0.0^{1,10}.0^{3,8}.0^{11,16}.0^{19,24}]pentacosa-3(8),4,6,9,11(16),12,14,17,19(24),20,22-undecaene-13-carboxamide' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   UFU 
+_pdbx_chem_comp_atom_coordination.atom_id                   CO1 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       square-pyramid 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SQP 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   8QEX 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   UFU 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   CO1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Co,N,N,O,O,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8QEX 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            UFU 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               CO1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8QEX 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+UFU 'Create component'   2023-09-05 PDBE SUE ?                                                                                                                               
+UFU 'Initial release'    2024-07-31 RCSB ?   ?                                                                                                                               
+UFU 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+UFU 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

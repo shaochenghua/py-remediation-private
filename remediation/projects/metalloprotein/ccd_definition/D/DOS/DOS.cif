@@ -1,0 +1,232 @@
+data_DOS
+# 
+_chem_comp.id                                    DOS 
+_chem_comp.name                                  
+;DELTA-BIS(2,2'-BIPYRIDINE)IMIDAZOLE OSMIUM (II)
+;
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C23 H19 N6 Os' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2001-10-03 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        569.667 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     DOS 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1JZJ 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+DOS OS  OS  OS ?  0 N N N N N N 22.758 2.062  48.710 -0.281 -0.187 0.248  OS  DOS 1  
+DOS N2  N2  N  0  1 Y N N N N N 24.250 2.923  47.553 -0.230 -0.512 2.516  N2  DOS 2  
+DOS C3  C3  C  0  1 Y N N N N N 24.044 3.787  46.522 -1.211 -1.071 3.229  C3  DOS 3  
+DOS C4  C4  C  0  1 Y N N N N N 25.096 4.282  45.756 -2.136 -0.342 3.943  C4  DOS 4  
+DOS C5  C5  C  0  1 Y N N N N N 26.383 3.873  46.067 -2.011 1.026  3.968  C5  DOS 5  
+DOS C6  C6  C  0  1 Y N N N N N 26.602 3.006  47.106 -0.980 1.617  3.269  C6  DOS 6  
+DOS C7  C7  C  0  1 Y N N N N N 25.519 2.524  47.857 -0.113 0.812  2.551  C7  DOS 7  
+DOS C8  C8  C  0  1 Y N N N N N 25.630 1.597  48.982 1.032  1.367  1.800  C8  DOS 8  
+DOS C9  C9  C  0  1 Y N N N N N 26.854 1.075  49.440 2.341  1.036  2.105  C9  DOS 9  
+DOS CG  CG  C  0  1 Y N N N N N 22.591 3.475  51.561 -2.593 -2.176 0.216  CG  DOS 10 
+DOS C10 C10 C  0  1 Y N N N N N 26.861 0.206  50.500 3.349  1.521  1.296  C10 DOS 11 
+DOS C11 C11 C  0  1 Y N N N N N 25.666 -0.146 51.107 3.015  2.155  0.125  C11 DOS 12 
+DOS C12 C12 C  0  1 Y N N N N N 24.476 0.390  50.630 1.679  2.323  -0.163 C12 DOS 13 
+DOS N13 N13 N  0  1 Y N N N N N 24.458 1.251  49.575 0.705  1.828  0.601  N13 DOS 14 
+DOS N26 N26 N  0  1 Y N N N N N 22.429 0.446  47.469 1.183  -1.611 -0.680 N26 DOS 15 
+DOS C27 C27 C  0  1 Y N N N N N 23.005 0.262  46.263 2.408  -1.975 -0.294 C27 DOS 16 
+DOS C28 C28 C  0  1 Y N N N N N 22.770 -0.869 45.483 3.555  -1.551 -0.925 C28 DOS 17 
+DOS C29 C29 C  0  1 Y N N N N N 21.909 -1.835 45.982 3.432  -0.726 -2.017 C29 DOS 18 
+DOS C30 C30 C  0  1 Y N N N N N 21.317 -1.656 47.209 2.172  -0.351 -2.436 C30 DOS 19 
+DOS C31 C31 C  0  1 Y N N N N N 21.583 -0.498 47.961 1.075  -0.794 -1.720 C31 DOS 20 
+DOS C32 C32 C  0  1 Y N N N N N 21.008 -0.200 49.270 -0.313 -0.475 -2.116 C32 DOS 21 
+DOS C33 C33 C  0  1 Y N N N N N 20.115 -1.064 49.923 -1.109 -1.351 -2.833 C33 DOS 22 
+DOS C34 C34 C  0  1 Y N N N N N 19.614 -0.725 51.143 -2.382 -0.949 -3.188 C34 DOS 23 
+DOS C35 C35 C  0  1 Y N N N N N 19.994 0.473  51.725 -2.807 0.312  -2.844 C35 DOS 24 
+DOS C36 C36 C  0  1 Y N N N N N 20.883 1.302  51.048 -1.934 1.130  -2.164 C36 DOS 25 
+DOS N37 N37 N  0  1 Y N N N N N 21.390 0.963  49.825 -0.715 0.743  -1.792 N37 DOS 26 
+DOS ND1 ND1 N  -1 1 Y N N N N N 23.036 3.464  50.255 -2.286 -0.848 0.364  ND1 DOS 27 
+DOS CD2 CD2 C  0  1 Y N N N N N 22.810 4.582  52.303 -3.904 -2.354 0.412  CD2 DOS 28 
+DOS CE1 CE1 C  0  1 Y N N N N N 23.563 4.678  50.257 -3.463 -0.249 0.652  CE1 DOS 29 
+DOS NE2 NE2 N  0  1 Y N N N N N 23.468 5.360  51.384 -4.475 -1.144 0.690  NE2 DOS 30 
+DOS H3  H3  H  0  1 N N N N N N 23.036 4.098  46.291 -1.305 -2.010 3.195  H3  DOS 31 
+DOS H4  H4  H  0  1 N N N N N N 24.914 4.967  44.941 -2.832 -0.773 4.412  H4  DOS 32 
+DOS H5  H5  H  0  1 N N N N N N 27.218 4.239  45.488 -2.620 1.554  4.457  H5  DOS 33 
+DOS H6  H6  H  0  1 N N N N N N 27.608 2.694  47.346 -0.872 2.555  3.270  H6  DOS 34 
+DOS H9  H9  H  0  1 N N N N N N 27.780 1.357  48.960 2.547  0.635  2.934  H9  DOS 35 
+DOS HG  HG  H  0  1 N N N N N N 22.081 2.620  51.979 -1.973 -2.855 0.011  HG  DOS 36 
+DOS H10 H10 H  0  1 N N N N N N 27.794 -0.202 50.860 4.253  1.395  1.533  H10 DOS 37 
+DOS H11 H11 H  0  1 N N N N N N 25.660 -0.830 51.943 3.681  2.472  -0.463 H11 DOS 38 
+DOS H12 H12 H  0  1 N N N N N N 23.546 0.118  51.106 1.440  2.744  -0.974 H12 DOS 39 
+DOS H27 H27 H  0  1 N N N N N N 23.675 1.021  45.887 2.488  -2.537 0.460  H27 DOS 40 
+DOS H28 H28 H  0  1 N N N N N N 23.244 -0.989 44.520 4.404  -1.825 -0.619 H28 DOS 41 
+DOS H29 H29 H  0  1 N N N N N N 21.704 -2.726 45.407 4.197  -0.419 -2.475 H29 DOS 42 
+DOS H30 H30 H  0  1 N N N N N N 20.645 -2.407 47.597 2.061  0.220  -3.180 H30 DOS 43 
+DOS H33 H33 H  0  1 N N N N N N 19.826 -1.995 49.459 -0.796 -2.213 -3.055 H33 DOS 44 
+DOS H34 H34 H  0  1 N N N N N N 18.927 -1.384 51.652 -2.951 -1.533 -3.662 H34 DOS 45 
+DOS H35 H35 H  0  1 N N N N N N 19.606 0.760  52.691 -3.670 0.613  -3.075 H35 DOS 46 
+DOS H36 H36 H  0  1 N N N N N N 21.180 2.237  51.500 -2.224 1.992  -1.912 H36 DOS 47 
+DOS HD2 HD2 H  0  1 N N N N N N 22.543 4.794  53.328 -4.359 -3.178 0.366  HD2 DOS 48 
+DOS HE1 HE1 H  0  1 N N N N N N 24.046 5.089  49.383 -3.564 0.672  0.807  HE1 DOS 49 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+DOS OS  N13 SING N N 1  Y N 
+DOS OS  N37 SING N N 2  Y N 
+DOS OS  ND1 SING N N 3  Y N 
+DOS N2  OS  SING N N 4  Y N 
+DOS N2  C7  SING Y N 5  N N 
+DOS C3  N2  DOUB Y N 6  N N 
+DOS C4  C3  SING Y N 7  N N 
+DOS C4  C5  DOUB Y N 8  N N 
+DOS C5  C6  SING Y N 9  N N 
+DOS C6  C7  DOUB Y N 10 N N 
+DOS C7  C8  SING N N 11 N N 
+DOS C8  C9  DOUB Y N 12 N N 
+DOS C8  N13 SING Y N 13 N N 
+DOS C9  C10 SING Y N 14 N N 
+DOS CG  CD2 DOUB Y N 15 N N 
+DOS C10 C11 DOUB Y N 16 N N 
+DOS C12 C11 SING Y N 17 N N 
+DOS N13 C12 DOUB Y N 18 N N 
+DOS N26 OS  SING N N 19 Y N 
+DOS N26 C31 SING Y N 20 N N 
+DOS C27 N26 DOUB Y N 21 N N 
+DOS C28 C27 SING Y N 22 N N 
+DOS C28 C29 DOUB Y N 23 N N 
+DOS C29 C30 SING Y N 24 N N 
+DOS C30 C31 DOUB Y N 25 N N 
+DOS C31 C32 SING N N 26 N N 
+DOS C32 N37 DOUB Y N 27 N N 
+DOS C32 C33 SING Y N 28 N N 
+DOS C33 C34 DOUB Y N 29 N N 
+DOS C34 C35 SING Y N 30 N N 
+DOS C36 C35 DOUB Y N 31 N N 
+DOS N37 C36 SING Y N 32 N N 
+DOS ND1 CG  SING Y N 33 N N 
+DOS ND1 CE1 SING Y N 34 N N 
+DOS CE1 NE2 DOUB Y N 35 N N 
+DOS NE2 CD2 SING Y N 36 N N 
+DOS C3  H3  SING N N 37 N N 
+DOS C4  H4  SING N N 38 N N 
+DOS C5  H5  SING N N 39 N N 
+DOS C6  H6  SING N N 40 N N 
+DOS C9  H9  SING N N 41 N N 
+DOS CG  HG  SING N N 42 N N 
+DOS C10 H10 SING N N 43 N N 
+DOS C11 H11 SING N N 44 N N 
+DOS C12 H12 SING N N 45 N N 
+DOS C27 H27 SING N N 46 N N 
+DOS C28 H28 SING N N 47 N N 
+DOS C29 H29 SING N N 48 N N 
+DOS C30 H30 SING N N 49 N N 
+DOS C33 H33 SING N N 50 N N 
+DOS C34 H34 SING N N 51 N N 
+DOS C35 H35 SING N N 52 N N 
+DOS C36 H36 SING N N 53 N N 
+DOS CD2 HD2 SING N N 54 N N 
+DOS CE1 HE1 SING N N 55 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+DOS SMILES           ACDLabs              12.01 'n1ccn(c1)[Os+2]73(n4c(c2ccccn23)cccc4)n5ccccc5c6ccccn67'                                            
+DOS InChI            InChI                1.03  'InChI=1S/2C10H8N2.C3H3N2.Os/c2*1-3-7-11-9(5-1)10-6-2-4-8-12-10;1-2-5-3-4-1;/h2*1-8H;1-3H;/q;;-1;+3' 
+DOS InChIKey         InChI                1.03  LHAHECCJWGXHOW-UHFFFAOYSA-N                                                                          
+DOS SMILES_CANONICAL CACTVS               3.370 '[Os++]|1|2(|n3ccccc3c4ccccn|14)(|n5ccccc5c6ccccn|26)n7ccnc7'                                        
+DOS SMILES           CACTVS               3.370 '[Os++]|1|2(|n3ccccc3c4ccccn|14)(|n5ccccc5c6ccccn|26)n7ccnc7'                                        
+DOS SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.2 'c1cn(cn1)[Os+2]23([N]4=C(C=CC=C4)C5=CC=CC=[N]52)[N]6=CC=CC=C6C7=CC=CC=[N]37'                        
+DOS SMILES           'OpenEye OEToolkits' 1.7.2 'c1cn(cn1)[Os+2]23([N]4=C(C=CC=C4)C5=CC=CC=[N]52)[N]6=CC=CC=C6C7=CC=CC=[N]37'                        
+# 
+_pdbx_chem_comp_identifier.comp_id           DOS 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        "bis(2,2'-bipyridine-kappa~2~N~1~,N~1'~)(1H-imidazol-1-yl)osmium(2+)" 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   DOS 
+_pdbx_chem_comp_atom_coordination.atom_id                   OS 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_generic          octahedral 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             OCT 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   1JZJ 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   DOS 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   OS 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Os,N,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   1JZJ 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            DOS 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               OS 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       1JZJ 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+DOS 'Create component'   2001-10-03 RCSB ?  ?                                                                                                                               
+DOS 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+DOS 'Other modification' 2011-08-15 RCSB CS 're-build ligand according to author, changes on aromaticity in bypyridines and imidzole'                                       
+DOS 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

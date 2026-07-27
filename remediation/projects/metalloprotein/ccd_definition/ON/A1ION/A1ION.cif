@@ -1,0 +1,194 @@
+data_A1ION
+# 
+_chem_comp.id                                    A1ION 
+_chem_comp.name                                  
+;dioxidovanadium(V) complex with (E)-N'-(1-(2-hydroxy-5-methoxyphenyl)ethylidene)furan-2-carbohydrazide
+;
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C14 H12 N2 O6 V' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         '5-(furan-2-yl)-11-methoxy-8-methyl-2,4$l^{3}-dioxa-6,7$l^{4}-diaza-3$l^{7}-vanadatricyclo[7.4.0.0^{3,7}]trideca-1(9),4,7,10,12-pentaene 3,3-dioxide' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2024-09-13 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        355.196 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     A1ION 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        9GOK 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1ION C1  C1  C 0  1 Y N N N N N -3.311 -25.619 -16.398 1.314  0.992  -1.407 C1  A1ION 1  
+A1ION O1  O1  O -1 1 N N N N N N -3.456 -26.026 -15.150 0.237  1.457  -1.856 O1  A1ION 2  
+A1ION C2  C2  C 0  1 Y N N N N N -2.445 -26.162 -17.368 1.385  0.262  -0.188 C2  A1ION 3  
+A1ION O2  O2  O -1 1 N N N N N N -1.816 -28.804 -13.354 -2.937 -0.274 -1.722 O2  A1ION 4  
+A1ION C3  C3  C 0  1 Y N N N N N -2.435 -25.568 -18.652 2.644  -0.212 0.227  C3  A1ION 5  
+A1ION O3  O3  O 0  1 N N N N N N -3.420 -23.735 -20.094 4.916  -0.484 0.152  O3  A1ION 6  
+A1ION C4  C4  C 0  1 Y N N N N N -3.236 -24.484 -18.968 3.811  0.068  -0.467 C4  A1ION 7  
+A1ION C5  C5  C 0  1 Y N N N N N -4.065 -23.998 -17.962 3.734  0.810  -1.641 C5  A1ION 8  
+A1ION O5  O4  O -2 1 N N N N N N -3.725 -27.260 -12.775 -1.624 1.039  -3.549 O5  A1ION 9  
+A1ION C6  C6  C 0  1 Y N N N N N -4.162 -24.499 -16.670 2.517  1.271  -2.094 C6  A1ION 10 
+A1ION O6  O5  O 0  1 Y N N N N N 0.598  -31.020 -14.589 -5.620 -0.114 -1.007 O6  A1ION 11 
+A1ION V   V1  V ?  1 N N N N N N -3.210 -27.706 -14.280 -1.128 0.231  -2.211 V   A1ION 12 
+A1ION O4  O6  O -2 1 N N N N N N -4.289 -28.670 -15.043 -0.408 -1.109 -2.709 O4  A1ION 13 
+A1ION N1  N1  N 0  1 N N N N N N -1.620 -27.803 -15.695 -0.949 -0.005 -0.116 N1  A1ION 14 
+A1ION C7  C7  C 0  1 N N N N N N -1.675 -27.282 -16.898 0.150  -0.066 0.567  C7  A1ION 15 
+A1ION C9  C8  C 0  1 N N N N N N -2.643 -24.079 -21.275 6.243  -0.268 -0.341 C9  A1ION 16 
+A1ION N2  N2  N 0  1 N N N N N N -0.834 -28.949 -15.470 -2.224 -0.082 0.426  N2  A1ION 17 
+A1ION C8  C9  C 0  1 N N N N N N -1.004 -29.335 -14.233 -3.218 -0.150 -0.526 C8  A1ION 18 
+A1ION C11 C10 C 0  1 Y N N N N N -0.261 -30.454 -13.668 -4.616 -0.048 -0.081 C11 A1ION 19 
+A1ION C14 C11 C 0  1 Y N N N N N -0.283 -31.003 -12.444 -5.120 0.113  1.156  C14 A1ION 20 
+A1ION C13 C12 C 0  1 Y N N N N N 0.711  -32.072 -12.623 -6.529 0.151  1.019  C13 A1ION 21 
+A1ION C12 C13 C 0  1 Y N N N N N 1.161  -32.017 -13.849 -6.792 0.009  -0.323 C12 A1ION 22 
+A1ION C20 C14 C 0  1 N N N N N N -0.707 -27.867 -18.036 0.201  -0.342 2.046  C20 A1ION 23 
+A1ION H1  H1  H 0  1 N N N N N N -1.781 -25.973 -19.410 2.707  -0.717 1.022  H1  A1ION 24 
+A1ION H2  H2  H 0  1 N N N N N N -4.691 -23.153 -18.208 4.511  1.008  -2.133 H2  A1ION 25 
+A1ION H3  H3  H 0  1 N N N N N N -4.826 -24.078 -15.930 2.481  1.774  -2.888 H3  A1ION 26 
+A1ION H4  H4  H 0  1 N N N N N N -2.898 -23.392 -22.095 6.319  -0.635 -1.237 H4  A1ION 27 
+A1ION H5  H5  H 0  1 N N N N N N -1.571 -23.994 -21.046 6.880  -0.709 0.244  H5  A1ION 28 
+A1ION H6  H6  H 0  1 N N N N N N -2.872 -25.112 -21.577 6.430  0.684  -0.363 H6  A1ION 29 
+A1ION H8  H8  H 0  1 N N N N N N -0.865 -30.736 -11.574 -4.631 0.185  1.958  H8  A1ION 30 
+A1ION H9  H9  H 0  1 N N N N N N 1.017  -32.782 -11.869 -7.160 0.254  1.708  H9  A1ION 31 
+A1ION H10 H10 H 0  1 N N N N N N 1.906  -32.695 -14.238 -7.643 -0.004 -0.726 H10 A1ION 32 
+A1ION H11 H11 H 0  1 N N N N N N -0.878 -27.325 -18.978 -0.687 -0.323 2.423  H11 A1ION 33 
+A1ION H12 H12 H 0  1 N N N N N N 0.341  -27.742 -17.726 0.743  0.328  2.482  H12 A1ION 34 
+A1ION H13 H13 H 0  1 N N N N N N -0.920 -28.936 -18.185 0.590  -1.213 2.198  H13 A1ION 35 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+A1ION V   O5  DOUB N N 1  Y N 
+A1ION V   O4  DOUB N N 2  Y N 
+A1ION V   O1  SING N N 3  Y N 
+A1ION V   O2  SING N N 4  Y N 
+A1ION V   N1  SING N N 5  Y N 
+A1ION N1  C7  DOUB N N 6  N N 
+A1ION C7  C2  SING N N 7  N N 
+A1ION C1  C2  DOUB Y N 8  N N 
+A1ION C2  C3  SING Y N 9  N N 
+A1ION C4  C3  DOUB Y N 10 N N 
+A1ION C4  C5  SING Y N 11 N N 
+A1ION C5  C6  DOUB Y N 12 N N 
+A1ION C6  C1  SING Y N 13 N N 
+A1ION O1  C1  SING N N 14 N N 
+A1ION O3  C4  SING N N 15 N N 
+A1ION O3  C9  SING N N 16 N N 
+A1ION N2  N1  SING N N 17 N N 
+A1ION N2  C8  DOUB N N 18 N N 
+A1ION O2  C8  SING N N 19 N N 
+A1ION C8  C11 SING N N 20 N N 
+A1ION O6  C11 SING Y N 21 N N 
+A1ION O6  C12 SING Y N 22 N N 
+A1ION C13 C12 DOUB Y N 23 N N 
+A1ION C14 C13 SING Y N 24 N N 
+A1ION C14 C11 DOUB Y N 25 N N 
+A1ION C7  C20 SING N N 26 N N 
+A1ION C3  H1  SING N N 27 N N 
+A1ION C5  H2  SING N N 28 N N 
+A1ION C6  H3  SING N N 29 N N 
+A1ION C9  H4  SING N N 30 N N 
+A1ION C9  H5  SING N N 31 N N 
+A1ION C9  H6  SING N N 32 N N 
+A1ION C14 H8  SING N N 33 N N 
+A1ION C13 H9  SING N N 34 N N 
+A1ION C12 H10 SING N N 35 N N 
+A1ION C20 H11 SING N N 36 N N 
+A1ION C20 H12 SING N N 37 N N 
+A1ION C20 H13 SING N N 38 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1ION InChI            InChI                1.06  'InChI=1S/C14H14N2O4.2O.V/c1-9(11-8-10(19-2)5-6-12(11)17)15-16-14(18)13-4-3-7-20-13;;;/h3-8,17H,1-2H3,(H,16,18);;;/q;;;+2/p-2/b15-9+;;;' 
+A1ION InChIKey         InChI                1.06  UVZQNCVDJKEIHV-SFRYUHGMSA-L                                                                                                              
+A1ION SMILES_CANONICAL CACTVS               3.385 'COc1ccc2O[V](=O)(=O)OC(=NN=C(C)c2c1)c3occc3'                                                                                            
+A1ION SMILES           CACTVS               3.385 'COc1ccc2O[V](=O)(=O)OC(=NN=C(C)c2c1)c3occc3'                                                                                            
+A1ION SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CC1=[N]2N=C(O[V]2(=O)(=O)Oc3c1cc(cc3)OC)c4ccco4'                                                                                        
+A1ION SMILES           'OpenEye OEToolkits' 2.0.7 'CC1=[N]2N=C(O[V]2(=O)(=O)Oc3c1cc(cc3)OC)c4ccco4'                                                                                        
+# 
+_pdbx_chem_comp_identifier.comp_id           A1ION 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '5-(furan-2-yl)-11-methoxy-8-methyl-2,4-dioxa-6,7$l^{4}-diaza-3$l^{7}-vanadatricyclo[7.4.0.0^{3,7}]trideca-1(9),5,7,10,12-pentaene 3,3-dioxide' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      A1ION 
+_pdbx_chem_comp_synonyms.name         '5-(furan-2-yl)-11-methoxy-8-methyl-2,4$l^{3}-dioxa-6,7$l^{4}-diaza-3$l^{7}-vanadatricyclo[7.4.0.0^{3,7}]trideca-1(9),4,7,10,12-pentaene 3,3-dioxide' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   A1ION 
+_pdbx_chem_comp_atom_coordination.atom_id                   V 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       square-pyramid 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SQP 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   9GOK 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   A1ION 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   V 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{V,N,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   9GOK 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1ION 'Create component'   2024-09-13 PDBE SUE ?                                                                                                                               
+A1ION 'Modify synonyms'    2024-09-20 PDBE CE  ?                                                                                                                               
+A1ION 'Modify name'        2024-10-04 PDBE CE  ?                                                                                                                               
+A1ION 'Initial release'    2024-12-18 RCSB ?   ?                                                                                                                               
+A1ION 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

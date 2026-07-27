@@ -1,0 +1,421 @@
+data_F6C
+# 
+_chem_comp.id                                    F6C 
+_chem_comp.name                                  'Chlorophyll F' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C55 H68 Mg N4 O6' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         '[methyl 9-ethenyl-14-ethyl-8-formyl-4,13,18-trimethyl-20-oxo-3-{3-oxo-3-[(3,7,11,15-tetramethylhexadec-2-en-1-yl)oxy]propyl}-3,4,23,25-tetradehydro-24,26-dihydrophorbine-21-carboxylatato(2-)-kappa~4~N~23~,N~24~,N~25~,N~26~]magnesium' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2019-07-03 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        905.457 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     F6C 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6PNJ 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+F6C CAA C1  C  0  1 N N N N N N 211.085 183.123 219.607 1.032   2.236  0.354  CAA F6C 1   
+F6C CAB C2  C  0  1 N N N N N N 205.101 189.398 223.334 -7.021  1.250  -5.530 CAB F6C 2   
+F6C CAC C3  C  0  1 N N N N N N 200.373 182.882 221.131 -8.409  -3.719 0.769  CAC F6C 3   
+F6C CAD C4  C  0  1 N N N N N N 207.788 179.384 219.904 -1.019  -1.303 3.239  CAD F6C 4   
+F6C NA  N1  N  -1 1 N N S N N N 208.267 183.882 221.358 -2.323  1.003  -0.767 NA  F6C 5   
+F6C CBA C5  C  0  1 N N N N N N 210.378 184.015 218.604 1.051   3.486  1.232  CBA F6C 6   
+F6C CBB C6  C  0  1 N N N N N N 203.841 189.742 223.228 -8.134  0.605  -5.798 CBB F6C 7   
+F6C CBC C7  C  0  1 N N N N N N 200.078 182.860 219.656 -8.086  -5.153 0.374  CBC F6C 8   
+F6C CBD C8  C  0  1 N N R N N N 208.964 180.260 220.131 -0.482  -0.072 2.508  CBD F6C 9   
+F6C NB  N2  N  0  1 N N N N N N 206.258 186.006 222.102 -4.840  0.751  -2.534 NB  F6C 10  
+F6C OBD O1  O  0  1 N N N N N N 207.820 178.302 219.230 -0.418  -1.846 4.155  OBD F6C 11  
+F6C CGA C9  C  0  1 N N N N N N 209.722 183.162 217.564 2.426   3.804  1.748  CGA F6C 12  
+F6C CGD C10 C  0  1 N N N N N N 209.815 179.664 221.207 -0.504  1.087  3.497  CGD F6C 13  
+F6C ND  N3  N  0  1 N N N N N N 205.769 182.162 220.925 -3.685  -1.039 0.956  ND  F6C 14  
+F6C CED C11 C  0  1 N N N N N N 212.071 178.657 221.552 0.706   2.084  5.317  CED F6C 15  
+F6C CHA C12 C  0  1 N N N N N N 208.334 181.561 220.582 -1.405  0.120  1.330  CHA F6C 16  
+F6C CHB C13 C  0  1 N N N N N N 208.723 186.082 222.097 -2.826  2.137  -2.865 CHB F6C 17  
+F6C CHC C14 C  0  1 N N N N N N 203.837 186.439 222.274 -6.999  -0.387 -2.705 CHC F6C 18  
+F6C CHD C15 C  0  1 N N N N N N 203.384 181.791 220.940 -5.549  -2.574 1.353  CHD F6C 19  
+F6C CMA C16 C  0  1 N N N N N N 211.448 184.884 222.601 -0.055  3.452  -2.359 CMA F6C 20  
+F6C CMB C17 C  0  1 N N N N N N 208.275 189.017 223.166 -4.346  2.828  -5.575 CMB F6C 21  
+F6C CMC C18 C  0  1 N N N N N N 200.695 186.014 222.127 -9.358  -2.302 -1.888 CMC F6C 22  
+F6C CMD C19 C  0  1 N N N N N N 204.406 178.728 219.884 -3.641  -3.485 3.804  CMD F6C 23  
+F6C OMB O2  O  0  1 N N N N N N 208.029 190.204 223.200 -3.302  3.443  -5.647 OMB F6C 24  
+F6C C1  C20 C  0  1 N N N N N N 207.319 183.731 216.961 4.138   2.790  3.244  C1  F6C 25  
+F6C C1A C21 C  0  1 N N N N N N 208.963 182.874 220.977 -1.287  0.995  0.157  C1A F6C 26  
+F6C C1B C22 C  0  1 N N N N N N 207.395 186.650 222.330 -4.094  1.645  -3.289 C1B F6C 27  
+F6C C1C C23 C  0  1 Y N N N N N 203.221 185.176 221.871 -7.028  -1.238 -1.580 C1C F6C 28  
+F6C C1D C24 C  0  1 N N N N N N 204.751 181.343 220.711 -4.294  -2.058 1.691  C1D F6C 29  
+F6C O1A O3  O  0  1 N N N N N N 210.309 182.721 216.600 3.108   4.733  1.377  O1A F6C 30  
+F6C O1D O4  O  0  1 N N N N N N 209.308 179.097 222.146 -1.394  1.895  3.564  O1D F6C 31  
+F6C C2  C25 C  0  1 N N N N N N 206.506 184.736 217.751 4.949   1.893  2.357  C2  F6C 32  
+F6C C2A C26 C  0  1 N N N N N N 210.446 183.115 220.996 -0.287  1.902  -0.293 C2A F6C 33  
+F6C C2B C27 C  0  1 N N N N N N 207.217 188.030 222.812 -4.779  1.940  -4.469 C2B F6C 34  
+F6C C2C C28 C  0  1 Y N N N N N 201.765 185.018 221.820 -8.040  -2.086 -1.188 C2C F6C 35  
+F6C C2D C29 C  0  1 N N N N N N 205.115 179.988 220.252 -3.447  -2.444 2.750  C2D F6C 36  
+F6C O2A O5  O  0  1 N N N N N N 208.456 182.790 217.579 2.797   2.911  2.697  O2A F6C 37  
+F6C O2D O6  O  0  1 N N N N N N 211.260 179.757 221.157 0.585   1.070  4.285  O2D F6C 38  
+F6C C3  C30 C  0  1 N N N N N N 206.742 186.053 217.663 6.172   1.379  2.555  C3  F6C 39  
+F6C C3A C31 C  0  1 N N N N N N 210.496 184.540 221.492 -0.768  2.433  -1.505 C3A F6C 40  
+F6C C3B C32 C  0  1 N N N N N N 205.773 188.155 222.873 -6.009  1.190  -4.444 C3B F6C 41  
+F6C C3C C33 C  0  1 Y N N N N N 201.637 183.650 221.375 -7.634  -2.704 -0.034 C3C F6C 42  
+F6C C3D C34 C  0  1 N N N N N N 206.569 180.142 220.220 -2.322  -1.609 2.645  C3D F6C 43  
+F6C C4  C35 C  0  1 N N N N N N 207.852 186.566 216.792 7.061   1.588  3.764  C4  F6C 44  
+F6C C4A C36 C  0  1 N N N N N N 209.066 184.870 221.666 -1.999  1.873  -1.752 C4A F6C 45  
+F6C C4B C37 C  0  1 N N N N N N 205.247 186.835 222.409 -6.015  0.495  -3.231 C4B F6C 46  
+F6C C4C C38 C  0  1 Y N N N N N 203.026 183.182 221.236 -6.376  -2.224 0.267  C4C F6C 47  
+F6C C4D C39 C  0  1 N N N N N N 206.871 181.379 220.608 -2.532  -0.777 1.541  C4D F6C 48  
+F6C C5  C40 C  0  1 N N N N N N 205.890 187.010 218.459 6.785   0.506  1.470  C5  F6C 49  
+F6C C6  C41 C  0  1 N N N N N N 206.583 188.348 218.714 6.411   -0.992 1.406  C6  F6C 50  
+F6C C7  C42 C  0  1 N N N N N N 205.908 189.492 217.969 5.643   -1.698 2.553  C7  F6C 51  
+F6C C8  C43 C  0  1 N N R N N N 205.438 190.584 218.911 4.094   -1.760 2.381  C8  F6C 52  
+F6C C9  C44 C  0  1 N N N N N N 204.264 190.075 219.715 3.362   -1.666 3.738  C9  F6C 53  
+F6C C10 C45 C  0  1 N N N N N N 205.062 191.854 218.148 3.585   -2.974 1.533  C10 F6C 54  
+F6C C11 C46 C  0  1 N N N N N N 203.721 191.767 217.424 2.559   -2.652 0.420  C11 F6C 55  
+F6C C12 C47 C  0  1 N N N N N N 202.797 192.933 217.754 3.014   -2.820 -1.051 C12 F6C 56  
+F6C C13 C48 C  0  1 N N R N N N 201.460 192.756 217.048 2.908   -1.556 -1.966 C13 F6C 57  
+F6C C14 C49 C  0  1 N N N N N N 201.638 192.934 215.554 1.511   -1.433 -2.620 C14 F6C 58  
+F6C C15 C50 C  0  1 N N N N N N 200.423 193.739 217.574 4.056   -1.437 -3.022 C15 F6C 59  
+F6C NC  N4  N  -1 1 Y N N N N N 203.934 184.115 221.531 -6.014  -1.324 -0.687 NC  F6C 60  
+F6C MG  MG1 MG 2  0 N N N N N N 206.051 184.040 221.533 -4.234  -0.161 -0.740 MG  F6C 61  
+F6C H1  H1  H  0  1 N N N N N N 211.079 182.094 219.218 1.327   1.476  0.894  H1  F6C 62  
+F6C H2  H2  H  0  1 N N N N N N 212.124 183.471 219.707 1.719   2.335  -0.340 H2  F6C 63  
+F6C H3  H3  H  0  1 N N N N N N 205.740 190.118 223.824 -6.862  1.903  -6.191 H3  F6C 64  
+F6C H4  H4  H  0  1 N N N N N N 199.541 183.365 221.664 -8.205  -3.600 1.725  H4  F6C 65  
+F6C H5  H5  H  0  1 N N N N N N 200.493 181.852 221.497 -9.375  -3.566 0.656  H5  F6C 66  
+F6C H6  H6  H  0  1 N N N N N N 209.616 184.617 219.120 0.440   3.355  1.993  H6  F6C 67  
+F6C H7  H7  H  0  1 N N N N N N 211.110 184.682 218.125 0.717   4.250  0.708  H7  F6C 68  
+F6C H8  H8  H  0  1 N N N N N N 203.506 190.691 223.619 -8.640  0.843  -6.557 H8  F6C 69  
+F6C H9  H9  H  0  1 N N N N N N 203.138 189.076 222.750 -8.420  -0.106 -5.251 H9  F6C 70  
+F6C H10 H10 H  0  1 N N N N N N 199.151 182.297 219.475 -8.608  -5.768 0.922  H10 F6C 71  
+F6C H11 H11 H  0  1 N N N N N N 199.958 183.891 219.291 -7.136  -5.324 0.511  H11 F6C 72  
+F6C H12 H12 H  0  1 N N N N N N 200.910 182.377 219.123 -8.307  -5.290 -0.566 H12 F6C 73  
+F6C H13 H13 H  0  1 N N N N N N 209.540 180.404 219.205 0.439   -0.208 2.187  H13 F6C 74  
+F6C H14 H14 H  0  1 N N N N N N 213.132 178.925 221.442 0.714   2.963  4.906  H14 F6C 75  
+F6C H15 H15 H  0  1 N N N N N N 211.863 178.407 222.603 1.533   1.947  5.808  H15 F6C 76  
+F6C H16 H16 H  0  1 N N N N N N 211.845 177.788 220.917 -0.047  2.016  5.926  H16 F6C 77  
+F6C H17 H17 H  0  1 N N N N N N 209.549 186.746 222.306 -2.479  2.796  -3.446 H17 F6C 78  
+F6C H18 H18 H  0  1 N N N N N N 203.131 187.220 222.516 -7.814  -0.356 -3.180 H18 F6C 79  
+F6C H19 H19 H  0  1 N N N N N N 202.591 181.059 220.889 -5.874  -3.248 1.934  H19 F6C 80  
+F6C H20 H20 H  0  1 N N N N N N 211.360 185.954 222.842 -0.180  3.240  -3.298 H20 F6C 81  
+F6C H21 H21 H  0  1 N N N N N N 211.204 184.287 223.492 0.894   3.454  -2.167 H21 F6C 82  
+F6C H22 H22 H  0  1 N N N N N N 212.477 184.663 222.282 -0.419  4.335  -2.180 H22 F6C 83  
+F6C H23 H23 H  0  1 N N N N N N 209.272 188.672 223.395 -4.935  2.930  -6.299 H23 F6C 84  
+F6C H24 H24 H  0  1 N N N N N N 200.440 186.572 221.214 -9.666  -3.211 -1.749 H24 F6C 85  
+F6C H25 H25 H  0  1 N N N N N N 199.802 185.490 222.498 -9.255  -2.154 -2.842 H25 F6C 86  
+F6C H26 H26 H  0  1 N N N N N N 201.055 186.714 222.896 -10.017 -1.681 -1.537 H26 F6C 87  
+F6C H27 H27 H  0  1 N N N N N N 205.142 177.963 219.595 -2.775  -3.814 4.099  H27 F6C 88  
+F6C H28 H28 H  0  1 N N N N N N 203.824 178.370 220.746 -4.161  -4.222 3.442  H28 F6C 89  
+F6C H29 H29 H  0  1 N N N N N N 203.728 178.922 219.039 -4.114  -3.097 4.560  H29 F6C 90  
+F6C H30 H30 H  0  1 N N N N N N 206.585 183.048 216.510 4.556   3.676  3.300  H30 F6C 91  
+F6C H31 H31 H  0  1 N N N N N N 207.815 184.311 216.169 4.087   2.410  4.148  H31 F6C 92  
+F6C H32 H32 H  0  1 N N N N N N 205.718 184.384 218.400 4.520   1.665  1.547  H32 F6C 93  
+F6C H33 H33 H  0  1 N N N N N N 207.888 187.664 216.851 6.613   2.131  4.426  H33 F6C 94  
+F6C H34 H34 H  0  1 N N N N N N 208.810 186.149 217.136 7.879   2.034  3.493  H34 F6C 95  
+F6C H35 H35 H  0  1 N N N N N N 207.672 186.261 215.751 7.282   0.731  4.159  H35 F6C 96  
+F6C H36 H36 H  0  1 N N N N N N 204.959 187.197 217.904 7.758   0.557  1.544  H36 F6C 97  
+F6C H37 H37 H  0  1 N N N N N N 205.653 186.547 219.428 6.555   0.897  0.604  H37 F6C 98  
+F6C H38 H38 H  0  1 N N N N N N 206.556 188.562 219.793 7.258   -1.472 1.280  H38 F6C 99  
+F6C H39 H39 H  0  1 N N N N N N 207.629 188.275 218.381 5.903   -1.113 0.573  H39 F6C 100 
+F6C H40 H40 H  0  1 N N N N N N 206.625 189.923 217.255 5.856   -1.244 3.397  H40 F6C 101 
+F6C H41 H41 H  0  1 N N N N N N 205.039 189.096 217.422 5.987   -2.615 2.629  H41 F6C 102 
+F6C H42 H42 H  0  1 N N N N N N 206.258 190.825 219.603 3.862   -0.935 1.877  H42 F6C 103 
+F6C H43 H43 H  0  1 N N N N N N 203.919 190.863 220.400 2.400   -1.655 3.593  H43 F6C 104 
+F6C H44 H44 H  0  1 N N N N N N 203.446 189.797 219.034 3.625   -0.850 4.197  H44 F6C 105 
+F6C H45 H45 H  0  1 N N N N N N 204.572 189.193 220.296 3.594   -2.433 4.289  H45 F6C 106 
+F6C H46 H46 H  0  1 N N N N N N 205.015 192.687 218.864 3.172   -3.630 2.137  H46 F6C 107 
+F6C H47 H47 H  0  1 N N N N N N 205.846 192.055 217.403 4.360   -3.418 1.125  H47 F6C 108 
+F6C H48 H48 H  0  1 N N N N N N 203.906 191.761 216.340 2.223   -1.737 0.549  H48 F6C 109 
+F6C H49 H49 H  0  1 N N N N N N 203.224 190.830 217.716 1.785   -3.241 0.555  H49 F6C 110 
+F6C H50 H50 H  0  1 N N N N N N 202.632 192.971 218.841 2.479   -3.541 -1.450 H50 F6C 111 
+F6C H51 H51 H  0  1 N N N N N N 203.263 193.872 217.421 3.947   -3.128 -1.054 H51 F6C 112 
+F6C H52 H52 H  0  1 N N N N N N 201.099 191.734 217.238 3.008   -0.770 -1.366 H52 F6C 113 
+F6C H53 H53 H  0  1 N N N N N N 200.668 192.805 215.051 1.463   -0.613 -3.140 H53 F6C 114 
+F6C H54 H54 H  0  1 N N N N N N 202.026 193.943 215.349 0.826   -1.415 -1.930 H54 F6C 115 
+F6C H55 H55 H  0  1 N N N N N N 202.349 192.184 215.178 1.357   -2.194 -3.206 H55 F6C 116 
+F6C H56 H56 H  0  1 N N N N N N 200.186 193.671 218.646 3.667   -1.191 -3.890 H56 F6C 117 
+F6C H57 H57 H  0  1 N N N N N N 200.566 194.794 217.296 4.470   -2.319 -3.142 H57 F6C 118 
+F6C C16 C51 C  0  1 N N N N N N ?       ?       ?       5.183   -0.430 -2.690 C16 F6C 119 
+F6C C17 C52 C  0  1 N N N N N N ?       ?       ?       5.120   0.968  -3.348 C17 F6C 120 
+F6C C18 C53 C  0  1 N N N N N N ?       ?       ?       4.930   2.195  -2.414 C18 F6C 121 
+F6C C19 C54 C  0  1 N N N N N N ?       ?       ?       3.867   3.178  -2.942 C19 F6C 122 
+F6C C20 C55 C  0  1 N N N N N N ?       ?       ?       6.254   2.926  -2.111 C20 F6C 123 
+F6C H58 H58 H  0  1 N N N N N N ?       ?       ?       6.033   -0.842 -2.960 H58 F6C 124 
+F6C H59 H59 H  0  1 N N N N N N ?       ?       ?       5.237   -0.324 -1.713 H59 F6C 125 
+F6C H60 H60 H  0  1 N N N N N N ?       ?       ?       4.391   0.965  -4.006 H60 F6C 126 
+F6C H61 H61 H  0  1 N N N N N N ?       ?       ?       5.952   1.092  -3.855 H61 F6C 127 
+F6C H62 H62 H  0  1 N N N N N N ?       ?       ?       4.587   1.862  -1.544 H62 F6C 128 
+F6C H63 H63 H  0  1 N N N N N N ?       ?       ?       3.757   3.914  -2.315 H63 F6C 129 
+F6C H64 H64 H  0  1 N N N N N N ?       ?       ?       3.017   2.715  -3.041 H64 F6C 130 
+F6C H65 H65 H  0  1 N N N N N N ?       ?       ?       4.143   3.529  -3.806 H65 F6C 131 
+F6C H66 H66 H  0  1 N N N N N N ?       ?       ?       6.634   3.272  -2.938 H66 F6C 132 
+F6C H67 H67 H  0  1 N N N N N N ?       ?       ?       6.882   2.306  -1.703 H67 F6C 133 
+F6C H68 H68 H  0  1 N N N N N N ?       ?       ?       6.090   3.665  -1.498 H68 F6C 134 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+F6C CAA CBA SING N N 1   N N 
+F6C CAA C2A SING N N 2   N N 
+F6C CAB CBB DOUB N N 3   N N 
+F6C CAB C3B SING N N 4   N N 
+F6C CAC CBC SING N N 5   N N 
+F6C CAC C3C SING N N 6   N N 
+F6C CAD CBD SING N N 7   N N 
+F6C CAD OBD DOUB N N 8   N N 
+F6C CAD C3D SING N N 9   N N 
+F6C NA  C1A SING N N 10  N N 
+F6C NA  C4A SING N N 11  N N 
+F6C NA  MG  SING N N 12  Y N 
+F6C CBA CGA SING N N 13  N N 
+F6C CBD CGD SING N N 14  N N 
+F6C CBD CHA SING N N 15  N N 
+F6C NB  C1B DOUB N N 16  N N 
+F6C NB  C4B SING N N 17  N N 
+F6C NB  MG  SING N N 18  Y N 
+F6C CGA O1A DOUB N N 19  N N 
+F6C CGA O2A SING N N 20  N N 
+F6C CGD O1D DOUB N N 21  N N 
+F6C CGD O2D SING N N 22  N N 
+F6C ND  C1D SING N N 23  N N 
+F6C ND  C4D DOUB N N 24  N N 
+F6C ND  MG  SING N N 25  Y N 
+F6C CED O2D SING N N 26  N N 
+F6C CHA C1A DOUB N N 27  N N 
+F6C CHA C4D SING N N 28  N N 
+F6C CHB C1B SING N N 29  N N 
+F6C CHB C4A DOUB N N 30  N N 
+F6C CHC C1C SING N N 31  N N 
+F6C CHC C4B DOUB N N 32  N N 
+F6C CHD C1D DOUB N N 33  N N 
+F6C CHD C4C SING N N 34  N N 
+F6C CMA C3A SING N N 35  N N 
+F6C CMB OMB DOUB N N 36  N N 
+F6C CMB C2B SING N N 37  N N 
+F6C CMC C2C SING N N 38  N N 
+F6C CMD C2D SING N N 39  N N 
+F6C C1  C2  SING N N 40  N N 
+F6C C1  O2A SING N N 41  N N 
+F6C C1A C2A SING N N 42  N N 
+F6C C1B C2B SING N N 43  N N 
+F6C C1C C2C DOUB Y N 44  N N 
+F6C C1C NC  SING Y N 45  N N 
+F6C C1D C2D SING N N 46  N N 
+F6C C2  C3  DOUB N E 47  N N 
+F6C C2A C3A DOUB N N 48  N N 
+F6C C2B C3B DOUB N N 49  N N 
+F6C C2C C3C SING Y N 50  N N 
+F6C C2D C3D DOUB N N 51  N N 
+F6C C3  C4  SING N N 52  N N 
+F6C C3  C5  SING N N 53  N N 
+F6C C3A C4A SING N N 54  N N 
+F6C C3B C4B SING N N 55  N N 
+F6C C3C C4C DOUB Y N 56  N N 
+F6C C3D C4D SING N N 57  N N 
+F6C C4C NC  SING Y N 58  N N 
+F6C C5  C6  SING N N 59  N N 
+F6C C6  C7  SING N N 60  N N 
+F6C C7  C8  SING N N 61  N N 
+F6C C8  C9  SING N N 62  N N 
+F6C C8  C10 SING N N 63  N N 
+F6C C10 C11 SING N N 64  N N 
+F6C C11 C12 SING N N 65  N N 
+F6C C12 C13 SING N N 66  N N 
+F6C C13 C14 SING N N 67  N N 
+F6C C13 C15 SING N N 68  N N 
+F6C NC  MG  SING N N 69  Y N 
+F6C CAA H1  SING N N 70  N N 
+F6C CAA H2  SING N N 71  N N 
+F6C CAB H3  SING N N 72  N N 
+F6C CAC H4  SING N N 73  N N 
+F6C CAC H5  SING N N 74  N N 
+F6C CBA H6  SING N N 75  N N 
+F6C CBA H7  SING N N 76  N N 
+F6C CBB H8  SING N N 77  N N 
+F6C CBB H9  SING N N 78  N N 
+F6C CBC H10 SING N N 79  N N 
+F6C CBC H11 SING N N 80  N N 
+F6C CBC H12 SING N N 81  N N 
+F6C CBD H13 SING N N 82  N N 
+F6C CED H14 SING N N 83  N N 
+F6C CED H15 SING N N 84  N N 
+F6C CED H16 SING N N 85  N N 
+F6C CHB H17 SING N N 86  N N 
+F6C CHC H18 SING N N 87  N N 
+F6C CHD H19 SING N N 88  N N 
+F6C CMA H20 SING N N 89  N N 
+F6C CMA H21 SING N N 90  N N 
+F6C CMA H22 SING N N 91  N N 
+F6C CMB H23 SING N N 92  N N 
+F6C CMC H24 SING N N 93  N N 
+F6C CMC H25 SING N N 94  N N 
+F6C CMC H26 SING N N 95  N N 
+F6C CMD H27 SING N N 96  N N 
+F6C CMD H28 SING N N 97  N N 
+F6C CMD H29 SING N N 98  N N 
+F6C C1  H30 SING N N 99  N N 
+F6C C1  H31 SING N N 100 N N 
+F6C C2  H32 SING N N 101 N N 
+F6C C4  H33 SING N N 102 N N 
+F6C C4  H34 SING N N 103 N N 
+F6C C4  H35 SING N N 104 N N 
+F6C C5  H36 SING N N 105 N N 
+F6C C5  H37 SING N N 106 N N 
+F6C C6  H38 SING N N 107 N N 
+F6C C6  H39 SING N N 108 N N 
+F6C C7  H40 SING N N 109 N N 
+F6C C7  H41 SING N N 110 N N 
+F6C C8  H42 SING N N 111 N N 
+F6C C9  H43 SING N N 112 N N 
+F6C C9  H44 SING N N 113 N N 
+F6C C9  H45 SING N N 114 N N 
+F6C C10 H46 SING N N 115 N N 
+F6C C10 H47 SING N N 116 N N 
+F6C C11 H48 SING N N 117 N N 
+F6C C11 H49 SING N N 118 N N 
+F6C C12 H50 SING N N 119 N N 
+F6C C12 H51 SING N N 120 N N 
+F6C C13 H52 SING N N 121 N N 
+F6C C14 H53 SING N N 122 N N 
+F6C C14 H54 SING N N 123 N N 
+F6C C14 H55 SING N N 124 N N 
+F6C C15 H56 SING N N 125 N N 
+F6C C15 H57 SING N N 126 N N 
+F6C C15 C16 SING N N 127 N N 
+F6C C16 C17 SING N N 128 N N 
+F6C C17 C18 SING N N 129 N N 
+F6C C18 C19 SING N N 130 N N 
+F6C C18 C20 SING N N 131 N N 
+F6C C16 H58 SING N N 132 N N 
+F6C C16 H59 SING N N 133 N N 
+F6C C17 H60 SING N N 134 N N 
+F6C C17 H61 SING N N 135 N N 
+F6C C18 H62 SING N N 136 N N 
+F6C C19 H63 SING N N 137 N N 
+F6C C19 H64 SING N N 138 N N 
+F6C C19 H65 SING N N 139 N N 
+F6C C20 H66 SING N N 140 N N 
+F6C C20 H67 SING N N 141 N N 
+F6C C20 H68 SING N N 142 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+F6C SMILES           ACDLabs              12.01 'C(CC(=O)OC\C=C(/C)CCCC(C)CCCC(C)CCCC(C)C)C=9C=3N4C(=CC8=N5C(=Cc6c(C)c(CC)c7C=C1N(=C2C=3C(C(=O)C2=C1C)C(=O)OC)[Mg]45n67)C(/C=C)=C8C=O)C=9C'                                                                                                                                                                                                                                                        
+F6C InChI            InChI                1.03  'InChI=1S/C55H69N4O6.Mg/c1-12-38-35(8)42-27-46-39(13-2)41(30-60)47(57-46)28-43-36(9)40(52(58-43)50-51(55(63)64-11)54(62)49-37(10)44(59-53(49)50)29-45(38)56-42)23-24-48(61)65-26-25-34(7)22-16-21-33(6)20-15-19-32(5)18-14-17-31(3)4;/h13,25,27-33,51H,2,12,14-24,26H2,1,3-11H3,(H-,56,57,58,59,60,62);/q-1;+2/p-1/b34-25+,42-27-,43-28-,44-29-,45-29-,46-27-,47-28-,52-50-;/t32-,33-,51-;/m1./s1' 
+F6C InChIKey         InChI                1.03  YUTLCKLMRUVWDE-FOFJUSMOSA-M                                                                                                                                                                                                                                                                                                                                                                        
+F6C SMILES_CANONICAL CACTVS               3.385 'CCc1c(C)c2C=C3N=C(C=C4[N@@]5[Mg]n2c1C=C6N=C7C(=C5C(=C4C)CCC(=O)OC\C=C(/C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)[C@@H](C(=O)OC)C(=O)C7=C6C)C(=C3C=C)C=O'                                                                                                                                                                                                                                                  
+F6C SMILES           CACTVS               3.385 'CCc1c(C)c2C=C3N=C(C=C4[N]5[Mg]n2c1C=C6N=C7C(=C5C(=C4C)CCC(=O)OCC=C(C)CCC[CH](C)CCC[CH](C)CCCC(C)C)[CH](C(=O)OC)C(=O)C7=C6C)C(=C3C=C)C=O'                                                                                                                                                                                                                                                          
+F6C SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CCc1c(c2n3c1C=C4C(=C5C(=O)[C@@H](C6=C7C(=C(C8=CC9=[N]([Mg]3(N87)[N]4=C65)C(=C2)C(=C9C=O)C=C)C)CCC(=O)OC/C=C(\C)/CCC[C@H](C)CCCC(C)CCCC(C)C)C(=O)OC)C)C'                                                                                                                                                                                                                                           
+F6C SMILES           'OpenEye OEToolkits' 2.0.7 'CCc1c(c2n3c1C=C4C(=C5C(=O)C(C6=C7C(=C(C8=CC9=[N]([Mg]3(N87)[N]4=C65)C(=C2)C(=C9C=O)C=C)C)CCC(=O)OCC=C(C)CCCC(C)CCCC(C)CCCC(C)C)C(=O)OC)C)C'                                                                                                                                                                                                                                                       
+# 
+_pdbx_chem_comp_identifier.comp_id           F6C 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '[methyl 9-ethenyl-14-ethyl-8-formyl-4,13,18-trimethyl-20-oxo-3-{3-oxo-3-[(3,7,11,15-tetramethylhexadec-2-en-1-yl)oxy]propyl}-3,4,23,25-tetradehydro-24,26-dihydrophorbine-21-carboxylatato(2-)-kappa~4~N~23~,N~24~,N~25~,N~26~]magnesium' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      F6C 
+_pdbx_chem_comp_synonyms.name         '[methyl 9-ethenyl-14-ethyl-8-formyl-4,13,18-trimethyl-20-oxo-3-{3-oxo-3-[(3,7,11,15-tetramethylhexadec-2-en-1-yl)oxy]propyl}-3,4,23,25-tetradehydro-24,26-dihydrophorbine-21-carboxylatato(2-)-kappa~4~N~23~,N~24~,N~25~,N~26~]magnesium' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 F6C MG 5 'square pyramid' 'square pyramidal' SPY FindGeo    9I9L 
+1 F6C MG 5 square-pyramid   'square pyramidal' SQP MetalCoord 9T5T 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 F6C MG '@SQP{Mg,N,N,N,N,O}' MetalCoord 9T5T 
+2 1 F6C MG '@SQP{Mg,N,N,N,N,N}' MetalCoord 9T5T 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 F6C GLN None 'Metal coordination' 'Any position' MG OE1 ? ? 9I9L 'Amino-acid side chain' 
+2 F6C HIS None 'Metal coordination' 'Any position' MG ND1 ? ? 9I9L 'Amino-acid side chain' 
+3 F6C HIS None 'Metal coordination' 'Any position' MG NE2 ? ? 9T5T 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+F6C 'Create component'   2019-07-03 RCSB BH ?                                                                                                                               
+F6C 'Other modification' 2020-01-09 RCSB CS 'remove model coordinates due to early release'                                                                                 
+F6C 'Initial release'    2020-01-15 RCSB ?  ?                                                                                                                               
+F6C 'Modify synonyms'    2021-03-13 RCSB CS 'copy synonyms from legacy _chem_comp.pdbx_synonyms to the new _pdbx_chem_comp_synonyms category'                               
+F6C 'Other modification' 2025-11-10 RCSB CS 're-extract with complete coordinates'                                                                                          
+F6C 'Other modification' 2025-11-24 RCSB CS 'add backbone flag'                                                                                                             
+F6C 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

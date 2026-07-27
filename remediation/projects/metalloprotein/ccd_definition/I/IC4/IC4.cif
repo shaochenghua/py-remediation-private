@@ -1,0 +1,202 @@
+data_IC4
+# 
+_chem_comp.id                                    IC4 
+_chem_comp.name                                  '3-chloranyl-13-methoxy-~{N},~{N}-dimethyl-2-oxa-4$l^{3}-thia-6-aza-7-azonia-3$l^{4}-cupratricyclo[7.4.0.0^{3,7}]trideca-1(9),4,7,10,12-pentaen-5-amine' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C11 H14 Cl Cu N3 O2 S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-06-25 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        351.312 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7Y2D 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+IC4 C1  C1  C  0  1 Y N N N N N 31.586 1.623  28.899 3.671  0.054  0.030  C1  IC4 1  
+IC4 C2  C2  C  0  1 Y N N N N N 31.095 0.593  29.724 2.367  -0.323 0.329  C2  IC4 2  
+IC4 C3  C3  C  0  1 Y N N N N N 30.709 0.896  31.032 1.461  -0.587 -0.689 C3  IC4 3  
+IC4 C4  C4  C  0  1 Y N N N N N 30.786 2.201  31.503 1.913  -0.721 -2.008 C4  IC4 4  
+IC4 C5  C5  C  0  1 Y N N N N N 31.271 3.214  30.680 3.223  -0.407 -2.307 C5  IC4 5  
+IC4 C6  C6  C  0  1 Y N N N N N 31.666 2.927  29.382 4.099  -0.027 -1.299 C6  IC4 6  
+IC4 C7  C7  C  0  1 N N N N N N 30.167 -0.126 31.968 0.142  -0.973 -0.235 C7  IC4 7  
+IC4 N8  N1  N  0  1 N N N N N N 30.505 -1.346 32.028 -0.773 -0.098 -0.241 N8  IC4 8  
+IC4 N9  N2  N  0  1 N N N N N N 30.214 -1.982 33.086 -2.072 -0.419 0.079  N9  IC4 9  
+IC4 C10 C8  C  0  1 N N N N N N 30.225 -3.263 33.160 -2.846 0.612  0.509  C10 IC4 10 
+IC4 N11 N3  N  0  1 N N N N N N 29.616 -3.924 34.153 -4.187 0.458  0.573  N11 IC4 11 
+IC4 S12 S1  S  0  1 N N N N N N 31.020 -4.109 31.955 -1.855 1.912  0.952  S12 IC4 12 
+IC4 O13 O1  O  -1 1 N N N N N N 30.978 -0.716 29.285 1.857  -0.198 1.453  O13 IC4 13 
+IC4 O14 O2  O  0  1 N N N N N N 31.991 1.450  27.591 4.434  0.410  1.119  O14 IC4 14 
+IC4 C15 C9  C  0  1 N N N N N N 32.873 0.416  27.160 5.837  0.691  1.020  C15 IC4 15 
+IC4 C16 C10 C  0  1 N N N N N N 29.732 -5.378 34.272 -5.043 1.377  1.365  C16 IC4 16 
+IC4 C17 C11 C  0  1 N N N N N N 28.795 -3.255 35.162 -4.952 -0.564 -0.199 C17 IC4 17 
+IC4 CU1 CU1 CU ?  0 N N N N N N 31.434 -2.283 30.494 0.116  0.970  1.169  CU1 IC4 18 
+IC4 H1  H1  H  0  1 N N N N N N 30.469 2.430  32.510 1.314  -0.976 -2.689 H1  IC4 19 
+IC4 H2  H2  H  0  1 N N N N N N 31.340 4.225  31.053 3.527  -0.453 -3.195 H2  IC4 20 
+IC4 H3  H3  H  0  1 N N N N N N 32.036 3.716  28.744 4.988  0.183  -1.522 H3  IC4 21 
+IC4 H4  H4  H  0  1 N N N N N N 29.411 0.204  32.665 -0.027 -1.849 0.056  H4  IC4 22 
+IC4 H9  H9  H  0  1 N N N N N N 33.035 0.500  26.075 6.299  -0.083 0.658  H9  IC4 23 
+IC4 H10 H10 H  0  1 N N N N N N 33.836 0.514  27.683 6.188  0.891  1.903  H10 IC4 24 
+IC4 H11 H11 H  0  1 N N N N N N 32.429 -0.564 27.390 5.976  1.455  0.437  H11 IC4 25 
+IC4 H12 H12 H  0  1 N N N N N N 29.162 -5.721 35.148 -4.495 1.938  1.938  H12 IC4 26 
+IC4 H13 H13 H  0  1 N N N N N N 29.331 -5.853 33.364 -5.654 0.860  1.922  H13 IC4 27 
+IC4 H14 H14 H  0  1 N N N N N N 30.790 -5.653 34.393 -5.557 1.943  0.762  H14 IC4 28 
+IC4 H15 H15 H  0  1 N N N N N N 28.403 -4.000 35.869 -4.425 -0.875 -0.954 H15 IC4 29 
+IC4 H16 H16 H  0  1 N N N N N N 29.408 -2.521 35.706 -5.783 -0.180 -0.533 H16 IC4 30 
+IC4 H17 H17 H  0  1 N N N N N N 27.957 -2.740 34.670 -5.157 -1.318 0.381  H17 IC4 31 
+IC4 H5  H5  H  0  1 N N N N N N 29.964 -1.460 33.902 -2.363 -1.265 0.064  H5  IC4 32 
+IC4 CL1 CL1 CL -1 0 N Y N N N N ?      ?      ?      0.872  2.360  2.784  CL1 IC4 33 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+IC4 C15 O14 SING N N 1  N N 
+IC4 O14 C1  SING N N 2  N N 
+IC4 C1  C6  DOUB Y N 3  N N 
+IC4 C1  C2  SING Y N 4  N N 
+IC4 O13 C2  SING N N 5  N N 
+IC4 O13 CU1 SING N N 6  Y N 
+IC4 C6  C5  SING Y N 7  N N 
+IC4 C2  C3  DOUB Y N 8  N N 
+IC4 CU1 S12 SING N N 9  Y N 
+IC4 CU1 N8  SING N N 10 Y N 
+IC4 C5  C4  DOUB Y N 11 N N 
+IC4 C3  C4  SING Y N 12 N N 
+IC4 C3  C7  SING N N 13 N N 
+IC4 S12 C10 DOUB N N 14 N N 
+IC4 C7  N8  DOUB N N 15 N N 
+IC4 N8  N9  SING N N 16 N N 
+IC4 N9  C10 SING N N 17 N N 
+IC4 C10 N11 SING N N 18 N N 
+IC4 N11 C16 SING N N 19 N N 
+IC4 N11 C17 SING N N 20 N N 
+IC4 C4  H1  SING N N 21 N N 
+IC4 C5  H2  SING N N 22 N N 
+IC4 C6  H3  SING N N 23 N N 
+IC4 C7  H4  SING N N 24 N N 
+IC4 C15 H9  SING N N 25 N N 
+IC4 C15 H10 SING N N 26 N N 
+IC4 C15 H11 SING N N 27 N N 
+IC4 C16 H12 SING N N 28 N N 
+IC4 C16 H13 SING N N 29 N N 
+IC4 C16 H14 SING N N 30 N N 
+IC4 C17 H15 SING N N 31 N N 
+IC4 C17 H16 SING N N 32 N N 
+IC4 C17 H17 SING N N 33 N N 
+IC4 H5  N9  SING N N 34 N N 
+IC4 CL1 CU1 SING N N 35 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+IC4 SMILES           ACDLabs              14.52   'CN(C)C=1N[N+]2=Cc3cccc(OC)c3O[Cu]2(Cl)S=1'                                                                                  
+IC4 InChI            InChI                1.06    'InChI=1S/C11H15N3O2S.ClH.Cu/c1-14(2)11(17)13-12-7-8-5-4-6-9(16-3)10(8)15;;/h4-7,15H,1-3H3,(H,13,17);1H;/q;;+3/p-2/b12-7+;;' 
+IC4 InChIKey         InChI                1.06    MVDUVFQNDUEMKF-CURPJKDSSA-L                                                                                                  
+IC4 SMILES_CANONICAL CACTVS               3.385   'COc1cccc2C=[N+](NC(=S)N(C)C)[Cu](Cl)Oc12'                                                                                   
+IC4 SMILES           CACTVS               3.385   'COc1cccc2C=[N+](NC(=S)N(C)C)[Cu](Cl)Oc12'                                                                                   
+IC4 SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CN(C)C1=[S][Cu]2([N+](=Cc3cccc(c3O2)OC)N1)Cl'                                                                               
+IC4 SMILES           'OpenEye OEToolkits' 3.1.0.0 'CN(C)C1=[S][Cu]2([N+](=Cc3cccc(c3O2)OC)N1)Cl'                                                                               
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+IC4 'SYSTEMATIC NAME' ACDLabs              14.52   'chlorido(2-{[2-(dimethylcarbamothioyl-kappaS)hydrazinylidene-kappaN~1~]methyl}-6-methoxyphenolato-kappaO)copper(1+)'                                    
+IC4 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 '3-chloranyl-13-methoxy-~{N},~{N}-dimethyl-2-oxa-4$l^{3}-thia-6-aza-7-azonia-3$l^{4}-cupratricyclo[7.4.0.0^{3,7}]trideca-1(9),4,7,10,12-pentaen-5-amine' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 IC4 CU1 4 'square plane' 'square planar' SPL FindGeo    7Y2D 
+1 IC4 CU1 4 square-planar  'square planar' SPL MetalCoord 7Y2D 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   IC4 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   CU1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SPL{Cu,N,N,O,S}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7Y2D 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            IC4 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               CU1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       7Y2D 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+IC4 'Create component'   2022-06-25 PDBJ YK ?                                                                                                                               
+IC4 'Initial release'    2023-07-05 RCSB ?  ?                                                                                                                               
+IC4 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+IC4 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

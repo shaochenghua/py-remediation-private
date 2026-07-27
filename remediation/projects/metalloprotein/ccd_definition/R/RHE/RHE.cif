@@ -1,0 +1,137 @@
+data_RHE
+# 
+_chem_comp.id                                    RHE 
+_chem_comp.name                                  'rhenium (IV) hexachloride' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Cl6 Re' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'hexachlororhenate ion' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2010-03-22 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        398.925 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     RHE 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        3LYA 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+RHE RE  RE  RE ?  0 N N N N N N -28.016 38.720 12.508 -28.044 38.749 12.489 RE  RHE 1 
+RHE CL1 CL1 CL -1 0 N N N N N N -26.162 38.924 11.061 -26.282 38.829 10.921 CL1 RHE 2 
+RHE CL2 CL2 CL -1 0 N N N N N N -29.870 38.516 13.955 -29.566 39.414 10.811 CL2 RHE 3 
+RHE CL3 CL3 CL -1 0 N N N N N N -29.358 39.877 10.950 -29.797 38.663 14.066 CL3 RHE 4 
+RHE CL4 CL4 CL -1 0 N N N N N N -26.674 37.563 14.066 -26.511 38.087 14.156 CL4 RHE 5 
+RHE CL5 CL5 CL -1 0 N N N N N N -27.441 40.767 13.533 -27.660 41.014 13.029 CL5 RHE 6 
+RHE CL6 CL6 CL -1 0 N N N N N N -28.591 36.673 11.483 -28.426 36.488 11.933 CL6 RHE 7 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+RHE CL3 RE  SING N N 1 Y N 
+RHE CL1 RE  SING N N 2 Y N 
+RHE CL6 RE  SING N N 3 Y N 
+RHE RE  CL5 SING N N 4 Y N 
+RHE RE  CL2 SING N N 5 Y N 
+RHE RE  CL4 SING N N 6 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+RHE SMILES           ACDLabs              12.01 'Cl[Re](Cl)(Cl)(Cl)(Cl)Cl'            
+RHE SMILES_CANONICAL CACTVS               3.370 'Cl[Re](Cl)(Cl)(Cl)(Cl)Cl'            
+RHE SMILES           CACTVS               3.370 'Cl[Re](Cl)(Cl)(Cl)(Cl)Cl'            
+RHE SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.0 'Cl[Re](Cl)(Cl)(Cl)(Cl)Cl'            
+RHE SMILES           'OpenEye OEToolkits' 1.7.0 'Cl[Re](Cl)(Cl)(Cl)(Cl)Cl'            
+RHE InChI            InChI                1.03  InChI=1S/6ClH.Re/h6*1H;/q;;;;;;+6/p-6 
+RHE InChIKey         InChI                1.03  GSGIQJBJGSKCDZ-UHFFFAOYSA-H           
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+RHE 'SYSTEMATIC NAME' ACDLabs              12.01 'rhenium(6+) hexachloride' 
+RHE 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.7.0 hexachlororhenium          
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      RHE 
+_pdbx_chem_comp_synonyms.name         'hexachlororhenate ion' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 RHE RE 6 octahedron octahedral OCT FindGeo    3LYA 
+1 RHE RE 6 octahedral octahedral OCT MetalCoord 3LYA 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   RHE 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Re,Cl,Cl,Cl,Cl,Cl,Cl}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   3LYA 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+RHE 'Create component'   2010-03-22 RCSB ?   ?                                                                                                                               
+RHE 'Modify descriptor'  2011-06-04 RCSB ?   ?                                                                                                                               
+RHE 'Modify synonyms'    2020-06-05 PDBE JMB ?                                                                                                                               
+RHE 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

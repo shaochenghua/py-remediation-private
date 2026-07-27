@@ -1,0 +1,240 @@
+data_YWR
+# 
+_chem_comp.id                                    YWR 
+_chem_comp.name                                  'K2[Ru2(DAniF)(CO3)3]' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C18 H15 N2 O11 Ru2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-06-22 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        637.458 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8PFW 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YWR RU1 RU1 RU ?  0 N N N N N N -35.180 -3.279 -21.392 0.833  1.726  -2.327 RU1 YWR 1  
+YWR RU2 RU2 RU ?  0 N N N N N N -37.092 -2.347 -22.197 -1.391 1.117  -1.277 RU2 YWR 2  
+YWR O6  O1  O  -1 1 N N N N N N -36.716 -0.662 -21.085 0.001  -0.276 -2.661 O6  YWR 3  
+YWR O1  O2  O  -1 1 N N N N N N -35.480 -5.014 -22.448 1.313  3.548  -1.781 O1  YWR 4  
+YWR O2  O3  O  -1 1 N N N N N N -37.419 -4.145 -23.189 -0.326 3.068  -0.362 O2  YWR 5  
+YWR O5  O4  O  -1 1 N N N N N N -34.849 -1.596 -20.303 0.827  1.024  -4.228 O5  YWR 6  
+YWR O3  O5  O  -1 1 N N N N N N -36.286 -4.083 -19.824 -1.221 2.820  -2.792 O3  YWR 7  
+YWR O4  O6  O  -1 1 N N N N N N -38.112 -3.026 -20.560 -2.653 1.179  -2.977 O4  YWR 8  
+YWR N2  N1  N  -1 1 N N N N N N -36.066 -1.644 -23.785 -1.288 -0.237 0.056  N2  YWR 9  
+YWR N1  N2  N  0  1 N N N N N N -34.110 -2.524 -22.958 1.021  0.092  -0.241 N1  YWR 10 
+YWR C1  C1  C  0  1 N N N N N N -36.540 -5.043 -23.129 0.884  3.428  -0.585 C1  YWR 11 
+YWR C7  C2  C  0  1 N N N N N N -34.783 -1.922 -23.912 -0.022 -0.423 0.443  C7  YWR 12 
+YWR C3  C3  C  0  1 N N N N N N -37.488 -3.750 -19.712 -2.144 2.238  -3.456 C3  YWR 13 
+YWR C23 C4  C  0  1 N N N N N N -27.962 -3.764 -23.194 7.591  -0.083 -0.164 C23 YWR 14 
+YWR C5  C5  C  0  1 N N N N N N -35.732 -0.700 -20.266 0.210  -0.039 -3.903 C5  YWR 15 
+YWR O9  O7  O  0  1 N N N N N N -36.753 -6.337 -23.813 1.663  3.670  0.398  O9  YWR 16 
+YWR C20 C6  C  0  1 Y N N N N N -37.169 -1.767 -25.975 -3.685 -0.373 -0.032 C20 YWR 17 
+YWR C9  C7  C  0  1 Y N N N N N -32.459 -3.471 -24.510 3.290  0.471  -0.920 C9  YWR 18 
+YWR C10 C8  C  0  1 Y N N N N N -31.156 -3.823 -24.780 4.659  0.362  -0.773 C10 YWR 19 
+YWR C15 C9  C  0  1 Y N N N N N -36.849 -1.062 -24.822 -2.512 -0.670 0.648  C15 YWR 20 
+YWR C8  C10 C  0  1 Y N N N N N -32.753 -2.887 -23.324 2.418  -0.075 0.012  C8  YWR 21 
+YWR O11 O8  O  0  1 N N N N N N -35.722 0.353  -19.190 -0.193 -0.855 -4.799 O11 YWR 22 
+YWR C13 C11 C  0  1 Y N N N N N -31.762 -2.582 -22.338 2.968  -0.727 1.113  C13 YWR 23 
+YWR C16 C12 C  0  1 Y N N N N N -37.349 0.233  -24.681 -2.612 -1.345 1.861  C16 YWR 24 
+YWR C17 C13 C  0  1 Y N N N N N -38.120 0.774  -25.675 -3.839 -1.723 2.369  C17 YWR 25 
+YWR C11 C14 C  0  1 Y N N N N N -30.225 -3.396 -23.873 5.197  -0.293 0.333  C11 YWR 26 
+YWR O8  O9  O  0  1 N N N N N N -28.905 -3.843 -24.191 6.513  -0.513 0.674  O8  YWR 27 
+YWR C22 C15 C  0  1 N N N N N N -39.675 -0.105 -28.858 -6.662 -2.380 3.217  C22 YWR 28 
+YWR C12 C16 C  0  1 Y N N N N N -30.466 -2.891 -22.606 4.335  -0.836 1.269  C12 YWR 29 
+YWR O10 O10 O  0  1 N N N N N N -38.349 -4.073 -18.532 -2.543 2.709  -4.574 O10 YWR 30 
+YWR C18 C17 C  0  1 Y N N N N N -38.467 0.075  -26.810 -5.010 -1.425 1.674  C18 YWR 31 
+YWR C19 C18 C  0  1 Y N N N N N -37.951 -1.191 -27.008 -4.916 -0.750 0.468  C19 YWR 32 
+YWR O7  O11 O  0  1 N N N N N N -39.274 0.680  -27.749 -6.317 -1.708 2.000  O7  YWR 33 
+YWR H1  H1  H  0  1 N N N N N N -34.273 -1.648 -24.824 0.146  -0.932 1.219  H1  YWR 34 
+YWR H3  H3  H  0  1 N N N N N N -26.998 -4.137 -23.570 7.511  -0.502 -1.037 H3  YWR 35 
+YWR H4  H4  H  0  1 N N N N N N -27.851 -2.717 -22.877 8.436  -0.338 0.240  H4  YWR 36 
+YWR H5  H5  H  0  1 N N N N N N -28.282 -4.375 -22.337 7.559  0.883  -0.263 H5  YWR 37 
+YWR H6  H6  H  0  1 N N N N N N -36.813 -2.780 -26.088 -3.640 0.084  -0.851 H6  YWR 38 
+YWR H7  H7  H  0  1 N N N N N N -33.237 -3.658 -25.235 2.943  0.914  -1.673 H7  YWR 39 
+YWR H8  H8  H  0  1 N N N N N N -30.886 -4.400 -25.652 5.223  0.741  -1.425 H8  YWR 40 
+YWR H9  H9  H  0  1 N N N N N N -32.037 -2.117 -21.403 2.402  -1.105 1.763  H9  YWR 41 
+YWR H10 H10 H  0  1 N N N N N N -37.129 0.806  -23.792 -1.832 -1.554 2.344  H10 YWR 42 
+YWR H11 H11 H  0  1 N N N N N N -38.470 1.790  -25.565 -3.874 -2.183 3.190  H11 YWR 43 
+YWR H12 H12 H  0  1 N N N N N N -40.311 0.497  -29.523 -6.244 -3.256 3.234  H12 YWR 44 
+YWR H13 H13 H  0  1 N N N N N N -38.785 -0.443 -29.409 -7.626 -2.482 3.266  H13 YWR 45 
+YWR H14 H14 H  0  1 N N N N N N -40.241 -0.979 -28.503 -6.353 -1.858 3.975  H14 YWR 46 
+YWR H15 H15 H  0  1 N N N N N N -29.678 -2.752 -21.881 4.684  -1.284 2.021  H15 YWR 47 
+YWR H16 H16 H  0  1 N N N N N N -38.138 -1.728 -27.926 -5.698 -0.541 -0.013 H16 YWR 48 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+YWR C22 O7  SING N N 1  N N 
+YWR O7  C18 SING N N 2  N N 
+YWR C19 C18 DOUB Y N 3  N N 
+YWR C19 C20 SING Y N 4  N N 
+YWR C18 C17 SING Y N 5  N N 
+YWR C20 C15 DOUB Y N 6  N N 
+YWR C17 C16 DOUB Y N 7  N N 
+YWR C15 C16 SING Y N 8  N N 
+YWR C15 N2  SING N N 9  N N 
+YWR C10 C9  DOUB Y N 10 N N 
+YWR C10 C11 SING Y N 11 N N 
+YWR C9  C8  SING Y N 12 N N 
+YWR O8  C11 SING N N 13 N N 
+YWR O8  C23 SING N N 14 N N 
+YWR C7  N2  SING N N 15 N N 
+YWR C7  N1  DOUB N N 16 N N 
+YWR C11 C12 DOUB Y N 17 N N 
+YWR O9  C1  DOUB N N 18 N N 
+YWR N2  RU2 SING N N 19 Y N 
+YWR C8  N1  SING N N 20 N N 
+YWR C8  C13 DOUB Y N 21 N N 
+YWR O2  C1  SING N N 22 N N 
+YWR O2  RU2 SING N N 23 Y N 
+YWR C1  O1  SING N N 24 N N 
+YWR N1  RU1 SING N N 25 Y N 
+YWR C12 C13 SING Y N 26 N N 
+YWR O1  RU1 SING N N 27 Y N 
+YWR RU2 RU1 SING N N 28 Y N 
+YWR RU2 O6  SING N N 29 Y N 
+YWR RU2 O4  SING N N 30 Y N 
+YWR RU1 O5  SING N N 31 Y N 
+YWR RU1 O3  SING N N 32 Y N 
+YWR O6  C5  SING N N 33 N N 
+YWR O4  C3  SING N N 34 N N 
+YWR O5  C5  SING N N 35 N N 
+YWR C5  O11 DOUB N N 36 N N 
+YWR O3  C3  SING N N 37 N N 
+YWR C3  O10 DOUB N N 38 N N 
+YWR C7  H1  SING N N 39 N N 
+YWR C23 H3  SING N N 40 N N 
+YWR C23 H4  SING N N 41 N N 
+YWR C23 H5  SING N N 42 N N 
+YWR C20 H6  SING N N 43 N N 
+YWR C9  H7  SING N N 44 N N 
+YWR C10 H8  SING N N 45 N N 
+YWR C13 H9  SING N N 46 N N 
+YWR C16 H10 SING N N 47 N N 
+YWR C17 H11 SING N N 48 N N 
+YWR C22 H12 SING N N 49 N N 
+YWR C22 H13 SING N N 50 N N 
+YWR C22 H14 SING N N 51 N N 
+YWR C12 H15 SING N N 52 N N 
+YWR C19 H16 SING N N 53 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YWR InChI            InChI                1.06    'InChI=1S/C15H15N2O2.3CH2O3.2Ru/c1-18-14-7-3-12(4-8-14)16-11-17-13-5-9-15(19-2)10-6-13;3*2-1(3)4;;/h3-11H,1-2H3;3*(H2,2,3,4);;/q-1;;;;+3;+4/p-6' 
+YWR InChIKey         InChI                1.06    ITLZMYGLOWNWPO-UHFFFAOYSA-H                                                                                                                      
+YWR SMILES_CANONICAL CACTVS               3.385   'COc1ccc(cc1)N=CN(c2ccc(OC)cc2)[Ru]34OC(=O)O[Ru](OC(=O)O3)OC(=O)O4'                                                                              
+YWR SMILES           CACTVS               3.385   'COc1ccc(cc1)N=CN(c2ccc(OC)cc2)[Ru]34OC(=O)O[Ru](OC(=O)O3)OC(=O)O4'                                                                              
+YWR SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'COc1ccc(cc1)[N]2=CN([Ru]345[Ru]2(OC(=O)O3)(OC(=O)O4)OC(=O)O5)c6ccc(cc6)OC'                                                                      
+YWR SMILES           'OpenEye OEToolkits' 3.1.0.0 'COc1ccc(cc1)[N]2=CN([Ru]345[Ru]2(OC(=O)O3)(OC(=O)O4)OC(=O)O5)c6ccc(cc6)OC'                                                                      
+# 
+_pdbx_chem_comp_identifier.comp_id           YWR 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        '12,14-bis(4-methoxyphenyl)-2,4,6,8,9,11-hexaoxa-12$l^{4},14-diaza-1$l^{5},5$l^{5}-diruthenatetracyclo[3.3.3.3^{1,5}.0^{1,5}]tetradec-12-ene-3,7,10-trione' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 YWR RU1 5 'square pyramid' 'square pyramidal' SPY FindGeo    8PFW 
+1 YWR RU1 5 square-pyramid   'square pyramidal' SQP MetalCoord 8PFW 
+2 YWR RU2 4 'square plane'   'square planar'    SPL FindGeo    8PFW 
+3 YWR RU2 5 'square pyramid' 'square pyramidal' SPY FindGeo    8PFW 
+3 YWR RU2 5 square-pyramid   'square pyramidal' SQP MetalCoord 8PFW 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 YWR RU1 '@SQP{Ru,N,O,O,O,O}' MetalCoord 8PFW 
+2 3 YWR RU2 '@SQP{Ru,N,O,O,O,O}' MetalCoord 8PFW 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 YWR ASP None 'Metal coordination' 'Any position' RU1 OD1 ? ? 8PFW 'Amino-acid side chain' 
+2 YWR ASP None 'Metal coordination' 'Any position' RU2 OD2 ? ? 8PFW 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YWR 'Create component'   2023-06-22 PDBE DG ?                                                                                                                               
+YWR 'Initial release'    2023-07-19 RCSB ?  ?                                                                                                                               
+YWR 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+YWR 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

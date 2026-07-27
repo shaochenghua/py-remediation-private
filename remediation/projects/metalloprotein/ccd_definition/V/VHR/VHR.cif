@@ -1,0 +1,176 @@
+data_VHR
+# 
+_chem_comp.id                                    VHR 
+_chem_comp.name                                  'Binuclear [FeFe], di(thiomethyl)amine, carbon monoxide, cyanide cluster (-CN form)' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C8 H5 Fe2 N4 O3 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-03-06 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        380.970 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     VHR 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8AJ6 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+VHR C1  C1  C  0  1 N N N N N N -27.733 3.330 39.602 0.076  -0.065 1.579  C1  VHR 1  
+VHR C2  C2  C  0  1 N N N N N N -30.056 3.870 38.655 1.433  -1.345 -0.181 C2  VHR 2  
+VHR C3  C3  C  -1 1 N N N N N N -29.846 7.639 40.985 3.068  2.228  -1.547 C3  VHR 3  
+VHR C4  C4  C  -1 1 N N N N N N -27.550 7.063 41.908 1.636  3.552  0.202  C4  VHR 4  
+VHR C5  C5  C  -2 1 N N N N N N -29.573 6.009 42.763 0.443  2.703  -1.985 C5  VHR 5  
+VHR C7  C6  C  -1 1 N N N N N N -28.991 3.798 43.779 -2.091 2.218  -1.656 C7  VHR 6  
+VHR FE1 FE1 FE ?  0 N N N N N N -28.888 6.206 40.992 1.491  1.982  -0.687 FE1 VHR 7  
+VHR FE2 FE2 FE ?  0 N N N N N N -29.748 4.116 42.217 -0.658 1.132  -1.727 FE2 VHR 8  
+VHR S1  S1  S  -1 1 N N N N N N -27.698 4.279 41.215 -0.368 1.378  0.586  S1  VHR 9  
+VHR S2  S2  S  -1 1 N N N N N N -30.566 4.863 40.195 1.279  -0.175 -1.550 S2  VHR 10 
+VHR O3  O1  O  1  1 N N N N N N -30.613 8.579 40.800 4.129  2.394  -2.125 O3  VHR 11 
+VHR N4  N1  N  0  1 N N N N N N -26.620 7.611 42.482 1.735  4.636  0.816  N4  VHR 12 
+VHR O5  O2  O  0  1 N N N N N N -29.812 6.630 43.751 0.805  3.204  -3.042 O5  VHR 13 
+VHR N6  N2  N  0  1 N N N N N N -32.609 4.295 43.288 -0.725 0.582  -4.730 N6  VHR 14 
+VHR O7  O3  O  1  1 N N N N N N -28.557 3.440 44.812 -3.063 2.955  -1.608 O7  VHR 15 
+VHR C6  C7  C  -1 1 N N N N N N -31.535 4.129 42.929 -0.698 0.807  -3.501 C6  VHR 16 
+VHR N1  N3  N  0  1 N N N N N N -29.068 2.853 39.117 0.274  -1.241 0.718  N1  VHR 17 
+VHR C   C8  C  -1 1 N N N N N N -30.024 2.319 41.713 -1.853 -0.369 -1.514 C   VHR 18 
+VHR N   N4  N  0  1 N N N N N N -30.146 1.221 41.373 -2.627 -1.341 -1.376 N   VHR 19 
+VHR H1  H1  H  0  1 N N N N N N -27.090 2.446 39.724 0.894  0.125  2.068  H1  VHR 20 
+VHR H2  H2  H  0  1 N N N N N N -27.313 3.984 38.824 -0.638 -0.245 2.212  H2  VHR 21 
+VHR H3  H3  H  0  1 N N N N N N -29.597 4.535 37.909 1.484  -2.246 -0.539 H3  VHR 22 
+VHR H4  H4  H  0  1 N N N N N N -30.934 3.375 38.214 2.249  -1.152 0.312  H4  VHR 23 
+VHR H11 H11 H  0  1 N N N N N N -29.493 2.347 39.868 0.193  -2.018 1.220  H11 VHR 24 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+VHR C2  N1  SING N N 1  N N 
+VHR C2  S2  SING N N 2  N N 
+VHR N1  C1  SING N N 3  N N 
+VHR C1  S1  SING N N 4  N N 
+VHR S2  FE1 SING N N 5  Y N 
+VHR S2  FE2 SING N N 6  Y N 
+VHR O3  C3  TRIP N N 7  N N 
+VHR C3  FE1 SING N N 8  Y N 
+VHR FE1 S1  SING N N 9  Y N 
+VHR FE1 C4  SING N N 10 Y N 
+VHR FE1 C5  SING N N 11 Y N 
+VHR S1  FE2 SING N N 12 Y N 
+VHR N   C   TRIP N N 13 N N 
+VHR C   FE2 SING N N 14 Y N 
+VHR C4  N4  TRIP N N 15 N N 
+VHR FE2 C5  SING N N 16 Y N 
+VHR FE2 C6  SING N N 17 Y N 
+VHR FE2 C7  SING N N 18 Y N 
+VHR C5  O5  DOUB N N 19 N N 
+VHR C6  N6  TRIP N N 20 N N 
+VHR C7  O7  TRIP N N 21 N N 
+VHR C1  H1  SING N N 22 N N 
+VHR C1  H2  SING N N 23 N N 
+VHR C2  H3  SING N N 24 N N 
+VHR C2  H4  SING N N 25 N N 
+VHR N1  H11 SING N N 26 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+VHR InChI            InChI                1.06  InChI=1S/C2H5NS2.3CN.3CO.2Fe/c4-1-3-2-5;6*1-2;;/h3H,1-2H2;;;;;;;;/q;3*-1;;;;2*+1 
+VHR InChIKey         InChI                1.06  HYISCADUGULYSY-UHFFFAOYSA-N                                                      
+VHR SMILES_CANONICAL CACTVS               3.385 'O=C1[Fe+]SCNCS[Fe+]1.[C-]#N.[C-]#N.[C-]#N.[C-]#[O+].[C-]#[O+]'                  
+VHR SMILES           CACTVS               3.385 'O=C1[Fe+]SCNCS[Fe+]1.[C-]#N.[C-]#N.[C-]#N.[C-]#[O+].[C-]#[O+]'                  
+VHR SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C1NC[S]2[Fe+]3([S]1[Fe+]2(C3=O)([C-]#N)([C-]#N)[C-]#[O+])([C-]#N)[C-]#[O+]'     
+VHR SMILES           'OpenEye OEToolkits' 2.0.7 'C1NC[S]2[Fe+]3([S]1[Fe+]2(C3=O)([C-]#N)([C-]#N)[C-]#[O+])([C-]#N)[C-]#[O+]'     
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 VHR FE1 6 octahedron octahedral OCT FindGeo    8BJ8 
+1 VHR FE1 6 octahedral octahedral OCT MetalCoord 8BJ8 
+2 VHR FE2 6 octahedron octahedral OCT FindGeo    8BJ8 
+2 VHR FE2 6 octahedral octahedral OCT MetalCoord 8BJ8 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 VHR FE1 '@OCT{Fe,C,C,S,S,C,S}' MetalCoord 8BJ8 
+2 2 VHR FE2 '@OCT{Fe,C,C,C,S,C,S}' MetalCoord 8BJ8 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            VHR 
+_pdbx_chem_comp_pcm.modified_residue_id                CYS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               FE1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   SG 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8BJ8 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+VHR 'Create component'   2023-03-06 PDBE GE ?                                                                                                                               
+VHR 'Initial release'    2023-03-15 RCSB ?  ?                                                                                                                               
+VHR 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

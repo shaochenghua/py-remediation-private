@@ -1,0 +1,151 @@
+data_CON
+# 
+_chem_comp.id                                    CON 
+_chem_comp.name                                  'COBALT TETRAAMMINE ION' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Co H12 N4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        127.055 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     CON 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1TUM 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+CON CO   CO   CO ? 0 N N N N N N 9.192  -0.098 11.545 0.057  0.032  0.138  CO   CON 1  
+CON N1   N1   N  0 1 N N N N N N 10.760 -0.186 12.954 -1.446 -0.502 -0.955 N1   CON 2  
+CON N2   N2   N  0 1 N N N N N N 7.875  -0.974 12.945 -0.245 -1.467 1.316  N2   CON 3  
+CON N3   N3   N  0 1 N N N N N N 8.668  1.821  12.248 -1.003 1.161  1.310  N3   CON 4  
+CON N4   N4   N  0 1 N N N N N N 9.720  -2.015 10.832 1.231  -1.045 -0.971 N4   CON 5  
+CON HN11 HN11 H  0 0 N N N N N N 11.593 0.191  12.550 -2.210 -0.114 -0.685 HN11 CON 6  
+CON HN12 HN12 H  0 0 N N N N N N 10.511 0.347  13.763 -1.562 -1.392 -0.921 HN12 CON 7  
+CON HN13 HN13 H  0 0 N N N N N N 10.918 -1.138 13.217 -1.309 -0.274 -1.813 HN13 CON 8  
+CON HN21 HN21 H  0 0 N N N N N N 6.968  -1.072 12.535 -1.120 -1.559 1.498  HN21 CON 9  
+CON HN22 HN22 H  0 0 N N N N N N 8.220  -1.875 13.209 0.189  -1.355 2.094  HN22 CON 10 
+CON HN23 HN23 H  0 0 N N N N N N 7.813  -0.390 13.755 0.043  -2.232 0.945  HN23 CON 11 
+CON HN31 HN31 H  0 0 N N N N N N 7.885  2.164  11.730 -1.817 0.814  1.459  HN31 CON 12 
+CON HN32 HN32 H  0 0 N N N N N N 8.428  1.767  13.217 -1.111 1.979  0.954  HN32 CON 13 
+CON HN33 HN33 H  0 0 N N N N N N 9.443  2.442  12.130 -0.596 1.258  2.105  HN33 CON 14 
+CON HN41 HN41 H  0 0 N N N N N N 9.102  -2.277 10.090 0.767  -1.651 -1.443 HN41 CON 15 
+CON HN42 HN42 H  0 0 N N N N N N 10.660 -1.997 10.492 1.831  -1.485 -0.467 HN42 CON 16 
+CON HN43 HN43 H  0 0 N N N N N N 9.648  -2.679 11.576 1.683  -0.529 -1.551 HN43 CON 17 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+CON CO N1   SING N N 1  Y N 
+CON CO N2   SING N N 2  Y N 
+CON CO N3   SING N N 3  Y N 
+CON CO N4   SING N N 4  Y N 
+CON N1 HN11 SING N N 5  N N 
+CON N1 HN12 SING N N 6  N N 
+CON N1 HN13 SING N N 7  N N 
+CON N2 HN21 SING N N 8  N N 
+CON N2 HN22 SING N N 9  N N 
+CON N2 HN23 SING N N 10 N N 
+CON N3 HN31 SING N N 11 N N 
+CON N3 HN32 SING N N 12 N N 
+CON N3 HN33 SING N N 13 N N 
+CON N4 HN41 SING N N 14 N N 
+CON N4 HN42 SING N N 15 N N 
+CON N4 HN43 SING N N 16 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+CON InChI            InChI                1.06  InChI=1S/Co.4H3N/h;4*1H3/q+3;;;; 
+CON InChIKey         InChI                1.06  AWWXFUYNCLHXPM-UHFFFAOYSA-N      
+CON SMILES_CANONICAL CACTVS               3.385 'N.N.N.N.[Co+3]'                 
+CON SMILES           CACTVS               3.385 'N.N.N.N.[Co+3]'                 
+CON SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 '[NH3][Co+3]([NH3])([NH3])[NH3]' 
+CON SMILES           'OpenEye OEToolkits' 2.0.7 '[NH3][Co+3]([NH3])([NH3])[NH3]' 
+# 
+_pdbx_chem_comp_identifier.comp_id           CON 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'tetrakis($l^{4}-azanyl)cobalt(3+)' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 CON CO 6 octahedron     octahedral      OCT FindGeo    1TUM 
+1 CON CO 6 octahedral     octahedral      OCT MetalCoord 1TUM 
+2 CON CO 4 'square plane' 'square planar' SPL FindGeo    2I7S 
+2 CON CO 4 square-planar  'square planar' SPL MetalCoord 2I7S 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 CON CO '@OCT{Co,N,N,N,O,N,O}' MetalCoord 1TUM 
+2 2 CON CO '@SPL{Co,N,N,N,N}'     MetalCoord 2I7S 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+CON 'Create component'   1999-07-08 RCSB ?  ?                                                                                                                               
+CON 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+CON 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

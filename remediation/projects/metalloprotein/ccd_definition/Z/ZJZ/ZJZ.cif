@@ -1,0 +1,193 @@
+data_ZJZ
+# 
+_chem_comp.id                                    ZJZ 
+_chem_comp.name                                  '7-(2-azanyl-5-chloranyl-phenyl)-3$l^{3}-thia-5,6$l^{4}-diaza-2$l^{3}-platinatricyclo[6.4.0.0^{2,6}]dodeca-1(12),3,6,8,10-pentaen-4-amine' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C14 H12 Cl N4 Pt S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-04-01 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        498.868 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZJZ 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8ISM 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZJZ CL1 CL1 CL 0  0 N N N N N N 33.873 7.965 5.874  0.737  -1.570 4.668  CL15 ZJZ 1  
+ZJZ C12 C1  C  0  1 Y N N N N N 32.631 7.420 7.025  1.252  -1.402 3.013  C12  ZJZ 2  
+ZJZ C13 C2  C  0  1 Y N N N N N 32.930 6.354 7.860  0.448  -0.731 2.122  C13  ZJZ 3  
+ZJZ C8  C3  C  0  1 Y N N N N N 31.976 5.887 8.769  0.844  -0.528 0.793  C8   ZJZ 4  
+ZJZ C9  C4  C  0  1 Y N N N N N 30.704 6.536 8.805  2.064  -1.138 0.379  C9   ZJZ 5  
+ZJZ N14 N1  N  0  1 N N N N N N 29.672 6.207 9.638  2.538  -1.054 -0.902 N14  ZJZ 6  
+ZJZ C10 C5  C  0  1 Y N N N N N 30.427 7.612 7.950  2.862  -1.827 1.319  C10  ZJZ 7  
+ZJZ C11 C6  C  0  1 Y N N N N N 31.397 8.056 7.065  2.449  -1.962 2.621  C11  ZJZ 8  
+ZJZ C7  C7  C  0  1 N N N N N N 32.323 4.753 9.693  -0.096 0.202  -0.105 C7   ZJZ 9  
+ZJZ N8  N2  N  0  1 N N N N N N 31.998 3.427 9.165  0.142  0.937  -1.145 N8   ZJZ 10 
+ZJZ N9  N3  N  0  1 N N N N N N 30.922 3.044 8.307  1.216  1.598  -1.701 N9   ZJZ 11 
+ZJZ C22 C8  C  0  1 N N N N N N 30.766 1.715 8.044  1.102  1.979  -2.995 C22  ZJZ 12 
+ZJZ N24 N4  N  0  1 N N N N N N 29.918 1.343 7.079  2.061  2.733  -3.510 N24  ZJZ 13 
+ZJZ S23 S1  S  0  1 N N N N N N 31.624 0.505 8.897  -0.217 1.409  -3.869 S23  ZJZ 14 
+ZJZ PT1 PT1 PT ?  0 N N N N N N 33.212 2.021 9.763  -1.380 0.061  -2.287 PT21 ZJZ 15 
+ZJZ C4  C9  C  -1 1 Y N N N N N 34.557 3.409 10.360 -2.305 -0.773 -0.437 C4   ZJZ 16 
+ZJZ C5  C10 C  0  1 Y N N N N N 33.762 4.597 10.152 -1.578 0.284  -0.018 C5   ZJZ 17 
+ZJZ C3  C11 C  0  1 Y N N N N N 35.904 3.535 10.876 -3.674 -0.805 -0.346 C3   ZJZ 18 
+ZJZ C2  C12 C  0  1 Y N N N N N 37.000 4.406 11.118 -4.320 0.293  0.183  C2   ZJZ 19 
+ZJZ C1  C13 C  0  1 Y N N N N N 35.818 5.176 11.036 -3.597 1.392  0.639  C1   ZJZ 20 
+ZJZ C6  C14 C  0  1 Y N N N N N 34.588 5.606 10.488 -2.227 1.388  0.558  C6   ZJZ 21 
+ZJZ H1  H1  H  0  1 N N N N N N 33.901 5.884 7.808  -0.352 -0.346 2.427  H1   ZJZ 22 
+ZJZ H2  H2  H  0  1 N N N N N N 29.941 5.436 10.215 2.044  -0.750 -1.553 H2   ZJZ 23 
+ZJZ H3  H3  H  0  1 N N N N N N 29.447 6.992 10.215 3.364  -1.298 -1.095 H3   ZJZ 24 
+ZJZ H4  H4  H  0  1 N N N N N N 29.461 8.093 7.981  3.680  -2.214 1.041  H4   ZJZ 25 
+ZJZ H5  H5  H  0  1 N N N N N N 31.195 8.891 6.411  2.980  -2.428 3.239  H5   ZJZ 26 
+ZJZ H7  H7  H  0  1 N N N N N N 29.795 0.373 6.868  2.004  2.991  -4.357 H7   ZJZ 27 
+ZJZ H8  H8  H  0  1 N N N N N N 29.407 2.035 6.569  2.760  2.986  -3.024 H8   ZJZ 28 
+ZJZ H10 H10 H  0  1 N N N N N N 36.200 2.556 11.222 -4.164 -1.543 -0.665 H10  ZJZ 29 
+ZJZ H11 H11 H  0  1 N N N N N N 38.068 4.451 11.270 -5.260 0.298  0.243  H11  ZJZ 30 
+ZJZ H13 H13 H  0  1 N N N N N N 35.907 5.811 11.905 -4.049 2.135  1.007  H13  ZJZ 31 
+ZJZ H14 H14 H  0  1 N N N N N N 34.334 6.647 10.352 -1.702 2.118  0.853  H14  ZJZ 32 
+ZJZ H6  H6  H  0  1 N N N N N N 30.305 3.726 7.913  1.949  1.757  -1.212 H6   ZJZ 33 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+ZJZ CL1 C12 SING N N 1  N N 
+ZJZ C12 C11 DOUB Y N 2  N N 
+ZJZ C12 C13 SING Y N 3  N N 
+ZJZ C11 C10 SING Y N 4  N N 
+ZJZ N24 C22 SING N N 5  N N 
+ZJZ C13 C8  DOUB Y N 6  N N 
+ZJZ C10 C9  DOUB Y N 7  N N 
+ZJZ C22 N9  SING N N 8  N N 
+ZJZ C22 S23 DOUB N N 9  N N 
+ZJZ N9  N8  SING N N 10 N N 
+ZJZ C8  C9  SING Y N 11 N N 
+ZJZ C8  C7  SING N N 12 N N 
+ZJZ C9  N14 SING N N 13 N N 
+ZJZ S23 PT1 SING N N 14 Y N 
+ZJZ N8  C7  DOUB N N 15 N N 
+ZJZ N8  PT1 SING N N 16 Y N 
+ZJZ C7  C5  SING N N 17 N N 
+ZJZ PT1 C4  SING N N 18 Y N 
+ZJZ C5  C4  SING Y N 19 N N 
+ZJZ C5  C6  DOUB Y N 20 N N 
+ZJZ C4  C3  DOUB Y N 21 N N 
+ZJZ C6  C1  SING Y N 22 N N 
+ZJZ C3  C2  SING Y N 23 N N 
+ZJZ C1  C2  DOUB Y N 24 N N 
+ZJZ C13 H1  SING N N 25 N N 
+ZJZ N14 H2  SING N N 26 N N 
+ZJZ N14 H3  SING N N 27 N N 
+ZJZ C10 H4  SING N N 28 N N 
+ZJZ C11 H5  SING N N 29 N N 
+ZJZ N24 H7  SING N N 30 N N 
+ZJZ N24 H8  SING N N 31 N N 
+ZJZ C3  H10 SING N N 32 N N 
+ZJZ C2  H11 SING N N 33 N N 
+ZJZ C1  H13 SING N N 34 N N 
+ZJZ C6  H14 SING N N 35 N N 
+ZJZ N9  H6  SING N N 36 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZJZ InChI            InChI                1.06  'InChI=1S/C14H12ClN4S.Pt/c15-10-6-7-12(16)11(8-10)13(18-19-14(17)20)9-4-2-1-3-5-9;/h1-4,6-8H,16H2,(H3,17,19,20);/b18-13-;' 
+ZJZ InChIKey         InChI                1.06  QEUVFWYAJJGIQM-AAKIMCHBSA-N                                                                                                
+ZJZ SMILES_CANONICAL CACTVS               3.385 'NC(=S)NN=C(c1cc(Cl)ccc1N)c2ccccc2[Pt]'                                                                                    
+ZJZ SMILES           CACTVS               3.385 'NC(=S)NN=C(c1cc(Cl)ccc1N)c2ccccc2[Pt]'                                                                                    
+ZJZ SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'c1ccc2c(c1)C(=[N]3[Pt]2[S]=C(N3)N)c4cc(ccc4N)Cl'                                                                          
+ZJZ SMILES           'OpenEye OEToolkits' 2.0.7 'c1ccc2c(c1)C(=[N]3[Pt]2[S]=C(N3)N)c4cc(ccc4N)Cl'                                                                          
+# 
+_pdbx_chem_comp_identifier.comp_id           ZJZ 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '7-(2-azanyl-5-chloranyl-phenyl)-3$l^{3}-thia-5,6$l^{4}-diaza-2$l^{3}-platinatricyclo[6.4.0.0^{2,6}]dodeca-1(12),3,6,8,10-pentaen-4-amine' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   ZJZ 
+_pdbx_chem_comp_atom_coordination.atom_id                   PT1 
+_pdbx_chem_comp_atom_coordination.number                    4 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       square-planar 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square planar' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SPL 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   8ISM 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   ZJZ 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   PT1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SPL{Pt,C,S,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8ISM 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            ZJZ 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               PT1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8ISM 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZJZ 'Create component'   2023-04-01 PDBJ YK ?                                                                                                                               
+ZJZ 'Initial release'    2024-03-27 RCSB ?  ?                                                                                                                               
+ZJZ 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

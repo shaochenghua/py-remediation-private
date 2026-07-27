@@ -1,0 +1,277 @@
+data_V70
+# 
+_chem_comp.id                                    V70 
+_chem_comp.name                                  'ruthenium polypyridyl complex (delta enantiomer)' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C38 H28 N6 Ru' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-02-23 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        669.739 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8CMM 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+V70 C01  C1  C  0 1 Y N N N N N -18.044 -12.789 -16.128 -2.306 2.179  0.439  C01  V70 1  
+V70 C02  C2  C  0 1 Y N N N N N -16.373 -13.338 -10.224 3.418  0.952  1.152  C02  V70 2  
+V70 C03  C3  C  0 1 N N N N N N -16.068 -12.803 -11.531 2.162  0.524  0.544  C03  V70 3  
+V70 C04  C4  C  0 1 Y N N N N N -13.088 -12.956 -15.235 -1.435 -2.567 0.802  C04  V70 4  
+V70 C05  C5  C  0 1 Y N N N N N -12.543 -15.222 -13.913 -0.043 -3.144 3.084  C05  V70 5  
+V70 C06  C6  C  0 1 Y N N N N N -12.918 -9.962  -17.405 -3.777 -2.871 -2.089 C06  V70 6  
+V70 C07  C7  C  0 1 N N N N N N -15.279 -11.565 -11.630 2.169  -0.314 -0.636 C07  V70 7  
+V70 C08  C8  C  0 1 Y N N N N N -18.346 -11.567 -15.460 -1.633 2.535  -0.793 C08  V70 8  
+V70 C09  C9  C  0 1 Y N N N N N -15.148 -11.384 -9.176  4.656  -0.363 -0.599 C09  V70 9  
+V70 C10  C10 C  0 1 Y N N N N N -13.418 -11.755 -15.925 -2.168 -2.259 -0.408 C10  V70 10 
+V70 C11  C11 C  0 1 Y N N N N N -18.956 -13.273 -17.079 -3.269 3.060  0.975  C11  V70 11 
+V70 C12  C12 C  0 1 Y N N N N N -16.573 -14.547 -16.418 -2.607 0.692  2.164  C12  V70 12 
+V70 C13  C13 C  0 1 Y N N N N N -12.483 -11.143 -16.775 -3.085 -3.205 -0.915 C13  V70 13 
+V70 C14  C14 C  0 1 Y N N N N N -14.833 -10.861 -10.433 3.435  -0.791 -1.185 C14  V70 14 
+V70 C15  C15 C  0 1 Y N N N N N -14.160 -9.482  -17.191 -3.551 -1.677 -2.694 C15  V70 15 
+V70 C16  C16 C  0 1 Y N N N N N -15.924 -12.645 -9.083  4.648  0.534  0.579  C16  V70 16 
+V70 C17  C17 C  0 1 Y N N N N N -19.533 -10.857 -15.733 -1.955 3.754  -1.427 C17  V70 17 
+V70 C18  C18 C  0 1 Y N N N N N -17.105 -14.520 -10.145 3.433  1.817  2.264  C18  V70 18 
+V70 C19  C19 C  0 1 Y N N N N N -15.043 -10.156 -16.318 -2.622 -0.797 -2.121 C19  V70 19 
+V70 C20  C20 C  0 1 Y N N N N N -13.776 -14.611 -13.782 0.112  -1.941 2.381  C20  V70 20 
+V70 C21  C21 C  0 1 Y N N N N N -17.420 -15.104 -17.379 -3.576 1.507  2.765  C21  V70 21 
+V70 C22  C22 C  0 1 Y N N N N N -17.650 -9.984  -13.907 -0.096 2.014  -2.419 C22  V70 22 
+V70 C23  C23 C  0 1 Y N N N N N -11.811 -13.521 -15.416 -1.653 -3.805 1.444  C23  V70 23 
+V70 C24  C24 C  0 1 Y N N N N N -11.558 -14.702 -14.714 -0.922 -4.065 2.614  C24  V70 24 
+V70 C25  C25 C  0 1 Y N N N N N -18.591 -14.488 -17.705 -3.901 2.682  2.169  C25  V70 25 
+V70 C26  C26 C  0 1 Y N N N N N -14.101 -9.675  -10.488 3.469  -1.647 -2.304 C26  V70 26 
+V70 C27  C27 C  0 1 Y N N N N N -11.202 -11.740 -16.943 -3.273 -4.445 -0.228 C27  V70 27 
+V70 C28  C28 C  0 1 Y N N N N N -10.890 -12.872 -16.298 -2.594 -4.730 0.893  C28  V70 28 
+V70 C29  C29 C  0 1 Y N N N N N -20.422 -11.392 -16.714 -2.939 4.613  -0.846 C29  V70 29 
+V70 C30  C30 C  0 1 Y N N N N N -16.236 -13.209 -7.840  5.836  0.990  1.194  C30  V70 30 
+V70 C31  C31 C  0 1 Y N N N N N -20.158 -12.541 -17.355 -3.564 4.284  0.295  C31  V70 31 
+V70 C32  C32 C  0 1 Y N N N N N -13.701 -9.043  -9.330  4.647  -2.078 -2.834 C32  V70 32 
+V70 C33  C33 C  0 1 Y N N N N N -19.746 -9.660  -15.046 -1.280 4.063  -2.618 C33  V70 33 
+V70 C34  C34 C  0 1 Y N N N N N -18.807 -9.235  -14.129 -0.355 3.203  -3.115 C34  V70 34 
+V70 C35  C35 C  0 1 Y N N N N N -17.383 -15.045 -8.894  4.603  2.232  2.825  C35  V70 35 
+V70 C36  C36 C  0 1 Y N N N N N -14.730 -10.703 -8.022  5.854  -0.831 -1.187 C36  V70 36 
+V70 C37  C37 C  0 1 Y N N N N N -16.943 -14.387 -7.769  5.817  1.817  2.285  C37  V70 37 
+V70 C38  C38 C  0 1 Y N N N N N -14.008 -9.571  -8.118  5.852  -1.672 -2.267 C38  V70 38 
+V70 N01  N1  N  0 1 Y N N N N N -14.691 -11.289 -15.723 -1.942 -1.063 -1.016 N01  V70 39 
+V70 N02  N2  N  1 1 N N N N N N -15.059 -11.253 -12.855 1.010  -0.798 -1.137 N02  V70 40 
+V70 N03  N3  N  0 1 Y N N N N N -16.864 -13.404 -15.812 -1.980 1.002  1.038  N03  V70 41 
+V70 N04  N4  N  1 1 N N N N N N -16.437 -13.303 -12.671 0.983  0.935  1.070  N04  V70 42 
+V70 N05  N5  N  0 1 Y N N N N N -17.428 -11.141 -14.560 -0.705 1.676  -1.292 N05  V70 43 
+V70 N06  N6  N  0 1 Y N N N N N -14.070 -13.495 -14.430 -0.553 -1.646 1.273  N06  V70 44 
+V70 RU01 RU1 RU ? 0 N N N N N N -15.813 -12.416 -14.348 -0.507 0.018  -0.011 RU01 V70 45 
+V70 H01  H1  H  0 1 N N N N N N -12.350 -16.135 -13.369 0.453  -3.307 3.866  H01  V70 46 
+V70 H02  H2  H  0 1 N N N N N N -12.249 -9.434  -18.068 -4.396 -3.478 -2.456 H02  V70 47 
+V70 H03  H3  H  0 1 N N N N N N -15.658 -15.060 -16.162 -2.387 -0.121 2.584  H03  V70 48 
+V70 H04  H4  H  0 1 N N N N N N -14.481 -8.579  -17.689 -4.009 -1.443 -3.482 H04  V70 49 
+V70 H05  H5  H  0 1 N N N N N N -17.449 -15.017 -11.040 2.624  2.107  2.644  H05  V70 50 
+V70 H06  H6  H  0 1 N N N N N N -16.023 -9.742  -16.131 -2.471 0.028  -2.546 H06  V70 51 
+V70 H07  H7  H  0 1 N N N N N N -14.518 -15.055 -13.135 0.722  -1.306 2.712  H07  V70 52 
+V70 H08  H8  H  0 1 N N N N N N -17.145 -16.028 -17.866 -3.992 1.243  3.567  H08  V70 53 
+V70 H09  H9  H  0 1 N N N N N N -16.918 -9.628  -13.197 0.546  1.423  -2.769 H09  V70 54 
+V70 H10  H10 H  0 1 N N N N N N -10.602 -15.198 -14.800 -1.042 -4.880 3.069  H10  V70 55 
+V70 H11  H11 H  0 1 N N N N N N -19.243 -14.929 -18.444 -4.548 3.245  2.555  H11  V70 56 
+V70 H25  H12 H  0 1 N N N N N N -13.845 -9.248  -11.446 2.666  -1.928 -2.703 H25  V70 57 
+V70 H12  H13 H  0 1 N N N N N N -10.476 -11.277 -17.595 -3.887 -5.071 -0.572 H12  V70 58 
+V70 H13  H14 H  0 1 N N N N N N -9.913  -13.308 -16.448 -2.735 -5.554 1.327  H13  V70 59 
+V70 H14  H15 H  0 1 N N N N N N -21.331 -10.858 -16.946 -3.151 5.425  -1.275 H14  V70 60 
+V70 H15  H16 H  0 1 N N N N N N -15.920 -12.717 -6.932  6.672  0.728  0.855  H15  V70 61 
+V70 H16  H17 H  0 1 N N N N N N -20.858 -12.918 -18.086 -4.208 4.867  0.657  H16  V70 62 
+V70 H17  H18 H  0 1 N N N N N N -13.140 -8.122  -9.388  4.647  -2.652 -3.583 H17  V70 63 
+V70 H18  H19 H  0 1 N N N N N N -20.635 -9.074  -15.230 -1.469 4.867  -3.069 H18  V70 64 
+V70 H19  H20 H  0 1 N N N N N N -18.968 -8.319  -13.580 0.105  3.399  -3.913 H19  V70 65 
+V70 H20  H21 H  0 1 N N N N N N -17.941 -15.965 -8.802  4.591  2.803  3.578  H20  V70 66 
+V70 H21  H22 H  0 1 N N N N N N -14.990 -11.091 -7.048  6.684  -0.584 -0.823 H21  V70 67 
+V70 H22  H23 H  0 1 N N N N N N -17.160 -14.809 -6.799  6.628  2.105  2.672  H22  V70 68 
+V70 H23  H24 H  0 1 N N N N N N -13.669 -9.077  -7.220  6.670  -1.973 -2.632 H23  V70 69 
+V70 H26  H1  H  0 1 N N N N N N -15.428 -10.333 -12.990 0.819  -0.784 -1.989 H26  V70 70 
+V70 H24  H2  H  0 1 N N N N N N -16.111 -14.248 -12.698 0.812  0.920  1.925  H24  V70 71 
+V70 H1   H1  H  0 1 N N N N N N -14.066 -11.235 -12.975 0.654  -1.453 -0.701 H1   V70 72 
+V70 H2   H2  H  0 1 N N N N N N -17.437 -13.295 -12.687 0.577  1.559  0.634  H2   V70 73 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+V70 C01 C08  DOUB Y N 1  N N 
+V70 C01 C11  SING Y N 2  N N 
+V70 C01 N03  SING Y N 3  N N 
+V70 C02 C03  SING N N 4  N N 
+V70 C02 C16  DOUB Y N 5  N N 
+V70 C02 C18  SING Y N 6  N N 
+V70 C03 C07  SING N N 7  N N 
+V70 C03 N04  DOUB N N 8  N N 
+V70 C04 C10  DOUB Y N 9  N N 
+V70 C04 C23  SING Y N 10 N N 
+V70 C04 N06  SING Y N 11 N N 
+V70 C05 C20  SING Y N 12 N N 
+V70 C05 C24  DOUB Y N 13 N N 
+V70 C06 C13  SING Y N 14 N N 
+V70 C06 C15  DOUB Y N 15 N N 
+V70 C07 C14  SING N N 16 N N 
+V70 C07 N02  DOUB N N 17 N N 
+V70 C08 C17  SING Y N 18 N N 
+V70 C08 N05  SING Y N 19 N N 
+V70 C09 C14  DOUB Y N 20 N N 
+V70 C09 C16  SING N N 21 N N 
+V70 C09 C36  SING Y N 22 N N 
+V70 C10 C13  SING Y N 23 N N 
+V70 C10 N01  SING Y N 24 N N 
+V70 C11 C25  SING Y N 25 N N 
+V70 C11 C31  DOUB Y N 26 N N 
+V70 C12 C21  SING Y N 27 N N 
+V70 C12 N03  DOUB Y N 28 N N 
+V70 C13 C27  DOUB Y N 29 N N 
+V70 C14 C26  SING Y N 30 N N 
+V70 C15 C19  SING Y N 31 N N 
+V70 C16 C30  SING Y N 32 N N 
+V70 C17 C29  DOUB Y N 33 N N 
+V70 C17 C33  SING Y N 34 N N 
+V70 C18 C35  DOUB Y N 35 N N 
+V70 C19 N01  DOUB Y N 36 N N 
+V70 C20 N06  DOUB Y N 37 N N 
+V70 C21 C25  DOUB Y N 38 N N 
+V70 C22 C34  SING Y N 39 N N 
+V70 C22 N05  DOUB Y N 40 N N 
+V70 C23 C24  SING Y N 41 N N 
+V70 C23 C28  DOUB Y N 42 N N 
+V70 C26 C32  DOUB Y N 43 N N 
+V70 C27 C28  SING Y N 44 N N 
+V70 C29 C31  SING Y N 45 N N 
+V70 C30 C37  DOUB Y N 46 N N 
+V70 C32 C38  SING Y N 47 N N 
+V70 C33 C34  DOUB Y N 48 N N 
+V70 C35 C37  SING Y N 49 N N 
+V70 C36 C38  DOUB Y N 50 N N 
+V70 N01 RU01 SING N N 51 Y N 
+V70 N02 RU01 SING N N 52 Y N 
+V70 N03 RU01 SING N N 53 Y N 
+V70 N04 RU01 SING N N 54 Y N 
+V70 N05 RU01 SING N N 55 Y N 
+V70 N06 RU01 SING N N 56 Y N 
+V70 C05 H01  SING N N 57 N N 
+V70 C06 H02  SING N N 58 N N 
+V70 C12 H03  SING N N 59 N N 
+V70 C15 H04  SING N N 60 N N 
+V70 C18 H05  SING N N 61 N N 
+V70 C19 H06  SING N N 62 N N 
+V70 C20 H07  SING N N 63 N N 
+V70 C21 H08  SING N N 64 N N 
+V70 C22 H09  SING N N 65 N N 
+V70 C24 H10  SING N N 66 N N 
+V70 C25 H11  SING N N 67 N N 
+V70 C26 H25  SING N N 68 N N 
+V70 C27 H12  SING N N 69 N N 
+V70 C28 H13  SING N N 70 N N 
+V70 C29 H14  SING N N 71 N N 
+V70 C30 H15  SING N N 72 N N 
+V70 C31 H16  SING N N 73 N N 
+V70 C32 H17  SING N N 74 N N 
+V70 C33 H18  SING N N 75 N N 
+V70 C34 H19  SING N N 76 N N 
+V70 C35 H20  SING N N 77 N N 
+V70 C36 H21  SING N N 78 N N 
+V70 C37 H22  SING N N 79 N N 
+V70 C38 H23  SING N N 80 N N 
+V70 N02 H26  SING N N 81 N N 
+V70 N04 H24  SING N N 82 N N 
+V70 H1  N02  SING N N 83 N N 
+V70 H2  N04  SING N N 84 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+V70 SMILES           ACDLabs              14.52   'c1cc[n+]2c3c4[n+](cccc4ccc13)[Ru]122([NH2]c3c4ccccc4c4ccccc4c3[NH2]1)[n+]1cccc3ccc4ccc[n+]2c4c13'                                                         
+V70 InChI            InChI                1.06    'InChI=1S/C14H10N2.2C12H8N2.Ru/c15-13-11-7-3-1-5-9(11)10-6-2-4-8-12(10)14(13)16;2*1-3-9-5-6-10-4-2-8-14-12(10)11(9)13-7-1;/h1-8,15-16H;2*1-8H;/q;;;+2/p+2' 
+V70 InChIKey         InChI                1.06    UKBMXXMRVJNRPH-UHFFFAOYSA-P                                                                                                                                
+V70 SMILES_CANONICAL CACTVS               3.385   '[NH2-]=C1C(=[NH2-])c2ccccc2c3ccccc13.c4cc5ccc6ccc[n+]7c6c5[n+](c4)[Ru]78[n+]9cccc%10ccc%11ccc[n+]8c%11c9%10'                                              
+V70 SMILES           CACTVS               3.385   '[NH2-]=C1C(=[NH2-])c2ccccc2c3ccccc13.c4cc5ccc6ccc[n+]7c6c5[n+](c4)[Ru]78[n+]9cccc%10ccc%11ccc[n+]8c%11c9%10'                                              
+V70 SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'c1ccc2c(c1)-c3ccccc3C4=[NH2][Ru]56([NH2]=C24)([n+]7cccc8c7c9[n+]5cccc9cc8)[n+]1cccc2c1c1[n+]6cccc1cc2'                                                    
+V70 SMILES           'OpenEye OEToolkits' 3.1.0.0 'c1ccc2c(c1)-c3ccccc3C4=[NH2][Ru]56([NH2]=C24)([n+]7cccc8c7c9[n+]5cccc9cc8)[n+]1cccc2c1c1[n+]6cccc1cc2'                                                    
+# 
+_pdbx_chem_comp_identifier.comp_id           V70 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        "(phenanthrene-9,10-diamine-kappa~2~N,N')bis(1,10-phenanthroline-kappa~2~N~1~,N~10~)ruthenium(4+)" 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 V70 RU01 6 octahedron octahedral OCT FindGeo    8CMM 
+1 V70 RU01 6 octahedral octahedral OCT MetalCoord 8CMM 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   V70 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RU01 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Ru,N,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8CMM 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+V70 'Create component'     2023-02-23 PDBE SUE ?                                                                                                                               
+V70 'Modify name'          2023-11-13 PDBE GE  'This is a distinct definition from V7F -- but it is likely to appear as a duplicate.'                                          
+V70 'Initial release'      2024-03-06 RCSB ?   ?                                                                                                                               
+V70 'Modify formal charge' 2025-12-01 PDBE RG  ?                                                                                                                               
+V70 'Other modification'   2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+V70 'Other modification'   2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

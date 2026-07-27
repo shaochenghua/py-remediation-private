@@ -1,0 +1,142 @@
+data_ZKP
+# 
+_chem_comp.id                                    ZKP 
+_chem_comp.name                                  'FE3-S4 methylated cluster' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C H3 Fe3 S4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2021-05-01 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        310.830 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZKP 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7MJW 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZKP C2  C1  C  0  1 N N N N N N -1.047 7.990 34.148 0.124  8.135 33.694 C2  ZKP 1  
+ZKP S1  S1  S  -1 1 N N N N N N -0.920 9.468 34.149 -1.039 9.484 33.985 S1  ZKP 2  
+ZKP S4  S2  S  -2 1 N N N N N N -2.373 6.872 36.382 -2.181 6.732 36.176 S4  ZKP 3  
+ZKP S5  S3  S  -2 1 N N N N N N -4.348 9.490 34.957 -4.545 9.234 34.951 S5  ZKP 4  
+ZKP S8  S4  S  -2 1 N N N N N N -3.286 6.984 32.671 -3.251 6.748 32.631 S8  ZKP 5  
+ZKP FE3 FE1 FE ?  0 N N N N N N -2.299 9.084 35.854 -2.417 8.944 35.721 FE3 ZKP 6  
+ZKP FE6 FE2 FE ?  0 N N N N N N -3.918 7.214 34.811 -3.957 7.047 34.780 FE6 ZKP 7  
+ZKP FE7 FE3 FE ?  0 N N N N N N -2.961 9.172 33.199 -3.119 8.953 33.204 FE7 ZKP 8  
+ZKP H1  H1  H  0  1 N N N N N N -0.440 7.570 33.333 -0.376 7.304 33.534 H1  ZKP 9  
+ZKP H2  H2  H  0  1 N N N N N N -0.694 7.591 35.111 0.700  8.028 34.484 H2  ZKP 10 
+ZKP H3  H3  H  0  1 N N N N N N -2.101 7.713 34.000 0.675  8.346 32.908 H3  ZKP 11 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+ZKP C2 S1  SING N N 1  N N 
+ZKP S1 FE3 SING N N 2  Y N 
+ZKP S1 FE7 SING N N 3  Y N 
+ZKP S4 FE3 SING N N 4  Y N 
+ZKP S4 FE6 SING N N 5  Y N 
+ZKP S5 FE3 SING N N 6  Y N 
+ZKP S5 FE6 SING N N 7  Y N 
+ZKP S5 FE7 SING N N 8  Y N 
+ZKP S8 FE6 SING N N 9  Y N 
+ZKP S8 FE7 SING N N 10 Y N 
+ZKP C2 H1  SING N N 11 N N 
+ZKP C2 H2  SING N N 12 N N 
+ZKP C2 H3  SING N N 13 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZKP InChI            InChI                1.03  InChI=1S/CH3S.3Fe.3S/c1-2;;;;;;/h1H3;;;;;; 
+ZKP InChIKey         InChI                1.03  NMYMZQNZHUHIMW-UHFFFAOYSA-N                
+ZKP SMILES_CANONICAL CACTVS               3.385 'CS[Fe]1S[Fe]S[Fe]S1'                      
+ZKP SMILES           CACTVS               3.385 'CS[Fe]1S[Fe]S[Fe]S1'                      
+ZKP SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C[S]1[Fe]2S[Fe]3[S]2[Fe]1S3'              
+ZKP SMILES           'OpenEye OEToolkits' 2.0.7 'C[S]1[Fe]2S[Fe]3[S]2[Fe]1S3'              
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 ZKP FE3 4 tetrahedron tetrahedral TET FindGeo 7MJW 
+2 ZKP FE6 4 tetrahedron tetrahedral TET FindGeo 7MJW 
+3 ZKP FE7 4 tetrahedron tetrahedral TET FindGeo 7MJW 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 ZKP CYS None 'Metal coordination' 'Any position' FE3 SG ? ? 7MJW 'Amino-acid side chain' 
+2 ZKP CYS None 'Metal coordination' 'Any position' FE6 SG ? ? 7MJW 'Amino-acid side chain' 
+3 ZKP CYS None 'Metal coordination' 'Any position' FE7 SG ? ? 7MJW 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZKP 'Create component'   2021-05-01 RCSB GC ?                                                                                                                               
+ZKP 'Initial release'    2021-09-15 RCSB ?  ?                                                                                                                               
+ZKP 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

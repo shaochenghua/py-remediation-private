@@ -1,0 +1,227 @@
+data_H79
+# 
+_chem_comp.id                                    H79 
+_chem_comp.name                                  '[(1,2,3,4,5-eta)-cyclopentadienyl][(1,2,3,4,5-eta)-1-{3-[4-(3,4-dihydroxy-5-methylpyrrolidin-2-yl)-1H-1,2,3-triazol-1-yl]prop-1-en-1-yl}cyclopentadienyl]iron' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C20 H24 Fe N4 O2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2016-01-13 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        408.275 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5HDR 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  EBI 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+H79 OAT O1  O  0  1 N N N N N N 30.309 3.892  54.252 -5.496 -0.023 -0.614 OAT H79 1  
+H79 CAB C1  C  0  1 N N R N N N 30.333 3.965  55.696 -4.442 -0.506 0.215  CAB H79 2  
+H79 CAC C2  C  0  1 N N S N N N 31.718 4.470  56.035 -3.642 -1.613 -0.489 CAC H79 3  
+H79 OAS O2  O  0  1 N N N N N N 32.634 4.005  55.028 -4.446 -2.411 -1.340 OAS H79 4  
+H79 CAD C3  C  0  1 N N S N N N 31.300 5.938  56.123 -2.580 -0.828 -1.304 CAD H79 5  
+H79 NAU N1  N  0  1 N N N N N N 29.880 6.116  56.432 -2.498 0.489  -0.657 NAU H79 6  
+H79 CAA C4  C  0  1 N N S N N N 29.217 4.831  56.272 -3.347 0.525  0.551  CAA H79 7  
+H79 CAF C5  C  0  1 N N N N N N 27.961 4.897  55.406 -3.760 1.950  0.904  CAF H79 8  
+H79 CAE C6  C  0  1 Y N N N N N 32.079 6.478  57.241 -1.239 -1.493 -1.380 CAE H79 9  
+H79 NAJ N2  N  0  1 Y N N N N N 33.075 5.888  57.941 -0.766 -2.027 -2.521 NAJ H79 10 
+H79 NAI N3  N  0  1 Y N N N N N 33.378 6.892  58.845 0.428  -2.539 -2.292 NAI H79 11 
+H79 NAH N4  N  0  1 Y N N N N N 32.580 8.014  58.679 0.711  -2.329 -0.997 NAH H79 12 
+H79 CAG C7  C  0  1 Y N N N N N 31.756 7.774  57.660 -0.304 -1.679 -0.407 CAG H79 13 
+H79 CAK C8  C  0  1 N N N N N N 32.846 9.115  59.595 1.985  -2.784 -0.426 CAK H79 14 
+H79 CAL C9  C  0  1 N N N N N N 34.250 9.609  59.326 3.055  -1.750 -0.550 CAL H79 15 
+H79 CAM C10 C  0  1 N N N N N N 35.069 9.918  60.331 3.372  -0.834 0.398  CAM H79 16 
+H79 CAO C11 C  -1 1 N N N N N N 36.459 10.418 60.071 4.331  0.199  0.273  CAO H79 17 
+H79 FE  FE1 FE ?  0 N N N N N N 37.439 11.920 60.822 2.937  1.213  1.393  FE  H79 18 
+H79 CAN C12 C  0  1 N N N N N N 36.769 10.316 61.631 3.870  1.280  -0.422 CAN H79 19 
+H79 CAP C13 C  0  1 N N N N N N 35.820 11.863 59.804 4.886  0.574  1.456  CAP H79 20 
+H79 CAQ C14 C  0  1 N N N N N N 35.694 12.642 61.209 4.854  1.921  1.496  CAQ H79 21 
+H79 CAR C15 C  0  1 N N N N N N 36.296 11.679 62.350 4.299  2.356  0.267  CAR H79 22 
+H79 CBE C16 C  -1 1 N N R N N N 39.153 11.105 60.424 2.066  2.549  2.676  CBE H79 23 
+H79 CBA C17 C  -1 1 N N N N N N 39.073 11.877 61.853 1.096  1.746  2.106  CBA H79 24 
+H79 CBD C18 C  0  1 N N N N N N 38.577 12.104 59.295 2.659  3.248  1.669  CBD H79 25 
+H79 CBC C19 C  0  1 N N N N N N 38.131 13.494 59.978 2.069  2.864  0.476  CBC H79 26 
+H79 CBB C20 C  -1 1 N N R N N N 38.464 13.354 61.553 1.129  1.916  0.738  CBB H79 27 
+H79 H1  H1  H  0  1 N N N N N N 29.460 3.579  53.964 -6.069 0.372  -0.143 H1  H79 28 
+H79 H2  H2  H  0  1 N N N N N N 30.226 2.951  56.109 -4.829 -0.869 1.051  H2  H79 29 
+H79 H3  H3  H  0  1 N N N N N N 32.014 4.110  57.031 -3.205 -2.198 0.180  H3  H79 30 
+H79 H4  H4  H  0  1 N N N N N N 33.509 4.315  55.228 -4.021 -3.091 -1.596 H4  H79 31 
+H79 H5  H5  H  0  1 N N N N N N 31.560 6.454  55.187 -2.924 -0.698 -2.222 H5  H79 32 
+H79 H6  H6  H  0  1 N N N N N N 29.776 6.436  57.374 -2.645 1.145  -1.232 H6  H79 33 
+H79 H8  H8  H  0  1 N N N N N N 28.940 4.435  57.260 -2.801 0.182  1.307  H8  H79 34 
+H79 H9  H9  H  0  1 N N N N N N 27.212 5.539  55.893 -2.968 2.483  1.091  H9  H79 35 
+H79 H10 H10 H  0  1 N N N N N N 28.216 5.315  54.421 -4.334 1.938  1.690  H10 H79 36 
+H79 H11 H11 H  0  1 N N N N N N 27.550 3.885  55.279 -4.245 2.343  0.157  H11 H79 37 
+H79 H12 H12 H  0  1 N N N N N N 31.006 8.433  57.249 -0.355 -1.412 0.497  H12 H79 38 
+H79 H13 H13 H  0  1 N N N N N N 32.124 9.927  59.424 2.269  -3.594 -0.883 H13 H79 39 
+H79 H14 H14 H  0  1 N N N N N N 32.765 8.765  60.635 1.854  -3.001 0.514  H14 H79 40 
+H79 H15 H15 H  0  1 N N N N N N 34.593 9.713  58.307 3.540  -1.740 -1.346 H15 H79 41 
+H79 H16 H16 H  0  1 N N N N N N 34.726 9.807  61.349 2.915  -0.916 1.225  H16 H79 42 
+H79 H7  H7  H  0  1 N N N N N N 35.808 12.361 58.823 5.235  0.008  2.128  H7  H79 43 
+H79 H17 H17 H  0  1 N N N N N N 35.594 13.733 61.306 5.149  2.461  2.215  H17 H79 44 
+H79 H18 H18 H  0  1 N N N N N N 36.656 12.023 63.331 4.383  3.234  -0.084 H18 H79 45 
+H79 H19 H19 H  0  1 N N N N N N 37.500 9.620  62.068 3.362  1.293  -1.220 H19 H79 46 
+H79 H20 H20 H  0  1 N N N N N N 39.190 10.011 60.320 2.286  2.605  3.627  H20 H79 47 
+H79 H21 H21 H  0  1 N N N N N N 38.187 11.756 58.327 3.319  3.960  1.805  H21 H79 48 
+H79 H22 H22 H  0  1 N N N N N N 37.428 14.219 59.542 2.198  3.266  -0.409 H22 H79 49 
+H79 H23 H23 H  0  1 N N N N N N 37.992 13.977 62.327 0.580  1.444  0.080  H23 H79 50 
+H79 H24 H24 H  0  1 N N N N N N 39.066 11.382 62.835 0.487  1.155  2.592  H24 H79 51 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+H79 OAT CAB SING N N 1  N N 
+H79 CAB CAC SING N N 2  N N 
+H79 CAB CAA SING N N 3  N N 
+H79 CAC OAS SING N N 4  N N 
+H79 CAC CAD SING N N 5  N N 
+H79 CAD NAU SING N N 6  N N 
+H79 CAD CAE SING N N 7  N N 
+H79 NAU CAA SING N N 8  N N 
+H79 CAA CAF SING N N 9  N N 
+H79 CAE NAJ SING Y N 10 N N 
+H79 CAE CAG DOUB Y N 11 N N 
+H79 NAJ NAI DOUB Y N 12 N N 
+H79 NAI NAH SING Y N 13 N N 
+H79 NAH CAG SING Y N 14 N N 
+H79 NAH CAK SING N N 15 N N 
+H79 CAK CAL SING N N 16 N N 
+H79 CAL CAM DOUB N E 17 N N 
+H79 CAM CAO SING N N 18 N N 
+H79 CAO FE  SING N N 19 Y Y 
+H79 CAO CAN SING N N 20 N N 
+H79 CAO CAP SING N N 21 N N 
+H79 FE  CAN SING N N 22 Y Y 
+H79 FE  CAP SING N N 23 Y Y 
+H79 FE  CAQ SING N N 24 Y Y 
+H79 FE  CAR SING N N 25 Y Y 
+H79 FE  CBE SING N N 26 Y Y 
+H79 FE  CBA DOUB N N 27 Y Y 
+H79 FE  CBD SING N N 28 Y Y 
+H79 FE  CBC SING N N 29 Y Y 
+H79 FE  CBB SING N N 30 Y Y 
+H79 CAN CAR DOUB N N 31 N N 
+H79 CAP CAQ DOUB N N 32 N N 
+H79 CAQ CAR SING N N 33 N N 
+H79 CBE CBA SING N N 34 N N 
+H79 CBE CBD SING N N 35 N N 
+H79 CBA CBB SING N N 36 N N 
+H79 CBD CBC DOUB N N 37 N N 
+H79 CBC CBB SING N N 38 N N 
+H79 OAT H1  SING N N 39 N N 
+H79 CAB H2  SING N N 40 N N 
+H79 CAC H3  SING N N 41 N N 
+H79 OAS H4  SING N N 42 N N 
+H79 CAD H5  SING N N 43 N N 
+H79 NAU H6  SING N N 44 N N 
+H79 CAA H8  SING N N 45 N N 
+H79 CAF H9  SING N N 46 N N 
+H79 CAF H10 SING N N 47 N N 
+H79 CAF H11 SING N N 48 N N 
+H79 CAG H12 SING N N 49 N N 
+H79 CAK H13 SING N N 50 N N 
+H79 CAK H14 SING N N 51 N N 
+H79 CAL H15 SING N N 52 N N 
+H79 CAM H16 SING N N 53 N N 
+H79 H7  CAP SING N N 54 N N 
+H79 H17 CAQ SING N N 55 N N 
+H79 H18 CAR SING N N 56 N N 
+H79 H19 CAN SING N N 57 N N 
+H79 H20 CBE SING N N 58 N N 
+H79 H21 CBD SING N N 59 N N 
+H79 H22 CBC SING N N 60 N N 
+H79 H23 CBB SING N N 61 N N 
+H79 H24 CBA SING N N 62 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+H79 InChI            InChI                1.06    'InChI=1S/C15H19N4O2.C5H5.Fe/c1-10-14(20)15(21)13(16-10)12-9-19(18-17-12)8-4-7-11-5-2-3-6-11;1-2-4-5-3-1;/h2-7,9-10,13-16,20-21H,8H2,1H3;1-5H;/b7-4+;;/t10-,13-,14+,15-;;/m0../s1' 
+H79 InChIKey         InChI                1.06    FQODPMWJAJVXMD-YCHRPOLYSA-N                                                                                                                                                        
+H79 SMILES_CANONICAL CACTVS               3.385   'C[C@@H]1N[C@H]([C@H](O)[C@@H]1O)c2cn(C\C=C\C3(C=CC=C3)[Fe]4[C@@H]5C[C@@H]4C=C5)nn2'                                                                                               
+H79 SMILES           CACTVS               3.385   'C[CH]1N[CH]([CH](O)[CH]1O)c2cn(CC=CC3(C=CC=C3)[Fe]4[CH]5C[CH]4C=C5)nn2'                                                                                                           
+H79 SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C[C@H]1[C@H]([C@H]([C@@H](N1)c2cn(nn2)C/C=C/C34[CH]5=[CH]6[Fe]5378912(=[CH]3C7[CH]8=[CH]9C13)[CH]6=[CH]24)O)O'                                                                    
+H79 SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC1C(C(C(N1)c2cn(nn2)CC=CC34[CH]5=[CH]6[Fe]5378912(=[CH]3C7[CH]8=[CH]9C13)[CH]6=[CH]24)O)O'                                                                                       
+# 
+_pdbx_chem_comp_identifier.comp_id           H79 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '[(1,2,3,4,5-eta)-cyclopentadienyl][(1,2,3,4,5-eta)-1-{3-[4-(3,4-dihydroxy-5-methylpyrrolidin-2-yl)-1H-1,2,3-triazol-1-yl]prop-1-en-1-yl}cyclopentadienyl]iron' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   H79 
+_pdbx_chem_comp_atom_coordination.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination.number                    10 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       sandwich_5_5 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'sandwich 5 5' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SBA 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   5HDR 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   H79 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SBA{Fe,C,C,C,C,C,C,C,C,C,C}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   5HDR 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+H79 'Create component'   2016-01-13 EBI  JMB ?                                                                                                                               
+H79 'Initial release'    2016-02-03 RCSB ?   ?                                                                                                                               
+H79 'Other modification' 2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+H79 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,310 @@
+data_LVQ
+# 
+_chem_comp.id                                    LVQ 
+_chem_comp.name                                  'octa-anionic calixarene' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C38 H37 As Na O25 S4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    1 
+_chem_comp.pdbx_initial_date                     2019-09-17 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        1119.857 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     LVQ 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6SUV 
+_chem_comp.pdbx_subcomponent_list                '6M7 NA' 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+LVQ O26 O1  O  0  1 N N N N N N -8.487  -2.155  1.963  5.158  -2.687 1.747  O26 6M7 1   
+LVQ S3  S1  S  0  1 N N N N N N -9.876  -2.564  1.783  4.098  -3.644 1.934  S3  6M7 2   
+LVQ O25 O2  O  0  1 N N N N N N -10.113 -2.517  0.335  4.442  -4.992 1.561  O25 6M7 3   
+LVQ O24 O3  O  0  1 N N N N N N -10.799 -1.688  2.473  3.620  -3.613 3.344  O24 6M7 4   
+LVQ C26 C1  C  0  1 Y N N N N N -10.296 -4.190  2.407  2.739  -3.155 0.893  C26 6M7 5   
+LVQ C27 C2  C  0  1 Y N N N N N -9.858  -4.553  3.673  2.988  -2.505 -0.296 C27 6M7 6   
+LVQ C22 C3  C  0  1 Y N N N N N -10.171 -5.786  4.216  1.954  -2.122 -1.151 C22 6M7 7   
+LVQ C21 C4  C  0  1 N N N N N N -9.524  -6.090  5.607  2.342  -1.342 -2.419 C21 6M7 8   
+LVQ C23 C5  C  0  1 Y N N N N N -10.980 -6.657  3.410  0.634  -2.372 -0.708 C23 6M7 9   
+LVQ O21 O4  O  0  1 N N N N N N -11.357 -7.894  3.950  -0.486 -2.115 -1.495 O21 6M7 10  
+LVQ C28 C6  C  0  1 N N N N N N -12.643 -7.819  4.625  -0.660 -2.531 -2.853 C28 6M7 11  
+LVQ C29 C7  C  0  1 N N N N N N -12.590 -8.950  5.594  -1.889 -3.384 -2.995 C29 6M7 12  
+LVQ O22 O5  O  0  1 N N N N N N -13.523 -9.144  6.407  -2.856 -3.065 -3.648 O22 6M7 13  
+LVQ O23 O6  O  0  1 N N N N N N -11.546 -9.633  5.509  -1.769 -4.509 -2.333 O23 6M7 14  
+LVQ NA  NA1 NA 1  0 N N N N N N -9.856  -9.660  3.554  -0.379 -0.009 -0.074 NA  NA  15  
+LVQ O32 O7  O  0  1 N N N N N N -9.026  -11.212 5.063  1.761  -0.277 1.692  O32 6M7 16  
+LVQ C39 C8  C  0  1 N N N N N N -8.630  -10.861 6.210  2.501  0.654  1.567  C39 6M7 17  
+LVQ O33 O8  O  0  1 N N N N N N -8.612  -11.703 7.181  3.332  1.232  2.440  O33 6M7 18  
+LVQ AS  AS1 AS 1  0 N N N N N N -8.732  -13.666 6.948  3.517  0.826  4.096  AS  6M7 19  
+LVQ C2  C9  C  0  1 N N N N N N -10.097 -14.095 5.601  1.898  0.223  4.896  C2  6M7 20  
+LVQ C1  C10 C  0  1 N N N N N N -7.023  -14.452 6.382  4.924  -0.418 4.388  C1  6M7 21  
+LVQ O1  O9  O  0  1 N N N N N N -9.119  -14.464 8.456  3.906  2.293  4.896  O1  6M7 22  
+LVQ C38 C11 C  0  1 N N N N N N -8.171  -9.381  6.353  2.495  1.408  0.274  C38 6M7 23  
+LVQ O12 O10 O  -1 1 N N N N N N -11.280 -11.427 3.062  -1.807 0.259  -2.282 O12 6M7 24  
+LVQ C19 C12 C  0  1 N N N N N N -11.771 -11.583 1.916  -3.001 -0.117 -2.250 C19 6M7 25  
+LVQ O13 O11 O  0  1 N N N N N N -12.504 -12.578 1.620  -3.861 0.115  -3.129 O13 6M7 26  
+LVQ C18 C13 C  0  1 N N N N N N -11.498 -10.536 0.851  -3.448 -0.924 -1.044 C18 6M7 27  
+LVQ O01 O12 O  0  1 N N N N N N -7.938  -10.642 2.674  -0.624 1.894  0.905  O01 6M7 28  
+LVQ C08 C14 C  0  1 N N N N N N -7.714  -12.070 2.830  -0.441 2.186  2.292  C08 6M7 29  
+LVQ C09 C15 C  0  1 N N N N N N -6.420  -12.718 2.382  0.417  3.410  2.450  C09 6M7 30  
+LVQ O02 O13 O  0  1 N N N N N N -6.492  -13.911 1.945  0.253  4.419  1.803  O02 6M7 31  
+LVQ O03 O14 O  0  1 N N N N N N -5.356  -12.054 2.502  1.340  3.257  3.369  O03 6M7 32  
+LVQ C03 C16 C  0  1 Y N N N N N -6.999  -9.869  1.930  -1.689 2.336  0.125  C03 6M7 33  
+LVQ C04 C17 C  0  1 Y N N N N N -5.912  -9.279  2.617  -1.335 2.997  -1.064 C04 6M7 34  
+LVQ C31 C18 C  0  1 N N N N N N -5.706  -9.282  4.158  0.118  3.287  -1.450 C31 6M7 35  
+LVQ O31 O15 O  0  1 N N N N N N -8.376  -8.708  5.065  1.643  0.696  -0.617 O31 6M7 36  
+LVQ C33 C19 C  0  1 Y N N N N N -7.548  -7.614  4.892  1.233  0.943  -1.923 C33 6M7 37  
+LVQ C32 C20 C  0  1 Y N N N N N -6.200  -7.869  4.577  0.662  2.168  -2.352 C32 6M7 38  
+LVQ C37 C21 C  0  1 Y N N N N N -5.308  -6.772  4.558  0.357  2.278  -3.707 C37 6M7 39  
+LVQ C34 C22 C  0  1 Y N N N N N -8.011  -6.351  5.268  1.625  -0.049 -2.837 C34 6M7 40  
+LVQ C35 C23 C  0  1 Y N N N N N -7.063  -5.304  5.231  1.352  0.161  -4.185 C35 6M7 41  
+LVQ C36 C24 C  0  1 Y N N N N N -5.711  -5.461  4.881  0.713  1.302  -4.610 C36 6M7 42  
+LVQ S4  S2  S  0  1 N N N N N N -4.498  -4.078  4.876  0.345  1.521  -6.340 S4  6M7 43  
+LVQ O35 O16 O  0  1 N N N N N N -3.770  -3.982  3.603  0.344  2.935  -6.612 O35 6M7 44  
+LVQ O34 O17 O  0  1 N N N N N N -5.211  -2.900  5.316  1.335  0.794  -7.094 O34 6M7 45  
+LVQ O36 O18 O  0  1 N N N N N N -3.450  -4.244  5.873  -1.007 0.947  -6.570 O36 6M7 46  
+LVQ C25 C25 C  0  1 Y N N N N N -11.100 -5.064  1.639  1.449  -3.444 1.276  C25 6M7 47  
+LVQ C24 C26 C  0  1 Y N N N N N -11.490 -6.323  2.107  0.373  -3.077 0.479  C24 6M7 48  
+LVQ C11 C27 C  0  1 N N N N N N -12.331 -7.246  1.141  -1.049 -3.380 0.958  C11 6M7 49  
+LVQ C12 C28 C  0  1 Y N N N N N -11.268 -7.681  0.078  -1.624 -2.246 1.814  C12 6M7 50  
+LVQ C13 C29 C  0  1 Y N N N N N -10.330 -8.723  0.324  -2.346 -1.166 1.270  C13 6M7 51  
+LVQ O11 O19 O  0  1 N N N N N N -10.685 -9.470  1.413  -2.382 -1.138 -0.124 O11 6M7 52  
+LVQ C17 C30 C  0  1 Y N N N N N -11.079 -6.987  -1.128 -1.509 -2.331 3.196  C17 6M7 53  
+LVQ C16 C31 C  0  1 Y N N N N N -10.055 -7.377  -2.018 -2.004 -1.337 4.006  C16 6M7 54  
+LVQ S2  S3  S  0  1 N N N N N N -9.828  -6.505  -3.544 -1.827 -1.465 5.776  S2  6M7 55  
+LVQ O14 O20 O  0  1 N N N N N N -8.430  -6.606  -3.955 -1.750 -0.127 6.304  O14 6M7 56  
+LVQ O15 O21 O  0  1 N N N N N N -10.663 -7.063  -4.558 -0.653 -2.254 6.043  O15 6M7 57  
+LVQ O16 O22 O  0  1 N N N N N N -10.122 -5.109  -3.245 -3.044 -2.154 6.283  O16 6M7 58  
+LVQ C15 C32 C  0  1 Y N N N N N -9.191  -8.439  -1.742 -2.656 -0.253 3.462  C15 6M7 59  
+LVQ C14 C33 C  0  1 Y N N N N N -9.310  -9.183  -0.579 -2.810 -0.100 2.084  C14 6M7 60  
+LVQ C01 C34 C  0  1 N N N N N N -8.298  -10.350 -0.323 -3.527 1.181  1.617  C01 6M7 61  
+LVQ C02 C35 C  0  1 Y N N N N N -7.113  -9.778  0.500  -3.033 2.000  0.413  C02 6M7 62  
+LVQ C07 C36 C  0  1 Y N N N N N -6.129  -9.060  -0.203 -4.008 2.499  -0.452 C07 6M7 63  
+LVQ C06 C37 C  0  1 Y N N N N N -5.056  -8.444  0.453  -3.674 3.192  -1.595 C06 6M7 64  
+LVQ C05 C38 C  0  1 Y N N N N N -4.975  -8.580  1.841  -2.357 3.460  -1.885 C05 6M7 65  
+LVQ S1  S4  S  0  1 N N N N N N -3.774  -7.552  -0.431 -4.950 3.784  -2.689 S1  6M7 66  
+LVQ O06 O23 O  0  1 N N N N N N -3.699  -6.157  -0.076 -5.295 5.114  -2.258 O06 6M7 67  
+LVQ O05 O24 O  0  1 N N N N N N -2.481  -8.155  -0.197 -4.430 3.715  -4.030 O05 6M7 68  
+LVQ O04 O25 O  0  1 N N N N N N -3.971  -7.663  -1.878 -6.127 2.874  -2.583 O04 6M7 69  
+LVQ H1  H1  H  0  1 N N N N N N -9.261  -3.859  4.246  3.876  -2.316 -0.536 H1  6M7 70  
+LVQ H2  H2  H  0  1 N N N N N N -9.631  -5.231  6.285  2.278  -1.975 -3.169 H2  6M7 71  
+LVQ H3  H3  H  0  1 N N N N N N -9.982  -6.979  6.066  3.296  -1.114 -2.348 H3  6M7 72  
+LVQ H4  H4  H  0  1 N N N N N N -12.758 -6.858  5.148  0.115  -3.049 -3.144 H4  6M7 73  
+LVQ H5  H5  H  0  1 N N N N N N -13.470 -7.950  3.912  -0.735 -1.751 -3.433 H5  6M7 74  
+LVQ H6  H6  H  0  1 N N N N N N -11.567 -10.326 6.158  -2.484 -5.012 -2.412 H6  6M7 75  
+LVQ H8  H8  H  0  1 N N N N N N -10.159 -15.186 5.476  1.584  -0.571 4.429  H8  6M7 76  
+LVQ H9  H9  H  0  1 N N N N N N -11.072 -13.708 5.931  1.227  0.925  4.836  H9  6M7 77  
+LVQ H10 H10 H  0  1 N N N N N N -9.824  -13.631 4.642  2.061  0.007  5.831  H10 6M7 78  
+LVQ H11 H11 H  0  1 N N N N N N -7.139  -15.540 6.266  5.022  -0.575 5.343  H11 6M7 79  
+LVQ H12 H12 H  0  1 N N N N N N -6.717  -14.012 5.421  5.754  -0.057 4.030  H12 6M7 80  
+LVQ H13 H13 H  0  1 N N N N N N -6.255  -14.244 7.141  4.713  -1.253 3.941  H13 6M7 81  
+LVQ H14 H14 H  0  1 N N N N N N -9.170  -15.402 8.314  4.013  2.170  5.726  H14 6M7 82  
+LVQ H15 H15 H  0  1 N N N N N N -8.765  -8.881  7.132  3.400  1.452  -0.092 H15 6M7 83  
+LVQ H16 H16 H  0  1 N N N N N N -7.106  -9.347  6.625  2.174  2.314  0.422  H16 6M7 84  
+LVQ H17 H17 H  0  1 N N N N N N -10.962 -11.000 0.010  -3.780 -1.790 -1.352 H17 6M7 85  
+LVQ H18 H18 H  0  1 N N N N N N -12.451 -10.120 0.494  -4.188 -0.467 -0.603 H18 6M7 86  
+LVQ H19 H19 H  0  1 N N N N N N -7.814  -12.285 3.904  -0.024 1.423  2.736  H19 6M7 87  
+LVQ H20 H20 H  0  1 N N N N N N -8.521  -12.574 2.278  -1.300 2.347  2.721  H20 6M7 88  
+LVQ H21 H21 H  0  1 N N N N N N -4.619  -12.581 2.216  1.838  3.975  3.456  H21 6M7 89  
+LVQ H22 H22 H  0  1 N N N N N N -6.307  -10.069 4.636  0.664  3.378  -0.648 H22 6M7 90  
+LVQ H23 H23 H  0  1 N N N N N N -4.646  -9.423  4.415  0.161  4.145  -1.931 H23 6M7 91  
+LVQ H24 H24 H  0  1 N N N N N N -4.278  -6.946  4.285  -0.086 3.048  -4.014 H24 6M7 92  
+LVQ H25 H25 H  0  1 N N N N N N -7.402  -4.312  5.490  1.585  -0.500 -4.812 H25 6M7 93  
+LVQ H26 H26 H  0  1 N N N N N N -11.424 -4.749  0.658  1.293  -3.889 2.089  H26 6M7 94  
+LVQ H27 H27 H  0  1 N N N N N N -12.737 -8.117  1.677  -1.038 -4.209 1.487  H27 6M7 95  
+LVQ H28 H28 H  0  1 N N N N N N -13.155 -6.686  0.674  -1.634 -3.539 0.186  H28 6M7 96  
+LVQ H29 H29 H  0  1 N N N N N N -11.719 -6.153  -1.375 -1.075 -3.072 3.579  H29 6M7 97  
+LVQ H30 H30 H  0  1 N N N N N N -8.414  -8.686  -2.450 -2.982 0.416  4.036  H30 6M7 98  
+LVQ H31 H31 H  0  1 N N N N N N -8.791  -11.156 0.241  -3.562 1.802  2.378  H31 6M7 99  
+LVQ H32 H32 H  0  1 N N N N N N -7.932  -10.745 -1.282 -4.459 0.924  1.440  H32 6M7 100 
+LVQ H33 H33 H  0  1 N N N N N N -6.203  -8.982  -1.278 -4.913 2.316  -0.277 H33 6M7 101 
+LVQ H34 H34 H  0  1 N N N N N N -4.140  -8.119  2.348  -2.141 3.941  -2.663 H34 6M7 102 
+LVQ H35 H35 H  0  1 N N N N N N -11.367 -1.264  1.840  4.251  -3.801 3.854  H35 6M7 103 
+LVQ H37 H37 H  0  1 N N N N N N -3.518  -3.554  6.522  -1.555 1.320  -6.066 H37 6M7 104 
+LVQ H38 H38 H  0  1 N N N N N N -9.343  -4.584  -3.384 -3.014 -2.192 7.114  H38 6M7 105 
+LVQ H39 H39 H  0  1 N N N N N N -3.218  -8.090  -2.269 -6.518 3.006  -1.859 H39 6M7 106 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+LVQ O26 S3  DOUB N N 1   N N 
+LVQ S3  O25 DOUB N N 2   N N 
+LVQ S3  O24 SING N N 3   N N 
+LVQ S3  C26 SING N N 4   N N 
+LVQ C26 C27 DOUB Y N 5   N N 
+LVQ C26 C25 SING Y N 6   N N 
+LVQ C27 C22 SING Y N 7   N N 
+LVQ C22 C21 SING N N 8   N N 
+LVQ C22 C23 DOUB Y N 9   N N 
+LVQ C21 C34 SING N N 10  N N 
+LVQ C23 O21 SING N N 11  N N 
+LVQ C23 C24 SING Y N 12  N N 
+LVQ O21 C28 SING N N 13  N N 
+LVQ O21 NA  SING N N 14  Y N 
+LVQ C28 C29 SING N N 15  N N 
+LVQ C29 O22 DOUB N N 16  N N 
+LVQ C29 O23 SING N N 17  N N 
+LVQ NA  O32 SING N N 18  Y N 
+LVQ NA  O12 SING N N 19  Y N 
+LVQ NA  O01 SING N N 20  Y N 
+LVQ NA  O31 SING N N 21  Y N 
+LVQ NA  O11 SING N N 22  Y N 
+LVQ O32 C39 DOUB N N 23  N N 
+LVQ C39 O33 SING N N 24  N N 
+LVQ C39 C38 SING N N 25  N N 
+LVQ O33 AS  SING N N 26  N N 
+LVQ AS  C2  SING N N 27  N N 
+LVQ AS  C1  SING N N 28  N N 
+LVQ AS  O1  SING N N 29  N N 
+LVQ C38 O31 SING N N 30  N N 
+LVQ O12 C19 SING N N 31  N N 
+LVQ C19 O13 DOUB N N 32  N N 
+LVQ C19 C18 SING N N 33  N N 
+LVQ C18 O11 SING N N 34  N N 
+LVQ O01 C08 SING N N 35  N N 
+LVQ O01 C03 SING N N 36  N N 
+LVQ C08 C09 SING N N 37  N N 
+LVQ C09 O02 DOUB N N 38  N N 
+LVQ C09 O03 SING N N 39  N N 
+LVQ C03 C04 DOUB Y N 40  N N 
+LVQ C03 C02 SING Y N 41  N N 
+LVQ C04 C31 SING N N 42  N N 
+LVQ C04 C05 SING Y N 43  N N 
+LVQ C31 C32 SING N N 44  N N 
+LVQ O31 C33 SING N N 45  N N 
+LVQ C33 C32 DOUB Y N 46  N N 
+LVQ C33 C34 SING Y N 47  N N 
+LVQ C32 C37 SING Y N 48  N N 
+LVQ C37 C36 DOUB Y N 49  N N 
+LVQ C34 C35 DOUB Y N 50  N N 
+LVQ C35 C36 SING Y N 51  N N 
+LVQ C36 S4  SING N N 52  N N 
+LVQ S4  O35 DOUB N N 53  N N 
+LVQ S4  O34 DOUB N N 54  N N 
+LVQ S4  O36 SING N N 55  N N 
+LVQ C25 C24 DOUB Y N 56  N N 
+LVQ C24 C11 SING N N 57  N N 
+LVQ C11 C12 SING N N 58  N N 
+LVQ C12 C13 DOUB Y N 59  N N 
+LVQ C12 C17 SING Y N 60  N N 
+LVQ C13 O11 SING N N 61  N N 
+LVQ C13 C14 SING Y N 62  N N 
+LVQ C17 C16 DOUB Y N 63  N N 
+LVQ C16 S2  SING N N 64  N N 
+LVQ C16 C15 SING Y N 65  N N 
+LVQ S2  O14 DOUB N N 66  N N 
+LVQ S2  O15 DOUB N N 67  N N 
+LVQ S2  O16 SING N N 68  N N 
+LVQ C15 C14 DOUB Y N 69  N N 
+LVQ C14 C01 SING N N 70  N N 
+LVQ C01 C02 SING N N 71  N N 
+LVQ C02 C07 DOUB Y N 72  N N 
+LVQ C07 C06 SING Y N 73  N N 
+LVQ C06 C05 DOUB Y N 74  N N 
+LVQ C06 S1  SING N N 75  N N 
+LVQ S1  O06 DOUB N N 76  N N 
+LVQ S1  O05 DOUB N N 77  N N 
+LVQ S1  O04 SING N N 78  N N 
+LVQ C27 H1  SING N N 79  N N 
+LVQ C21 H2  SING N N 80  N N 
+LVQ C21 H3  SING N N 81  N N 
+LVQ C28 H4  SING N N 82  N N 
+LVQ C28 H5  SING N N 83  N N 
+LVQ O23 H6  SING N N 84  N N 
+LVQ C2  H8  SING N N 85  N N 
+LVQ C2  H9  SING N N 86  N N 
+LVQ C2  H10 SING N N 87  N N 
+LVQ C1  H11 SING N N 88  N N 
+LVQ C1  H12 SING N N 89  N N 
+LVQ C1  H13 SING N N 90  N N 
+LVQ O1  H14 SING N N 91  N N 
+LVQ C38 H15 SING N N 92  N N 
+LVQ C38 H16 SING N N 93  N N 
+LVQ C18 H17 SING N N 94  N N 
+LVQ C18 H18 SING N N 95  N N 
+LVQ C08 H19 SING N N 96  N N 
+LVQ C08 H20 SING N N 97  N N 
+LVQ O03 H21 SING N N 98  N N 
+LVQ C31 H22 SING N N 99  N N 
+LVQ C31 H23 SING N N 100 N N 
+LVQ C37 H24 SING N N 101 N N 
+LVQ C35 H25 SING N N 102 N N 
+LVQ C25 H26 SING N N 103 N N 
+LVQ C11 H27 SING N N 104 N N 
+LVQ C11 H28 SING N N 105 N N 
+LVQ C17 H29 SING N N 106 N N 
+LVQ C15 H30 SING N N 107 N N 
+LVQ C01 H31 SING N N 108 N N 
+LVQ C01 H32 SING N N 109 N N 
+LVQ C07 H33 SING N N 110 N N 
+LVQ C05 H34 SING N N 111 N N 
+LVQ O24 H35 SING N N 112 N N 
+LVQ O36 H37 SING N N 113 N N 
+LVQ O16 H38 SING N N 114 N N 
+LVQ O04 H39 SING N N 115 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+LVQ InChI            InChI                1.03  'InChI=1S/C38H38AsO25S4.Na/c1-39(2,47)64-34(46)18-63-38-25-5-23-11-28(66(51,52)53)9-21(36(23)61-16-32(42)43)3-19-7-27(65(48,49)50)8-20(35(19)60-15-31(40)41)4-22-10-29(67(54,55)56)12-24(37(22)62-17-33(44)45)6-26(38)14-30(13-25)68(57,58)59;/h7-14,47H,3-6,15-18H2,1-2H3,(H,40,41)(H,42,43)(H,44,45)(H,48,49,50)(H,51,52,53)(H,54,55,56)(H,57,58,59);/q-1;+6/p-1' 
+LVQ InChIKey         InChI                1.03  DWJVHZAMZXSDQE-UHFFFAOYSA-M                                                                                                                                                                                                                                                                                                                                         
+LVQ SMILES_CANONICAL CACTVS               3.385 'C[As-](C)(O)OC1=[O+][Na]2345OC(=O)C[O+]2c6c7Cc8cc(cc(Cc9cc(cc(Cc%10cc(cc(Cc6cc(c7)[S](O)(=O)=O)c%10[O+]3CC(O)=O)[S](O)(=O)=O)c9[O+]4C1)[S](O)(=O)=O)c8[O+]5CC(O)=O)[S](O)(=O)=O'                                                                                                                                                                                   
+LVQ SMILES           CACTVS               3.385 'C[As-](C)(O)OC1=[O+][Na]2345OC(=O)C[O+]2c6c7Cc8cc(cc(Cc9cc(cc(Cc%10cc(cc(Cc6cc(c7)[S](O)(=O)=O)c%10[O+]3CC(O)=O)[S](O)(=O)=O)c9[O+]4C1)[S](O)(=O)=O)c8[O+]5CC(O)=O)[S](O)(=O)=O'                                                                                                                                                                                   
+LVQ SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C[As-](C)(O)OC1=[O+][Na]2345OC(=O)C[O+]2c6c7cc(cc6Cc8cc(cc(c8[O+]3CC(=O)O)Cc9cc(cc(c9[O+]4C1)Cc1cc(cc(c1[O+]5CC(=O)O)C7)S(=O)(=O)O)S(=O)(=O)O)S(=O)(=O)O)S(=O)(=O)O'                                                                                                                                                                                               
+LVQ SMILES           'OpenEye OEToolkits' 2.0.7 'C[As-](C)(O)OC1=[O+][Na]2345OC(=O)C[O+]2c6c7cc(cc6Cc8cc(cc(c8[O+]3CC(=O)O)Cc9cc(cc(c9[O+]4C1)Cc1cc(cc(c1[O+]5CC(=O)O)C7)S(=O)(=O)O)S(=O)(=O)O)S(=O)(=O)O)S(=O)(=O)O'                                                                                                                                                                                               
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+LVQ 'Create component'         2019-09-17 PDBE JT ?                                                                                                                               
+LVQ 'Other modification'       2020-02-14 RCSB EP ?                                                                                                                               
+LVQ 'Initial release'          2020-07-22 RCSB ?  ?                                                                                                                               
+LVQ 'Modify subcomponent list' 2026-05-19 RCSB CS 'Metal remediation. Split NA'                                                                                                   
+LVQ 'Modify subcomponent list' 2026-06-03 RCSB CS 'update subcomponents'                                                                                                          
+LVQ 'Other modification'       2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

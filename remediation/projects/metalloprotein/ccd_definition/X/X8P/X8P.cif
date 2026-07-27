@@ -1,0 +1,373 @@
+data_X8P
+# 
+_chem_comp.id                                    X8P 
+_chem_comp.name                                  
+;(tert-butyl {1-[(1-oxo-3-phenyl-1-{[3-(pyridin-3-yl-kappaN)prop-1-en-1-yl]amino}propan-2-yl)sulfanyl]-3-phenylpropan-2-yl}carbamate)(6,6'-dimethyl-2,2'-bipyridine-kappa~2~N~1~,N~1'~)(1~2~,2~2~:2~6~,3~2~-terpyridine-kappa~3~N~1^{1~},N~2^{1~},N~3^{1~})ruthenium
+;
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C58 H62 N8 O3 Ru S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2020-12-03 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        1052.300 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     X8P 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7KSA 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+X8P C10  C1  C  0 1 N N N N N N -18.342 -19.065 -6.062  -17.583 -18.791 -6.802  C10  X8P 1   
+X8P C12  C2  C  0 1 N N R N N N -17.576 -16.904 -8.179  -18.020 -16.494 -8.490  C12  X8P 2   
+X8P C13  C3  C  0 1 N N N N N N -17.785 -15.982 -6.943  -18.935 -15.743 -7.507  C13  X8P 3   
+X8P C14  C4  C  0 1 Y N N N N N -19.031 -15.087 -6.743  -20.342 -16.275 -7.352  C14  X8P 4   
+X8P C15  C5  C  0 1 Y N N N N N -19.200 -14.506 -5.480  -20.767 -16.864 -6.165  C15  X8P 5   
+X8P C16  C6  C  0 1 Y N N N N N -20.296 -13.678 -5.216  -22.059 -17.346 -6.030  C16  X8P 6   
+X8P C17  C7  C  0 1 Y N N N N N -21.235 -13.424 -6.220  -22.946 -17.245 -7.073  C17  X8P 7   
+X8P C18  C8  C  0 1 Y N N N N N -21.071 -14.000 -7.484  -22.543 -16.672 -8.253  C18  X8P 8   
+X8P C19  C9  C  0 1 Y N N N N N -19.973 -14.825 -7.744  -21.261 -16.178 -8.391  C19  X8P 9   
+X8P C20  C10 C  0 1 N N N N N N -18.273 -16.498 -9.502  -18.217 -15.964 -9.924  C20  X8P 10  
+X8P C23  C11 C  0 1 N N N N N N -18.377 -14.972 -11.573 -18.023 -13.985 -11.450 C23  X8P 11  
+X8P C24  C12 C  0 1 N N N N N N -19.901 -15.038 -11.830 -19.432 -13.427 -11.634 C24  X8P 12  
+X8P C25  C13 C  0 1 N N N N N N -20.429 -14.489 -13.178 -20.227 -14.076 -12.782 C25  X8P 13  
+X8P C26  C14 C  0 1 Y N N N N N -21.933 -14.191 -13.374 -21.579 -13.506 -13.160 C26  X8P 14  
+X8P C27  C15 C  0 1 Y N N N N N -22.816 -14.126 -12.290 -22.689 -13.614 -12.327 C27  X8P 15  
+X8P C01  C16 C  0 1 N N N N N N -18.337 -20.945 -10.385 -20.549 -21.735 -10.332 C01  X8P 16  
+X8P C02  C17 C  0 1 N N N N N N -19.745 -21.428 -9.992  -21.132 -21.575 -8.926  C02  X8P 17  
+X8P C03  C18 C  0 1 N N N N N N -20.114 -22.644 -10.858 -21.830 -22.847 -8.444  C03  X8P 18  
+X8P C04  C19 C  0 1 N N N N N N -20.763 -20.315 -10.298 -22.063 -20.372 -8.849  C04  X8P 19  
+X8P C06  C20 C  0 1 N N N N N N -18.793 -21.865 -7.732  -18.958 -21.846 -7.632  C06  X8P 20  
+X8P C09  C21 C  0 1 N N S N N N -19.438 -20.142 -5.970  -18.433 -19.861 -6.114  C09  X8P 21  
+X8P C29  C22 C  0 1 Y N N N N N -24.651 -13.626 -13.655 -24.073 -12.564 -13.811 C29  X8P 22  
+X8P C30  C23 C  0 1 Y N N N N N -23.817 -13.675 -14.782 -23.045 -12.398 -14.703 C30  X8P 23  
+X8P C31  C24 C  0 1 Y N N N N N -22.454 -13.958 -14.648 -21.793 -12.879 -14.379 C31  X8P 24  
+X8P C32  C25 C  0 1 N N N N N N -20.121 -20.156 -4.589  -18.169 -19.944 -4.595  C32  X8P 25  
+X8P C33  C26 C  0 1 Y N N N N N -21.126 -19.024 -4.304  -18.942 -18.935 -3.750  C33  X8P 26  
+X8P C34  C27 C  0 1 Y N N N N N -22.460 -19.318 -3.996  -20.264 -19.172 -3.382  C34  X8P 27  
+X8P C35  C28 C  0 1 Y N N N N N -23.363 -18.278 -3.744  -20.963 -18.256 -2.612  C35  X8P 28  
+X8P C36  C29 C  0 1 Y N N N N N -22.936 -16.945 -3.803  -20.356 -17.095 -2.196  C36  X8P 29  
+X8P C37  C30 C  0 1 Y N N N N N -21.604 -16.652 -4.115  -19.051 -16.843 -2.545  C37  X8P 30  
+X8P C38  C31 C  0 1 Y N N N N N -20.701 -17.691 -4.366  -18.344 -17.757 -3.312  C38  X8P 31  
+X8P C39  C32 C  0 1 Y N N N N N -27.303 -9.524  -11.801 -26.585 -9.316  -12.308 C39  X8P 32  
+X8P C40  C33 C  0 1 Y N N N N N -28.056 -10.694 -11.955 -27.361 -10.363 -12.757 C40  X8P 33  
+X8P C41  C34 C  0 1 Y N N N N N -25.997 -9.623  -11.319 -25.557 -9.556  -11.421 C41  X8P 34  
+X8P C42  C35 C  0 1 Y N N N N N -25.507 -10.898 -11.030 -25.319 -10.870 -10.999 C42  X8P 35  
+X8P C43  C36 C  0 1 Y N N N N N -27.475 -11.929 -11.635 -27.069 -11.655 -12.311 C43  X8P 36  
+X8P C44  C37 C  0 1 Y N N N N N -24.219 -11.087 -10.551 -24.246 -11.282 -10.038 C44  X8P 37  
+X8P C45  C38 C  0 1 Y N N N N N -28.062 -13.188 -11.730 -27.825 -12.883 -12.710 C45  X8P 38  
+X8P C46  C39 C  0 1 Y N N N N N -29.191 -15.650 -11.905 -29.054 -15.237 -13.371 C46  X8P 39  
+X8P C47  C40 C  0 1 Y N N N N N -29.379 -13.284 -12.191 -29.039 -12.862 -13.400 C47  X8P 40  
+X8P C48  C41 C  0 1 Y N N N N N -27.875 -15.470 -11.452 -27.854 -15.191 -12.704 C48  X8P 41  
+X8P C49  C42 C  0 1 Y N N N N N -29.963 -14.546 -12.283 -29.654 -14.055 -13.720 C49  X8P 42  
+X8P C50  C43 C  0 1 Y N N N N N -21.732 -11.521 -9.623  -22.349 -12.194 -8.290  C50  X8P 43  
+X8P C51  C44 C  0 1 Y N N N N N -23.400 -9.973  -10.360 -23.327 -10.389 -9.481  C51  X8P 44  
+X8P C52  C45 C  0 1 Y N N N N N -22.111 -10.202 -9.879  -22.375 -10.860 -8.603  C52  X8P 45  
+X8P C53  C46 C  0 1 Y N N N N N -22.640 -12.567 -9.839  -23.286 -13.024 -8.864  C53  X8P 46  
+X8P C54  C47 C  0 1 Y N N N N N -26.470 -14.971 -6.287  -26.735 -14.451 -6.434  C54  X8P 47  
+X8P C55  C48 C  0 1 Y N N N N N -25.732 -15.338 -8.558  -26.339 -15.235 -8.664  C55  X8P 48  
+X8P C56  C49 C  0 1 Y N N N N N -26.369 -13.191 -7.919  -27.388 -13.191 -8.351  C56  X8P 49  
+X8P C57  C50 C  0 1 Y N N N N N -26.659 -13.629 -6.623  -27.313 -13.328 -6.970  C57  X8P 50  
+X8P C58  C51 C  0 1 Y N N N N N -26.001 -15.836 -7.277  -26.228 -15.405 -7.284  C58  X8P 51  
+X8P C59  C52 C  0 1 Y N N N N N -25.264 -16.235 -9.515  -25.793 -16.273 -9.603  C59  X8P 52  
+X8P C60  C53 C  0 1 N N N N N N -26.616 -11.694 -8.169  -28.028 -11.971 -8.944  C60  X8P 53  
+X8P C61  C54 C  0 1 Y N N N N N -24.353 -18.107 -11.288 -24.909 -18.172 -11.358 C61  X8P 54  
+X8P C62  C55 C  0 1 Y N N N N N -25.109 -17.560 -9.093  -25.870 -17.628 -9.271  C62  X8P 55  
+X8P C63  C56 C  0 1 Y N N N N N -24.528 -16.767 -11.655 -24.882 -16.819 -11.666 C63  X8P 56  
+X8P C64  C57 C  0 1 Y N N N N N -24.646 -18.519 -9.989  -25.402 -18.577 -10.146 C64  X8P 57  
+X8P C65  C58 C  0 1 N N N N N N -24.113 -16.717 -13.139 -24.362 -16.393 -13.006 C65  X8P 58  
+X8P N08  N1  N  0 1 N N N N N N -18.925 -21.532 -6.285  -18.183 -21.159 -6.750  N08  X8P 59  
+X8P N22  N2  N  0 1 N N N N N N -17.753 -15.377 -10.300 -17.810 -14.717 -10.203 N22  X8P 60  
+X8P N28  N3  N  0 1 Y N N N N N -24.131 -13.849 -12.432 -23.931 -13.184 -12.631 N28  X8P 61  
+X8P N66  N4  N  0 1 Y N N N N N -26.224 -12.007 -11.183 -26.080 -11.882 -11.434 N66  X8P 62  
+X8P N67  N5  N  0 1 Y N N N N N -27.318 -14.249 -11.367 -27.228 -14.049 -12.374 N67  X8P 63  
+X8P N68  N6  N  0 1 Y N N N N N -23.885 -12.365 -10.312 -24.215 -12.609 -9.736  N68  X8P 64  
+X8P N69  N7  N  0 1 Y N N N N N -25.919 -14.046 -8.847  -26.855 -14.100 -9.196  N69  X8P 65  
+X8P N70  N8  N  0 1 Y N N N N N -24.979 -15.841 -10.773 -25.321 -15.868 -10.806 N70  X8P 66  
+X8P O05  O1  O  0 1 N N N N N N -19.846 -21.784 -8.602  -20.072 -21.149 -7.968  O05  X8P 67  
+X8P O07  O2  O  0 1 N N N N N N -17.672 -22.392 -8.044  -18.648 -22.949 -8.048  O07  X8P 68  
+X8P O21  O3  O  0 1 N N N N N N -19.246 -17.118 -9.878  -18.775 -16.669 -10.770 O21  X8P 69  
+X8P S11  S1  S  0 1 N N N N N N -18.124 -18.597 -7.802  -18.220 -18.312 -8.431  S11  X8P 70  
+X8P RU71 RU1 RU ? 0 N N N N N N -25.411 -13.788 -10.743 -25.609 -13.624 -11.060 RU71 X8P 71  
+X8P H1   H1  H  0 1 N N N N N N -17.397 -19.465 -5.666  -17.531 -17.996 -6.232  H1   X8P 72  
+X8P H2   H2  H  0 1 N N N N N N -18.641 -18.183 -5.477  -16.672 -19.132 -6.915  H2   X8P 73  
+X8P H3   H3  H  0 1 N N N N N N -16.495 -16.982 -8.369  -17.081 -16.338 -8.224  H3   X8P 74  
+X8P H4   H4  H  0 1 N N N N N N -17.747 -16.644 -6.065  -18.994 -14.796 -7.788  H4   X8P 75  
+X8P H5   H5  H  0 1 N N N N N N -16.921 -15.301 -6.927  -18.496 -15.750 -6.619  H5   X8P 76  
+X8P H6   H6  H  0 1 N N N N N N -18.477 -14.699 -4.702  -20.167 -16.935 -5.443  H6   X8P 77  
+X8P H7   H7  H  0 1 N N N N N N -20.417 -13.236 -4.238  -22.331 -17.744 -5.219  H7   X8P 78  
+X8P H8   H8  H  0 1 N N N N N N -22.083 -12.786 -6.021  -23.825 -17.576 -6.982  H8   X8P 79  
+X8P H9   H9  H  0 1 N N N N N N -21.795 -13.807 -8.262  -23.144 -16.598 -8.968  H9   X8P 80  
+X8P H10  H10 H  0 1 N N N N N N -19.851 -15.263 -8.724  -20.999 -15.786 -9.208  H10  X8P 81  
+X8P H11  H11 H  0 1 N N N N N N -17.913 -15.598 -12.349 -17.385 -13.243 -11.481 H11  X8P 82  
+X8P H12  H12 H  0 1 N N N N N N -20.394 -14.469 -11.028 -19.931 -13.549 -10.792 H12  X8P 83  
+X8P H13  H13 H  0 1 N N N N N N -20.152 -15.225 -13.947 -19.662 -14.075 -13.583 H13  X8P 84  
+X8P H14  H14 H  0 1 N N N N N N -19.895 -13.545 -13.364 -20.355 -15.021 -12.560 H14  X8P 85  
+X8P H15  H15 H  0 1 N N N N N N -22.430 -14.305 -11.297 -22.572 -14.066 -11.505 H15  X8P 86  
+X8P H16  H16 H  0 1 N N N N N N -18.063 -20.075 -9.771  -20.073 -20.924 -10.585 H16  X8P 87  
+X8P H17  H17 H  0 1 N N N N N N -17.612 -21.755 -10.218 -21.265 -21.899 -10.972 H17  X8P 88  
+X8P H18  H18 H  0 1 N N N N N N -18.330 -20.661 -11.448 -19.929 -22.484 -10.348 H18  X8P 89  
+X8P H19  H19 H  0 1 N N N N N N -21.119 -22.998 -10.585 -21.206 -23.594 -8.466  H19  X8P 90  
+X8P H20  H20 H  0 1 N N N N N N -20.103 -22.355 -11.919 -22.590 -23.048 -9.018  H20  X8P 91  
+X8P H21  H21 H  0 1 N N N N N N -19.384 -23.449 -10.689 -22.141 -22.725 -7.529  H21  X8P 92  
+X8P H22  H22 H  0 1 N N N N N N -20.528 -19.426 -9.694  -22.372 -20.254 -7.934  H22  X8P 93  
+X8P H23  H23 H  0 1 N N N N N N -20.713 -20.056 -11.366 -22.832 -20.506 -9.434  H23  X8P 94  
+X8P H24  H24 H  0 1 N N N N N N -21.776 -20.667 -10.054 -21.587 -19.569 -9.125  H24  X8P 95  
+X8P H25  H25 H  0 1 N N N N N N -20.208 -19.893 -6.715  -19.374 -19.623 -6.237  H25  X8P 96  
+X8P H26  H26 H  0 1 N N N N N N -25.703 -13.411 -13.767 -24.922 -12.232 -14.040 H26  X8P 97  
+X8P H27  H27 H  0 1 N N N N N N -24.231 -13.492 -15.762 -23.192 -11.963 -15.526 H27  X8P 98  
+X8P H28  H28 H  0 1 N N N N N N -21.814 -13.996 -15.517 -21.075 -12.775 -14.983 H28  X8P 99  
+X8P H29  H29 H  0 1 N N N N N N -20.658 -21.111 -4.492  -17.205 -19.830 -4.426  H29  X8P 100 
+X8P H30  H30 H  0 1 N N N N N N -19.331 -20.101 -3.826  -18.401 -20.849 -4.286  H30  X8P 101 
+X8P H31  H31 H  0 1 N N N N N N -22.792 -20.345 -3.953  -20.689 -19.966 -3.664  H31  X8P 102 
+X8P H32  H32 H  0 1 N N N N N N -24.391 -18.504 -3.504  -21.860 -18.430 -2.374  H32  X8P 103 
+X8P H33  H33 H  0 1 N N N N N N -23.634 -16.145 -3.608  -20.834 -16.473 -1.671  H33  X8P 104 
+X8P H34  H34 H  0 1 N N N N N N -21.273 -15.625 -4.162  -18.633 -16.047 -2.259  H34  X8P 105 
+X8P H35  H35 H  0 1 N N N N N N -19.673 -17.464 -4.608  -17.449 -17.574 -3.550  H35  X8P 106 
+X8P H36  H36 H  0 1 N N N N N N -27.725 -8.562  -12.051 -26.759 -8.436  -12.605 H36  X8P 107 
+X8P H37  H37 H  0 1 N N N N N N -29.073 -10.646 -12.316 -28.059 -10.207 -13.370 H37  X8P 108 
+X8P H38  H38 H  0 1 N N N N N N -25.387 -8.744  -11.175 -25.029 -8.842  -11.108 H38  X8P 109 
+X8P H39  H39 H  0 1 N N N N N N -29.609 -16.644 -11.962 -29.455 -16.064 -13.585 H39  X8P 110 
+X8P H40  H40 H  0 1 N N N N N N -29.932 -12.399 -12.470 -29.448 -12.046 -13.629 H40  X8P 111 
+X8P H41  H41 H  0 1 N N N N N N -27.295 -16.334 -11.164 -27.449 -16.004 -12.468 H41  X8P 112 
+X8P H42  H42 H  0 1 N N N N N N -30.977 -14.668 -12.634 -30.478 -14.055 -14.179 H42  X8P 113 
+X8P H43  H43 H  0 1 N N N N N N -20.738 -11.736 -9.258  -21.707 -12.536 -7.690  H43  X8P 114 
+X8P H44  H44 H  0 1 N N N N N N -23.750 -8.974  -10.576 -23.349 -9.474  -9.702  H44  X8P 115 
+X8P H45  H45 H  0 1 N N N N N N -21.427 -9.384  -9.710  -21.749 -10.267 -8.221  H45  X8P 116 
+X8P H46  H46 H  0 1 N N N N N N -22.328 -13.577 -9.617  -23.263 -13.937 -8.652  H46  X8P 117 
+X8P H47  H47 H  0 1 N N N N N N -26.681 -15.329 -5.290  -26.678 -14.564 -5.497  H47  X8P 118 
+X8P H48  H48 H  0 1 N N N N N N -27.028 -12.932 -5.885  -27.660 -12.665 -6.416  H48  X8P 119 
+X8P H49  H49 H  0 1 N N N N N N -25.847 -16.882 -7.057  -25.829 -16.181 -6.927  H49  X8P 120 
+X8P H50  H50 H  0 1 N N N N N N -26.983 -11.223 -7.245  -28.756 -11.672 -8.377  H50  X8P 121 
+X8P H51  H51 H  0 1 N N N N N N -25.675 -11.214 -8.477  -28.381 -12.183 -9.819  H51  X8P 122 
+X8P H52  H52 H  0 1 N N N N N N -27.366 -11.574 -8.964  -27.371 -11.263 -9.016  H52  X8P 123 
+X8P H53  H53 H  0 1 N N N N N N -23.991 -18.822 -12.012 -24.594 -18.796 -11.973 H53  X8P 124 
+X8P H54  H54 H  0 1 N N N N N N -25.348 -17.837 -8.077  -26.204 -17.896 -8.432  H54  X8P 125 
+X8P H55  H55 H  0 1 N N N N N N -24.518 -19.548 -9.688  -25.426 -19.495 -9.918  H55  X8P 126 
+X8P H56  H56 H  0 1 N N N N N N -24.220 -15.689 -13.516 -24.774 -15.560 -13.265 H56  X8P 127 
+X8P H57  H57 H  0 1 N N N N N N -23.065 -17.036 -13.237 -24.591 -17.059 -13.674 H57  X8P 128 
+X8P H58  H58 H  0 1 N N N N N N -24.758 -17.390 -13.723 -23.399 -16.311 -12.972 H58  X8P 129 
+X8P H59  H59 H  0 1 N N N N N N -18.689 -22.186 -5.566  -17.432 -21.536 -6.545  H59  X8P 130 
+X8P H60  H60 H  0 1 N N N N N N -16.953 -14.875 -9.970  -17.348 -14.273 -9.604  H60  X8P 131 
+X8P H61  H61 H  0 1 N N N N N N -18.090 -13.922 -11.729 -17.799 -14.578 -12.197 H61  X8P 132 
+X8P H62  H62 H  0 1 N N N N N N -20.199 -16.095 -11.767 -19.362 -12.458 -11.803 H62  X8P 133 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+X8P C30  C31  DOUB Y N 1   N N 
+X8P C30  C29  SING Y N 2   N N 
+X8P C31  C26  SING Y N 3   N N 
+X8P C29  N28  DOUB Y N 4   N N 
+X8P C26  C25  SING N N 5   N N 
+X8P C26  C27  DOUB Y N 6   N N 
+X8P C25  C24  SING N N 7   N N 
+X8P C65  C63  SING N N 8   N N 
+X8P N28  C27  SING Y N 9   N N 
+X8P N28  RU71 SING N N 10  Y N 
+X8P C49  C47  DOUB Y N 11  N N 
+X8P C49  C46  SING Y N 12  N N 
+X8P C47  C45  SING Y N 13  N N 
+X8P C40  C39  DOUB Y N 14  N N 
+X8P C40  C43  SING Y N 15  N N 
+X8P C46  C48  DOUB Y N 16  N N 
+X8P C24  C23  SING N N 17  N N 
+X8P C39  C41  SING Y N 18  N N 
+X8P C45  C43  SING N N 19  N N 
+X8P C45  N67  DOUB Y N 20  N N 
+X8P C63  C61  DOUB Y N 21  N N 
+X8P C63  N70  SING Y N 22  N N 
+X8P C43  N66  DOUB Y N 23  N N 
+X8P C23  N22  SING N N 24  N N 
+X8P C48  N67  SING Y N 25  N N 
+X8P N67  RU71 SING N N 26  Y N 
+X8P C41  C42  DOUB Y N 27  N N 
+X8P C61  C64  SING Y N 28  N N 
+X8P N66  C42  SING Y N 29  N N 
+X8P N66  RU71 SING N N 30  Y N 
+X8P C42  C44  SING N N 31  N N 
+X8P C03  C02  SING N N 32  N N 
+X8P N70  RU71 SING N N 33  Y N 
+X8P N70  C59  DOUB Y N 34  N N 
+X8P RU71 N68  SING N N 35  Y N 
+X8P RU71 N69  SING N N 36  Y N 
+X8P C44  C51  DOUB Y N 37  N N 
+X8P C44  N68  SING Y N 38  N N 
+X8P C01  C02  SING N N 39  N N 
+X8P C51  C52  SING Y N 40  N N 
+X8P N68  C53  DOUB Y N 41  N N 
+X8P N22  C20  SING N N 42  N N 
+X8P C04  C02  SING N N 43  N N 
+X8P C02  O05  SING N N 44  N N 
+X8P C64  C62  DOUB Y N 45  N N 
+X8P C52  C50  DOUB Y N 46  N N 
+X8P O21  C20  DOUB N N 47  N N 
+X8P C53  C50  SING Y N 48  N N 
+X8P C59  C62  SING Y N 49  N N 
+X8P C59  C55  SING N N 50  N N 
+X8P C20  C12  SING N N 51  N N 
+X8P N69  C55  DOUB Y N 52  N N 
+X8P N69  C56  SING Y N 53  N N 
+X8P O05  C06  SING N N 54  N N 
+X8P C55  C58  SING Y N 55  N N 
+X8P C12  S11  SING N N 56  N N 
+X8P C12  C13  SING N N 57  N N 
+X8P C60  C56  SING N N 58  N N 
+X8P O07  C06  DOUB N N 59  N N 
+X8P C56  C57  DOUB Y N 60  N N 
+X8P S11  C10  SING N N 61  N N 
+X8P C19  C18  DOUB Y N 62  N N 
+X8P C19  C14  SING Y N 63  N N 
+X8P C06  N08  SING N N 64  N N 
+X8P C18  C17  SING Y N 65  N N 
+X8P C58  C54  DOUB Y N 66  N N 
+X8P C13  C14  SING N N 67  N N 
+X8P C14  C15  DOUB Y N 68  N N 
+X8P C57  C54  SING Y N 69  N N 
+X8P N08  C09  SING N N 70  N N 
+X8P C17  C16  DOUB Y N 71  N N 
+X8P C10  C09  SING N N 72  N N 
+X8P C09  C32  SING N N 73  N N 
+X8P C15  C16  SING Y N 74  N N 
+X8P C32  C33  SING N N 75  N N 
+X8P C38  C33  DOUB Y N 76  N N 
+X8P C38  C37  SING Y N 77  N N 
+X8P C33  C34  SING Y N 78  N N 
+X8P C37  C36  DOUB Y N 79  N N 
+X8P C34  C35  DOUB Y N 80  N N 
+X8P C36  C35  SING Y N 81  N N 
+X8P C10  H1   SING N N 82  N N 
+X8P C10  H2   SING N N 83  N N 
+X8P C12  H3   SING N N 84  N N 
+X8P C13  H4   SING N N 85  N N 
+X8P C13  H5   SING N N 86  N N 
+X8P C15  H6   SING N N 87  N N 
+X8P C16  H7   SING N N 88  N N 
+X8P C17  H8   SING N N 89  N N 
+X8P C18  H9   SING N N 90  N N 
+X8P C19  H10  SING N N 91  N N 
+X8P C23  H11  SING N N 92  N N 
+X8P C24  H12  SING N N 93  N N 
+X8P C25  H13  SING N N 94  N N 
+X8P C25  H14  SING N N 95  N N 
+X8P C27  H15  SING N N 96  N N 
+X8P C01  H16  SING N N 97  N N 
+X8P C01  H17  SING N N 98  N N 
+X8P C01  H18  SING N N 99  N N 
+X8P C03  H19  SING N N 100 N N 
+X8P C03  H20  SING N N 101 N N 
+X8P C03  H21  SING N N 102 N N 
+X8P C04  H22  SING N N 103 N N 
+X8P C04  H23  SING N N 104 N N 
+X8P C04  H24  SING N N 105 N N 
+X8P C09  H25  SING N N 106 N N 
+X8P C29  H26  SING N N 107 N N 
+X8P C30  H27  SING N N 108 N N 
+X8P C31  H28  SING N N 109 N N 
+X8P C32  H29  SING N N 110 N N 
+X8P C32  H30  SING N N 111 N N 
+X8P C34  H31  SING N N 112 N N 
+X8P C35  H32  SING N N 113 N N 
+X8P C36  H33  SING N N 114 N N 
+X8P C37  H34  SING N N 115 N N 
+X8P C38  H35  SING N N 116 N N 
+X8P C39  H36  SING N N 117 N N 
+X8P C40  H37  SING N N 118 N N 
+X8P C41  H38  SING N N 119 N N 
+X8P C46  H39  SING N N 120 N N 
+X8P C47  H40  SING N N 121 N N 
+X8P C48  H41  SING N N 122 N N 
+X8P C49  H42  SING N N 123 N N 
+X8P C50  H43  SING N N 124 N N 
+X8P C51  H44  SING N N 125 N N 
+X8P C52  H45  SING N N 126 N N 
+X8P C53  H46  SING N N 127 N N 
+X8P C54  H47  SING N N 128 N N 
+X8P C57  H48  SING N N 129 N N 
+X8P C58  H49  SING N N 130 N N 
+X8P C60  H50  SING N N 131 N N 
+X8P C60  H51  SING N N 132 N N 
+X8P C60  H52  SING N N 133 N N 
+X8P C61  H53  SING N N 134 N N 
+X8P C62  H54  SING N N 135 N N 
+X8P C64  H55  SING N N 136 N N 
+X8P C65  H56  SING N N 137 N N 
+X8P C65  H57  SING N N 138 N N 
+X8P C65  H58  SING N N 139 N N 
+X8P N08  H59  SING N N 140 N N 
+X8P N22  H60  SING N N 141 N N 
+X8P C23  H61  SING N N 142 N N 
+X8P C24  H62  SING N N 143 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+X8P SMILES           ACDLabs              12.01 'C(C(Cc1ccccc1)NC(OC(C)(C)C)=O)SC(Cc2ccccc2)C(NCCCc3cn(ccc3)[Ru]68%11(n4c(cccc4c5n6cccc5)c7ccccn78)n9c(cccc9C)c%10cccc(n%10%11)C)=O'                                                                                                                                                                                                                                 
+X8P InChI            InChI                1.03  'InChI=1S/C31H39N3O3S.C15H11N3.C12H12N2.Ru/c1-31(2,3)37-30(36)34-27(20-24-12-6-4-7-13-24)23-38-28(21-25-14-8-5-9-15-25)29(35)33-19-11-17-26-16-10-18-32-22-26;1-3-10-16-12(6-1)14-8-5-9-15(18-14)13-7-2-4-11-17-13;1-9-5-3-7-11(13-9)12-8-4-6-10(2)14-12;/h4-10,12-16,18,22,27-28H,11,17,19-21,23H2,1-3H3,(H,33,35)(H,34,36);1-11H;3-8H,1-2H3;/t27-,28+;;;/m0.../s1' 
+X8P InChIKey         InChI                1.03  FVGJXMAFINABIT-VKKDUPNPSA-N                                                                                                                                                                                                                                                                                                                                          
+X8P SMILES_CANONICAL CACTVS               3.385 '[Ru].Cc1cccc(n1)c2cccc(C)n2.CC(C)(C)OC(=O)N[C@H](CS[C@H](Cc3ccccc3)C(=O)NCCCc4cccnc4)Cc5ccccc5.c6ccc(nc6)c7cccc(n7)c8ccccn8'                                                                                                                                                                                                                                        
+X8P SMILES           CACTVS               3.385 '[Ru].Cc1cccc(n1)c2cccc(C)n2.CC(C)(C)OC(=O)N[CH](CS[CH](Cc3ccccc3)C(=O)NCCCc4cccnc4)Cc5ccccc5.c6ccc(nc6)c7cccc(n7)c8ccccn8'                                                                                                                                                                                                                                          
+X8P SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CC1=CC=CC2=[N]1[Ru]34([N]5=C(C=CC=C5)C6=[N]3C(=CC=C6)C7=CC=CC=[N]47)([N]8=C2C=CC=C8C)[N]9=CC=CC(=C9)CCCNC(=O)[C@@H](Cc1ccccc1)SC[C@H](Cc1ccccc1)NC(=O)OC(C)(C)C'                                                                                                                                                                                                    
+X8P SMILES           'OpenEye OEToolkits' 2.0.7 'CC1=CC=CC2=[N]1[Ru]34([N]5=C(C=CC=C5)C6=[N]3C(=CC=C6)C7=CC=CC=[N]47)([N]8=C2C=CC=C8C)[N]9=CC=CC(=C9)CCCNC(=O)C(Cc1ccccc1)SCC(Cc1ccccc1)NC(=O)OC(C)(C)C'                                                                                                                                                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           X8P 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        
+;(tert-butyl {1-[(1-oxo-3-phenyl-1-{[3-(pyridin-3-yl-kappaN)propyl]amino}propan-2-yl)sulfanyl]-3-phenylpropan-2-yl}carbamate)(6,6'-dimethyl-2,2'-bipyridine-kappa~2~N~1~,N~1'~)(1~2~,2~2~:2~6~,3~2~-terpyridine-kappa~3~N~1^{1~},N~2^{1~},N~3^{1~})ruthenium
+;
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+X8P 'Create component'   2020-12-03 RCSB MRS ?                                                                                                                               
+X8P 'Initial release'    2021-06-02 RCSB ?   ?                                                                                                                               
+X8P 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,207 @@
+data_S5T
+# 
+_chem_comp.id                                    S5T 
+_chem_comp.name                                  'Monolacunary Keggin (STA)' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'O39 Si W11' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2020-11-09 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        2674.302 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     S5T 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7AX2 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+S5T O3   O1  O  -2 1 N N N N N N -13.809 -3.182  -29.275 2.665  -0.803 2.539  O3   S5T 1  
+S5T O2   O2  O  -2 1 N N N N N N -13.111 -3.743  -31.852 1.602  -2.066 1.961  O2   S5T 2  
+S5T O1   O3  O  -2 1 N N N N N N -14.458 -5.794  -29.462 3.014  -1.050 -0.805 O1   S5T 3  
+S5T O10  O4  O  -2 1 N N N N N N -14.739 -4.120  -26.982 3.967  -1.044 0.910  O10  S5T 4  
+S5T O11  O5  O  -2 1 N N N N N N -15.507 -8.024  -30.592 2.774  -2.067 -3.124 O11  S5T 5  
+S5T O12  O6  O  -2 1 N N N N N N -12.756 -8.841  -26.322 -0.250 -4.356 0.887  O12  S5T 6  
+S5T O13  O7  O  -2 1 N N N N N N -13.485 -5.037  -34.375 2.581  -3.490 0.267  O13  S5T 7  
+S5T O14  O8  O  -2 1 N N N N N N -12.853 -1.088  -30.692 0.745  -0.842 4.498  O14  S5T 8  
+S5T O15  O9  O  -2 1 N N N N N N -14.181 -6.078  -32.085 2.546  -2.701 -1.175 O15  S5T 9  
+S5T O16  O10 O  -2 1 N N N N N N -10.980 -2.373  -28.989 1.202  1.077  3.130  O16  S5T 10 
+S5T O17  O11 O  -2 1 N N N N N N -12.901 -8.558  -31.513 0.640  -2.183 -3.163 O17  S5T 11 
+S5T O18  O12 O  -2 1 N N N N N N -10.473 -7.193  -26.551 -1.299 -2.883 2.169  O18  S5T 12 
+S5T O1E  O13 O  -2 1 N N N N N N -7.107  -5.992  -30.674 -2.254 2.391  -1.095 O1E  S5T 13 
+S5T O20  O14 O  -2 1 N N N N N N -10.986 -9.214  -28.442 -2.302 -2.960 -0.115 O20  S5T 14 
+S5T O21  O15 O  -1 1 N N N N N N -11.634 -4.531  -29.326 0.683  0.137  1.275  O21  S5T 15 
+S5T O22  O16 O  -1 1 N N N N N N -11.946 -6.379  -31.083 0.159  -1.171 -0.976 O22  S5T 16 
+S5T O23  O17 O  -2 1 N N N N N N -11.976 -6.803  -33.411 0.760  -3.206 -1.431 O23  S5T 17 
+S5T O2E  O18 O  -2 1 N N N N N N -8.450  -8.184  -27.991 -4.044 -1.098 0.883  O2E  S5T 18 
+S5T O3E  O19 O  -2 1 N N N N N N -7.414  -5.719  -28.013 -2.735 2.047  1.528  O3E  S5T 19 
+S5T O4   O20 O  -1 1 N N N N N N -10.576 -6.862  -28.926 -1.708 -1.269 0.700  O4   S5T 20 
+S5T O5   O21 O  -2 1 N N N N N N -11.530 -9.563  -33.451 -1.288 -3.322 -3.391 O5   S5T 21 
+S5T O6   O22 O  -2 1 N N N N N N -10.097 -2.113  -26.465 2.572  3.110  1.938  O6   S5T 22 
+S5T O7   O23 O  -2 1 N N N N N N -12.308 -3.765  -27.061 2.719  0.732  1.833  O7   S5T 23 
+S5T O7E  O24 O  -2 1 N N N N N N -8.544  -3.202  -28.567 -0.091 2.943  1.540  O7E  S5T 24 
+S5T O8   O25 O  -2 1 N N N N N N -12.859 -6.178  -27.071 0.827  -1.979 1.129  O8   S5T 25 
+S5T O8E  O26 O  -2 1 N N N N N N -8.212  -3.435  -30.986 0.050  2.927  -0.273 O8E  S5T 26 
+S5T O9   O27 O  -2 1 N N N N N N -13.233 -8.141  -28.992 0.264  -2.220 -0.931 O9   S5T 27 
+S5T O9E  O28 O  -2 1 N N N N N N -8.648  -5.442  -32.832 0.022  1.577  -1.844 O9E  S5T 28 
+S5T W1   W1  W  ?  1 N N N N N N -12.044 -7.908  -27.435 -0.681 -2.692 0.553  W1   S5T 29 
+S5T W1E  W2  W  ?  1 N N N N N N -9.434  -3.732  -32.446 0.564  1.250  -0.143 W1E  S5T 30 
+S5T W2   W3  W  ?  1 N N N N N N -13.529 -4.697  -28.095 2.236  -0.691 0.829  W2   S5T 31 
+S5T W2E  W4  W  ?  1 N N N N N N -7.635  -4.508  -29.524 -1.481 2.638  0.476  W2E  S5T 32 
+S5T W3   W5  W  ?  1 N N N N N N -14.016 -7.330  -30.458 1.652  -1.407 -1.954 W3   S5T 33 
+S5T W3E  W6  W  ?  1 N N N N N N -8.144  -6.908  -31.907 -1.660 0.961  -1.957 W3E  S5T 34 
+S5T W4   W7  W  ?  1 N N N N N N -12.213 -2.610  -30.487 0.918  -0.594 2.785  W4   S5T 35 
+S5T W5   W8  W  ?  1 N N N N N N -12.706 -5.237  -32.898 1.396  -2.131 0.027  W5   S5T 36 
+S5T W5E  W9  W  ?  1 N N N N N N -9.406  -9.011  -29.333 -3.028 -1.392 -0.499 W5E  S5T 37 
+S5T W6   W10 W  ?  1 N N N N N N -11.353 -8.415  -32.360 -0.731 -2.301 -2.097 W6   S5T 38 
+S5T W7   W11 W  ?  1 N N N N N N -10.354 -3.362  -27.584 1.382  1.884  1.576  W7   S5T 39 
+S5T O10E O29 O  -2 0 N N N N N N -6.151  -3.671  -29.125 -1.939 4.307  0.656  O10E S5T 40 
+S5T O11E O30 O  -2 0 N N N N N N -6.894  -7.479  -32.832 -2.190 1.458  -3.539 O11E S5T 41 
+S5T O12E O31 O  -2 0 N N N N N N -8.796  -2.802  -33.617 2.102  1.901  -0.661 O12E S5T 42 
+S5T O13E O32 O  -2 0 N N N N N N -8.875  -10.605 -29.305 -4.452 -1.990 -1.301 O13E S5T 43 
+S5T O15E O33 O  -2 0 N N N N N N -8.050  -8.433  -30.503 -3.122 0.171  -1.333 O15E S5T 44 
+S5T O16E O34 O  -2 0 N N N N N N -9.992  -4.766  -26.493 1.245  3.049  2.876  O16E S5T 45 
+S5T O17E O35 O  -2 0 N N N N N N -9.717  -7.789  -32.763 -1.183 -0.633 -2.595 O17E S5T 46 
+S5T O18E O36 O  -2 0 N N N N N N -10.661 -2.608  -31.379 0.132  0.668  1.707  O18E S5T 47 
+S5T O19E O37 O  -1 0 N N N N N N -9.689  -5.348  -30.773 -1.149 1.073  -0.314 O19E S5T 48 
+S5T O20E O38 O  -2 0 N N N N N N -10.994 -4.616  -33.340 1.491  -0.249 -0.529 O20E S5T 49 
+S5T O23E O39 O  -2 0 N N N N N N -10.539 -9.371  -30.734 -2.340 -1.635 -2.094 O23E S5T 50 
+S5T SI1  SI1 SI 0  0 N N R N N N -10.795 -5.846  -29.976 -0.553 -0.284 0.230  SI1  S5T 51 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+S5T O3   W2   SING N N 1  Y N 
+S5T O3   W4   SING N N 2  Y N 
+S5T O2   W4   SING N N 3  Y N 
+S5T O2   W5   SING N N 4  Y N 
+S5T O1   W2   SING N N 5  Y N 
+S5T O1   W3   SING N N 6  Y N 
+S5T O10  W2   DOUB N N 7  Y N 
+S5T O11  W3   DOUB N N 8  Y N 
+S5T O12  W1   DOUB N N 9  Y N 
+S5T O13  W5   DOUB N N 10 Y N 
+S5T O14  W4   DOUB N N 11 Y N 
+S5T O15  W3   SING N N 12 Y N 
+S5T O15  W5   SING N N 13 Y N 
+S5T O16  W4   SING N N 14 Y N 
+S5T O16  W7   SING N N 15 Y N 
+S5T O17  W3   SING N N 16 Y N 
+S5T O17  W6   SING N N 17 Y N 
+S5T O18  W1   DOUB N N 18 Y N 
+S5T O1E  W2E  SING N N 19 Y N 
+S5T O1E  W3E  SING N N 20 Y N 
+S5T O20  W1   SING N N 21 Y N 
+S5T O20  W5E  SING N N 22 Y N 
+S5T O21  W2   SING N N 23 Y N 
+S5T O21  W4   SING N N 24 Y N 
+S5T O21  W7   SING N N 25 Y N 
+S5T O21  SI1  SING N N 26 N N 
+S5T O22  W3   SING N N 27 Y N 
+S5T O22  W5   SING N N 28 Y N 
+S5T O22  W6   SING N N 29 Y N 
+S5T O22  SI1  SING N N 30 N N 
+S5T O23  W5   SING N N 31 Y N 
+S5T O23  W6   SING N N 32 Y N 
+S5T O2E  W5E  DOUB N N 33 Y N 
+S5T O3E  W2E  DOUB N N 34 Y N 
+S5T O4   W1   SING N N 35 Y N 
+S5T O4   W5E  SING N N 36 Y N 
+S5T O4   SI1  SING N N 37 N N 
+S5T O5   W6   DOUB N N 38 Y N 
+S5T O6   W7   DOUB N N 39 Y N 
+S5T O7   W2   SING N N 40 Y N 
+S5T O7   W7   SING N N 41 Y N 
+S5T O7E  W2E  SING N N 42 Y N 
+S5T O7E  W7   SING N N 43 Y N 
+S5T O8   W1   SING N N 44 Y N 
+S5T O8   W2   SING N N 45 Y N 
+S5T O8E  W1E  SING N N 46 Y N 
+S5T O8E  W2E  SING N N 47 Y N 
+S5T O9   W1   SING N N 48 Y N 
+S5T O9   W3   SING N N 49 Y N 
+S5T O9E  W1E  SING N N 50 Y N 
+S5T O9E  W3E  SING N N 51 Y N 
+S5T W1E  O12E DOUB N N 52 Y N 
+S5T W1E  O18E SING N N 53 Y N 
+S5T W1E  O19E SING N N 54 Y N 
+S5T W1E  O20E SING N N 55 Y N 
+S5T W2E  O10E DOUB N N 56 Y N 
+S5T W2E  O19E SING N N 57 Y N 
+S5T W3E  O11E DOUB N N 58 Y N 
+S5T W3E  O15E SING N N 59 Y N 
+S5T W3E  O17E SING N N 60 Y N 
+S5T W3E  O19E SING N N 61 Y N 
+S5T W4   O18E SING N N 62 Y N 
+S5T W5   O20E SING N N 63 Y N 
+S5T W5E  O13E DOUB N N 64 Y N 
+S5T W5E  O15E SING N N 65 Y N 
+S5T W5E  O23E SING N N 66 Y N 
+S5T W6   O17E SING N N 67 Y N 
+S5T W6   O23E SING N N 68 Y N 
+S5T W7   O16E DOUB N N 69 Y N 
+S5T O19E SI1  SING N N 70 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+S5T InChI            InChI                1.03  'InChI=1S/O4Si.35O.11W/c1-5(2,3)4;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;'                                                                                                                                                       
+S5T InChIKey         InChI                1.03  IXGGAOASOAZEII-UHFFFAOYSA-N                                                                                                                                                                                                            
+S5T SMILES_CANONICAL CACTVS               3.385 'O=[W]12(=O)O[W]345(=O)O[W]678(=O)O[W]9%10(=O)(O3)O[W]%11%12%13(=O)O[W]%14%15(=O)(O6)O[W]%16%17(=O)(O7)O[W]%18(=O)(O1)(O4)O[W]%19(=O)(=O)(O%16)O[W](=O)(=O)(O%14)(O%11)[O]%12%15[Si@](O[W](=O)(=O)(O2)(O9)O%13)([O]58%10)[O]%17%18%19' 
+S5T SMILES           CACTVS               3.385 'O=[W]12(=O)O[W]345(=O)O[W]678(=O)O[W]9%10(=O)(O3)O[W]%11%12%13(=O)O[W]%14%15(=O)(O6)O[W]%16%17(=O)(O7)O[W]%18(=O)(O1)(O4)O[W]%19(=O)(=O)(O%16)O[W](=O)(=O)(O%14)(O%11)[O]%12%15[Si](O[W](=O)(=O)(O2)(O9)O%13)([O]58%10)[O]%17%18%19'  
+S5T SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'O=[W]123(=O)O[W]45(=O)(=O)O1[Si]67O89[W]1%10(=O)(=O)O[W]%11%12(=O)(=O)O66[W]%13(=O)(O4)(O%11)O[W]4%11(=O)(O5)O75[W]7(=O)(O2)(O4)O[W]8(=O)(O3)(O1)O[W]91(=O)(O%10)O[W]6(=O)(O%12)(O%13)O[W]5(=O)(O7)(O%11)O1'                          
+S5T SMILES           'OpenEye OEToolkits' 2.0.7 'O=[W]123(=O)O[W]45(=O)(=O)O1[Si]67O89[W]1%10(=O)(=O)O[W]%11%12(=O)(=O)O66[W]%13(=O)(O4)(O%11)O[W]4%11(=O)(O5)O75[W]7(=O)(O2)(O4)O[W]8(=O)(O3)(O1)O[W]91(=O)(O%10)O[W]6(=O)(O%12)(O%13)O[W]5(=O)(O7)(O%11)O1'                          
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+S5T 'Create component'   2020-11-09 PDBE GE ?                                                                                                                               
+S5T 'Initial release'    2021-01-13 RCSB ?  ?                                                                                                                               
+S5T 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

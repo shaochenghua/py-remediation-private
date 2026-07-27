@@ -1,0 +1,135 @@
+data_A1CBX
+# 
+_chem_comp.id                                    A1CBX 
+_chem_comp.name                                  '1,3,5,7-tetrathia-2$l^{2},4$l^{4},6$l^{2}-triferraspiro[3.3]heptane' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Fe3 S4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2025-05-09 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        295.795 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     A1CBX 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        9OJN 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1CBX S1  S1  S  -2 1 N N N N N N 171.348 159.814 200.952 171.397 159.976 200.864 S1  A1CBX 1 
+A1CBX S2  S2  S  -2 1 N N N N N N 168.493 158.403 202.405 168.449 158.423 202.493 S2  A1CBX 2 
+A1CBX S3  S3  S  -2 1 N N N N N N 168.145 160.106 199.109 168.111 159.918 199.103 S3  A1CBX 3 
+A1CBX S4  S4  S  -2 1 N N N N N N 168.630 162.126 201.891 168.586 162.114 202.057 S4  A1CBX 4 
+A1CBX FE1 FE1 FE ?  0 N N N N N N 169.149 160.106 201.111 169.137 160.105 201.131 FE1 A1CBX 5 
+A1CBX FE2 FE2 FE ?  0 N N N N N N 170.687 158.327 202.406 170.710 158.345 202.303 FE2 A1CBX 6 
+A1CBX FE3 FE3 FE ?  0 N N N N N N 167.258 161.771 200.227 167.421 161.835 200.128 FE3 A1CBX 7 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+A1CBX S1 FE1 SING N N 1 Y N 
+A1CBX S1 FE2 SING N N 2 Y N 
+A1CBX S2 FE1 SING N N 3 Y N 
+A1CBX S2 FE2 SING N N 4 Y N 
+A1CBX S3 FE1 SING N N 5 Y N 
+A1CBX S3 FE3 SING N N 6 Y N 
+A1CBX S4 FE1 SING N N 7 Y N 
+A1CBX S4 FE3 SING N N 8 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1CBX InChI            InChI                1.06    InChI=1S/3Fe.4S             
+A1CBX InChIKey         InChI                1.06    FCXHZBQOKRZXKS-UHFFFAOYSA-N 
+A1CBX SMILES_CANONICAL CACTVS               3.385   'S1[Fe]S[Fe]12S[Fe]S2'      
+A1CBX SMILES           CACTVS               3.385   'S1[Fe]S[Fe]12S[Fe]S2'      
+A1CBX SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'S1[Fe]S[Fe]12S[Fe]S2'      
+A1CBX SMILES           'OpenEye OEToolkits' 3.1.0.0 'S1[Fe]S[Fe]12S[Fe]S2'      
+# 
+_pdbx_chem_comp_identifier.comp_id           A1CBX 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        '1,3,5,7-tetrathia-2$l^{2},4$l^{4},6$l^{2}-triferraspiro[3.3]heptane' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 A1CBX FE1 4 tetrahedron      tetrahedral          TET FindGeo    9OJN 
+1 A1CBX FE1 4 tetrahedral      tetrahedral          TET MetalCoord 9OJN 
+2 A1CBX FE2 4 trigonal-pyramid 'trigonal pyramidal' TPY MetalCoord 9OJN 
+3 A1CBX FE3 4 tetrahedral      tetrahedral          TET MetalCoord 9OJN 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 A1CBX FE1 '@TET{Fe,S,S,S,S}' MetalCoord 9OJN 
+2 2 A1CBX FE2 '@TPY{Fe,S,S,S,S}' MetalCoord 9OJN 
+3 3 A1CBX FE3 '@TET{Fe,S,S,S,S}' MetalCoord 9OJN 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1CBX 'Create component'   2025-05-09 RCSB JF ?                                                                                                                               
+A1CBX 'Initial release'    2025-05-21 RCSB ?  ?                                                                                                                               
+A1CBX 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

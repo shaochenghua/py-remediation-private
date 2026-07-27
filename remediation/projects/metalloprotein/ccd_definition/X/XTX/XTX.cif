@@ -1,0 +1,145 @@
+data_XTX
+# 
+_chem_comp.id                                    XTX 
+_chem_comp.name                                  'tris($l^{3}-oxidanylidynemethyl)manganese' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C3 Mn O3' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-11-10 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        138.968 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     XTX 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   Y 
+_chem_comp.pdbx_model_coordinates_db_code        8WZF 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+XTX C1  C1  C  0 1 N N N N N N 10.755 6.588 -14.222 ? ? ? C1  XTX 1 
+XTX C2  C2  C  0 1 N Y N N N N 11.403 9.122 -15.145 ? ? ? C2  XTX 2 
+XTX C3  C3  C  0 1 N Y N N N N 8.885  8.273 -15.108 ? ? ? C3  XTX 3 
+XTX O1  O1  O  0 1 N N N N N N 11.074 5.505 -14.610 ? ? ? O1  XTX 4 
+XTX O2  O2  O  0 1 N Y N N N N 12.133 9.569 -15.973 ? ? ? O2  XTX 5 
+XTX O3  O3  O  0 1 N Y N N N N 8.101  8.133 -15.995 ? ? ? O3  XTX 6 
+XTX MN1 MN1 MN ? 0 N N N N N N 10.265 8.400 -13.755 ? ? ? MN1 XTX 7 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+XTX C2  MN1 SING N N 1 Y N 
+XTX O2  C2  TRIP N N 2 N N 
+XTX C1  MN1 SING N N 3 Y N 
+XTX O1  C1  TRIP N N 4 N N 
+XTX MN1 C3  SING N N 5 Y N 
+XTX C3  O3  TRIP N N 6 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+XTX InChI            InChI                1.06  InChI=1S/3CO.Mn/c3*1-2;              
+XTX InChIKey         InChI                1.06  POELCWUFOUTELL-UHFFFAOYSA-N          
+XTX SMILES_CANONICAL CACTVS               3.385 '[Mn].[C-]#[O+].[C-]#[O+].[C-]#[O+]' 
+XTX SMILES           CACTVS               3.385 '[Mn].[C-]#[O+].[C-]#[O+].[C-]#[O+]' 
+XTX SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(#O)[Mn](C#O)C#O'                  
+XTX SMILES           'OpenEye OEToolkits' 2.0.7 'C(#O)[Mn](C#O)C#O'                  
+# 
+_pdbx_chem_comp_identifier.comp_id           XTX 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'tris($l^{3}-oxidanylidynemethyl)manganese' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 XTX MN1 6 octahedron octahedral OCT FindGeo    8WZF 
+1 XTX MN1 6 octahedral octahedral OCT MetalCoord 8WZF 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 XTX MN1 '@OCT{Mn,C,C,N,O,C,O}' MetalCoord 8WZF 
+2 1 XTX MN1 '@OCT{Mn,C,C,O,O,N,O}' MetalCoord 8WZG 
+3 1 XTX MN1 '@OCT{Mn,C,N,O,O,O,O}' MetalCoord 8WZV 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            XTX 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               MN1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8WZF 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+XTX 'Create component'         2023-11-10 PDBJ MC ?                                                                                                                               
+XTX 'Initial release'          2024-07-31 RCSB ?  ?                                                                                                                               
+XTX 'Modify leaving atom flag' 2025-11-11 RCSB AB ?                                                                                                                               
+XTX 'Other modification'       2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

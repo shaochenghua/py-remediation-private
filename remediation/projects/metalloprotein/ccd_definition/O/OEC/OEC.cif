@@ -1,0 +1,170 @@
+data_OEC
+# 
+_chem_comp.id                                    OEC 
+_chem_comp.name                                  'OXYGEN EVOLVING SYSTEM' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Ca Mn4 O4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2004-02-05 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        323.828 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     OEC 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1S5L 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+OEC MN1 MN1 MN ?  0 N N N N N N 27.701 40.232 70.582 27.672 40.247 70.592 MN1 OEC 1 
+OEC MN2 MN2 MN ?  0 N N N N N N 27.070 39.549 68.103 27.107 39.587 67.983 MN2 OEC 2 
+OEC MN3 MN3 MN ?  0 N N N N N N 29.290 38.522 69.287 29.351 38.510 69.248 MN3 OEC 3 
+OEC MN4 MN4 MN ?  0 N N N N N N 29.368 38.555 66.033 29.707 38.402 65.972 MN4 OEC 4 
+OEC O1  O1  O  -2 1 N N N N N N 27.339 41.079 68.952 26.705 41.296 69.120 O1  OEC 5 
+OEC O2  O2  O  -2 1 N N N N N N 27.529 38.681 69.637 27.295 38.430 69.722 O2  OEC 6 
+OEC O3  O3  O  -2 1 N N N N N N 29.514 40.076 70.185 29.669 40.225 70.008 O3  OEC 7 
+OEC O4  O4  O  -2 1 N N N N N N 28.946 39.418 67.633 29.129 39.310 67.538 O4  OEC 8 
+OEC CA1 CA1 CA 2  0 N N N N N N 29.649 41.748 68.335 29.167 41.838 68.326 CA1 OEC 9 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+OEC MN1 O1  SING N N 1  Y N 
+OEC MN1 O2  SING N N 2  Y N 
+OEC MN1 O3  SING N N 3  Y N 
+OEC MN2 O1  SING N N 4  Y N 
+OEC MN2 O2  SING N N 5  Y N 
+OEC MN2 O4  SING N N 6  Y N 
+OEC MN3 O2  SING N N 7  Y N 
+OEC MN3 O3  SING N N 8  Y N 
+OEC MN3 O4  SING N N 9  Y N 
+OEC MN4 O4  SING N N 10 Y N 
+OEC O1  CA1 SING N N 11 Y N 
+OEC O3  CA1 SING N N 12 Y N 
+OEC O4  CA1 SING N N 13 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+OEC InChI            InChI                1.06  InChI=1S/Ca.4Mn.4O                           
+OEC InChIKey         InChI                1.06  UFRGXNUNWYSFQE-UHFFFAOYSA-N                  
+OEC SMILES_CANONICAL CACTVS               3.385 '[Mn][O]12[Mn]O[Mn]O[Ca]1O[Mn]2'             
+OEC SMILES           CACTVS               3.385 '[Mn][O]12[Mn]O[Mn]O[Ca]1O[Mn]2'             
+OEC SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 '[O@]12[Ca]3[O@]4[Mn]1O5[Mn]2O3([Mn]45)[Mn]' 
+OEC SMILES           'OpenEye OEToolkits' 2.0.7 'O12[Ca]3O4[Mn]1O5[Mn]2O3([Mn]45)[Mn]'       
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 OEC MN1 4 'square pyramid with a vacancy (equatorial)' 'square pyramidal with vacancy' PYV FindGeo    1S5L 
+2 OEC MN4 4 'square plane'                               'square planar'                 SPL FindGeo    1S5L 
+2 OEC MN4 4 square-planar                                'square planar'                 SPL MetalCoord 1S5L 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               2 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   OEC 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   MN4 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SPL{Mn,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   1S5L 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1  OEC ALA None 'Metal coordination' 'Any position' CA1 O   ? ? 4V62 'Amino-acid backbone'   
+2  OEC ALA None 'Metal coordination' 'Any position' CA1 OXT ? ? 1S5L 'Amino-acid backbone'   
+3  OEC ALA None 'Metal coordination' 'Any position' MN1 OXT ? ? 3A0B 'Amino-acid backbone'   
+4  OEC ALA None 'Metal coordination' 'Any position' MN2 OXT ? ? 4V62 'Amino-acid backbone'   
+5  OEC ALA None 'Metal coordination' 'Any position' MN2 O   ? ? 4V62 'Amino-acid backbone'   
+6  OEC ALA None 'Metal coordination' 'Any position' MN3 O   ? ? 3A0B 'Amino-acid backbone'   
+7  OEC ASP None 'Metal coordination' 'Any position' CA1 OD1 ? ? 4V62 'Amino-acid side chain' 
+8  OEC ASP None 'Metal coordination' 'Any position' CA1 OD2 ? ? 4FBY 'Amino-acid side chain' 
+9  OEC ASP None 'Metal coordination' 'Any position' MN1 OD2 ? ? 4V62 'Amino-acid side chain' 
+10 OEC ASP None 'Metal coordination' 'Any position' MN1 OD1 ? ? 3A0B 'Amino-acid side chain' 
+11 OEC ASP None 'Metal coordination' 'Any position' MN2 OD1 ? ? 4V62 'Amino-acid side chain' 
+12 OEC ASP None 'Metal coordination' 'Any position' MN2 OD2 ? ? 3A0B 'Amino-acid side chain' 
+13 OEC ASP None 'Metal coordination' 'Any position' MN4 OD2 ? ? 4V62 'Amino-acid side chain' 
+14 OEC ASP None 'Metal coordination' 'Any position' MN4 OD1 ? ? 2AXT 'Amino-acid side chain' 
+15 OEC GLU None 'Metal coordination' 'Any position' CA1 OE1 ? ? 4V62 'Amino-acid side chain' 
+16 OEC GLU None 'Metal coordination' 'Any position' MN1 OE2 ? ? 4V62 'Amino-acid side chain' 
+17 OEC GLU None 'Metal coordination' 'Any position' MN1 OE1 ? ? 1S5L 'Amino-acid side chain' 
+18 OEC GLU None 'Metal coordination' 'Any position' MN2 OE1 ? ? 4V62 'Amino-acid side chain' 
+19 OEC GLU None 'Metal coordination' 'Any position' MN2 OE2 ? ? 1S5L 'Amino-acid side chain' 
+20 OEC GLU None 'Metal coordination' 'Any position' MN3 OE1 ? ? 4V62 'Amino-acid side chain' 
+21 OEC GLU None 'Metal coordination' 'Any position' MN3 OE2 ? ? 4V62 'Amino-acid side chain' 
+22 OEC GLU None 'Metal coordination' 'Any position' MN4 OE2 ? ? 4V62 'Amino-acid side chain' 
+23 OEC GLU None 'Metal coordination' 'Any position' MN4 OE1 ? ? 1S5L 'Amino-acid side chain' 
+24 OEC HIS None 'Metal coordination' 'Any position' MN1 NE2 ? ? 4V62 'Amino-acid side chain' 
+25 OEC HIS None 'Metal coordination' 'Any position' MN2 NE2 ? ? 1S5L 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+OEC 'Create component'   2004-02-05 RCSB ?  ?                                                                                                                               
+OEC 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+OEC 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

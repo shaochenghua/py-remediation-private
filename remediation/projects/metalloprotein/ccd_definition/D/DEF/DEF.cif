@@ -1,0 +1,298 @@
+data_DEF
+# 
+_chem_comp.id                                    DEF 
+_chem_comp.name                                  'DEFEROXAMINE MESYLATE FE(III) COMPLEX' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C27 H49 Fe N6 O11 S' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2001-10-16 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        721.622 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     DEF 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+DEF FE   FE   FE ?  0 N N N N N N -29.665 24.895 -7.195  1.158   0.362  -0.815 FE   DEF 1  
+DEF O11  O11  O  -1 1 N N N N N N -30.030 24.978 -5.265  -0.315  0.832  -2.406 O11  DEF 2  
+DEF O12  O12  O  0  1 N N N N N N -27.878 24.440 -6.541  0.625   -1.486 -1.787 O12  DEF 3  
+DEF O21  O21  O  -1 1 N N N N N N -29.875 23.023 -7.750  -0.907  1.227  -0.209 O21  DEF 4  
+DEF O22  O22  O  0  1 N N N N N N -31.613 24.878 -7.272  2.082   2.078  0.553  O22  DEF 5  
+DEF O31  O31  O  -1 1 N N N N N N -30.279 26.734 -6.972  2.932   -0.718 -0.795 O31  DEF 6  
+DEF O32  O32  O  0  1 N N N N N N -29.286 25.522 -9.053  2.423   1.389  -2.236 O32  DEF 7  
+DEF N11  N11  N  0  1 N N N N N N -28.894 24.682 -4.580  -0.982  -0.262 -2.672 N11  DEF 8  
+DEF C11  C11  C  0  1 N N N N N N -27.796 24.402 -5.286  -0.389  -1.456 -2.453 C11  DEF 9  
+DEF C12  C12  C  0  1 N N N N N N -26.423 24.029 -4.608  -0.878  -2.727 -3.120 C12  DEF 10 
+DEF C13  C13  C  0  1 N N N N N N -26.377 22.559 -4.059  -1.794  -3.578 -2.271 C13  DEF 11 
+DEF C14  C14  C  0  1 N N N N N N -26.391 21.456 -5.160  -1.250  -3.937 -0.902 C14  DEF 12 
+DEF O13  O13  O  0  1 N N N N N N -25.483 21.441 -6.051  -0.299  -4.727 -0.797 O13  DEF 13 
+DEF N12  N12  N  0  1 N N N N N N -27.390 20.496 -5.138  -1.843  -3.394 0.179  N12  DEF 14 
+DEF C15  C15  C  0  1 N N N N N N -27.293 19.560 -6.142  -1.441  -3.534 1.578  C15  DEF 15 
+DEF C16  C16  C  0  1 N N N N N N -28.155 19.988 -7.367  -1.676  -2.267 2.434  C16  DEF 16 
+DEF C18  C18  C  0  1 N N N N N N -30.426 20.443 -8.362  0.282   -0.589 2.002  C18  DEF 17 
+DEF C17  C17  C  0  1 N N N N N N -29.676 20.000 -7.080  -0.442  -1.533 2.966  C17  DEF 18 
+DEF C19  C19  C  0  1 N N N N N N -31.583 21.425 -8.049  -0.251  0.859  1.956  C19  DEF 19 
+DEF N21  N21  N  0  1 N N R N N N -31.171 22.705 -7.746  -0.033  1.519  0.671  N21  DEF 20 
+DEF C21  C21  C  0  1 N N N N N N -32.046 23.693 -7.497  0.930   2.406  0.402  C21  DEF 21 
+DEF C22  C22  C  0  1 N N N N N N -33.590 23.328 -7.560  0.512   3.818  0.046  C22  DEF 22 
+DEF C23  C23  C  0  1 N N N N N N -34.591 24.526 -7.296  1.511   4.612  -0.766 C23  DEF 23 
+DEF C24  C24  C  0  1 N N N N N N -34.248 25.424 -6.069  2.704   5.092  0.034  C24  DEF 24 
+DEF O23  O23  O  0  1 N N N N N N -33.954 24.902 -4.977  2.700   6.215  0.558  O23  DEF 25 
+DEF N22  N22  N  0  1 N N N N N N -34.279 26.789 -6.224  3.755   4.257  0.135  N22  DEF 26 
+DEF C25  C25  C  0  1 N N N N N N -33.958 27.533 -5.114  4.969   4.406  0.935  C25  DEF 27 
+DEF C26  C26  C  0  1 N N N N N N -33.351 28.904 -5.572  5.330   3.147  1.745  C26  DEF 28 
+DEF C27  C27  C  0  1 N N N N N N -32.551 28.669 -6.877  5.895   1.959  0.958  C27  DEF 29 
+DEF C28  C28  C  0  1 N N N N N N -31.115 29.231 -6.865  5.131   0.629  0.999  C28  DEF 30 
+DEF C29  C29  C  0  1 N N N N N N -30.420 28.801 -8.200  5.071   -0.158 -0.330 C29  DEF 31 
+DEF N31  N31  N  0  1 N N R N N N -30.074 27.446 -8.134  3.866   0.127  -1.118 N31  DEF 32 
+DEF C31  C31  C  0  1 N N N N N N -29.558 26.770 -9.185  3.583   1.116  -1.993 C31  DEF 33 
+DEF C32  C32  C  0  1 N N N N N N -29.325 27.522 -10.531 4.664   1.816  -2.796 C32  DEF 34 
+DEF C39  C39  C  0  1 N N N N N N -28.906 24.681 -3.217  -2.348  0.074  -3.095 C39  DEF 35 
+DEF C33  C33  C  0  1 N N N N N N ?       ?      ?       5.205   0.988  -3.939 C33  DEF 36 
+DEF C40  C40  C  0  1 N N N N N N ?       ?      ?       -3.378  -0.063 -1.960 C40  DEF 37 
+DEF C41  C41  C  0  1 N N N N N N ?       ?      ?       -4.838  0.090  -2.386 C41  DEF 38 
+DEF C42  C42  C  0  1 N N N N N N ?       ?      ?       -5.842  0.143  -1.231 C42  DEF 39 
+DEF C43  C43  C  0  1 N N N N N N ?       ?      ?       -7.312  0.089  -1.614 C43  DEF 40 
+DEF N44  N44  N  0  1 N N N N N N ?       ?      ?       -8.190  0.558  -0.531 N44  DEF 41 
+DEF O45  O45  O  0  1 N N N N N N ?       ?      ?       -9.543  0.145  -0.859 O45  DEF 42 
+DEF S46  S46  S  0  1 N N N N N N ?       ?      ?       -10.694 1.187  -0.610 S46  DEF 43 
+DEF O47  O47  O  0  1 N N N N N N ?       ?      ?       -10.360 1.984  0.513  O47  DEF 44 
+DEF O48  O48  O  0  1 N N N N N N ?       ?      ?       -11.897 0.441  -0.529 O48  DEF 45 
+DEF C49  C49  C  0  1 N N N N N N ?       ?      ?       -10.664 2.168  -2.116 C49  DEF 46 
+DEF H121 H121 H  0  0 N N N N N N -25.623 24.148 -5.353  -0.099  -3.266 -3.363 H121 DEF 47 
+DEF H122 H122 H  0  0 N N N N N N -26.249 24.720 -3.770  -1.340  -2.501 -3.951 H122 DEF 48 
+DEF H131 H131 H  0  0 N N N N N N -25.457 22.442 -3.467  -1.976  -4.408 -2.756 H131 DEF 49 
+DEF H132 H132 H  0  0 N N N N N N -27.252 22.407 -3.410  -2.646  -3.111 -2.169 H132 DEF 50 
+DEF H12N H12N H  0  0 N N N N N N -28.118 20.484 -4.452  -2.573  -2.926 0.045  H12N DEF 51 
+DEF H151 H151 H  0  0 N N N N N N -26.242 19.469 -6.452  -0.494  -3.782 1.615  H151 DEF 52 
+DEF H152 H152 H  0  0 N N N N N N -27.651 18.589 -5.768  -1.950  -4.270 1.976  H152 DEF 53 
+DEF H161 H161 H  0  0 N N N N N N -27.850 21.001 -7.670  -2.224  -2.520 3.208  H161 DEF 54 
+DEF H162 H162 H  0  0 N N N N N N -27.962 19.285 -8.191  -2.214  -1.630 1.915  H162 DEF 55 
+DEF H181 H181 H  0  0 N N N N N N -29.713 20.938 -9.037  0.237   -0.964 1.096  H181 DEF 56 
+DEF H182 H182 H  0  0 N N N N N N -30.841 19.552 -8.856  1.231   -0.557 2.255  H182 DEF 57 
+DEF H171 H171 H  0  0 N N N N N N -30.005 18.991 -6.790  0.206   -2.203 3.278  H171 DEF 58 
+DEF H172 H172 H  0  0 N N N N N N -29.892 20.705 -6.264  -0.712  -1.021 3.761  H172 DEF 59 
+DEF H191 H191 H  0  0 N N N N N N -32.242 21.474 -8.929  0.185   1.367  2.651  H191 DEF 60 
+DEF H192 H192 H  0  0 N N N N N N -32.147 21.032 -7.190  -1.200  0.851  2.148  H192 DEF 61 
+DEF H221 H221 H  0  0 N N N N N N -33.801 22.926 -8.562  0.333   4.306  0.875  H221 DEF 62 
+DEF H222 H222 H  0  0 N N N N N N -33.785 22.552 -6.805  -0.327  3.781  -0.454 H222 DEF 63 
+DEF H231 H231 H  0  0 N N N N N N -34.601 25.164 -8.192  1.057   5.390  -1.147 H231 DEF 64 
+DEF H232 H232 H  0  0 N N N N N N -35.594 24.102 -7.137  1.824   4.059  -1.510 H232 DEF 65 
+DEF H22N H22N H  0  0 N N N N N N -34.521 27.217 -7.095  3.730   3.536  -0.363 H22N DEF 66 
+DEF H251 H251 H  0  0 N N N N N N -34.864 27.713 -4.517  4.852   5.150  1.561  H251 DEF 67 
+DEF H252 H252 H  0  0 N N N N N N -33.220 26.988 -4.506  5.714   4.635  0.341  H252 DEF 68 
+DEF H261 H261 H  0  0 N N N N N N -34.160 29.626 -5.756  4.532   2.862  2.241  H261 DEF 69 
+DEF H262 H262 H  0  0 N N N N N N -32.682 29.294 -4.791  5.998   3.399  2.420  H262 DEF 70 
+DEF H271 H271 H  0  0 N N N N N N -32.493 27.585 -7.052  6.803   1.788  1.290  H271 DEF 71 
+DEF H272 H272 H  0  0 N N N N N N -33.098 29.145 -7.704  5.998   2.231  0.020  H272 DEF 72 
+DEF H281 H281 H  0  0 N N N N N N -31.144 30.328 -6.795  4.211   0.783  1.302  H281 DEF 73 
+DEF H282 H282 H  0  0 N N N N N N -30.561 28.823 -6.007  5.558   0.055  1.671  H282 DEF 74 
+DEF H291 H291 H  0  0 N N N N N N -31.111 28.962 -9.041  5.097   -1.102 -0.121 H291 DEF 75 
+DEF H292 H292 H  0  0 N N N N N N -29.512 29.404 -8.351  5.857   0.041  -0.853 H292 DEF 76 
+DEF H321 H321 H  0  0 N N N N N N -29.981 27.307 -11.387 5.402   2.067  -2.206 H321 DEF 77 
+DEF H322 H322 H  0  0 N N N N N N -29.086 28.596 -10.513 4.295   2.647  -3.166 H322 DEF 78 
+DEF H391 H391 H  0  0 N N N N N N -28.682 25.667 -2.783  -2.610  -0.499 -3.826 H391 DEF 79 
+DEF H392 H392 H  0  0 N N N N N N -29.847 24.300 -2.794  -2.370  0.985  -3.417 H392 DEF 80 
+DEF H331 H331 H  0  0 N N N N N N ?       ?      ?       5.930   1.470  -4.376 H331 DEF 81 
+DEF H332 H332 H  0  0 N N N N N N ?       ?      ?       4.495   0.819  -4.583 H332 DEF 82 
+DEF H333 H333 H  0  0 N N N N N N ?       ?      ?       5.540   0.139  -3.597 H333 DEF 83 
+DEF H401 H401 H  0  0 N N N N N N ?       ?      ?       -3.178  0.617  -1.282 H401 DEF 84 
+DEF H402 H402 H  0  0 N N N N N N ?       ?      ?       -3.262  -0.942 -1.540 H402 DEF 85 
+DEF H411 H411 H  0  0 N N N N N N ?       ?      ?       -5.072  -0.662 -2.974 H411 DEF 86 
+DEF H412 H412 H  0  0 N N N N N N ?       ?      ?       -4.930  0.914  -2.914 H412 DEF 87 
+DEF H421 H421 H  0  0 N N N N N N ?       ?      ?       -5.685  0.971  -0.727 H421 DEF 88 
+DEF H422 H422 H  0  0 N N N N N N ?       ?      ?       -5.657  -0.604 -0.619 H422 DEF 89 
+DEF H431 H431 H  0  0 N N N N N N ?       ?      ?       -7.549  -0.834 -1.840 H431 DEF 90 
+DEF H432 H432 H  0  0 N N N N N N ?       ?      ?       -7.465  0.643  -2.407 H432 DEF 91 
+DEF H44N H44N H  0  0 N N N N N N ?       ?      ?       -8.151  1.459  -0.446 H44N DEF 92 
+DEF H491 H491 H  0  0 N N N N N N ?       ?      ?       -10.834 1.593  -2.879 H491 DEF 93 
+DEF H492 H492 H  0  0 N N N N N N ?       ?      ?       -9.793  2.585  -2.212 H492 DEF 94 
+DEF H493 H493 H  0  0 N N N N N N ?       ?      ?       -11.348 2.854  -2.068 H493 DEF 95 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+DEF FE  O11  SING N N 1  Y N 
+DEF FE  O12  SING N N 2  Y N 
+DEF FE  O21  SING N N 3  Y N 
+DEF FE  O22  SING N N 4  Y N 
+DEF FE  O31  SING N N 5  Y N 
+DEF FE  O32  SING N N 6  Y N 
+DEF O11 N11  SING N N 7  N N 
+DEF O12 C11  DOUB N N 8  N N 
+DEF O21 N21  SING N N 9  N N 
+DEF O22 C21  DOUB N N 10 N N 
+DEF O31 N31  SING N N 11 N N 
+DEF O32 C31  DOUB N N 12 N N 
+DEF N11 C11  SING N N 13 N N 
+DEF N11 C39  SING N N 14 N N 
+DEF C11 C12  SING N N 15 N N 
+DEF C12 C13  SING N N 16 N N 
+DEF C12 H121 SING N N 17 N N 
+DEF C12 H122 SING N N 18 N N 
+DEF C13 C14  SING N N 19 N N 
+DEF C13 H131 SING N N 20 N N 
+DEF C13 H132 SING N N 21 N N 
+DEF C14 O13  DOUB N N 22 N N 
+DEF C14 N12  SING N N 23 N N 
+DEF N12 C15  SING N N 24 N N 
+DEF N12 H12N SING N N 25 N N 
+DEF C15 C16  SING N N 26 N N 
+DEF C15 H151 SING N N 27 N N 
+DEF C15 H152 SING N N 28 N N 
+DEF C16 C17  SING N N 29 N N 
+DEF C16 H161 SING N N 30 N N 
+DEF C16 H162 SING N N 31 N N 
+DEF C18 C17  SING N N 32 N N 
+DEF C18 C19  SING N N 33 N N 
+DEF C18 H181 SING N N 34 N N 
+DEF C18 H182 SING N N 35 N N 
+DEF C17 H171 SING N N 36 N N 
+DEF C17 H172 SING N N 37 N N 
+DEF C19 N21  SING N N 38 N N 
+DEF C19 H191 SING N N 39 N N 
+DEF C19 H192 SING N N 40 N N 
+DEF N21 C21  SING N N 41 N N 
+DEF C21 C22  SING N N 42 N N 
+DEF C22 C23  SING N N 43 N N 
+DEF C22 H221 SING N N 44 N N 
+DEF C22 H222 SING N N 45 N N 
+DEF C23 C24  SING N N 46 N N 
+DEF C23 H231 SING N N 47 N N 
+DEF C23 H232 SING N N 48 N N 
+DEF C24 O23  DOUB N N 49 N N 
+DEF C24 N22  SING N N 50 N N 
+DEF N22 C25  SING N N 51 N N 
+DEF N22 H22N SING N N 52 N N 
+DEF C25 C26  SING N N 53 N N 
+DEF C25 H251 SING N N 54 N N 
+DEF C25 H252 SING N N 55 N N 
+DEF C26 C27  SING N N 56 N N 
+DEF C26 H261 SING N N 57 N N 
+DEF C26 H262 SING N N 58 N N 
+DEF C27 C28  SING N N 59 N N 
+DEF C27 H271 SING N N 60 N N 
+DEF C27 H272 SING N N 61 N N 
+DEF C28 C29  SING N N 62 N N 
+DEF C28 H281 SING N N 63 N N 
+DEF C28 H282 SING N N 64 N N 
+DEF C29 N31  SING N N 65 N N 
+DEF C29 H291 SING N N 66 N N 
+DEF C29 H292 SING N N 67 N N 
+DEF N31 C31  SING N N 68 N N 
+DEF C31 C32  SING N N 69 N N 
+DEF C32 C33  SING N N 70 N N 
+DEF C32 H321 SING N N 71 N N 
+DEF C32 H322 SING N N 72 N N 
+DEF C39 C40  SING N N 73 N N 
+DEF C39 H391 SING N N 74 N N 
+DEF C39 H392 SING N N 75 N N 
+DEF C33 H331 SING N N 76 N N 
+DEF C33 H332 SING N N 77 N N 
+DEF C33 H333 SING N N 78 N N 
+DEF C40 C41  SING N N 79 N N 
+DEF C40 H401 SING N N 80 N N 
+DEF C40 H402 SING N N 81 N N 
+DEF C41 C42  SING N N 82 N N 
+DEF C41 H411 SING N N 83 N N 
+DEF C41 H412 SING N N 84 N N 
+DEF C42 C43  SING N N 85 N N 
+DEF C42 H421 SING N N 86 N N 
+DEF C42 H422 SING N N 87 N N 
+DEF C43 N44  SING N N 88 N N 
+DEF C43 H431 SING N N 89 N N 
+DEF C43 H432 SING N N 90 N N 
+DEF N44 O45  SING N N 91 N N 
+DEF N44 H44N SING N N 92 N N 
+DEF O45 S46  SING N N 93 N N 
+DEF S46 O47  DOUB N N 94 N N 
+DEF S46 O48  DOUB N N 95 N N 
+DEF S46 C49  SING N N 96 N N 
+DEF C49 H491 SING N N 97 N N 
+DEF C49 H492 SING N N 98 N N 
+DEF C49 H493 SING N N 99 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+DEF InChI            InChI                1.06  'InChI=1S/C27H49N6O11S.Fe/c1-3-25(36)31(39)20-10-4-7-17-28-23(34)13-15-26(37)32(40)21-11-5-8-18-29-24(35)14-16-27(38)33(41)22-12-6-9-19-30-44-45(2,42)43;/h30H,3-22H2,1-2H3,(H,28,34)(H,29,35);/q-3;+3' 
+DEF InChIKey         InChI                1.06  UZNCKXZKODNQDS-UHFFFAOYSA-N                                                                                                                                                                             
+DEF SMILES_CANONICAL CACTVS               3.385 'CCC(=O)[N@]1CCCCCNC(=O)CCC(=O)[N@]2CCCCCNC(=O)CCC(=O)N(CCCCCNO[S](C)(=O)=O)O[Fe](O1)O2'                                                                                                                
+DEF SMILES           CACTVS               3.385 'CCC(=O)[N]1CCCCCNC(=O)CCC(=O)[N]2CCCCCNC(=O)CCC(=O)N(CCCCCNO[S](C)(=O)=O)O[Fe](O1)O2'                                                                                                                  
+DEF SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CCC1=O[Fe]2345O=C(CCC(=O)NCCCCCN1O2)N(O3)CCCCCNC(=O)CCC(=O4)N(O5)CCCCCNOS(=O)(=O)C'                                                                                                                    
+DEF SMILES           'OpenEye OEToolkits' 2.0.7 'CCC1=O[Fe]2345O=C(CCC(=O)NCCCCCN1O2)N(O3)CCCCCNC(=O)CCC(=O4)N(O5)CCCCCNOS(=O)(=O)C'                                                                                                                    
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   DEF 
+_pdbx_chem_comp_atom_coordination.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination.number                    6 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       trigonal-prism 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'trigonal prismatic' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             TRP 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   5GGX 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   DEF 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@TRP{Fe,O,O,O,O,O,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   5GGX 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+DEF 'Create component'   2001-10-16 RCSB ?  ?                                                                                                                               
+DEF 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+DEF 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

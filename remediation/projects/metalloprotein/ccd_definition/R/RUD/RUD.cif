@@ -1,0 +1,244 @@
+data_RUD
+# 
+_chem_comp.id                                    RUD 
+_chem_comp.name                                  '[ethane6-3-(p-tolyl)propanoic acid]Ru(1,3,5-triaza-7-phosphaadamantane)Cl2' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C16 H24 Cl2 N3 O2 P Ru' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2015-08-21 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        493.330 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5XF3 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+RUD RU  RU1 RU ?  0 N N N N N N -22.809 49.938 -36.890 -1.622 -0.246 -2.709 RU  RUD 1  
+RUD C18 C1  C  0  1 Y N N N N N -23.933 49.423 -38.754 -3.610 -1.185 -2.713 C18 RUD 2  
+RUD C17 C2  C  0  1 N N N N N N -24.220 48.070 -39.407 -4.930 -0.611 -2.244 C17 RUD 3  
+RUD C19 C3  C  0  1 Y N N N N N -22.707 50.217 -39.131 -3.195 -1.066 -4.032 C19 RUD 4  
+RUD C20 C4  C  0  1 Y N N N N N -22.494 51.512 -38.387 -1.986 -1.596 -4.457 C20 RUD 5  
+RUD C22 C5  C  0  1 Y N N N N N -24.705 51.186 -37.024 -1.568 -2.387 -2.249 C22 RUD 6  
+RUD C23 C6  C  0  1 Y N N N N N -24.927 49.886 -37.739 -2.781 -1.860 -1.833 C23 RUD 7  
+RUD C21 C7  C  0  1 Y N N N N N -23.495 52.008 -37.379 -1.136 -2.251 -3.567 C21 RUD 8  
+RUD C24 C8  C  0  1 N N N N N N -23.160 53.347 -36.675 0.165  -2.881 -4.028 C24 RUD 9  
+RUD C25 C9  C  0  1 N N N N N N -24.297 54.001 -35.865 1.392  -1.989 -4.145 C25 RUD 10 
+RUD C26 C10 C  0  1 N N N N N N -25.499 54.028 -36.766 2.705  -2.692 -3.971 C26 RUD 11 
+RUD O1  O1  O  0  1 N N N N N N -25.313 54.188 -37.964 3.318  -2.714 -2.915 O1  RUD 12 
+RUD P1  P1  P  -2 1 N N N N N N -20.566 50.501 -36.329 -0.405 0.247  -0.768 P1  RUD 13 
+RUD C4  C11 C  0  1 N N N N N N -19.377 50.728 -37.702 0.434  1.897  -0.532 C4  RUD 14 
+RUD C5  C12 C  0  1 N N N N N N -20.325 52.102 -35.499 1.108  -0.804 -0.473 C5  RUD 15 
+RUD N3  N1  N  0  1 N N N N N N -18.892 52.288 -35.184 1.867  -0.433 0.741  N3  RUD 16 
+RUD C7  C13 C  0  1 N N N N N N -18.076 52.347 -36.425 2.352  0.964  0.662  C7  RUD 17 
+RUD N2  N2  N  0  1 N N N N N N -18.058 51.049 -37.130 1.267  1.971  0.689  N2  RUD 18 
+RUD C6  C14 C  0  1 N N N N N N -17.623 49.994 -36.198 0.453  1.754  1.908  C6  RUD 19 
+RUD C8  C15 C  0  1 N N N N N N -18.432 51.226 -34.263 1.035  -0.578 1.957  C8  RUD 20 
+RUD N1  N3  N  0  1 N N N N N N -18.399 49.906 -34.931 -0.092 0.381  2.021  N1  RUD 21 
+RUD C3  C16 C  0  1 N N N N N N -19.760 49.376 -35.152 -1.091 0.111  0.963  C3  RUD 22 
+RUD O2  O2  O  0  1 N Y N N N N -26.686 53.735 -36.248 3.132  -3.281 -5.065 O2  RUD 23 
+RUD CL1 CL1 CL -1 0 N Y N N N N -23.321 48.692 -35.193 -0.068 1.105  -3.968 CL1 RUD 24 
+RUD CL2 CL2 CL -1 0 N Y N N N N -21.349 48.557 -37.620 -2.718 1.887  -2.459 CL2 RUD 25 
+RUD H1  H1  H  0  1 N N N N N N -23.749 47.270 -38.817 -5.461 -1.314 -1.833 H1  RUD 26 
+RUD H2  H2  H  0  1 N N N N N N -25.307 47.905 -39.447 -5.419 -0.239 -2.998 H2  RUD 27 
+RUD H3  H3  H  0  1 N N N N N N -23.810 48.061 -40.428 -4.769 0.087  -1.589 H3  RUD 28 
+RUD H8  H8  H  0  1 N N N N N N -22.322 53.162 -35.986 0.010  -3.299 -4.903 H8  RUD 29 
+RUD H9  H9  H  0  1 N N N N N N -22.847 54.063 -37.449 0.381  -3.622 -3.420 H9  RUD 30 
+RUD H10 H10 H  0  1 N N N N N N -24.511 53.409 -34.963 1.334  -1.293 -3.485 H10 RUD 31 
+RUD H11 H11 H  0  1 N N N N N N -24.017 55.024 -35.574 1.386  -1.563 -5.013 H11 RUD 32 
+RUD H12 H12 H  0  1 N N N N N N -19.310 49.802 -38.292 -0.262 2.597  -0.494 H12 RUD 33 
+RUD H13 H13 H  0  1 N N N N N N -19.711 51.552 -38.350 1.000  2.073  -1.322 H13 RUD 34 
+RUD H14 H14 H  0  1 N N N N N N -20.662 52.912 -36.162 1.699  -0.722 -1.260 H14 RUD 35 
+RUD H15 H15 H  0  1 N N N N N N -20.910 52.123 -34.568 0.823  -1.747 -0.403 H15 RUD 36 
+RUD H17 H17 H  0  1 N N N N N N -18.500 53.110 -37.094 2.884  1.079  -0.160 H17 RUD 37 
+RUD H18 H18 H  0  1 N N N N N N -17.045 52.623 -36.161 2.972  1.134  1.410  H18 RUD 38 
+RUD H20 H20 H  0  1 N N N N N N -17.707 49.027 -36.716 -0.288 2.403  1.926  H20 RUD 39 
+RUD H21 H21 H  0  1 N N N N N N -16.570 50.181 -35.940 1.002  1.951  2.703  H21 RUD 40 
+RUD H22 H22 H  0  1 N N N N N N -17.420 51.473 -33.909 1.603  -0.464 2.754  H22 RUD 41 
+RUD H23 H23 H  0  1 N N N N N N -19.118 51.175 -33.405 0.684  -1.498 2.006  H23 RUD 42 
+RUD H25 H25 H  0  1 N N N N N N -20.318 49.354 -34.204 -1.452 -0.801 1.083  H25 RUD 43 
+RUD H26 H26 H  0  1 N N N N N N -19.709 48.360 -35.571 -1.839 0.749  1.052  H26 RUD 44 
+RUD H27 H27 H  0  1 N N N N N N -27.330 53.676 -36.944 3.901  -3.686 -4.944 H27 RUD 45 
+RUD H4  H4  H  0  1 N N N N N N -22.020 49.877 -39.892 -3.745 -0.611 -4.650 H4  RUD 46 
+RUD H5  H5  H  0  1 N N N N N N -21.606 52.094 -38.582 -1.727 -1.502 -5.360 H5  RUD 47 
+RUD H6  H6  H  0  1 N N N N N N -25.399 51.525 -36.270 -1.023 -2.844 -1.629 H6  RUD 48 
+RUD H7  H7  H  0  1 N N N N N N -25.800 49.288 -37.521 -3.042 -1.950 -0.930 H7  RUD 49 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+RUD RU  P1  SING N N 1  Y N 
+RUD RU  CL1 SING N N 2  Y N 
+RUD RU  CL2 SING N N 3  Y N 
+RUD C18 C17 SING N N 4  N N 
+RUD C18 C19 SING Y N 5  N N 
+RUD C18 C23 DOUB Y N 6  N N 
+RUD C19 C20 DOUB Y N 7  N N 
+RUD C20 C21 SING Y N 8  N N 
+RUD C22 C23 SING Y N 9  N N 
+RUD C22 C21 DOUB Y N 10 N N 
+RUD C21 C24 SING N N 11 N N 
+RUD C24 C25 SING N N 12 N N 
+RUD C25 C26 SING N N 13 N N 
+RUD C26 O1  DOUB N N 14 N N 
+RUD C26 O2  SING N N 15 N N 
+RUD P1  C4  SING N N 16 N N 
+RUD P1  C5  SING N N 17 N N 
+RUD P1  C3  SING N N 18 N N 
+RUD C4  N2  SING N N 19 N N 
+RUD C5  N3  SING N N 20 N N 
+RUD N3  C7  SING N N 21 N N 
+RUD N3  C8  SING N N 22 N N 
+RUD C7  N2  SING N N 23 N N 
+RUD N2  C6  SING N N 24 N N 
+RUD C6  N1  SING N N 25 N N 
+RUD C8  N1  SING N N 26 N N 
+RUD N1  C3  SING N N 27 N N 
+RUD C17 H1  SING N N 28 N N 
+RUD C17 H2  SING N N 29 N N 
+RUD C17 H3  SING N N 30 N N 
+RUD C24 H8  SING N N 31 N N 
+RUD C24 H9  SING N N 32 N N 
+RUD C25 H10 SING N N 33 N N 
+RUD C25 H11 SING N N 34 N N 
+RUD C4  H12 SING N N 35 N N 
+RUD C4  H13 SING N N 36 N N 
+RUD C5  H14 SING N N 37 N N 
+RUD C5  H15 SING N N 38 N N 
+RUD C7  H17 SING N N 39 N N 
+RUD C7  H18 SING N N 40 N N 
+RUD C6  H20 SING N N 41 N N 
+RUD C6  H21 SING N N 42 N N 
+RUD C8  H22 SING N N 43 N N 
+RUD C8  H23 SING N N 44 N N 
+RUD C3  H25 SING N N 45 N N 
+RUD C3  H26 SING N N 46 N N 
+RUD O2  H27 SING N N 47 N N 
+RUD C19 H4  SING N N 48 N N 
+RUD C20 H5  SING N N 49 N N 
+RUD C22 H6  SING N N 50 N N 
+RUD C23 H7  SING N N 51 N N 
+RUD RU  C18 SING N N 52 Y Y 
+RUD RU  C19 SING N N 53 Y Y 
+RUD RU  C20 SING N N 54 Y Y 
+RUD RU  C21 SING N N 55 Y Y 
+RUD RU  C22 SING N N 56 Y Y 
+RUD RU  C23 SING N N 57 Y Y 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+RUD SMILES           ACDLabs              12.01 '[Ru](P13CN2CN(C1)CN(C2)C3)(Cl)Cl.c1(C)ccc(cc1)CCC(=O)O'                                                                                           
+RUD InChI            InChI                1.03  'InChI=1S/C10H12O2.C6H12N3P.2ClH.Ru/c1-8-2-4-9(5-3-8)6-7-10(11)12;1-7-2-9-3-8(1)5-10(4-7)6-9;;;/h2-5H,6-7H2,1H3,(H,11,12);1-6H2;2*1H;/q;;;;+1/p-1' 
+RUD InChIKey         InChI                1.03  UZIJOIXYBLAWLW-UHFFFAOYSA-M                                                                                                                        
+RUD SMILES_CANONICAL CACTVS               3.385 'Cc1ccc(CCC(O)=O)cc1.Cl[Ru]Cl.C2N3CN4CN2CP(C3)C4'                                                                                                  
+RUD SMILES           CACTVS               3.385 'Cc1ccc(CCC(O)=O)cc1.Cl[Ru]Cl.C2N3CN4CN2CP(C3)C4'                                                                                                  
+RUD SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.4 'Cc1ccc(cc1)CCC(=O)O.C1N2CN3CN1C[P](C2)(C3)[Ru](Cl)Cl'                                                                                             
+RUD SMILES           'OpenEye OEToolkits' 2.0.4 'Cc1ccc(cc1)CCC(=O)O.C1N2CN3CN1C[P](C2)(C3)[Ru](Cl)Cl'                                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           RUD 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '3-(4-methylphenyl)propanoic acid - dichloro(1,3,5-triaza-7lambda~5~-phosphatricyclo[3.3.1.1~3,7~]dec-7-yl)ruthenium (1:1)' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 RUD RU 8 sandwich_6_2 'sandwich 6 2' SAM MetalCoord 5XF5 
+2 RUD RU 9 sandwich_6_3 'sandwich 6 3' SAS MetalCoord 5XF3 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 RUD RU '@SAM{Ru,O,P,C,C,C,C,C,C}'   MetalCoord 5XF5 
+2 2 RUD RU '@SAS{Ru,O,C,C,C,O,P,C,C,C}' MetalCoord 5XF3 
+3 2 RUD RU '@SAS{Ru,N,C,C,C,O,P,C,C,C}' MetalCoord 5XF3 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 RUD GLU None 'Metal coordination' 'Any position' RU OE2 ? ? 5XF3 'Amino-acid side chain' 
+2 RUD GLU None 'Metal coordination' 'Any position' RU OE1 ? ? 5XF3 'Amino-acid side chain' 
+3 RUD HIS None 'Metal coordination' 'Any position' RU NE2 ? ? 5XF3 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+RUD 'Create component'              2015-08-21 PDBJ USMC ?                                                                                                                               
+RUD 'Modify formula'                2016-01-21 PDBJ MC   'Rebuilt with new coordinates, added H atoms'                                                                                   
+RUD 'Modify model coordinates code' 2017-10-04 PDBJ MC   'Rebuilt with new coordinates, added H atoms'                                                                                   
+RUD 'Initial release'               2017-10-11 RCSB ?    ?                                                                                                                               
+RUD 'Other modification'            2026-07-17 RCSB CS   'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

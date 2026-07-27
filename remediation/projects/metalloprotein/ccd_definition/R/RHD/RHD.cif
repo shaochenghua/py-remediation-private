@@ -1,0 +1,162 @@
+data_RHD
+# 
+_chem_comp.id                                    RHD 
+_chem_comp.name                                  'RHODIUM HEXAMINE ION' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAI 
+_chem_comp.formula                               'H18 N6 Rh' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        205.089 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     RHD 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        165D 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+RHD RH   RH   RH ? 0 N N N N N N -6.700 12.013 36.949 0.027  0.095  0.043  RH   RHD 1  
+RHD N1   N1   N  0 1 N N N N N N -5.506 13.363 35.871 -1.946 0.564  -0.422 N1   RHD 2  
+RHD N2   N2   N  0 1 N N N N N N -5.920 10.430 35.816 -0.218 2.128  0.622  N2   RHD 3  
+RHD N3   N3   N  0 1 N N N N N N -7.886 10.655 38.019 1.989  -0.561 0.252  N3   RHD 4  
+RHD N4   N4   N  0 1 N N N N N N -7.467 13.605 38.082 0.440  0.202  2.128  N4   RHD 5  
+RHD N5   N5   N  0 1 N N N N N N -5.158 11.767 38.356 1.006  1.223  -1.404 N5   RHD 6  
+RHD N6   N6   N  0 1 N N N N N N -8.237 12.239 35.542 -0.991 -1.497 0.911  N6   RHD 7  
+RHD HN11 HN11 H  0 0 N N N N N N -5.665 14.291 36.207 -2.399 -0.154 -0.710 HN11 RHD 8  
+RHD HN12 HN12 H  0 0 N N N N N N -4.542 13.125 35.992 -1.989 1.175  -1.078 HN12 RHD 9  
+RHD HN13 HN13 H  0 0 N N N N N N -5.742 13.315 34.900 -2.387 0.890  0.290  HN13 RHD 10 
+RHD HN21 HN21 H  0 0 N N N N N N -6.331 9.570  36.118 -0.744 2.226  1.342  HN21 RHD 11 
+RHD HN22 HN22 H  0 0 N N N N N N -6.129 10.578 34.849 -0.580 2.643  -0.015 HN22 RHD 12 
+RHD HN23 HN23 H  0 0 N N N N N N -4.929 10.388 35.940 0.575  2.499  0.823  HN23 RHD 13 
+RHD HN31 HN31 H  0 0 N N N N N N -8.500 11.156 38.628 2.033  -1.325 0.722  HN31 RHD 14 
+RHD HN32 HN32 H  0 0 N N N N N N -8.425 10.107 37.379 2.499  0.050  0.668  HN32 RHD 15 
+RHD HN33 HN33 H  0 0 N N N N N N -7.298 10.053 38.560 2.368  -0.729 -0.543 HN33 RHD 16 
+RHD HN41 HN41 H  0 0 N N N N N N -8.126 13.254 38.747 -0.309 0.370  2.592  HN41 RHD 17 
+RHD HN42 HN42 H  0 0 N N N N N N -6.719 14.062 38.563 1.028  0.848  2.335  HN42 RHD 18 
+RHD HN43 HN43 H  0 0 N N N N N N -7.921 14.257 37.475 0.780  -0.553 2.469  HN43 RHD 19 
+RHD HN51 HN51 H  0 0 N N N N N N -5.450 11.122 39.062 0.460  1.802  -1.819 HN51 RHD 20 
+RHD HN52 HN52 H  0 0 N N N N N N -4.343 11.413 37.898 1.331  0.682  -2.043 HN52 RHD 21 
+RHD HN53 HN53 H  0 0 N N N N N N -4.947 12.649 38.777 1.697  1.684  -1.064 HN53 RHD 22 
+RHD HN61 HN61 H  0 0 N N N N N N -9.016 11.669 35.804 -1.622 -1.222 1.487  HN61 RHD 23 
+RHD HN62 HN62 H  0 0 N N N N N N -8.521 13.197 35.510 -0.445 -2.063 1.344  HN62 RHD 24 
+RHD HN63 HN63 H  0 0 N N N N N N -7.907 11.959 34.640 -1.399 -1.981 0.274  HN63 RHD 25 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+RHD RH N1   SING N N 1  Y N 
+RHD RH N2   SING N N 2  Y N 
+RHD RH N3   SING N N 3  Y N 
+RHD RH N4   SING N N 4  Y N 
+RHD RH N5   SING N N 5  Y N 
+RHD RH N6   SING N N 6  Y N 
+RHD N1 HN11 SING N N 7  N N 
+RHD N1 HN12 SING N N 8  N N 
+RHD N1 HN13 SING N N 9  N N 
+RHD N2 HN21 SING N N 10 N N 
+RHD N2 HN22 SING N N 11 N N 
+RHD N2 HN23 SING N N 12 N N 
+RHD N3 HN31 SING N N 13 N N 
+RHD N3 HN32 SING N N 14 N N 
+RHD N3 HN33 SING N N 15 N N 
+RHD N4 HN41 SING N N 16 N N 
+RHD N4 HN42 SING N N 17 N N 
+RHD N4 HN43 SING N N 18 N N 
+RHD N5 HN51 SING N N 19 N N 
+RHD N5 HN52 SING N N 20 N N 
+RHD N5 HN53 SING N N 21 N N 
+RHD N6 HN61 SING N N 22 N N 
+RHD N6 HN62 SING N N 23 N N 
+RHD N6 HN63 SING N N 24 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+RHD InChI            InChI                1.06  InChI=1S/6H3N.Rh/h6*1H3;/q;;;;;;+3             
+RHD InChIKey         InChI                1.06  JGYYKTIOJIEIKU-UHFFFAOYSA-N                    
+RHD SMILES_CANONICAL CACTVS               3.385 'N.N.N.N.N.N.[Rh+3]'                           
+RHD SMILES           CACTVS               3.385 'N.N.N.N.N.N.[Rh+3]'                           
+RHD SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 '[NH3][Rh+3]([NH3])([NH3])([NH3])([NH3])[NH3]' 
+RHD SMILES           'OpenEye OEToolkits' 2.0.7 '[NH3][Rh+3]([NH3])([NH3])([NH3])([NH3])[NH3]' 
+# 
+_pdbx_chem_comp_identifier.comp_id           RHD 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'hexakis($l^{4}-azanyl)rhodium(3+)' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 RHD RH 6 octahedron octahedral OCT FindGeo    165D 
+1 RHD RH 6 octahedral octahedral OCT MetalCoord 165D 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   RHD 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RH 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Rh,N,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   165D 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+RHD 'Create component'   1999-07-08 RCSB ?  ?                                                                                                                               
+RHD 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+RHD 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

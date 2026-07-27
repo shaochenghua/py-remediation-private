@@ -1,0 +1,184 @@
+data_LPJ
+# 
+_chem_comp.id                                    LPJ 
+_chem_comp.name                                  'FE(6)-S(7) CLUSTER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Fe6 S7' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2019-03-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        559.525 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6O7S 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+LPJ FE2 FE1 FE ?  0 N N N N N N 42.754 6.693 -8.655 42.751 6.605 -8.532 FE2 LPJ 1  
+LPJ FE3 FE2 FE ?  0 N N N N N N 41.398 9.059 -8.235 41.495 8.867 -8.151 FE3 LPJ 2  
+LPJ FE4 FE3 FE ?  0 N N N N N N 40.852 6.800 -6.843 40.789 6.739 -6.807 FE4 LPJ 3  
+LPJ S1  S1  S  -2 1 N N N N N N 42.789 5.518 -6.592 42.755 5.632 -6.469 S1  LPJ 4  
+LPJ S2A S2  S  -2 1 N N N N N N 43.631 8.760 -8.607 43.754 8.637 -8.372 S2A LPJ 5  
+LPJ S4A S3  S  -2 1 N N N N N N 40.535 7.102 -9.084 40.566 6.993 -9.064 S4A LPJ 6  
+LPJ S3A S4  S  -2 1 N N N N N N 41.313 8.852 -6.002 40.982 8.829 -5.939 S3A LPJ 7  
+LPJ FE6 FE4 FE ?  0 N N N N N N 43.329 3.419 -5.116 43.243 3.752 -5.272 FE6 LPJ 8  
+LPJ FE7 FE5 FE ?  0 N N N N N N 43.131 4.529 -2.553 43.124 4.549 -2.784 FE7 LPJ 9  
+LPJ FE8 FE6 FE ?  0 N N N N N N 43.908 6.065 -4.671 44.000 6.173 -4.635 FE8 LPJ 10 
+LPJ S2B S5  S  -2 1 N N N N N N 41.537 3.277 -3.661 41.518 3.332 -3.855 S2B LPJ 11 
+LPJ S3B S6  S  -2 1 N N N N N N 45.040 4.247 -3.816 45.043 4.268 -3.968 S3B LPJ 12 
+LPJ S4B S7  S  -2 1 N N N N N N 42.643 6.737 -2.847 42.582 6.759 -2.947 S4B LPJ 13 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+LPJ FE2 S1  SING N N 1  Y N 
+LPJ FE2 S2A SING N N 2  Y N 
+LPJ FE2 S4A SING N N 3  Y N 
+LPJ FE3 S2A SING N N 4  Y N 
+LPJ FE3 S4A SING N N 5  Y N 
+LPJ FE3 S3A SING N N 6  Y N 
+LPJ FE4 S1  SING N N 7  Y N 
+LPJ FE4 S4A SING N N 8  Y N 
+LPJ FE4 S3A SING N N 9  Y N 
+LPJ S1  FE8 SING N N 10 Y N 
+LPJ FE6 S2B SING N N 11 Y N 
+LPJ FE6 S3B SING N N 12 Y N 
+LPJ FE7 S2B SING N N 13 Y N 
+LPJ FE7 S3B SING N N 14 Y N 
+LPJ FE7 S4B SING N N 15 Y N 
+LPJ FE8 S3B SING N N 16 Y N 
+LPJ FE8 S4B SING N N 17 Y N 
+LPJ S1  FE6 SING N N 18 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+LPJ InChI            InChI                1.06    InChI=1S/6Fe.7S                                   
+LPJ InChIKey         InChI                1.06    KLKIXVGTRIXICL-UHFFFAOYSA-N                       
+LPJ SMILES_CANONICAL CACTVS               3.385   'S1[Fe][S]2([Fe]S[Fe]3S[Fe]2S3)[Fe]4S[Fe]1S4'     
+LPJ SMILES           CACTVS               3.385   'S1[Fe][S]2([Fe]S[Fe]3S[Fe]2S3)[Fe]4S[Fe]1S4'     
+LPJ SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'S1[Fe]2S[Fe]3[S]2[Fe]1S34[Fe]5S[Fe]6[S]5[Fe]4S6' 
+LPJ SMILES           'OpenEye OEToolkits' 3.1.0.0 'S1[Fe]2S[Fe]3[S]2[Fe]1S34[Fe]5S[Fe]6[S]5[Fe]4S6' 
+# 
+_pdbx_chem_comp_identifier.comp_id           LPJ 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   3.1.0.0 
+_pdbx_chem_comp_identifier.identifier        "2,2'-spirobi[2$l^{4},4,6$l^{3},7-tetrathia-1$l^{3},3$l^{3},5$l^{3}-triferratricyclo[3.1.1.0^{3,6}]heptane]" 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 LPJ FE2 4 tetrahedron tetrahedral TET FindGeo    6O7S 
+1 LPJ FE2 4 tetrahedral tetrahedral TET MetalCoord 6O7S 
+2 LPJ FE3 4 tetrahedron tetrahedral TET FindGeo    6O7S 
+2 LPJ FE3 4 tetrahedral tetrahedral TET MetalCoord 6O7S 
+3 LPJ FE4 4 tetrahedron tetrahedral TET FindGeo    6O7S 
+3 LPJ FE4 4 tetrahedral tetrahedral TET MetalCoord 6O7S 
+4 LPJ FE6 4 tetrahedral tetrahedral TET MetalCoord 6O7S 
+5 LPJ FE7 4 tetrahedron tetrahedral TET FindGeo    6O7S 
+5 LPJ FE7 4 tetrahedral tetrahedral TET MetalCoord 6O7S 
+6 LPJ FE8 4 tetrahedron tetrahedral TET FindGeo    6O7S 
+6 LPJ FE8 4 tetrahedral tetrahedral TET MetalCoord 6O7S 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 LPJ FE2 '@TET{Fe,S,S,S,S}' MetalCoord 6O7S 
+2 2 LPJ FE3 '@TET{Fe,S,S,S,S}' MetalCoord 6O7S 
+3 3 LPJ FE4 '@TET{Fe,S,S,S,S}' MetalCoord 6O7S 
+4 4 LPJ FE6 '@TET{Fe,S,S,S,S}' MetalCoord 6O7S 
+5 5 LPJ FE7 '@TET{Fe,S,S,S,S}' MetalCoord 6O7S 
+6 6 LPJ FE8 '@TET{Fe,S,S,S,S}' MetalCoord 6O7S 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 LPJ CYS None 'Metal coordination' 'Any position' FE2 SG ? ? 6O7S 'Amino-acid side chain' 
+2 LPJ CYS None 'Metal coordination' 'Any position' FE3 SG ? ? 6O7S 'Amino-acid side chain' 
+3 LPJ CYS None 'Metal coordination' 'Any position' FE4 SG ? ? 6O7S 'Amino-acid side chain' 
+4 LPJ CYS None 'Metal coordination' 'Any position' FE6 SG ? ? 6O7S 'Amino-acid side chain' 
+5 LPJ CYS None 'Metal coordination' 'Any position' FE7 SG ? ? 6O7S 'Amino-acid side chain' 
+6 LPJ CYS None 'Metal coordination' 'Any position' FE8 SG ? ? 6O7S 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+LPJ 'Create component'   2019-03-08 RCSB SG ?                                                                                                                               
+LPJ 'Initial release'    2019-06-19 RCSB ?  ?                                                                                                                               
+LPJ 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+LPJ 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

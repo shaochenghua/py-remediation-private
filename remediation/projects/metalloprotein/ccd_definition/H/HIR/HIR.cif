@@ -1,0 +1,278 @@
+data_HIR
+# 
+_chem_comp.id                                    HIR 
+_chem_comp.name                                  'methyliridium(III) mesoporphyrin' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C35 H33 Ir N4 O5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-04-14 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        781.877 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     HIR 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7UOR 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+HIR NB   N1   N  0  1 N N N N N N 32.777 -51.690 5.915  -2.638 -0.691 0.014  NB   HIR 1  
+HIR ND   N2   N  0  1 N N N N N N 34.294 -52.815 9.486  1.123  0.937  -0.331 ND   HIR 2  
+HIR OH   O1   O  0  1 N N N N N N 31.011 -53.592 8.934  -0.156 1.214  2.151  OH   HIR 3  
+HIR CH3  C1   C  -1 1 N N N N N N 31.856 -53.499 7.980  -0.626 0.065  1.991  CH3  HIR 4  
+HIR C1A  C2   C  0  1 Y N N N N N 32.788 -50.211 9.932  1.381  -2.076 -0.242 C1A  HIR 5  
+HIR C1B  C3   C  0  1 N N N N N N 32.045 -50.538 5.642  -2.961 -2.013 -0.021 C1B  HIR 6  
+HIR C1C  C4   C  0  1 N N N N N N 34.358 -54.209 5.464  -2.887 2.342  0.021  C1C  HIR 7  
+HIR C1D  C5   C  0  1 N N N N N N 34.997 -53.979 9.728  1.443  2.257  -0.456 C1D  HIR 8  
+HIR C2A  C6   C  0  1 Y N N N N N 32.016 -49.000 10.138 1.535  -3.448 -0.291 C2A  HIR 9  
+HIR C2B  C7   C  0  1 N N N N N N 31.798 -50.519 4.202  -4.343 -2.174 0.059  C2B  HIR 10 
+HIR C2C  C8   C  0  1 N N N N N N 35.207 -55.371 5.225  -3.045 3.727  0.012  C2C  HIR 11 
+HIR C2D  C9   C  0  1 N N N N N N 35.265 -54.038 11.169 2.807  2.402  -0.547 C2D  HIR 12 
+HIR C3A  C10  C  0  1 Y N N N N N 31.521 -48.618 8.955  0.286  -3.989 -0.247 C3A  HIR 13 
+HIR C3B  C11  C  0  1 N N N N N N 32.361 -51.617 3.707  -4.929 -0.897 0.123  C3B  HIR 14 
+HIR C3C  C12  C  0  1 N N N N N N 35.648 -55.755 6.422  -1.776 4.311  -0.153 C3C  HIR 15 
+HIR C3D  C13  C  0  1 N N N N N N 34.739 -52.957 11.738 3.351  1.153  -0.502 C3D  HIR 16 
+HIR C4A  C14  C  0  1 Y N N N N N 31.932 -49.581 7.942  -0.614 -2.950 -0.180 C4A  HIR 17 
+HIR C4B  C15  C  0  1 N N N N N N 32.974 -52.358 4.749  -3.852 -0.011 0.103  C4B  HIR 18 
+HIR C4C  C16  C  0  1 N N N N N N 35.146 -54.861 7.451  -0.898 3.232  -0.253 C4C  HIR 19 
+HIR C4D  C17  C  0  1 N N N N N N 34.116 -52.152 10.694 2.306  0.261  -0.358 C4D  HIR 20 
+HIR CAA  C18  C  0  1 N N N N N N 31.822 -48.251 11.479 2.836  -4.208 -0.366 CAA  HIR 21 
+HIR CAB  C19  C  0  1 N N N N N N 32.432 -52.097 2.263  -6.398 -0.665 0.235  CAB  HIR 22 
+HIR CAC  C20  C  0  1 N N N N N N 36.590 -56.939 6.646  -1.551 5.784  -0.242 CAC  HIR 23 
+HIR CAD  C21  C  0  1 N N N N N N 34.803 -52.644 13.249 4.818  0.808  -0.577 CAD  HIR 24 
+HIR CBA  C22  C  0  1 N N N N N N 30.461 -48.548 12.130 3.472  -4.502 0.990  CBA  HIR 25 
+HIR CBB  C23  C  0  1 N N N N N N 32.018 -51.276 1.312  -7.159 0.386  0.030  CBB  HIR 26 
+HIR CBC  C24  C  0  1 N N N N N N 36.192 -57.850 7.537  -0.484 6.538  -0.111 CBC  HIR 27 
+HIR CBD  C25  C  0  1 N N N N N N 35.837 -51.550 13.515 5.506  0.698  0.780  CBD  HIR 28 
+HIR CGA  C26  C  0  1 N N N N N N 30.371 -47.735 13.394 4.901  -5.033 0.917  CGA  HIR 29 
+HIR CGD  C27  C  0  1 N N N N N N 35.731 -51.191 14.977 6.999  0.389  0.710  CGD  HIR 30 
+HIR CHA  C28  C  0  1 N N N N N N 33.461 -50.943 10.888 2.399  -1.126 -0.275 CHA  HIR 31 
+HIR CHB  C29  C  0  1 N N N N N N 31.640 -49.584 6.586  -2.006 -3.028 -0.112 CHB  HIR 32 
+HIR CHC  C30  C  0  1 N N N N N N 33.659 -53.502 4.532  -3.893 1.390  0.185  CHC  HIR 33 
+HIR CHD  C31  C  0  1 N N N N N N 35.392 -54.911 8.793  0.491  3.275  -0.458 CHD  HIR 34 
+HIR CMA  C32  C  0  1 N N N N N N 30.654 -47.365 8.757  -0.005 -5.468 -0.260 CMA  HIR 35 
+HIR CMB  C33  C  0  1 N N N N N N 31.028 -49.443 3.410  -5.113 -3.469 0.038  CMB  HIR 36 
+HIR CMC  C34  C  0  1 N N N N N N 35.530 -56.073 3.879  -4.328 4.500  0.168  CMC  HIR 37 
+HIR CMD  C35  C  0  1 N N N N N N 36.021 -55.150 11.954 3.576  3.691  -0.691 CMD  HIR 38 
+HIR NA   N3   N  -1 1 Y N N N N N 32.690 -50.542 8.589  0.056  -1.761 -0.185 NA   HIR 39 
+HIR NC   N4   N  -1 1 N N S N N N 34.361 -53.922 6.819  -1.575 2.017  -0.136 NC   HIR 40 
+HIR O1A  O2   O  0  1 N N N N N N 31.009 -46.645 13.376 5.070  -6.269 0.973  O1A  HIR 41 
+HIR O1D  O3   O  -1 1 N N N N N N 34.698 -51.567 15.584 7.800  1.343  0.799  O1D  HIR 42 
+HIR O2A  O4   O  -1 1 N N N N N N 29.692 -48.136 14.383 5.828  -4.204 0.806  O2A  HIR 43 
+HIR O2D  O5   O  0  1 N N N N N N 36.647 -50.547 15.557 7.344  -0.803 0.568  O2D  HIR 44 
+HIR IR   IR1  IR ?  0 N N N N N N 33.560 -52.222 7.651  -0.754 0.128  -0.089 IR   HIR 45 
+HIR H2   H2   H  0  1 N N N N N N 32.619 -48.558 12.173 3.478  -3.698 -0.906 H2   HIR 46 
+HIR H3   H3   H  0  1 N N N N N N 31.895 -47.169 11.292 2.700  -5.056 -0.840 H3   HIR 47 
+HIR H4   H4   H  0  1 N N N N N N 32.810 -53.080 2.022  -6.902 -1.401 0.546  H4   HIR 48 
+HIR H5   H5   H  0  1 N N N N N N 37.525 -57.033 6.113  -2.310 6.297  -0.469 H5   HIR 49 
+HIR H6   H6   H  0  1 N N N N N N 33.815 -52.302 13.592 5.290  1.481  -1.115 H6   HIR 50 
+HIR H7   H7   H  0  1 N N N N N N 35.087 -53.554 13.797 4.928  -0.044 -1.053 H7   HIR 51 
+HIR H8   H8   H  0  1 N N N N N N 29.648 -48.266 11.444 2.916  -5.163 1.464  H8   HIR 52 
+HIR H9   H9   H  0  1 N N N N N N 30.385 -49.619 12.367 3.471  -3.676 1.526  H9   HIR 53 
+HIR H10  H10  H  0  1 N N N N N N 32.055 -51.585 0.278  -8.083 0.336  0.209  H10  HIR 54 
+HIR H11  H11  H  0  1 N N N N N N 31.643 -50.296 1.570  -6.792 1.175  -0.331 H11  HIR 55 
+HIR H12  H12  H  0  1 N N N N N N 36.811 -58.711 7.742  -0.547 7.467  -0.259 H12  HIR 56 
+HIR H13  H13  H  0  1 N N N N N N 35.251 -57.726 8.053  0.334  6.162  0.168  H13  HIR 57 
+HIR H14  H14  H  0  1 N N N N N N 36.847 -51.922 13.289 5.064  -0.010 1.303  H14  HIR 58 
+HIR H15  H15  H  0  1 N N N N N N 35.623 -50.668 12.893 5.384  1.546  1.267  H15  HIR 59 
+HIR H16  H16  H  0  1 N N N N N N 33.480 -50.535 11.888 3.277  -1.470 -0.194 H16  HIR 60 
+HIR H17  H17  H  0  1 N N N N N N 31.038 -48.766 6.219  -2.357 -3.905 -0.122 H17  HIR 61 
+HIR H18  H18  H  0  1 N N N N N N 33.652 -53.893 3.525  -4.733 1.728  0.451  H18  HIR 62 
+HIR H19  H19  H  0  1 N N N N N N 35.949 -55.762 9.156  0.817  4.129  -0.696 H19  HIR 63 
+HIR H20  H20  H  0  1 N N N N N N 29.594 -47.627 8.890  0.462  -5.888 -1.001 H20  HIR 64 
+HIR H21  H21  H  0  1 N N N N N N 30.939 -46.602 9.496  -0.956 -5.628 -0.362 H21  HIR 65 
+HIR H22  H22  H  0  1 N N N N N N 30.809 -46.969 7.743  0.297  -5.865 0.573  H22  HIR 66 
+HIR H23  H23  H  0  1 N N N N N N 30.682 -48.658 4.098  -4.596 -4.161 -0.402 H23  HIR 67 
+HIR H24  H24  H  0  1 N N N N N N 31.692 -49.001 2.652  -5.945 -3.352 -0.448 H24  HIR 68 
+HIR H25  H25  H  0  1 N N N N N N 30.161 -49.903 2.914  -5.310 -3.745 0.948  H25  HIR 69 
+HIR H26  H26  H  0  1 N N N N N N 36.206 -56.921 4.060  -4.167 5.311  0.677  H26  HIR 70 
+HIR H27  H27  H  0  1 N N N N N N 34.598 -56.438 3.423  -4.988 3.968  0.638  H27  HIR 71 
+HIR H28  H28  H  0  1 N N N N N N 36.015 -55.357 3.199  -4.674 4.737  -0.708 H28  HIR 72 
+HIR H29  H29  H  0  1 N N N N N N 36.049 -54.891 13.023 4.439  3.617  -0.254 H29  HIR 73 
+HIR H30  H30  H  0  1 N N N N N N 35.500 -56.110 11.823 3.085  4.420  -0.280 H30  HIR 74 
+HIR H31  H31  H  0  1 N N N N N N 37.049 -55.235 11.571 3.709  3.887  -1.633 H31  HIR 75 
+HIR H32  H32  H  0  1 N N N N N N 34.745 -51.290 16.492 -7.779 1.275  -0.115 H32  HIR 76 
+HIR H33  H33  H  0  1 N N N N N N 29.744 -47.497 15.084 -7.186 -4.652 0.082  H33  HIR 77 
+HIR HCH3 HCH3 H  0  0 N N N N N N 31.681 -54.201 7.178  -0.976 -0.799 1.909  HCH3 HIR 78 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+HIR CBB CAB  DOUB N N 1  N N 
+HIR CAB C3B  SING N N 2  N N 
+HIR CMB C2B  SING N N 3  N N 
+HIR C3B C2B  DOUB N N 4  N N 
+HIR C3B C4B  SING N N 5  N N 
+HIR CMC C2C  SING N N 6  N N 
+HIR C2B C1B  SING N N 7  N N 
+HIR CHC C4B  SING N N 8  N N 
+HIR CHC C1C  DOUB N N 9  N N 
+HIR C4B NB   DOUB N N 10 N N 
+HIR C2C C1C  SING N N 11 N N 
+HIR C2C C3C  DOUB N N 12 N N 
+HIR C1C NC   SING N N 13 N N 
+HIR C1B NB   SING N N 14 N N 
+HIR C1B CHB  DOUB N N 15 N N 
+HIR NB  IR   SING N N 16 Y N 
+HIR C3C CAC  SING N N 17 N N 
+HIR C3C C4C  SING N N 18 N N 
+HIR CHB C4A  SING N N 19 N N 
+HIR CAC CBC  DOUB N N 20 N N 
+HIR NC  C4C  SING N N 21 N N 
+HIR NC  IR   SING N N 22 Y N 
+HIR C4C CHD  DOUB N N 23 N N 
+HIR IR  CH3  SING N N 24 Y N 
+HIR IR  NA   SING N N 25 Y N 
+HIR IR  ND   SING N N 26 Y N 
+HIR C4A NA   SING Y N 27 N N 
+HIR C4A C3A  DOUB Y N 28 N N 
+HIR CH3 OH   DOUB N N 29 N N 
+HIR NA  C1A  SING Y N 30 N N 
+HIR CMA C3A  SING N N 31 N N 
+HIR CHD C1D  SING N N 32 N N 
+HIR C3A C2A  SING Y N 33 N N 
+HIR ND  C1D  DOUB N N 34 N N 
+HIR ND  C4D  SING N N 35 N N 
+HIR C1D C2D  SING N N 36 N N 
+HIR C1A C2A  DOUB Y N 37 N N 
+HIR C1A CHA  SING N N 38 N N 
+HIR C2A CAA  SING N N 39 N N 
+HIR C4D CHA  DOUB N N 40 N N 
+HIR C4D C3D  SING N N 41 N N 
+HIR C2D C3D  DOUB N N 42 N N 
+HIR C2D CMD  SING N N 43 N N 
+HIR CAA CBA  SING N N 44 N N 
+HIR C3D CAD  SING N N 45 N N 
+HIR CBA CGA  SING N N 46 N N 
+HIR CAD CBD  SING N N 47 N N 
+HIR O1A CGA  DOUB N N 48 N N 
+HIR CGA O2A  SING N N 49 N N 
+HIR CBD CGD  SING N N 50 N N 
+HIR CGD O2D  DOUB N N 51 N N 
+HIR CGD O1D  SING N N 52 N N 
+HIR CAA H2   SING N N 53 N N 
+HIR CAA H3   SING N N 54 N N 
+HIR CAB H4   SING N N 55 N N 
+HIR CAC H5   SING N N 56 N N 
+HIR CAD H6   SING N N 57 N N 
+HIR CAD H7   SING N N 58 N N 
+HIR CBA H8   SING N N 59 N N 
+HIR CBA H9   SING N N 60 N N 
+HIR CBB H10  SING N N 61 N N 
+HIR CBB H11  SING N N 62 N N 
+HIR CBC H12  SING N N 63 N N 
+HIR CBC H13  SING N N 64 N N 
+HIR CBD H14  SING N N 65 N N 
+HIR CBD H15  SING N N 66 N N 
+HIR CHA H16  SING N N 67 N N 
+HIR CHB H17  SING N N 68 N N 
+HIR CHC H18  SING N N 69 N N 
+HIR CHD H19  SING N N 70 N N 
+HIR CMA H20  SING N N 71 N N 
+HIR CMA H21  SING N N 72 N N 
+HIR CMA H22  SING N N 73 N N 
+HIR CMB H23  SING N N 74 N N 
+HIR CMB H24  SING N N 75 N N 
+HIR CMB H25  SING N N 76 N N 
+HIR CMC H26  SING N N 77 N N 
+HIR CMC H27  SING N N 78 N N 
+HIR CMC H28  SING N N 79 N N 
+HIR CMD H29  SING N N 80 N N 
+HIR CMD H30  SING N N 81 N N 
+HIR CMD H31  SING N N 82 N N 
+HIR O1D H32  SING N N 83 N N 
+HIR O2A H33  SING N N 84 N N 
+HIR CH3 HCH3 SING N N 85 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+HIR SMILES           ACDLabs              12.01 'O=C(O)CCC=1C2=Cc3c(CCC(=O)O)c(C)c4C=C5C(C)=C(C=C)C=6C=C7C(C)=C(C=C)C8=CC(C=1C)=N2[Ir](C=O)(n43)(N5=6)N78'                                                                                                                                                                                                
+HIR InChI            InChI                1.06  'InChI=1S/C34H34N4O4.CHO.Ir/c1-7-21-17(3)25-13-26-19(5)23(9-11-33(39)40)31(37-26)16-32-24(10-12-34(41)42)20(6)28(38-32)15-30-22(8-2)18(4)27(36-30)14-29(21)35-25;1-2;/h7-8,13-16H,1-2,9-12H2,3-6H3,(H4,35,36,37,38,39,40,41,42);1H;/q;;+2/p-2/b25-13-,26-13-,27-14-,28-15-,29-14-,30-15-,31-16-,32-16-;;' 
+HIR InChIKey         InChI                1.06  SMNGZJSFEBZLGV-HXFTUNQESA-L                                                                                                                                                                                                                                                                               
+HIR SMILES_CANONICAL CACTVS               3.385 'CC1=C(CCC(O)=O)C2=Cc3n4[Ir](C=O)[N@]5C(=CC6=NC(=Cc4c(C)c3CCC(O)=O)C(=C6C=C)C)C(=C(C=C)C5=CC1=N2)C'                                                                                                                                                                                                       
+HIR SMILES           CACTVS               3.385 'CC1=C(CCC(O)=O)C2=Cc3n4[Ir](C=O)[N]5C(=CC6=NC(=Cc4c(C)c3CCC(O)=O)C(=C6C=C)C)C(=C(C=C)C5=CC1=N2)C'                                                                                                                                                                                                        
+HIR SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Ir]36([N]7=C(C=C8N6C(=C5)C(=C8C)C=C)C(=C(C7=C2)C)C=C)C=O)C)CCC(=O)O'                                                                                                                                                                                                
+HIR SMILES           'OpenEye OEToolkits' 2.0.7 'Cc1c2n3c(c1CCC(=O)O)C=C4C(=C(C5=[N]4[Ir]36([N]7=C(C=C8N6C(=C5)C(=C8C)C=C)C(=C(C7=C2)C)C=C)C=O)C)CCC(=O)O'                                                                                                                                                                                                
+# 
+_pdbx_chem_comp_identifier.comp_id           HIR 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        "[3,3'-(7,12-diethenyl-3,8,13,17-tetramethylporphyrin-2,18-diyl-kappa~4~N~21~,N~22~,N~23~,N~24~)di(propanoato)(2-)](formyl)iridium" 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 HIR IR 5 'square pyramid' 'square pyramidal' SPY FindGeo    7UOR 
+1 HIR IR 5 square-pyramid   'square pyramidal' SQP MetalCoord 7UOR 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   HIR 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   IR 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Ir,N,N,N,N,C}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   7UOR 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+HIR 'Create component'   2022-04-14 RCSB CS ?                                                                                                                               
+HIR 'Initial release'    2023-02-22 RCSB ?  ?                                                                                                                               
+HIR 'Other modification' 2023-02-22 RCSB CS 'add backbone item annotation'                                                                                                  
+HIR 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

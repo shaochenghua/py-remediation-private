@@ -1,0 +1,198 @@
+data_XAX
+# 
+_chem_comp.id                                    XAX 
+_chem_comp.name                                  '{[(5aR,8R,9aR)-2-amino-4-oxo-6,7-di(sulfanyl-kappaS)-3,5,5a,8,9a,10-hexahydro-4H-pyrano[3,2-g]pteridin-8-yl]methyl dihydrogenato(2-) phosphate}(hydroxy)oxo(thioxo)molybdenum' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C10 H13 Mo N5 O8 P S3' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2011-06-06 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        554.348 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     XAX 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        3AX7 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+XAX P      P    P  0  1 N N N N N N 5.556  -10.893 15.147 1.796  -4.712 -0.347 P    XAX 1  
+XAX MO     MO   MO ?  0 N N N N N N 10.207 -13.160 20.512 -3.562 0.556  -0.252 MO   XAX 2  
+XAX N1     N1   N  0  1 N N N N N N 9.036  -4.838  17.602 4.922  1.947  0.650  N1   XAX 3  
+XAX O1     O1   O  -2 1 N N N N N N 10.529 -15.021 19.694 -4.760 -0.507 -0.692 O1   XAX 4  
+XAX C2     C2   C  0  1 N N N N N N 8.708  -3.957  18.580 5.404  2.654  -0.376 C2   XAX 5  
+XAX N2     N2   N  0  1 N N N N N N 8.566  -2.642  18.300 6.720  2.814  -0.490 N2   XAX 6  
+XAX O2     O2   O  -1 1 N N N N N N 8.737  -13.144 21.919 -2.735 0.269  -1.666 O2   XAX 7  
+XAX N3     N3   N  0  1 N N N N N N 8.541  -4.345  19.876 4.605  3.234  -1.321 N3   XAX 8  
+XAX S3     S3   S  -2 1 N N N N N N 12.277 -13.707 21.295 -4.782 2.364  -1.240 S3   XAX 9  
+XAX C4     C4   C  0  1 N N N N N N 8.720  -5.624  20.291 3.219  3.122  -1.297 C4   XAX 10 
+XAX O4     O4   O  0  1 N N N N N N 8.520  -5.922  21.597 2.549  3.669  -2.167 O4   XAX 11 
+XAX N5     N5   N  0  1 N N N N N N 9.567  -7.998  19.631 1.323  2.170  -0.036 N5   XAX 12 
+XAX C6     C6   C  0  1 N N R N N N 10.183 -8.824  18.584 0.741  1.577  1.169  C6   XAX 13 
+XAX C7     C7   C  0  1 N N R N N N 9.586  -8.530  17.186 1.732  0.616  1.894  C7   XAX 14 
+XAX N8     N8   N  0  1 N N N N N N 9.486  -7.084  16.942 3.117  1.059  1.791  N8   XAX 15 
+XAX C9     C9   C  0  1 N N N N N N 8.943  -6.696  19.288 2.688  2.367  -0.188 C9   XAX 16 
+XAX "C1'"  C1*  C  0  1 N N N N N N 10.097 -10.320 18.864 -0.592 0.896  0.846  C1*  XAX 17 
+XAX "S1'"  S1*  S  -1 1 N N N N N N 11.008 -11.002 20.095 -1.867 1.900  0.433  S1*  XAX 18 
+XAX C10    C10  C  0  1 N N N N N N 9.199  -6.167  17.906 3.578  1.783  0.735  C10  XAX 19 
+XAX O1P    O1P  O  0  1 N N N N N N 5.382  -12.387 15.292 2.308  -4.500 -1.787 O1P  XAX 20 
+XAX "C2'"  C2*  C  0  1 N N N N N N 9.299  -11.124 18.126 -0.765 -0.443 0.921  C2*  XAX 21 
+XAX "S2'"  S2*  S  -1 1 N N N N N N 9.420  -12.781 18.294 -2.322 -1.057 0.757  S2*  XAX 22 
+XAX O2P    O2P  O  0  1 N N N N N N 6.725  -10.438 14.309 0.520  -5.482 -0.305 O2P  XAX 23 
+XAX "C3'"  C3*  C  0  1 N N R N N N 8.303  -10.545 17.139 0.404  -1.387 1.157  C3*  XAX 24 
+XAX "O3'"  O3*  O  0  1 N N N N N N 8.277  -9.105  17.115 1.664  -0.714 1.349  O3*  XAX 25 
+XAX O3P    O3P  O  0  1 N N N N N N 4.282  -10.121 14.954 2.930  -5.442 0.403  O3P  XAX 26 
+XAX "C4'"  C4*  C  0  1 N N N N N N 6.893  -11.018 17.465 0.650  -2.345 -0.009 C4*  XAX 27 
+XAX "O4'"  O4*  O  0  1 N N N N N N 5.937  -10.358 16.655 1.681  -3.294 0.328  O4*  XAX 28 
+XAX HN2    HN2  H  0  1 N N N N N N 8.703  -2.312  17.366 7.261  2.459  0.103  HN2  XAX 29 
+XAX HN2A   HN2A H  0  0 N N N N N N 8.324  -1.999  19.027 7.057  3.274  -1.158 HN2A XAX 30 
+XAX HO2    HO2  H  0  1 N N N N N N 9.116  -13.300 22.776 -3.234 0.397  -2.362 HO2  XAX 31 
+XAX HN3    HN3  H  0  1 N N N N N N 8.275  -3.656  20.551 4.977  3.693  -1.973 HN3  XAX 32 
+XAX HN5    HN5  H  0  1 N N N N N N 8.839  -8.556  20.030 0.802  2.416  -0.688 HN5  XAX 33 
+XAX H6     H6   H  0  1 N N N N N N 11.246 -8.541  18.592 0.549  2.312  1.806  H6   XAX 34 
+XAX H7     H7   H  0  1 N N N N N N 10.248 -8.965  16.423 1.497  0.579  2.855  H7   XAX 35 
+XAX HN8    HN8  H  0  1 N N N N N N 10.386 -6.819  16.595 3.683  0.854  2.438  HN8  XAX 36 
+XAX HO1P   HO1P H  0  0 N N N N N N 6.068  -12.834 14.810 1.673  -4.124 -2.276 HO1P XAX 37 
+XAX "H3'"  H3*  H  0  1 N N N N N N 8.637  -10.902 16.154 0.194  -1.926 1.966  H3*  XAX 38 
+XAX HO3P   HO3P H  0  0 N N N N N N 4.419  -9.439  14.307 3.072  -6.231 0.027  HO3P XAX 39 
+XAX "H4'"  H4*  H  0  1 N N N N N N 6.828  -12.101 17.284 0.916  -1.827 -0.799 H4*  XAX 40 
+XAX "H4'A" H4*A H  0  0 N N N N N N 6.678  -10.800 18.522 -0.182 -2.819 -0.223 H4*A XAX 41 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+XAX O2P   P      DOUB N N 1  N N 
+XAX O3P   P      SING N N 2  N N 
+XAX P     O1P    SING N N 3  N N 
+XAX P     "O4'"  SING N N 4  N N 
+XAX "S2'" MO     SING N N 5  Y N 
+XAX O1    MO     DOUB N N 6  Y N 
+XAX "S1'" MO     SING N N 7  Y N 
+XAX MO    S3     DOUB N N 8  Y N 
+XAX MO    O2     SING N N 9  Y N 
+XAX N1    C10    SING N N 10 N N 
+XAX N1    C2     DOUB N N 11 N N 
+XAX N2    C2     SING N N 12 N N 
+XAX C2    N3     SING N N 13 N N 
+XAX N3    C4     SING N N 14 N N 
+XAX C9    C4     SING N N 15 N N 
+XAX C4    O4     DOUB N N 16 N N 
+XAX C6    N5     SING N N 17 N N 
+XAX C9    N5     SING N N 18 N N 
+XAX C7    C6     SING N N 19 N N 
+XAX C6    "C1'"  SING N N 20 N N 
+XAX N8    C7     SING N N 21 N N 
+XAX "O3'" C7     SING N N 22 N N 
+XAX N8    C10    SING N N 23 N N 
+XAX C10   C9     DOUB N N 24 N N 
+XAX "C2'" "C1'"  DOUB N N 25 N N 
+XAX "C1'" "S1'"  SING N N 26 N N 
+XAX "C3'" "C2'"  SING N N 27 N N 
+XAX "C2'" "S2'"  SING N N 28 N N 
+XAX "O3'" "C3'"  SING N N 29 N N 
+XAX "C3'" "C4'"  SING N N 30 N N 
+XAX "O4'" "C4'"  SING N N 31 N N 
+XAX N2    HN2    SING N N 32 N N 
+XAX N2    HN2A   SING N N 33 N N 
+XAX O2    HO2    SING N N 34 N N 
+XAX N3    HN3    SING N N 35 N N 
+XAX N5    HN5    SING N N 36 N N 
+XAX C6    H6     SING N N 37 N N 
+XAX C7    H7     SING N N 38 N N 
+XAX N8    HN8    SING N N 39 N N 
+XAX O1P   HO1P   SING N N 40 N N 
+XAX "C3'" "H3'"  SING N N 41 N N 
+XAX O3P   HO3P   SING N N 42 N N 
+XAX "C4'" "H4'"  SING N N 43 N N 
+XAX "C4'" "H4'A" SING N N 44 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+XAX SMILES           ACDLabs              12.01 'O=P(O)(O)OCC2OC3NC=4N=C(NC(=O)C=4NC3C=1S[Mo](=O)(=S)(O)SC=12)N'                                                                                                                                                
+XAX InChI            InChI                1.03  'InChI=1S/C10H14N5O6PS2.Mo.H2O.O.S/c11-10-14-7-4(8(16)15-10)12-3-6(24)5(23)2(21-9(3)13-7)1-20-22(17,18)19;;;;/h2-3,9,12,23-24H,1H2,(H2,17,18,19)(H4,11,13,14,15,16);;1H2;;/q;+3;;;/p-3/t2-,3+,9-;;;;/m1..../s1' 
+XAX InChIKey         InChI                1.03  OIQYCPXIZLGKQT-BKZHXLINSA-K                                                                                                                                                                                     
+XAX SMILES_CANONICAL CACTVS               3.370 'NC1=NC2=C(N[C@@H]3[C@H](N2)O[C@H](CO[P](O)(O)=O)C4=C3S[Mo](O)(=O)(=S)S4)C(=O)N1'                                                                                                                               
+XAX SMILES           CACTVS               3.370 'NC1=NC2=C(N[CH]3[CH](N2)O[CH](CO[P](O)(O)=O)C4=C3S[Mo](O)(=O)(=S)S4)C(=O)N1'                                                                                                                                   
+XAX SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.2 'C([C@@H]1C2=C([C@H]3[C@@H](O1)NC4=C(N3)C(=O)NC(=N4)N)S[Mo](=O)(=S)(S2)O)OP(=O)(O)O'                                                                                                                            
+XAX SMILES           'OpenEye OEToolkits' 1.7.2 'C(C1C2=C(C3C(O1)NC4=C(N3)C(=O)NC(=N4)N)S[Mo](=O)(=S)(S2)O)OP(=O)(O)O'                                                                                                                                          
+# 
+_pdbx_chem_comp_identifier.comp_id           XAX 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '{[(5aR,8R,9aR)-2-amino-4-oxo-6,7-di(sulfanyl-kappaS)-3,5,5a,8,9a,10-hexahydro-4H-pyrano[3,2-g]pteridin-8-yl]methyl dihydrogenato(2-) phosphate}(hydroxy)oxo(thioxo)molybdenum' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 XAX MO 5 square-pyramid   'square pyramidal' SQP MetalCoord 3AX9 
+1 XAX MO 5 'square pyramid' 'square pyramidal' SPY FindGeo    2W54 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   XAX 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   MO 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Mo,O,S,S,S,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   3AX9 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+XAX 'Create component'   2011-06-06 PDBJ RI ?                                                                                                                               
+XAX 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

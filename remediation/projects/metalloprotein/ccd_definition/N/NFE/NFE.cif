@@ -1,0 +1,161 @@
+data_NFE
+# 
+_chem_comp.id                                    NFE 
+_chem_comp.name                                  'NI-FE ACTIVE CENTER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C2 Fe Ni O3 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     1999-07-08 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        250.688 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1H2A 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+NFE NI NI NI ?  0 N N N N N N 58.309 47.116 84.389 -0.543 -2.977 1.411  NI NFE 1 
+NFE FE FE FE ?  0 N N N N N N 57.695 49.181 85.760 0.058  -0.542 0.897  FE NFE 2 
+NFE C1 C1 C  -1 1 N N N N N N 58.304 50.867 86.057 -0.606 0.895  1.733  C1 NFE 3 
+NFE C2 C2 C  -1 1 N N N N N N 55.956 49.890 86.224 1.188  0.509  -0.010 C2 NFE 4 
+NFE S3 S3 S  0  1 N N N N N N 57.977 49.006 87.846 -1.521 -0.295 -0.784 S3 NFE 5 
+NFE S4 S4 S  -2 1 N N N N N N 57.197 47.068 86.246 0.920  -2.404 -0.186 S4 NFE 6 
+NFE O1 O1 O  1  1 N N N N N N 58.610 51.791 86.789 -1.059 1.874  2.302  O1 NFE 7 
+NFE O2 O2 O  1  1 N N N N N N 55.032 50.125 87.003 1.958  1.225  -0.629 O2 NFE 8 
+NFE O3 O3 O  0  1 N N N N N N 58.281 48.546 89.353 -0.794 -0.217 -2.182 O3 NFE 9 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+NFE NI S4 SING N N 1 Y N 
+NFE FE C1 SING N N 2 Y N 
+NFE FE C2 SING N N 3 Y N 
+NFE FE S3 SING N N 4 Y N 
+NFE FE S4 SING N N 5 Y N 
+NFE C1 O1 TRIP N N 6 N N 
+NFE C2 O2 TRIP N N 7 N N 
+NFE S3 O3 DOUB N N 8 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+NFE SMILES           ACDLabs              14.52   '[O+]#C[Fe](C#[O+])(S[Ni])S=O'                  
+NFE InChI            InChI                1.06    InChI=1S/2CO.Fe.Ni.OS.S/c2*1-2;;;1-2;/q2*+1;;;; 
+NFE InChIKey         InChI                1.06    RBNXEFNWWKYZOB-UHFFFAOYSA-N                     
+NFE SMILES_CANONICAL CACTVS               3.385   '[Ni]S[Fe](C#[O+])C#[O+].O=S'                   
+NFE SMILES           CACTVS               3.385   '[Ni]S[Fe](C#[O+])C#[O+].O=S'                   
+NFE SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C(#[O+])[Fe](C#[O+])([S]=O)S[Ni]'              
+NFE SMILES           'OpenEye OEToolkits' 3.1.0.0 'C(#[O+])[Fe](C#[O+])([S]=O)S[Ni]'              
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+NFE 'SYSTEMATIC NAME' ACDLabs              14.52   'For multi-component charged structures, a total zero charge is required!'         
+NFE 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 'nickeliosulfanyl-bis(oxidaniumylidynemethyl)-(oxidanylidene-$l^{3}-sulfanyl)iron' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 NFE FE 6 octahedron       octahedral         OCT FindGeo    1H2A 
+1 NFE FE 6 octahedral       octahedral         OCT MetalCoord 1H2A 
+2 NFE FE 5 'square pyramid' 'square pyramidal' SPY FindGeo    1H2R 
+2 NFE FE 5 square-pyramid   'square pyramidal' SQP MetalCoord 1H2R 
+3 NFE NI 5 square-pyramid   'square pyramidal' SQP MetalCoord 1H2A 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1 1 NFE FE '@OCT{Fe,C,C,S,S,S,S}' MetalCoord 1H2A 
+2 2 NFE FE '@SQP{Fe,C,S,S,S,C}'   MetalCoord 1H2R 
+3 3 NFE NI '@SQP{Ni,S,S,S,S,S}'   MetalCoord 1H2A 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 NFE CYS None 'Metal coordination' 'Any position' FE SG ? ? 1H2R 'Amino-acid side chain' 
+2 NFE CYS None 'Metal coordination' 'Any position' NI SG ? ? 1H2R 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+NFE 'Create component'   1999-07-08 RCSB ?  ?                                                                                                                               
+NFE 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+NFE 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+NFE 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

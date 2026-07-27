@@ -1,0 +1,183 @@
+data_VHL
+# 
+_chem_comp.id                                    VHL 
+_chem_comp.name                                  'Tricarbonyl di(imidazole) rhenium(I)' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C9 H6 N4 O3 Re' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'di(imidazol-1-yl)-tris(oxidaniumylidynemethyl)rhenium(1+)' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-09-12 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        404.376 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     VHL 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8QCU 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+VHL C1  C1 C  -1 1 N N N N N N 1.364  23.098 36.484 0.685  2.188  2.016  C1  VHL 1  
+VHL C2  C2 C  -1 1 N N N N N N -1.228 23.592 36.534 3.145  2.462  1.036  C2  VHL 2  
+VHL C3  C3 C  -1 1 N N N N N N -0.164 22.289 34.449 2.578  0.456  2.734  C3  VHL 3  
+VHL C6  C4 C  0  1 Y N N N N N 3.057  23.865 33.783 -0.601 -0.924 1.689  C6  VHL 4  
+VHL C5  C5 C  0  1 Y N N N N N 3.736  24.513 32.853 -1.251 -1.991 1.203  C5  VHL 5  
+VHL C4  C6 C  0  1 Y N N N N N 1.810  25.471 33.090 0.371  -1.522 -0.145 C4  VHL 6  
+VHL C7  C7 C  0  1 Y N N N N N 0.163  27.077 35.591 1.534  1.117  -2.123 C7  VHL 7  
+VHL C9  C8 C  0  1 Y N N N N N 1.295  26.241 37.197 -0.114 2.175  -1.213 C9  VHL 8  
+VHL C8  C9 C  0  1 Y N N N N N 1.299  27.579 37.347 -0.277 2.217  -2.542 C8  VHL 9  
+VHL N1  N1 N  -1 1 Y N N N N N 1.814  24.466 33.944 0.430  -0.610 0.849  N1  VHL 10 
+VHL N2  N2 N  0  1 Y N N N N N 2.944  25.532 32.407 -0.650 -2.386 0.041  N2  VHL 11 
+VHL N3  N3 N  -1 1 Y N N N N N 0.563  25.928 36.070 1.029  1.482  -0.926 N3  VHL 12 
+VHL N4  N4 N  0  1 Y N N N N N 0.599  28.082 36.349 0.758  1.551  -3.139 N4  VHL 13 
+VHL O1  O1 O  1  1 N N N N N N 2.098  22.575 37.225 -0.067 2.924  2.633  O1  VHL 14 
+VHL O2  O2 O  1  1 N N N N N N -2.060 23.381 37.281 3.964  3.366  1.024  O2  VHL 15 
+VHL O3  O3 O  1  1 N N N N N N -0.383 21.295 33.960 3.037  0.085  3.801  O3  VHL 16 
+VHL RE  RE RE ?  0 N N N N N N 0.182  23.952 35.291 1.855  1.041  1.054  RE  VHL 17 
+VHL H61 H1 H  0  1 N N N N N N 3.412  23.005 34.331 -0.820 -0.463 2.481  H61 VHL 18 
+VHL H51 H2 H  0  1 N N N N N N 4.733  24.280 32.509 -2.000 -2.403 1.598  H51 VHL 19 
+VHL H41 H3 H  0  1 N N N N N N 0.986  26.158 32.963 0.965  -1.552 -0.873 H41 VHL 20 
+VHL H71 H4 H  0  1 N N N N N N -0.439 27.195 34.702 2.326  0.622  -2.236 H71 VHL 21 
+VHL H91 H5 H  0  1 N N N N N N 1.783  25.532 37.849 -0.692 2.561  -0.577 H91 VHL 22 
+VHL H81 H6 H  0  1 N N N N N N 1.784  28.135 38.136 -0.988 2.637  -2.995 H81 VHL 23 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+VHL RE N1  SING N N 1  Y N 
+VHL RE N3  SING N N 2  Y N 
+VHL C1 O1  TRIP N N 3  N N 
+VHL C2 O2  TRIP N N 4  N N 
+VHL C3 O3  TRIP N N 5  N N 
+VHL N1 C4  SING Y N 6  N N 
+VHL N1 C6  SING Y N 7  N N 
+VHL C4 N2  DOUB Y N 8  N N 
+VHL N2 C5  SING Y N 9  N N 
+VHL C5 C6  DOUB Y N 10 N N 
+VHL N3 C7  SING Y N 11 N N 
+VHL N3 C9  SING Y N 12 N N 
+VHL C7 N4  DOUB Y N 13 N N 
+VHL N4 C8  SING Y N 14 N N 
+VHL C8 C9  DOUB Y N 15 N N 
+VHL C6 H61 SING N N 16 N N 
+VHL C5 H51 SING N N 17 N N 
+VHL C4 H41 SING N N 18 N N 
+VHL C7 H71 SING N N 19 N N 
+VHL C9 H91 SING N N 20 N N 
+VHL C8 H81 SING N N 21 N N 
+VHL RE C1  SING N N 22 Y N 
+VHL RE C2  SING N N 23 Y N 
+VHL RE C3  SING N N 24 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+VHL InChI            InChI                1.06  InChI=1S/2C3H3N2.3CO.Re/c2*1-2-5-3-4-1;3*1-2;/h2*1-3H;;;;/q2*-1;;;;+3 
+VHL InChIKey         InChI                1.06  MWUHNOZKPZGOSW-UHFFFAOYSA-N                                           
+VHL SMILES_CANONICAL CACTVS               3.385 '[C-]#[O+].[C-]#[O+].[C-]#[O+].[Re+](n1ccnc1)n2ccnc2'                 
+VHL SMILES           CACTVS               3.385 '[C-]#[O+].[C-]#[O+].[C-]#[O+].[Re+](n1ccnc1)n2ccnc2'                 
+VHL SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'c1cn(cn1)[Re+]([C-]#[O+])([C-]#[O+])([C-]#[O+])n2ccnc2'              
+VHL SMILES           'OpenEye OEToolkits' 2.0.7 'c1cn(cn1)[Re+]([C-]#[O+])([C-]#[O+])([C-]#[O+])n2ccnc2'              
+# 
+_pdbx_chem_comp_identifier.comp_id           VHL 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'di(imidazol-1-yl)-tris(oxidaniumylidynemethyl)rhenium(1+)' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      VHL 
+_pdbx_chem_comp_synonyms.name         'di(imidazol-1-yl)-tris(oxidaniumylidynemethyl)rhenium(1+)' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 VHL RE 6 octahedron       octahedral         OCT FindGeo    8QCU 
+1 VHL RE 6 octahedral       octahedral         OCT MetalCoord 8QCU 
+2 VHL RE 5 'square pyramid' 'square pyramidal' SPY FindGeo    9GHX 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   VHL 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Re,C,C,N,N,C,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8QCU 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            VHL 
+_pdbx_chem_comp_pcm.modified_residue_id                ASP 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               RE 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   OD2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8QCU 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+VHL 'Create component'   2023-09-12 PDBE SUE ?                                                                                                                               
+VHL 'Modify charge'      2023-11-15 PDBE GE  ?                                                                                                                               
+VHL 'Modify name'        2023-11-15 PDBE GE  ?                                                                                                                               
+VHL 'Initial release'    2024-05-01 RCSB ?   ?                                                                                                                               
+VHL 'Other modification' 2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

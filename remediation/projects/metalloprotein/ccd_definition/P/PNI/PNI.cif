@@ -1,0 +1,310 @@
+data_PNI
+# 
+_chem_comp.id                                    PNI 
+_chem_comp.name                                  'TETRA[N-METHYL-PYRIDYL] PORPHYRIN-NICKEL' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C44 H36 N8 Ni' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2000-03-17 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        735.504 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1EM0 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+PNI NI   NI    NI ?  0 N N N N N N 2.586  0.696  74.587 0.007  0.033  -0.115 NI   PNI 1  
+PNI NA   'N A' N  -1 1 N N N N N N 1.260  2.050  74.941 1.680  1.081  -0.197 NA   PNI 2  
+PNI C1A  C1A   C  0  1 N N N N N N 1.313  3.047  75.867 1.748  2.444  -0.042 C1A  PNI 3  
+PNI C2A  C2A   C  0  1 N N N N N N 0.138  3.931  75.799 2.943  2.880  -0.574 C2A  PNI 4  
+PNI C3A  C3A   C  0  1 N N N N N N -0.606 3.411  74.750 3.659  1.816  -0.944 C3A  PNI 5  
+PNI C4A  C4A   C  0  1 N N N N N N 0.019  2.280  74.226 2.902  0.674  -0.706 C4A  PNI 6  
+PNI C5A  C5A   C  0  1 N N N N N N -0.431 1.439  73.327 3.244  -0.704 -0.930 C5A  PNI 7  
+PNI C6A  C6A   C  0  1 Y N N N N N -1.757 1.784  72.663 4.505  -1.180 -1.608 C6A  PNI 8  
+PNI C7A  C7A   C  0  1 Y N N N N N -2.908 2.090  73.435 5.756  -0.611 -1.364 C7A  PNI 9  
+PNI C8A  C8A   C  0  1 Y N N N N N -4.036 2.529  72.840 6.864  -1.057 -2.021 C8A  PNI 10 
+PNI NPA  NPA   N  1  1 Y N N N N N -4.096 2.726  71.506 6.778  -2.011 -2.960 NPA  PNI 11 
+PNI C9A  C9A   C  0  1 Y N N N N N -3.015 2.417  70.728 5.585  -2.545 -3.259 C9A  PNI 12 
+PNI C0A  C0A   C  0  1 Y N N N N N -1.826 1.969  71.248 4.451  -2.136 -2.623 C0A  PNI 13 
+PNI CMA  CMA   C  0  1 N N N N N N -5.352 3.103  70.900 7.999  -2.466 -3.680 CMA  PNI 14 
+PNI NB   'N B' N  0  1 N N N N N N 1.290  -0.289 73.556 1.067  -1.637 -0.092 NB   PNI 15 
+PNI C1B  C1B   C  0  1 N N N N N N 0.128  0.166  73.012 2.412  -1.728 -0.372 C1B  PNI 16 
+PNI C2B  C2B   C  0  1 N N N N N N -0.531 -0.876 72.309 2.882  -2.914 0.173  C2B  PNI 17 
+PNI C3B  C3B   C  0  1 N N N N N N 0.172  -2.010 72.573 1.847  -3.593 0.670  C3B  PNI 18 
+PNI C4B  C4B   C  0  1 N N N N N N 1.338  -1.630 73.278 0.700  -2.831 0.504  C4B  PNI 19 
+PNI C5B  C5B   C  0  1 N N N N N N 2.435  -2.455 73.511 -0.646 -3.160 0.877  C5B  PNI 20 
+PNI C6B  C6B   C  0  1 Y N N N N N 2.225  -3.899 73.353 -1.000 -4.410 1.644  C6B  PNI 21 
+PNI C7B  C7B   C  0  1 Y N N N N N 1.381  -4.624 74.105 -1.926 -4.378 2.687  C7B  PNI 22 
+PNI C8B  C8B   C  0  1 Y N N N N N 1.179  -6.005 74.058 -2.272 -5.518 3.348  C8B  PNI 23 
+PNI NPB  NPB   N  1  1 Y N N N N N 2.041  -6.606 73.062 -1.806 -6.713 2.956  NPB  PNI 24 
+PNI C9B  C9B   C  0  1 Y N N N N N 2.864  -6.059 72.388 -0.962 -6.792 1.917  C9B  PNI 25 
+PNI C0B  C0B   C  0  1 Y N N N N N 3.053  -4.603 72.424 -0.585 -5.676 1.230  C0B  PNI 26 
+PNI CMB  CMB   C  0  1 N N N N N N 2.009  -8.087 73.137 -2.213 -7.946 3.684  CMB  PNI 27 
+PNI NC   'N C' N  -1 1 Y N N N N N 3.952  -0.700 74.291 -1.662 -1.014 0.078  NC   PNI 28 
+PNI C1C  C1C   C  0  1 Y N N N N N 3.600  -1.986 73.880 -1.725 -2.348 0.407  C1C  PNI 29 
+PNI C2C  C2C   C  0  1 Y N N N N N 4.934  -2.721 73.908 -2.958 -2.832 0.002  C2C  PNI 30 
+PNI C3C  C3C   C  0  1 Y N N N N N 5.961  -1.899 74.183 -3.686 -1.810 -0.452 C3C  PNI 31 
+PNI C4C  C4C   C  0  1 Y N N N N N 5.261  -0.549 74.530 -2.911 -0.661 -0.399 C4C  PNI 32 
+PNI C5C  C5C   C  0  1 N N N N N N 5.929  0.386  75.115 -3.276 0.674  -0.776 C5C  PNI 33 
+PNI C6C  C6C   C  0  1 Y N N N N N 7.424  0.357  75.147 -4.602 1.006  -1.413 C6C  PNI 34 
+PNI C7C  C7C   C  0  1 Y N N N N N 8.221  0.516  74.140 -4.685 1.891  -2.488 C7C  PNI 35 
+PNI C8C  C8C   C  0  1 Y N N N N N 9.526  0.515  74.219 -5.892 2.220  -3.029 C8C  PNI 36 
+PNI NPC  NPC   N  1  1 Y N N N N N 10.185 0.366  75.446 -7.036 1.767  -2.494 NPC  PNI 37 
+PNI C9C  C9C   C  0  1 Y N N N N N 9.561  0.132  76.473 -6.999 0.971  -1.416 C9C  PNI 38 
+PNI C0C  C0C   C  0  1 Y N N N N N 7.958  0.042  76.410 -5.814 0.613  -0.845 C0C  PNI 39 
+PNI CMC  CMC   C  0  1 N N N N N N 11.681 0.383  75.477 -8.345 2.158  -3.086 CMC  PNI 40 
+PNI ND   'N D' N  0  1 N N N N N N 3.869  1.666  75.648 -1.057 1.704  -0.235 ND   PNI 41 
+PNI C1D  C1D   C  0  1 N N N N N N 5.289  1.393  75.798 -2.417 1.765  -0.431 C1D  PNI 42 
+PNI C2D  C2D   C  0  1 N N N N N N 5.821  2.337  76.756 -2.851 3.019  -0.035 C2D  PNI 43 
+PNI C3D  C3D   C  0  1 N N N N N N 4.814  3.046  77.220 -1.787 3.757  0.284  C3D  PNI 44 
+PNI C4D  C4D   C  0  1 N N N N N N 3.613  2.688  76.492 -0.653 2.965  0.170  C4D  PNI 45 
+PNI C5D  C5D   C  0  1 N N N N N N 2.423  3.356  76.672 0.717  3.329  0.380  C5D  PNI 46 
+PNI C6D  C6D   C  0  1 Y N N N N N 2.392  4.534  77.594 1.112  4.511  1.229  C6D  PNI 47 
+PNI C7D  C7D   C  0  1 Y N N N N N 3.316  5.595  77.400 2.072  4.398  2.237  C7D  PNI 48 
+PNI C8D  C8D   C  0  1 Y N N N N N 3.252  6.639  78.194 2.445  5.486  2.969  C8D  PNI 49 
+PNI C9D  C9D   C  0  1 Y N N N N N 1.380  5.815  79.299 1.098  6.866  1.681  C9D  PNI 50 
+PNI C0D  C0D   C  0  1 Y N N N N N 1.380  4.682  78.463 0.690  5.806  0.928  C0D  PNI 51 
+PNI CMD  CMD   C  0  1 N N N N N N 2.298  7.940  80.062 2.414  7.882  3.486  CMD  PNI 52 
+PNI NPD  NPD   N  1  1 Y N N N N N 2.283  6.728  79.174 1.974  6.708  2.683  NPD  PNI 53 
+PNI H2A  H2A   H  0  1 N N N N N N -0.091 4.784  76.420 3.222  3.780  -0.620 H2A  PNI 54 
+PNI H3A  H3A   H  0  1 N N N N N N -1.537 3.824  74.390 4.527  1.843  -1.304 H3A  PNI 55 
+PNI H7A  H7A   H  0  1 N N N N N N -2.880 1.970  74.508 5.852  0.041  -0.693 H7A  PNI 56 
+PNI H8A  H8A   H  0  1 N N N N N N -4.909 2.727  73.444 7.708  -0.684 -1.817 H8A  PNI 57 
+PNI H9A  H9A   H  0  1 N N N N N N -3.100 2.530  69.657 5.533  -3.214 -3.924 H9A  PNI 58 
+PNI H0A  H0A   H  0  1 N N N N N N -0.977 1.765  70.613 3.628  -2.537 -2.846 H0A  PNI 59 
+PNI HMA1 1HMA  H  0  0 N N N N N N -5.216 3.220  69.815 7.914  -3.408 -3.911 HMA1 PNI 60 
+PNI HMA2 2HMA  H  0  0 N N N N N N -6.101 2.321  71.093 8.782  -2.348 -3.114 HMA2 PNI 61 
+PNI HMA3 3HMA  H  0  0 N N N N N N -5.696 4.055  71.331 8.108  -1.945 -4.492 HMA3 PNI 62 
+PNI H2B  H2B   H  0  1 N N N N N N -1.412 -0.787 71.690 3.777  -3.210 0.153  H2B  PNI 63 
+PNI H3B  H3B   H  0  1 N N N N N N -0.108 -3.015 72.295 1.893  -4.445 1.065  H3B  PNI 64 
+PNI H7B  H7B   H  0  1 N N N N N N 0.792  -4.078 74.827 -2.255 -3.550 2.994  H7B  PNI 65 
+PNI H8B  H8B   H  0  1 N N N N N N 0.479  -6.547 74.677 -2.864 -5.472 4.083  H8B  PNI 66 
+PNI H9B  H9B   H  0  1 N N N N N N 3.486  -6.653 71.734 -0.636 -7.637 1.648  H9B  PNI 67 
+PNI H0B  H0B   H  0  1 N N N N N N 3.769  -4.098 71.792 0.013  -5.761 0.508  H0B  PNI 68 
+PNI HMB1 1HMB  H  0  0 N N N N N N 2.674  -8.508 72.368 -2.187 -8.711 3.084  HMB1 PNI 69 
+PNI HMB2 2HMB  H  0  0 N N N N N N 2.348  -8.411 74.132 -3.118 -7.844 4.028  HMB2 PNI 70 
+PNI HMB3 3HMB  H  0  0 N N N N N N 0.981  -8.441 72.967 -1.604 -8.099 4.425  HMB3 PNI 71 
+PNI H2C  H2C   H  0  1 N N N N N N 5.042  -3.780 73.728 -3.249 -3.725 0.080  H2C  PNI 72 
+PNI H3C  H3C   H  0  1 N N N N N N 7.018  -2.120 74.167 -4.575 -1.865 -0.754 H3C  PNI 73 
+PNI H7C  H7C   H  0  1 N N N N N N 7.777  0.660  73.166 -3.896 2.205  -2.896 H7C  PNI 74 
+PNI H8C  H8C   H  0  1 N N N N N N 10.109 0.632  73.318 -5.926 2.782  -3.787 H8C  PNI 75 
+PNI H9C  H9C   H  0  1 N N N N N N 10.081 -0.012 77.409 -7.810 0.659  -1.044 H9C  PNI 76 
+PNI H0C  H0C   H  0  1 N N N N N N 7.348  -0.234 77.257 -5.818 0.043  -0.096 H0C  PNI 77 
+PNI HMC1 1HMC  H  0  0 N N N N N N 12.028 0.254  76.513 -8.987 1.435  -2.974 HMC1 PNI 78 
+PNI HMC2 2HMC  H  0  0 N N N N N N 12.070 -0.437 74.855 -8.239 2.344  -4.035 HMC2 PNI 79 
+PNI HMC3 3HMC  H  0  0 N N N N N N 12.045 1.344  75.085 -8.677 2.953  -2.638 HMC3 PNI 80 
+PNI H2D  H2D   H  0  1 N N N N N N 6.858  2.441  77.040 -3.746 3.315  -0.039 H2D  PNI 81 
+PNI H3D  H3D   H  0  1 N N N N N N 4.873  3.776  78.014 -1.810 4.658  0.553  H3D  PNI 82 
+PNI H7D  H7D   H  0  1 N N N N N N 4.056  5.544  76.615 2.406  3.549  2.473  H7D  PNI 83 
+PNI H8D  H8D   H  0  1 N N N N N N 3.968  7.440  78.079 3.061  5.382  3.678  H8D  PNI 84 
+PNI H9D  H9D   H  0  1 N N N N N N 0.615  5.921  80.054 0.769  7.731  1.486  H9D  PNI 85 
+PNI H0D  H0D   H  0  1 N N N N N N 0.587  3.951  78.520 0.072  5.947  0.233  H0D  PNI 86 
+PNI HMD1 1HMD  H  0  0 N N N N N N 1.475  7.873  80.789 2.365  8.691  2.948  HMD1 PNI 87 
+PNI HMD2 2HMD  H  0  0 N N N N N N 3.257  7.990  80.598 3.331  7.754  3.783  HMD2 PNI 88 
+PNI HMD3 3HMD  H  0  0 N N N N N N 2.173  8.845  79.449 1.836  7.977  4.261  HMD3 PNI 89 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+PNI NI  NA   SING N N 1   Y N 
+PNI NI  NB   SING N N 2   Y N 
+PNI NI  NC   SING N N 3   Y N 
+PNI NI  ND   SING N N 4   Y N 
+PNI NA  C1A  SING N N 5   N N 
+PNI NA  C4A  SING N N 6   N N 
+PNI C1A C2A  SING N N 7   N N 
+PNI C1A C5D  DOUB N N 8   N N 
+PNI C2A C3A  DOUB N N 9   N N 
+PNI C2A H2A  SING N N 10  N N 
+PNI C3A C4A  SING N N 11  N N 
+PNI C3A H3A  SING N N 12  N N 
+PNI C4A C5A  DOUB N N 13  N N 
+PNI C5A C6A  SING N N 14  N N 
+PNI C5A C1B  SING N N 15  N N 
+PNI C6A C7A  DOUB Y N 16  N N 
+PNI C6A C0A  SING Y N 17  N N 
+PNI C7A C8A  SING Y N 18  N N 
+PNI C7A H7A  SING N N 19  N N 
+PNI C8A NPA  DOUB Y N 20  N N 
+PNI C8A H8A  SING N N 21  N N 
+PNI NPA C9A  SING Y N 22  N N 
+PNI NPA CMA  SING N N 23  N N 
+PNI C9A C0A  DOUB Y N 24  N N 
+PNI C9A H9A  SING N N 25  N N 
+PNI C0A H0A  SING N N 26  N N 
+PNI CMA HMA1 SING N N 27  N N 
+PNI CMA HMA2 SING N N 28  N N 
+PNI CMA HMA3 SING N N 29  N N 
+PNI NB  C1B  DOUB N N 30  N N 
+PNI NB  C4B  SING N N 31  N N 
+PNI C1B C2B  SING N N 32  N N 
+PNI C2B C3B  DOUB N N 33  N N 
+PNI C2B H2B  SING N N 34  N N 
+PNI C3B C4B  SING N N 35  N N 
+PNI C3B H3B  SING N N 36  N N 
+PNI C4B C5B  DOUB N N 37  N N 
+PNI C5B C6B  SING N N 38  N N 
+PNI C5B C1C  SING N N 39  N N 
+PNI C6B C7B  DOUB Y N 40  N N 
+PNI C6B C0B  SING Y N 41  N N 
+PNI C7B C8B  SING Y N 42  N N 
+PNI C7B H7B  SING N N 43  N N 
+PNI C8B NPB  DOUB Y N 44  N N 
+PNI C8B H8B  SING N N 45  N N 
+PNI NPB C9B  SING Y N 46  N N 
+PNI NPB CMB  SING N N 47  N N 
+PNI C9B C0B  DOUB Y N 48  N N 
+PNI C9B H9B  SING N N 49  N N 
+PNI C0B H0B  SING N N 50  N N 
+PNI CMB HMB1 SING N N 51  N N 
+PNI CMB HMB2 SING N N 52  N N 
+PNI CMB HMB3 SING N N 53  N N 
+PNI NC  C1C  SING Y N 54  N N 
+PNI NC  C4C  SING Y N 55  N N 
+PNI C1C C2C  DOUB Y N 56  N N 
+PNI C2C C3C  SING Y N 57  N N 
+PNI C2C H2C  SING N N 58  N N 
+PNI C3C C4C  DOUB Y N 59  N N 
+PNI C3C H3C  SING N N 60  N N 
+PNI C4C C5C  SING N N 61  N N 
+PNI C5C C6C  SING N N 62  N N 
+PNI C5C C1D  DOUB N N 63  N N 
+PNI C6C C7C  DOUB Y N 64  N N 
+PNI C6C C0C  SING Y N 65  N N 
+PNI C7C C8C  SING Y N 66  N N 
+PNI C7C H7C  SING N N 67  N N 
+PNI C8C NPC  DOUB Y N 68  N N 
+PNI C8C H8C  SING N N 69  N N 
+PNI NPC C9C  SING Y N 70  N N 
+PNI NPC CMC  SING N N 71  N N 
+PNI C9C C0C  DOUB Y N 72  N N 
+PNI C9C H9C  SING N N 73  N N 
+PNI C0C H0C  SING N N 74  N N 
+PNI CMC HMC1 SING N N 75  N N 
+PNI CMC HMC2 SING N N 76  N N 
+PNI CMC HMC3 SING N N 77  N N 
+PNI ND  C1D  SING N N 78  N N 
+PNI ND  C4D  DOUB N N 79  N N 
+PNI C1D C2D  SING N N 80  N N 
+PNI C2D C3D  DOUB N N 81  N N 
+PNI C2D H2D  SING N N 82  N N 
+PNI C3D C4D  SING N N 83  N N 
+PNI C3D H3D  SING N N 84  N N 
+PNI C4D C5D  SING N N 85  N N 
+PNI C5D C6D  SING N N 86  N N 
+PNI C6D C7D  DOUB Y N 87  N N 
+PNI C6D C0D  SING Y N 88  N N 
+PNI C7D C8D  SING Y N 89  N N 
+PNI C7D H7D  SING N N 90  N N 
+PNI C8D NPD  DOUB Y N 91  N N 
+PNI C8D H8D  SING N N 92  N N 
+PNI C9D C0D  DOUB Y N 93  N N 
+PNI C9D NPD  SING Y N 94  N N 
+PNI C9D H9D  SING N N 95  N N 
+PNI C0D H0D  SING N N 96  N N 
+PNI CMD NPD  SING N N 97  N N 
+PNI CMD HMD1 SING N N 98  N N 
+PNI CMD HMD2 SING N N 99  N N 
+PNI CMD HMD3 SING N N 100 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+PNI SMILES           ACDLabs              10.04   'c76/C(c%11n4c(/C(c1n5c(cc1)/C(=C2/C=CN(C=C2)C)c3ccc/9n3[Ni]45n6c(cc7)C\9=C8/C=CN(C=C8)C)=C%10/C=CN(C=C%10)C)cc%11)=C%12\C=CN(C=C%12)C'                                                                                                                                               
+PNI InChI            InChI                1.06    'InChI=1S/C44H36N8.Ni/c1-49-21-13-29(14-22-49)41-33-5-7-35(45-33)42(30-15-23-50(2)24-16-30)37-9-11-39(47-37)44(32-19-27-52(4)28-20-32)40-12-10-38(48-40)43(36-8-6-34(41)46-36)31-17-25-51(3)26-18-31;/h5-28H,1-4H3;/q-2;+2/b41-33-,41-34-,42-35-,42-37-,43-36-,43-38-,44-39-,44-40-;' 
+PNI InChIKey         InChI                1.06    ZXSAVUJMCQWYKB-DAJBKUBHSA-N                                                                                                                                                                                                                                                           
+PNI SMILES_CANONICAL CACTVS               3.385   'C[n]1ccc(cc1)C2=C3C=CC4=C(c5cc[n](C)cc5)C6=NC(=C(c7cc[n](C)cc7)c8ccc(n8[Ni]N34)C(=C9C=CC2=N9)c%10cc[n](C)cc%10)C=C6'                                                                                                                                                                 
+PNI SMILES           CACTVS               3.385   'C[n]1ccc(cc1)C2=C3C=CC4=C(c5cc[n](C)cc5)C6=NC(=C(c7cc[n](C)cc7)c8ccc(n8[Ni]N34)C(=C9C=CC2=N9)c%10cc[n](C)cc%10)C=C6'                                                                                                                                                                 
+PNI SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C[N]1=CC=C(C=C1)C2=C3C=CC4=[N]3[Ni]56n7c2ccc7C(=C8[N]5=C(C=C8)C(=C9N6C(=C4C1=CC=[N](C=C1)C)C=C9)C1=CC=[N](C=C1)C)C1=CC=[N](C=C1)C'                                                                                                                                                   
+PNI SMILES           'OpenEye OEToolkits' 3.1.0.0 'C[N]1=CC=C(C=C1)C2=C3C=CC4=[N]3[Ni]56n7c2ccc7C(=C8[N]5=C(C=C8)C(=C9N6C(=C4C1=CC=[N](C=C1)C)C=C9)C1=CC=[N](C=C1)C)C1=CC=[N](C=C1)C'                                                                                                                                                   
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+PNI 'SYSTEMATIC NAME' ACDLabs              10.04   '[5,10,15,20-tetrakis(1-methylpyridin-4(1H)-ylidene)-5,10,15,20,22,24-hexahydroporphyrinato(4-)-kappa~4~N~21~,N~22~,N~23~,N~24~]nickel'                                                                                      
+PNI 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 '7,12,17,24-tetrakis(1-methylpyridin-4-yl)-2$l^{4},22,23$l^{4},25-tetraza-1$l^{4}-nickelaoctacyclo[11.9.1.1^{1,8}.1^{3,21}.0^{2,6}.0^{16,23}.0^{18,22}.0^{11,25}]pentacosa-2(6),3(24),4,7,9,11,13(23),14,16,18,20-undecaene' 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 PNI NI 4 'square plane' 'square planar' SPL FindGeo    1EM0 
+1 PNI NI 4 square-planar  'square planar' SPL MetalCoord 1EM0 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   PNI 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   NI 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SPL{Ni,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   1EM0 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+PNI 'Create component'   2000-03-17 RCSB ?  ?                                                                                                                               
+PNI 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+PNI 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+PNI 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

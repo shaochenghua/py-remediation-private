@@ -1,0 +1,113 @@
+data_GWW
+# 
+_chem_comp.id                                    GWW 
+_chem_comp.name                                  'pentakis(oxidanyl)molybdenum' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'H5 Mo O5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2018-10-24 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        180.977 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     GWW 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6H74 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+GWW O1  O1  O  -1 1 N N N N N N 57.196 32.898 20.168 -0.571 -0.627 1.715  O1  GWW 1  
+GWW O3  O2  O  -1 1 N N N N N N 54.479 31.137 18.466 0.125  1.623  0.366  O3  GWW 2  
+GWW O4  O3  O  -1 1 N N N N N N 53.651 32.596 20.063 0.437  -0.124 -1.686 O4  GWW 3  
+GWW O5  O4  O  -1 1 N N N N N N 55.110 33.811 18.823 -1.778 -0.120 -0.474 O5  GWW 4  
+GWW O6  O5  O  -1 1 N N N N N N 55.338 30.885 21.073 1.637  -0.627 0.479  O6  GWW 5  
+GWW MO1 MO1 MO ?  0 N N N N N N 55.581 32.212 19.732 -0.036 -0.004 0.077  MO1 GWW 6  
+GWW H1  H1  H  0  1 N N N N N N 57.124 33.388 20.979 -1.158 -1.256 1.614  H1  GWW 7  
+GWW H2  H2  H  0  1 N N N N N N 54.532 30.218 18.701 -0.634 1.945  0.633  H2  GWW 8  
+GWW H3  H3  H  0  1 N N N N N N 53.570 33.227 20.768 -0.024 0.446  -2.148 H3  GWW 9  
+GWW H4  H4  H  0  1 N N N N N N 55.529 34.551 19.246 -2.288 0.288  0.095  H4  GWW 10 
+GWW H5  H5  H  0  1 N N N N N N 55.793 31.147 21.865 1.578  -1.431 0.793  H5  GWW 11 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+GWW O3  MO1 SING N N 1  Y N 
+GWW O5  MO1 SING N N 2  Y N 
+GWW MO1 O4  SING N N 3  Y N 
+GWW MO1 O1  SING N N 4  Y N 
+GWW MO1 O6  SING N N 5  Y N 
+GWW O1  H1  SING N N 6  N N 
+GWW O3  H2  SING N N 7  N N 
+GWW O4  H3  SING N N 8  N N 
+GWW O5  H4  SING N N 9  N N 
+GWW O6  H5  SING N N 10 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+GWW InChI            InChI                1.03  InChI=1S/Mo.5H2O/h;5*1H2/q+5;;;;;/p-5 
+GWW InChIKey         InChI                1.03  YKIBNQKYGDOJJG-UHFFFAOYSA-I           
+GWW SMILES_CANONICAL CACTVS               3.385 'O[Mo](O)(O)(O)O'                     
+GWW SMILES           CACTVS               3.385 'O[Mo](O)(O)(O)O'                     
+GWW SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'O[Mo](O)(O)(O)O'                     
+GWW SMILES           'OpenEye OEToolkits' 2.0.7 'O[Mo](O)(O)(O)O'                     
+# 
+_pdbx_chem_comp_identifier.comp_id           GWW 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'pentakis(oxidanyl)molybdenum' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+GWW 'Create component'   2018-10-24 RCSB DA ?                                                                                                                               
+GWW 'Initial release'    2018-11-14 RCSB ?  ?                                                                                                                               
+GWW 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

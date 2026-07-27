@@ -1,0 +1,210 @@
+data_HRU
+# 
+_chem_comp.id                                    HRU 
+_chem_comp.name                                  "chlorido(ethane-1,2-diamine-kappa~2~N,N')[(1,2,3,4,5,6-eta)-1-methyl-4-(propan-2-yl)benzene]ruthenium" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C12 H22 Cl N2 Ru' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2013-06-03 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        330.839 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        4KGC 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+HRU C10A C10A C  0  0 N N N N N N 18.537 -28.089 68.842 -2.721 -0.303 1.262  C10A HRU 1  
+HRU C8A  C8A  C  0  1 N N N N N N 20.024 -28.440 68.889 -2.140 0.633  0.188  C8A  HRU 2  
+HRU C9A  C9A  C  0  1 N N N N N N 20.554 -27.985 70.250 -2.699 2.057  0.329  C9A  HRU 3  
+HRU C5A  C5A  C  0  1 N N N N N N 20.852 -27.922 67.706 -0.607 0.642  0.095  C5A  HRU 4  
+HRU RU1  RU1  RU ?  0 N N N N N N 21.487 -28.890 65.803 0.861  -0.977 0.409  RU1  HRU 5  
+HRU C3A  C3A  C  0  1 N N N N N N 21.000 -26.768 65.505 1.412  0.371  -1.212 C3A  HRU 6  
+HRU C4A  C4A  C  0  1 N N N N N N 20.257 -27.264 66.593 0.030  0.353  -1.109 C4A  HRU 7  
+HRU C6A  C6A  C  0  1 N N N N N N 22.269 -28.054 67.642 0.200  0.973  1.184  C6A  HRU 8  
+HRU C7A  C7A  C  0  1 N N N N N N 23.027 -27.568 66.562 1.580  0.993  1.074  C7A  HRU 9  
+HRU N1B  N1B  N  0  1 N N N N N N 23.112 -29.488 64.533 -0.370 -2.593 -0.171 N1B  HRU 10 
+HRU C2A  C2A  C  0  1 N N N N N N 22.407 -26.914 65.470 2.207  0.681  -0.121 C2A  HRU 11 
+HRU C1A  C1A  C  0  1 N N N N N N 23.193 -26.390 64.299 3.716  0.706  -0.237 C1A  HRU 12 
+HRU N4B  N4B  N  0  1 N N N N N N 22.074 -30.709 66.760 2.383  -2.416 0.118  N4B  HRU 13 
+HRU C3B  C3B  C  0  1 N N N N N N 23.394 -31.178 66.257 1.777  -3.746 0.011  C3B  HRU 14 
+HRU C2B  C2B  C  0  1 N N N N N N 23.476 -30.907 64.780 0.460  -3.669 -0.719 C2B  HRU 15 
+HRU H1   H1   H  0  1 N N N N N N 18.116 -28.401 67.875 -2.490 0.028  2.147  H1   HRU 16 
+HRU H2   H2   H  0  1 N N N N N N 18.011 -28.610 69.656 -2.354 -1.194 1.148  H2   HRU 17 
+HRU H3   H3   H  0  1 N N N N N N 18.413 -27.003 68.962 -3.690 -0.342 1.175  H3   HRU 18 
+HRU H4   H4   H  0  1 N N N N N N 20.094 -29.538 68.870 -2.464 0.289  -0.686 H4   HRU 19 
+HRU H5   H5   H  0  1 N N N N N N 21.626 -28.221 70.324 -2.315 2.624  -0.362 H5   HRU 20 
+HRU H6   H6   H  0  1 N N N N N N 20.409 -26.900 70.356 -2.468 2.417  1.203  H6   HRU 21 
+HRU H7   H7   H  0  1 N N N N N N 20.008 -28.507 71.049 -3.667 2.043  0.229  H7   HRU 22 
+HRU H13  H13  H  0  1 N N N N N N 23.492 -25.350 64.494 4.083  1.357  0.385  H13  HRU 23 
+HRU H14  H14  H  0  1 N N N N N N 24.091 -27.009 64.154 3.972  0.950  -1.143 H14  HRU 24 
+HRU H15  H15  H  0  1 N N N N N N 22.571 -26.429 63.393 4.072  -0.174 -0.028 H15  HRU 25 
+HRU H17  H17  H  0  1 N N N N N N 24.200 -30.639 66.777 1.631  -4.116 0.910  H17  HRU 26 
+HRU H18  H18  H  0  1 N N N N N N 23.497 -32.258 66.441 2.385  -4.346 -0.476 H18  HRU 27 
+HRU H19  H19  H  0  1 N N N N N N 22.778 -31.567 64.244 0.625  -3.504 -1.674 H19  HRU 28 
+HRU H20  H20  H  0  1 N N N N N N 24.501 -31.093 64.426 -0.012 -4.527 -0.631 H20  HRU 29 
+HRU H10  H10  H  0  1 N N N N N N 22.137 -30.554 67.746 2.985  -2.404 0.761  H10  HRU 30 
+HRU H11  H11  H  0  1 N N N N N N 21.386 -31.411 66.576 2.804  -2.221 -0.632 H11  HRU 31 
+HRU H9   H9   H  0  1 N N N N N N 22.838 -29.381 63.577 -0.989 -2.356 -0.752 H9   HRU 32 
+HRU H8   H8   H  0  1 N N N N N N 23.905 -28.908 64.720 -0.790 -2.879 0.550  H8   HRU 33 
+HRU H12  H12  H  0  1 N N N N N N 20.482 -26.690 64.538 1.820  0.159  -2.036 H12  HRU 34 
+HRU H16  H16  H  0  1 N N N N N N 19.212 -27.534 66.381 -0.486 0.129  -1.867 H16  HRU 35 
+HRU H22  H22  H  0  1 N N N N N N 23.996 -28.052 66.370 2.105  1.209  1.828  H22  HRU 36 
+HRU H21  H21  H  0  1 N N N N N N 22.704 -28.888 68.212 -0.199 1.185  2.013  H21  HRU 37 
+HRU CL1  CL1  CL -1 0 N Y N N N N ?      ?       ?      0.694  -1.905 2.616  CL1  HRU 38 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+HRU C10A C8A SING N N 1  N N 
+HRU C8A  C9A SING N N 2  N N 
+HRU C8A  C5A SING N N 3  N N 
+HRU C5A  RU1 SING N N 4  Y Y 
+HRU C5A  C4A DOUB N N 5  N N 
+HRU C5A  C6A SING N N 6  N N 
+HRU RU1  C3A SING N N 7  Y Y 
+HRU RU1  C4A SING N N 8  Y Y 
+HRU RU1  C6A SING N N 9  Y Y 
+HRU RU1  C7A SING N N 10 Y Y 
+HRU RU1  N1B SING N N 11 Y N 
+HRU RU1  C2A SING N N 12 Y Y 
+HRU RU1  N4B SING N N 13 Y N 
+HRU C3A  C4A SING N N 14 N N 
+HRU C3A  C2A DOUB N N 15 N N 
+HRU C6A  C7A DOUB N N 16 N N 
+HRU C7A  C2A SING N N 17 N N 
+HRU N1B  C2B SING N N 18 N N 
+HRU C2A  C1A SING N N 19 N N 
+HRU N4B  C3B SING N N 20 N N 
+HRU C3B  C2B SING N N 21 N N 
+HRU C10A H1  SING N N 22 N N 
+HRU C10A H2  SING N N 23 N N 
+HRU C10A H3  SING N N 24 N N 
+HRU C8A  H4  SING N N 25 N N 
+HRU C9A  H5  SING N N 26 N N 
+HRU C9A  H6  SING N N 27 N N 
+HRU C9A  H7  SING N N 28 N N 
+HRU C1A  H13 SING N N 29 N N 
+HRU C1A  H14 SING N N 30 N N 
+HRU C1A  H15 SING N N 31 N N 
+HRU C3B  H17 SING N N 32 N N 
+HRU C3B  H18 SING N N 33 N N 
+HRU C2B  H19 SING N N 34 N N 
+HRU C2B  H20 SING N N 35 N N 
+HRU N4B  H10 SING N N 36 N N 
+HRU N4B  H11 SING N N 37 N N 
+HRU N1B  H9  SING N N 38 N N 
+HRU N1B  H8  SING N N 39 N N 
+HRU C3A  H12 SING N N 40 N N 
+HRU C4A  H16 SING N N 41 N N 
+HRU C7A  H22 SING N N 42 N N 
+HRU C6A  H21 SING N N 43 N N 
+HRU CL1  RU1 SING N N 44 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+HRU SMILES           ACDLabs              14.52   'CC(C)C12=[CH]3[CH]4=C5(C)[CH]6=[CH]1[Ru]143652(Cl)[NH2]CC[NH2]1'                                   
+HRU InChI            InChI                1.06    'InChI=1S/C10H14.C2H8N2.ClH.Ru/c1-8(2)10-6-4-9(3)5-7-10;3-1-2-4;;/h4-8H,1-3H3;1-4H2;1H;/q;;;+1/p-1' 
+HRU InChIKey         InChI                1.06    WIPIOIHPNLTMOI-UHFFFAOYSA-M                                                                         
+HRU SMILES_CANONICAL CACTVS               3.385   'CC(C)C1=CC=C(C)C=C1.NCCN.Cl[Ru]'                                                                   
+HRU SMILES           CACTVS               3.385   'CC(C)C1=CC=C(C)C=C1.NCCN.Cl[Ru]'                                                                   
+HRU SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CC(C)C12=[CH]3[Ru]14567([CH]2=[CH]4C5(=[CH]63)C)([NH2]CC[NH2]7)Cl'                                 
+HRU SMILES           'OpenEye OEToolkits' 3.1.0.0 'CC(C)C12=[CH]3[Ru]14567([CH]2=[CH]4C5(=[CH]63)C)([NH2]CC[NH2]7)Cl'                                 
+# 
+_pdbx_chem_comp_identifier.comp_id           HRU 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        "chlorido(ethane-1,2-diamine-kappa~2~N,N')[(1,2,3,4,5,6-eta)-1-methyl-4-(propan-2-yl)benzene]ruthenium" 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   HRU 
+_pdbx_chem_comp_atom_coordination.atom_id                   RU1 
+_pdbx_chem_comp_atom_coordination.number                    8 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       sandwich_6_2 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'sandwich 6 2' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SAM 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   4KGC 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   HRU 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   RU1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SAM{Ru,N,N,C,C,C,C,C,C}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   4KGC 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            HRU 
+_pdbx_chem_comp_pcm.modified_residue_id                GLU 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               RU1 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   OE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       4KGC 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+HRU 'Create component'   2013-06-03 PDBJ JS ?                                                                                                                               
+HRU 'Initial release'    2014-03-26 RCSB ?  ?                                                                                                                               
+HRU 'Other modification' 2026-07-08 RCSB AB 
+;metallic remediation: Alison's correction on chemical representation
+;
+HRU 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

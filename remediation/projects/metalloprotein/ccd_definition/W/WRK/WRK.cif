@@ -1,0 +1,321 @@
+data_WRK
+# 
+_chem_comp.id                                    WRK 
+_chem_comp.name                                  '[2,18-bis(2-carboxyethyl)-7,12-diethenyl-3,8,13,17-tetramethyl-21-(2-oxo-3-phenylpropyl)porphyrin-21-iumato(2-)-kappa~3~N~22~,N~23~,N~24~]iron(2+)' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C43 H41 Fe N4 O5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2022-10-27 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        749.654 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     WRK 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8ESS 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+WRK CHA C1  C  0  1 N N N N N N 37.923 2.186  11.160 -0.248 -2.241 1.454  CHA WRK 1  
+WRK CHB C2  C  0  1 N N N N N N 37.069 5.284  7.577  -2.906 0.284  -1.732 CHB WRK 2  
+WRK CHC C3  C  0  1 N N N N N N 32.733 6.324  9.368  -0.254 4.198  -0.854 CHC WRK 3  
+WRK CHD C4  C  0  1 N N N N N N 33.612 3.282  13.075 2.545  1.661  2.227  CHD WRK 4  
+WRK C1A C5  C  0  1 N N N N N N 38.149 3.020  10.062 -1.151 -1.929 0.409  C1A WRK 5  
+WRK C2A C6  C  0  1 N N N N N N 39.320 3.020  9.217  -1.955 -2.832 -0.254 C2A WRK 6  
+WRK C3A C7  C  0  1 N N N N N N 39.079 3.919  8.175  -2.712 -2.125 -1.142 C3A WRK 7  
+WRK C4A C8  C  0  1 N N N N N N 37.777 4.439  8.374  -2.369 -0.797 -1.027 C4A WRK 8  
+WRK CMA C9  C  0  1 N N N N N N 40.019 4.279  7.063  -3.715 -2.724 -2.097 CMA WRK 9  
+WRK CAA C10 C  0  1 N N N N N N 40.545 2.168  9.424  -1.985 -4.323 -0.026 CAA WRK 10 
+WRK CBA C11 C  0  1 N N N N N N 40.620 0.992  8.433  -2.975 -4.753 1.054  CBA WRK 11 
+WRK CGA C12 C  0  1 N N N N N N 39.405 0.102  8.450  -2.876 -6.209 1.427  CGA WRK 12 
+WRK O1A O1  O  0  1 N N N N N N 39.215 -0.497 9.584  -3.497 -7.054 0.616  O1A WRK 13 
+WRK O2A O2  O  0  1 N N N N N N 38.665 -0.040 7.492  -2.269 -6.594 2.409  O2A WRK 14 
+WRK C1B C13 C  0  1 N N N N N N 35.809 5.825  7.676  -2.452 1.604  -1.827 C1B WRK 15 
+WRK C2B C14 C  0  1 N N N N N N 35.213 6.800  6.774  -2.965 2.616  -2.635 C2B WRK 16 
+WRK C3B C15 C  0  1 N N N N N N 33.996 7.090  7.323  -2.199 3.783  -2.412 C3B WRK 17 
+WRK C4B C16 C  0  1 N N N N N N 33.862 6.306  8.517  -1.256 3.412  -1.452 C4B WRK 18 
+WRK CMB C17 C  0  1 N N N N N N 35.832 7.302  5.501  -4.107 2.504  -3.610 CMB WRK 19 
+WRK CAB C18 C  0  1 N N N N N N 32.974 8.010  6.828  -2.453 5.082  -3.104 CAB WRK 20 
+WRK CBB C19 C  0  1 N N N N N N 33.194 9.186  6.259  -1.810 6.226  -3.164 CBB WRK 21 
+WRK C1C C20 C  0  1 Y N N N N N 32.609 5.630  10.566 0.811  3.857  -0.010 C1C WRK 22 
+WRK C2C C21 C  0  1 Y N N N N N 31.488 5.770  11.482 1.963  4.611  0.210  C2C WRK 23 
+WRK C3C C22 C  0  1 Y N N N N N 31.767 4.904  12.528 2.798  3.907  1.103  C3C WRK 24 
+WRK C4C C23 C  0  1 Y N N N N N 33.006 4.258  12.235 2.123  2.713  1.354  C4C WRK 25 
+WRK CMC C24 C  0  1 N N N N N N 30.311 6.677  11.278 2.285  5.964  -0.369 CMC WRK 26 
+WRK CAC C25 C  0  1 N N N N N N 31.006 4.646  13.761 4.124  4.419  1.571  CAC WRK 27 
+WRK CBC C26 C  0  1 N N N N N N 29.890 5.198  14.175 5.020  4.015  2.445  CBC WRK 28 
+WRK C1D C27 C  0  1 N N N N N N 34.792 2.693  12.876 1.815  0.510  2.374  C1D WRK 29 
+WRK C2D C28 C  0  1 N N N N N N 35.217 1.348  13.333 1.151  0.210  3.621  C2D WRK 30 
+WRK C3D C29 C  0  1 N N N N N N 36.448 1.062  12.773 0.359  -0.878 3.406  C3D WRK 31 
+WRK C4D C30 C  0  1 N N N N N N 36.880 2.201  11.991 0.536  -1.270 2.022  C4D WRK 32 
+WRK CMD C31 C  0  1 N N N N N N 34.378 0.422  14.162 1.367  0.956  4.912  CMD WRK 33 
+WRK CAD C32 C  0  1 N N N N N N 37.190 -0.243 12.883 -0.481 -1.618 4.416  CAD WRK 34 
+WRK CBD C33 C  0  1 N N N N N N 36.807 -1.252 11.806 0.251  -2.771 5.100  CBD WRK 35 
+WRK CGD C34 C  0  1 N N N N N N 35.664 -2.140 12.202 -0.658 -3.730 5.824  CGD WRK 36 
+WRK O1D O3  O  0  1 N N N N N N 35.802 -3.129 12.890 -1.054 -3.348 7.029  O1D WRK 37 
+WRK O2D O4  O  0  1 N N N N N N 34.507 -1.742 11.747 -1.010 -4.791 5.341  O2D WRK 38 
+WRK NA  N1  N  -1 1 N N R N N N 37.226 3.895  9.545  -1.432 -0.635 -0.049 NA  WRK 39 
+WRK NB  N2  N  0  1 N N N N N N 34.957 5.553  8.725  -1.424 2.082  -1.082 NB  WRK 40 
+WRK NC  N3  N  -1 1 Y N N N N N 33.516 4.707  11.057 0.889  2.671  0.654  NC  WRK 41 
+WRK ND  N4  N  1  1 N N N N N N 35.910 3.147  12.210 1.292  -0.298 1.368  ND  WRK 42 
+WRK FE  FE1 FE ?  0 N N N N N N 35.148 3.979  9.998  -0.645 1.280  0.303  FE  WRK 43 
+WRK O1  O5  O  0  1 N N N N N N 37.267 3.806  14.517 3.389  -2.049 0.341  O1  WRK 44 
+WRK C40 C35 C  0  1 N N N N N N 36.330 4.522  12.418 1.767  -0.344 -0.023 C40 WRK 45 
+WRK C41 C36 C  0  1 N N N N N N 36.972 4.730  13.792 2.508  -1.632 -0.380 C41 WRK 46 
+WRK C43 C37 C  0  1 N N N N N N 37.202 6.164  14.219 2.139  -2.400 -1.647 C43 WRK 47 
+WRK C44 C38 C  0  1 Y N N N N N 35.931 6.948  14.001 1.903  -1.571 -2.899 C44 WRK 48 
+WRK C45 C39 C  0  1 Y N N N N N 35.790 7.775  12.896 2.960  -0.951 -3.549 C45 WRK 49 
+WRK C46 C40 C  0  1 Y N N N N N 34.584 8.394  12.628 2.745  -0.187 -4.686 C46 WRK 50 
+WRK C47 C41 C  0  1 Y N N N N N 33.507 8.209  13.465 1.474  -0.028 -5.183 C47 WRK 51 
+WRK C48 C42 C  0  1 Y N N N N N 33.637 7.414  14.575 0.414  -0.629 -4.549 C48 WRK 52 
+WRK C49 C43 C  0  1 Y N N N N N 34.842 6.787  14.846 0.624  -1.393 -3.412 C49 WRK 53 
+WRK H1  H1  H  0  1 N N N N N N 38.681 1.443  11.359 -0.148 -3.123 1.786  H1  WRK 54 
+WRK H2  H2  H  0  1 N N N N N N 37.603 5.591  6.690  -3.726 0.107  -2.167 H2  WRK 55 
+WRK H3  H3  H  0  1 N N N N N N 31.894 6.930  9.060  -0.378 5.125  -0.981 H3  WRK 56 
+WRK H4  H4  H  0  1 N N N N N N 33.064 2.990  13.959 3.353  1.716  2.716  H4  WRK 57 
+WRK H5  H5  H  0  1 N N N N N N 40.955 3.712  7.175  -3.360 -3.541 -2.482 H5  WRK 58 
+WRK H6  H6  H  0  1 N N N N N N 39.555 4.033  6.097  -3.907 -2.103 -2.816 H6  WRK 59 
+WRK H7  H7  H  0  1 N N N N N N 40.237 5.357  7.102  -4.537 -2.925 -1.620 H7  WRK 60 
+WRK H8  H8  H  0  1 N N N N N N 40.526 1.766  10.448 -2.208 -4.786 -0.862 H8  WRK 61 
+WRK H9  H9  H  0  1 N N N N N N 41.438 2.797  9.293  -1.089 -4.634 0.228  H9  WRK 62 
+WRK H10 H10 H  0  1 N N N N N N 41.500 0.382  8.685  -2.815 -4.216 1.864  H10 WRK 63 
+WRK H11 H11 H  0  1 N N N N N N 40.736 1.401  7.418  -3.891 -4.559 0.746  H11 WRK 64 
+WRK H12 H12 H  0  1 N N N N N N 38.435 -1.037 9.531  -3.916 -6.709 -0.076 H12 WRK 65 
+WRK H13 H13 H  0  1 N N N N N N 36.828 6.853  5.375  -4.251 1.577  -3.854 H13 WRK 66 
+WRK H14 H14 H  0  1 N N N N N N 35.194 7.024  4.649  -3.903 3.006  -4.416 H14 WRK 67 
+WRK H15 H15 H  0  1 N N N N N N 35.926 8.397  5.546  -4.915 2.859  -3.207 H15 WRK 68 
+WRK H16 H16 H  0  1 N N N N N N 31.944 7.703  6.936  -3.254 5.125  -3.601 H16 WRK 69 
+WRK H17 H17 H  0  1 N N N N N N 32.362 9.790  5.928  -2.180 6.944  -3.649 H17 WRK 70 
+WRK H18 H18 H  0  1 N N N N N N 34.205 9.541  6.127  -0.972 6.325  -2.747 H18 WRK 71 
+WRK H19 H19 H  0  1 N N N N N N 29.523 6.138  10.732 2.657  6.538  0.320  H19 WRK 72 
+WRK H20 H20 H  0  1 N N N N N N 29.924 7.001  12.255 1.485  6.383  -0.720 H20 WRK 73 
+WRK H21 H21 H  0  1 N N N N N N 30.623 7.557  10.697 2.933  5.864  -1.085 H21 WRK 74 
+WRK H22 H22 H  0  1 N N N N N N 31.425 3.897  14.417 4.422  5.209  1.148  H22 WRK 75 
+WRK H23 H23 H  0  1 N N N N N N 29.454 4.894  15.115 5.815  4.509  2.560  H23 WRK 76 
+WRK H24 H24 H  0  1 N N N N N N 29.408 5.956  13.576 4.867  3.248  2.968  H24 WRK 77 
+WRK H25 H25 H  0  1 N N N N N N 33.453 0.935  14.464 2.299  1.217  4.992  H25 WRK 78 
+WRK H26 H26 H  0  1 N N N N N N 34.126 -0.471 13.572 1.137  0.392  5.667  H26 WRK 79 
+WRK H27 H27 H  0  1 N N N N N N 34.940 0.122  15.059 0.809  1.750  4.925  H27 WRK 80 
+WRK H28 H28 H  0  1 N N N N N N 36.974 -0.685 13.867 -0.792 -0.992 5.105  H28 WRK 81 
+WRK H29 H29 H  0  1 N N N N N N 38.268 -0.039 12.802 -1.288 -1.970 3.980  H29 WRK 82 
+WRK H30 H30 H  0  1 N N N N N N 37.682 -1.884 11.593 0.753  -3.277 4.419  H30 WRK 83 
+WRK H31 H31 H  0  1 N N N N N N 36.522 -0.701 10.897 0.905  -2.403 5.738  H31 WRK 84 
+WRK H32 H32 H  0  1 N N N N N N 34.956 -3.539 13.029 -0.764 -2.570 7.318  H32 WRK 85 
+WRK H33 H33 H  0  1 N N N N N N 37.061 4.790  11.641 2.367  0.404  -0.190 H33 WRK 86 
+WRK H34 H34 H  0  1 N N N N N N 35.450 5.177  12.335 1.008  -0.238 -0.621 H34 WRK 87 
+WRK H35 H35 H  0  1 N N N N N N 37.476 6.193  15.284 1.334  -2.927 -1.457 H35 WRK 88 
+WRK H36 H36 H  0  1 N N N N N N 38.014 6.602  13.620 2.855  -3.043 -1.831 H36 WRK 89 
+WRK H37 H37 H  0  1 N N N N N N 36.631 7.937  12.239 3.837  -1.055 -3.215 H37 WRK 90 
+WRK H38 H38 H  0  1 N N N N N N 34.486 9.026  11.758 3.476  0.224  -5.120 H38 WRK 91 
+WRK H39 H39 H  0  1 N N N N N N 32.563 8.688  13.249 1.329  0.492  -5.958 H39 WRK 92 
+WRK H40 H40 H  0  1 N N N N N N 32.797 7.276  15.240 -0.461 -0.522 -4.889 H40 WRK 93 
+WRK H41 H41 H  0  1 N N N N N N 34.935 6.166  15.725 -0.111 -1.803 -2.983 H41 WRK 94 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+WRK CMB C2B SING N N 1   N N 
+WRK CBB CAB DOUB N N 2   N N 
+WRK C2B C3B DOUB N N 3   N N 
+WRK C2B C1B SING N N 4   N N 
+WRK CAB C3B SING N N 5   N N 
+WRK CMA C3A SING N N 6   N N 
+WRK C3B C4B SING N N 7   N N 
+WRK O2A CGA DOUB N N 8   N N 
+WRK CHB C1B SING N N 9   N N 
+WRK CHB C4A DOUB N N 10  N N 
+WRK C1B NB  DOUB N N 11  N N 
+WRK C3A C4A SING N N 12  N N 
+WRK C3A C2A DOUB N N 13  N N 
+WRK C4A NA  SING N N 14  N N 
+WRK CBA CGA SING N N 15  N N 
+WRK CBA CAA SING N N 16  N N 
+WRK CGA O1A SING N N 17  N N 
+WRK C4B NB  SING N N 18  N N 
+WRK C4B CHC DOUB N N 19  N N 
+WRK NB  FE  SING N N 20  Y N 
+WRK C2A CAA SING N N 21  N N 
+WRK C2A C1A SING N N 22  N N 
+WRK CHC C1C SING N N 23  N N 
+WRK NA  FE  SING N N 24  Y N 
+WRK NA  C1A SING N N 25  N N 
+WRK FE  NC  SING N N 26  Y N 
+WRK C1A CHA DOUB N Z 27  N N 
+WRK C1C NC  SING Y N 28  N N 
+WRK C1C C2C DOUB Y N 29  N N 
+WRK NC  C4C SING Y N 30  N N 
+WRK CHA C4D SING N N 31  N N 
+WRK CMC C2C SING N N 32  N N 
+WRK C2C C3C SING Y N 33  N N 
+WRK O2D CGD DOUB N N 34  N N 
+WRK CBD CGD SING N N 35  N N 
+WRK CBD CAD SING N N 36  N N 
+WRK C4D ND  DOUB N N 37  N N 
+WRK C4D C3D SING N N 38  N N 
+WRK CGD O1D SING N N 39  N N 
+WRK ND  C40 SING N N 40  N N 
+WRK ND  C1D SING N N 41  N N 
+WRK C4C C3C DOUB Y N 42  N N 
+WRK C4C CHD SING N N 43  N N 
+WRK C40 C41 SING N N 44  N N 
+WRK C3C CAC SING N N 45  N N 
+WRK C46 C45 DOUB Y N 46  N N 
+WRK C46 C47 SING Y N 47  N N 
+WRK C3D CAD SING N N 48  N N 
+WRK C3D C2D DOUB N N 49  N N 
+WRK C1D CHD DOUB N Z 50  N N 
+WRK C1D C2D SING N N 51  N N 
+WRK C45 C44 SING Y N 52  N N 
+WRK C2D CMD SING N N 53  N N 
+WRK C47 C48 DOUB Y N 54  N N 
+WRK CAC CBC DOUB N N 55  N N 
+WRK C41 C43 SING N N 56  N N 
+WRK C41 O1  DOUB N N 57  N N 
+WRK C44 C43 SING N N 58  N N 
+WRK C44 C49 DOUB Y N 59  N N 
+WRK C48 C49 SING Y N 60  N N 
+WRK CHA H1  SING N N 61  N N 
+WRK CHB H2  SING N N 62  N N 
+WRK CHC H3  SING N N 63  N N 
+WRK CHD H4  SING N N 64  N N 
+WRK CMA H5  SING N N 65  N N 
+WRK CMA H6  SING N N 66  N N 
+WRK CMA H7  SING N N 67  N N 
+WRK CAA H8  SING N N 68  N N 
+WRK CAA H9  SING N N 69  N N 
+WRK CBA H10 SING N N 70  N N 
+WRK CBA H11 SING N N 71  N N 
+WRK O1A H12 SING N N 72  N N 
+WRK CMB H13 SING N N 73  N N 
+WRK CMB H14 SING N N 74  N N 
+WRK CMB H15 SING N N 75  N N 
+WRK CAB H16 SING N N 76  N N 
+WRK CBB H17 SING N N 77  N N 
+WRK CBB H18 SING N N 78  N N 
+WRK CMC H19 SING N N 79  N N 
+WRK CMC H20 SING N N 80  N N 
+WRK CMC H21 SING N N 81  N N 
+WRK CAC H22 SING N N 82  N N 
+WRK CBC H23 SING N N 83  N N 
+WRK CBC H24 SING N N 84  N N 
+WRK CMD H25 SING N N 85  N N 
+WRK CMD H26 SING N N 86  N N 
+WRK CMD H27 SING N N 87  N N 
+WRK CAD H28 SING N N 88  N N 
+WRK CAD H29 SING N N 89  N N 
+WRK CBD H30 SING N N 90  N N 
+WRK CBD H31 SING N N 91  N N 
+WRK O1D H32 SING N N 92  N N 
+WRK C40 H33 SING N N 93  N N 
+WRK C40 H34 SING N N 94  N N 
+WRK C43 H35 SING N N 95  N N 
+WRK C43 H36 SING N N 96  N N 
+WRK C45 H37 SING N N 97  N N 
+WRK C46 H38 SING N N 98  N N 
+WRK C47 H39 SING N N 99  N N 
+WRK C48 H40 SING N N 100 N N 
+WRK C49 H41 SING N N 101 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+WRK SMILES           ACDLabs              12.01 'O=C(O)CCC1=C(C)C2=Cc3c(C=C)c(C)c4C=C5C(C=C)=C(C)C=6C=C7C(C)=C(CCC(=O)O)C(=CC1=[N+]2CC(=O)Cc1ccccc1)N7[Fe](n43)N5=6'                                                                                                                                                                                                            
+WRK InChI            InChI                1.06  'InChI=1S/C43H42N4O5.Fe/c1-7-30-24(3)34-19-35-26(5)32(14-16-42(49)50)39(46-35)22-41-33(15-17-43(51)52)27(6)40(47(41)23-29(48)18-28-12-10-9-11-13-28)21-38-31(8-2)25(4)36(45-38)20-37(30)44-34;/h7-13,19-22H,1-2,14-18,23H2,3-6H3,(H3,44,45,46,49,50,51,52);/q;+2/p-1/b34-19-,35-19-,36-20-,37-20-,38-21-,39-22-,40-21-,41-22-;' 
+WRK InChIKey         InChI                1.06  ISLBRLBQTVPQLF-SCENSBSMSA-M                                                                                                                                                                                                                                                                                                     
+WRK SMILES_CANONICAL CACTVS               3.385 'CC1=C(CCC(O)=O)\C2=C\C3=[N+](CC(=O)Cc4ccccc4)C(=C\c5n6[Fe][N@@]2C1=CC7=NC(=Cc6c(C)c5C=C)C(=C7C)C=C)/C(=C3CCC(O)=O)C'                                                                                                                                                                                                           
+WRK SMILES           CACTVS               3.385 'CC1=C(CCC(O)=O)C2=CC3=[N+](CC(=O)Cc4ccccc4)C(=Cc5n6[Fe][N]2C1=CC7=NC(=Cc6c(C)c5C=C)C(=C7C)C=C)C(=C3CCC(O)=O)C'                                                                                                                                                                                                                 
+WRK SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'Cc1c2n3c(c1C=C)/C=C\4/C(=C(C(=[N+]4CC(=O)Cc5ccccc5)/C=C\6/C(=C(C7=CC8=[N]([Fe]3N76)C(=C2)C(=C8C)C=C)C)CCC(=O)O)CCC(=O)O)C'                                                                                                                                                                                                     
+WRK SMILES           'OpenEye OEToolkits' 2.0.7 'Cc1c2n3c(c1C=C)C=C4C(=C(C(=[N+]4CC(=O)Cc5ccccc5)C=C6C(=C(C7=CC8=[N]([Fe]3N76)C(=C2)C(=C8C)C=C)C)CCC(=O)O)CCC(=O)O)C'                                                                                                                                                                                                           
+# 
+_pdbx_chem_comp_identifier.comp_id           WRK 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   12.01 
+_pdbx_chem_comp_identifier.identifier        '[2,18-bis(2-carboxyethyl)-7,12-diethenyl-3,8,13,17-tetramethyl-21-(2-oxo-3-phenylpropyl)porphyrin-21-iumato(2-)-kappa~3~N~22~,N~23~,N~24~]iron(1+)' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   WRK 
+_pdbx_chem_comp_atom_coordination.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       square-pyramid 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SQP 
+_pdbx_chem_comp_atom_coordination.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   8ESS 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   WRK 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@SQP{Fe,N,N,N,N,N}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   8ESS 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            WRK 
+_pdbx_chem_comp_pcm.modified_residue_id                HIS 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               FE 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   NE2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8ESS 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+WRK 'Create component'     2022-10-27 RCSB YHL ?                                                                                                                               
+WRK 'Modify formal charge' 2022-11-16 RCSB YHL ?                                                                                                                               
+WRK 'Initial release'      2023-12-06 RCSB ?   ?                                                                                                                               
+WRK 'Other modification'   2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

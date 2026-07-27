@@ -1,0 +1,117 @@
+data_NFR
+# 
+_chem_comp.id                                    NFR 
+_chem_comp.name                                  'NI-FE REDUCED ACTIVE CENTER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C3 H2 Fe N Ni O2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2004-12-17 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        198.592 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     NFR 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1WUL 
+_chem_comp.pdbx_subcomponent_list                'NI 3IW' 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+NFR NI NI NI ?  0 N N N N N N 55.969 47.076 84.860 -2.068 0.488  0.359  NI NI  1  
+NFR FE FE FE ?  0 N N N N N N 55.734 49.113 86.407 1.124  -0.450 0.291  FE 3IW 2  
+NFR C3 C3 C  -1 1 N N N N N N 56.046 50.862 86.674 0.423  -0.373 1.931  C3 3IW 3  
+NFR C2 C2 C  -1 1 N N N N N N 53.808 49.411 86.817 -0.241 -1.267 -0.513 C2 3IW 4  
+NFR O3 O3 O  0  1 N N N N N N 56.232 51.922 86.956 1.047  -1.427 2.192  O3 3IW 5  
+NFR N2 N2 N  0  1 N N N N N N 52.768 49.769 87.093 -1.161 -1.881 -1.096 N2 3IW 6  
+NFR O1 O1 O  0  1 N N N N N N 56.352 48.152 89.335 2.255  1.341  0.044  O1 3IW 7  
+NFR C1 C1 C  -1 1 N N N N N N 56.155 48.555 88.309 1.049  1.249  -0.275 C1 3IW 8  
+NFR H3 H3 H  0  1 N N N N N N 56.111 51.071 85.616 -0.046 0.417  1.753  H3 3IW 9  
+NFR H1 H1 H  0  1 N N N N N N 56.524 49.536 88.569 0.147  1.196  -0.516 H1 3IW 10 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+NFR NI FE SING N N 1 Y N 
+NFR FE C3 SING N N 2 Y N 
+NFR FE C2 SING N N 3 Y N 
+NFR FE C1 SING N N 4 Y N 
+NFR C3 O3 DOUB N N 5 N N 
+NFR C3 H3 SING N N 6 N N 
+NFR C2 N2 TRIP N N 7 N N 
+NFR O1 C1 DOUB N N 8 N N 
+NFR C1 H1 SING N N 9 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+NFR SMILES           ACDLabs              14.52   'N#C[Fe]([Ni])(C=O)C=O'                  
+NFR InChI            InChI                1.06    InChI=1S/CN.2CHO.Fe.Ni/c3*1-2;;/h;2*1H;; 
+NFR InChIKey         InChI                1.06    WWDMWDTTWHCODG-UHFFFAOYSA-N              
+NFR SMILES_CANONICAL CACTVS               3.385   '[Ni].O=C[Fe](C=O)C#N'                   
+NFR SMILES           CACTVS               3.385   '[Ni].O=C[Fe](C=O)C#N'                   
+NFR SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'C(=O)[Fe](C=O)(C#N)[Ni]'                
+NFR SMILES           'OpenEye OEToolkits' 3.1.0.0 'C(=O)[Fe](C=O)(C#N)[Ni]'                
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+NFR 'SYSTEMATIC NAME' ACDLabs              14.52   '(cyanido-1kappaC)diformylironnickel(Fe-Ni)' 
+NFR 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 3.1.0.0 cyano-dimethanoyl-nickelio-iron              
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+NFR 'Create component'         2004-12-17 RCSB ?  ?                                                                                                                               
+NFR 'Modify descriptor'        2011-06-04 RCSB ?  ?                                                                                                                               
+NFR 'Modify subcomponent list' 2026-05-19 RCSB CS 'Metal remediation. Split NI ion from iron complex.'                                                                            
+NFR 'Other modification'       2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,252 @@
+data_CGO
+# 
+_chem_comp.id                                    CGO 
+_chem_comp.name                                  
+;sodium 3,3'-(1E,1'E)-biphenyl-4,4'-diylbis(diazene-2,1-diyl)bis(4-aminonaphthalene-1-sulfonate)
+;
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C32 H22 N6 Na2 O6 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'congo red' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2011-04-21 
+_chem_comp.pdbx_modified_date                    2026-07-12 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        696.663 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     CGO 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        2LBU 
+_chem_comp.pdbx_subcomponent_list                '59P NA NA' 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_pcm                              ? 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+CGO "O1'"  OAA  O  -1 1 N N N N N N -12.786 -0.040  -18.371 8.775   -3.554 0.473  "O1'"  59P 1  
+CGO C12    CAB  C  0  1 Y N N N N N 8.527   -8.684  -16.171 -12.204 -0.702 0.170  C12    59P 2  
+CGO "O2'"  OAC  O  0  1 N N N N N N -11.404 1.905   -18.876 10.771  -2.892 -0.692 "O2'"  59P 3  
+CGO "S1'"  SAD  S  0  1 N N N N N N -11.380 0.433   -18.595 9.875   -2.606 0.413  "S1'"  59P 4  
+CGO "O3'"  OAE  O  0  1 N N N N N N -10.825 -0.269  -19.798 10.572  -2.506 1.682  "O3'"  59P 5  
+CGO "C12'" CAF  C  0  0 Y N N N N N -12.471 1.607   -14.538 12.180  1.301  -0.022 "C12'" 59P 6  
+CGO "C11'" CAG  C  0  0 Y N N N N N -12.034 1.205   -15.795 11.440  0.161  0.099  "C11'" 59P 7  
+CGO "C10'" CAH  C  0  0 Y N N N N N -10.835 0.514   -15.928 10.022  0.183  -0.027 "C10'" 59P 8  
+CGO "C9'"  CAI  C  0  1 Y N N N N N -10.405 0.100   -17.183 9.189   -0.984 0.091  "C9'"  59P 9  
+CGO "C8'"  CAJ  C  0  1 Y N N N N N -9.204  -0.589  -17.307 7.809   -0.890 -0.042 "C8'"  59P 10 
+CGO "C13'" CAK  C  0  0 Y N N N N N -11.701 1.324   -13.414 11.557  2.526  -0.275 "C13'" 59P 11 
+CGO "C14'" CAL  C  0  0 Y N N N N N -10.503 0.633   -13.549 10.202  2.596  -0.404 "C14'" 59P 12 
+CGO "C15'" CAM  C  0  0 Y N N N N N -10.070 0.226   -14.805 9.388   1.440  -0.286 "C15'" 59P 13 
+CGO "C16'" CAN  C  0  0 Y N N N N N -8.871  -0.466  -14.929 7.935   1.503  -0.422 "C16'" 59P 14 
+CGO "C7'"  CAO  C  0  1 Y N N N N N -8.428  -0.866  -16.187 7.176   0.325  -0.300 "C7'"  59P 15 
+CGO "N2'"  NAP  N  0  1 N N N N N N -7.223  -1.401  -16.381 5.762   0.476  -0.439 "N2'"  59P 16 
+CGO "N1'"  NAQ  N  0  1 N N N N N N -6.418  -1.554  -15.466 5.024   -0.532 -0.283 "N1'"  59P 17 
+CGO "C4'"  CAR  C  0  1 Y N N N N N -5.232  -2.107  -15.710 3.580   -0.464 -0.345 "C4'"  59P 18 
+CGO "C5'"  CAS  C  0  1 Y N N N N N -4.916  -2.533  -16.994 2.841   0.676  -0.637 "C5'"  59P 19 
+CGO "C6'"  CAT  C  0  1 Y N N N N N -3.686  -3.127  -17.246 1.457   0.623  -0.649 "C6'"  59P 20 
+CGO O1     OAU  O  -1 1 N N N N N N 6.667   -9.724  -19.375 -8.702  4.107  0.120  O1     59P 21 
+CGO "N3'"  NAV  N  0  1 N N N N N N -8.256  -0.859  -13.816 7.215   2.625  -0.666 "N3'"  59P 22 
+CGO "C3'"  CAW  C  0  1 Y N N N N N -4.319  -2.272  -14.678 2.911   -1.645 -0.063 "C3'"  59P 23 
+CGO "C2'"  CAX  C  0  1 Y N N N N N -3.086  -2.867  -14.926 1.528   -1.687 -0.082 "C2'"  59P 24 
+CGO "C1'"  CAY  C  0  1 Y N N N N N -2.772  -3.295  -16.213 0.750   -0.565 -0.405 "C1'"  59P 25 
+CGO C1     CAZ  C  0  1 Y N N N N N -1.549  -3.911  -16.464 -0.754  -0.612 -0.398 C1     59P 26 
+CGO C2     CBA  C  0  1 Y N N N N N -0.595  -4.012  -15.455 -1.466  -1.806 -0.589 C2     59P 27 
+CGO C3     CBB  C  0  1 Y N N N N N 0.616   -4.643  -15.708 -2.850  -1.855 -0.562 C3     59P 28 
+CGO S1     SBC  S  0  1 N N N N N N 5.750   -8.547  -19.542 -9.820  3.180  0.152  S1     59P 29 
+CGO N3     NBD  N  0  1 N N N N N N 4.696   -6.130  -14.313 -7.280  -2.223 -0.122 N3     59P 30 
+CGO O2     OBE  O  0  1 N N N N N N 6.381   -7.561  -20.478 -10.560 3.266  1.398  O2     59P 31 
+CGO O3     OBF  O  0  1 N N N N N N 4.457   -9.034  -20.125 -10.675 3.330  -1.012 O3     59P 32 
+CGO C6     CBG  C  0  1 Y N N N N N -1.288  -4.436  -17.724 -1.528  0.523  -0.109 C6     59P 33 
+CGO C5     CBH  C  0  1 Y N N N N N -0.076  -5.068  -17.977 -2.910  0.486  -0.076 C5     59P 34 
+CGO C4     CBI  C  0  1 Y N N N N N 0.878   -5.170  -16.968 -3.586  -0.707 -0.307 C4     59P 35 
+CGO N1     NBJ  N  0  1 N N N N N N 2.026   -5.799  -17.203 -5.034  -0.849 -0.283 N1     59P 36 
+CGO N2     NBK  N  0  1 N N N N N N 2.858   -5.914  -16.304 -5.748  0.174  -0.137 N2     59P 37 
+CGO C7     CBL  C  0  1 Y N N N N N 4.008   -6.546  -16.528 -7.170  0.132  -0.061 C7     59P 38 
+CGO C16    CBM  C  0  1 Y N N N N N 4.943   -6.664  -15.506 -7.954  -1.048 -0.059 C16    59P 39 
+CGO C15    CBN  C  0  1 Y N N N N N 6.133   -7.347  -15.726 -9.409  -0.935 0.020  C15    59P 40 
+CGO C14    CBO  C  0  1 Y N N N N N 7.070   -7.449  -14.706 -10.249 -2.078 0.032  C14    59P 41 
+CGO C13    CBP  C  0  1 Y N N N N N 8.269   -8.116  -14.928 -11.605 -1.962 0.105  C13    59P 42 
+CGO C8     CBQ  C  0  1 Y N N N N N 4.265   -7.110  -17.773 -7.781  1.379  -0.000 C8     59P 43 
+CGO C9     CBR  C  0  1 Y N N N N N 5.453   -7.798  -17.990 -9.161  1.517  0.074  C9     59P 44 
+CGO C10    CBS  C  0  1 Y N N N N N 6.388   -7.915  -16.968 -10.018 0.360  0.086  C10    59P 45 
+CGO C11    CBT  C  0  1 Y N N N N N 7.586   -8.583  -17.191 -11.438 0.427  0.161  C11    59P 46 
+CGO "NA'"  NAA  NA 1  0 N N N N N N -13.016 -0.677  -19.037 7.678   -3.574 2.657  NA     NA  47 
+CGO NA     NAU  NA 1  0 N N N N N N 6.229   -10.512 -19.673 -7.672  4.400  2.316  NA     NA  48 
+CGO H12    HAB  H  0  1 N N N N N N 9.458   -9.204  -16.345 -13.144 -0.632 0.221  H12    59P 49 
+CGO "H12'" HAF  H  0  0 N N N N N N -13.406 2.138   -14.434 13.119  1.262  0.065  "H12'" 59P 50 
+CGO "H11'" HAG  H  0  0 N N N N N N -12.627 1.430   -16.669 11.881  -0.647 0.268  "H11'" 59P 51 
+CGO "H8'"  HAJ  H  0  1 N N N N N N -8.871  -0.912  -18.282 7.289   -1.668 0.038  "H8'"  59P 52 
+CGO "H13'" HAK  H  0  0 N N N N N N -12.034 1.641   -12.437 12.078  3.309  -0.357 "H13'" 59P 53 
+CGO "H14'" HAL  H  0  0 N N N N N N -9.907  0.412   -12.676 9.804   3.431  -0.573 "H14'" 59P 54 
+CGO "H5'"  HAS  H  0  1 N N N N N N -5.627  -2.402  -17.796 3.279   1.487  -0.830 "H5'"  59P 55 
+CGO "H6'"  HAT  H  0  1 N N N N N N -3.440  -3.458  -18.244 0.984   1.411  -0.870 "H6'"  59P 56 
+CGO "HN1'" HNAV H  0  0 N N N N N N -7.413  -1.341  -14.053 6.335   2.579  -0.735 "HN1'" 59P 57 
+CGO "HN2'" HNAA H  0  0 N N N N N N -8.037  -0.060  -13.256 7.582   3.416  -0.762 "HN2'" 59P 58 
+CGO "H3'"  HAW  H  0  1 N N N N N N -4.566  -1.938  -13.681 3.401   -2.423 0.142  "H3'"  59P 59 
+CGO "H2'"  HAX  H  0  1 N N N N N N -2.375  -2.996  -14.123 1.106   -2.510 0.112  "H2'"  59P 60 
+CGO H2     HBA  H  0  1 N N N N N N -0.796  -3.600  -14.477 -0.996  -2.603 -0.784 H2     59P 61 
+CGO H3     HBB  H  0  1 N N N N N N 1.355   -4.725  -14.925 -3.293  -2.671 -0.720 H3     59P 62 
+CGO HN2    HNBD H  0  1 N N N N N N 5.467   -6.307  -13.702 -7.672  -3.007 -0.128 HN2    59P 63 
+CGO HN1    HNBA H  0  1 N N N N N N 4.567   -5.143  -14.410 -6.398  -2.217 -0.159 HN1    59P 64 
+CGO H6     HBG  H  0  1 N N N N N N -2.027  -4.353  -18.507 -1.102  1.351  0.049  H6     59P 65 
+CGO H5     HBH  H  0  1 N N N N N N 0.125   -5.479  -18.955 -3.390  1.276  0.104  H5     59P 66 
+CGO H14    HBO  H  0  1 N N N N N N 6.867   -7.010  -13.740 -9.869  -2.937 -0.010 H14    59P 67 
+CGO H13    HBP  H  0  1 N N N N N N 8.999   -8.193  -14.136 -12.143 -2.738 0.112  H13    59P 68 
+CGO H8     HBQ  H  0  1 N N N N N N 3.543   -7.014  -18.570 -7.238  2.147  -0.007 H8     59P 69 
+CGO H11    HBT  H  0  1 N N N N N N 7.787   -9.024  -18.156 -11.864 1.260  0.206  H11    59P 70 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+CGO "O1'"  "S1'"  SING N N 1  N N 
+CGO C12    C13    DOUB Y N 2  N N 
+CGO C12    C11    SING Y N 3  N N 
+CGO "O2'"  "S1'"  DOUB N N 4  N N 
+CGO "S1'"  "O3'"  DOUB N N 5  N N 
+CGO "S1'"  "C9'"  SING N N 6  N N 
+CGO "C12'" "C11'" DOUB Y N 7  N N 
+CGO "C12'" "C13'" SING Y N 8  N N 
+CGO "C11'" "C10'" SING Y N 9  N N 
+CGO "C10'" "C9'"  DOUB Y N 10 N N 
+CGO "C10'" "C15'" SING Y N 11 N N 
+CGO "C9'"  "C8'"  SING Y N 12 N N 
+CGO "C8'"  "C7'"  DOUB Y N 13 N N 
+CGO "C13'" "C14'" DOUB Y N 14 N N 
+CGO "C14'" "C15'" SING Y N 15 N N 
+CGO "C15'" "C16'" DOUB Y N 16 N N 
+CGO "C16'" "C7'"  SING Y N 17 N N 
+CGO "C16'" "N3'"  SING N N 18 N N 
+CGO "C7'"  "N2'"  SING N N 19 N N 
+CGO "N2'"  "N1'"  DOUB N N 20 N N 
+CGO "N1'"  "C4'"  SING N N 21 N N 
+CGO "C4'"  "C5'"  DOUB Y N 22 N N 
+CGO "C4'"  "C3'"  SING Y N 23 N N 
+CGO "C5'"  "C6'"  SING Y N 24 N N 
+CGO "C6'"  "C1'"  DOUB Y N 25 N N 
+CGO O1     S1     SING N N 26 N N 
+CGO "C3'"  "C2'"  DOUB Y N 27 N N 
+CGO "C2'"  "C1'"  SING Y N 28 N N 
+CGO "C1'"  C1     SING N N 29 N N 
+CGO C1     C2     DOUB Y N 30 N N 
+CGO C1     C6     SING Y N 31 N N 
+CGO C2     C3     SING Y N 32 N N 
+CGO C3     C4     DOUB Y N 33 N N 
+CGO S1     O2     DOUB N N 34 N N 
+CGO S1     O3     DOUB N N 35 N N 
+CGO S1     C9     SING N N 36 N N 
+CGO N3     C16    SING N N 37 N N 
+CGO C6     C5     DOUB Y N 38 N N 
+CGO C5     C4     SING Y N 39 N N 
+CGO C4     N1     SING N N 40 N N 
+CGO N1     N2     DOUB N N 41 N N 
+CGO N2     C7     SING N N 42 N N 
+CGO C7     C16    DOUB Y N 43 N N 
+CGO C7     C8     SING Y N 44 N N 
+CGO C16    C15    SING Y N 45 N N 
+CGO C15    C14    DOUB Y N 46 N N 
+CGO C15    C10    SING Y N 47 N N 
+CGO C14    C13    SING Y N 48 N N 
+CGO C8     C9     DOUB Y N 49 N N 
+CGO C9     C10    SING Y N 50 N N 
+CGO C10    C11    DOUB Y N 51 N N 
+CGO "O1'"  "NA'"  SING N N 52 Y N 
+CGO C12    H12    SING N N 53 N N 
+CGO "C12'" "H12'" SING N N 54 N N 
+CGO "C11'" "H11'" SING N N 55 N N 
+CGO "C8'"  "H8'"  SING N N 56 N N 
+CGO "C13'" "H13'" SING N N 57 N N 
+CGO "C14'" "H14'" SING N N 58 N N 
+CGO "C5'"  "H5'"  SING N N 59 N N 
+CGO "C6'"  "H6'"  SING N N 60 N N 
+CGO O1     NA     SING N N 61 Y N 
+CGO "N3'"  "HN1'" SING N N 62 N N 
+CGO "N3'"  "HN2'" SING N N 63 N N 
+CGO "C3'"  "H3'"  SING N N 64 N N 
+CGO "C2'"  "H2'"  SING N N 65 N N 
+CGO C2     H2     SING N N 66 N N 
+CGO C3     H3     SING N N 67 N N 
+CGO N3     HN2    SING N N 68 N N 
+CGO N3     HN1    SING N N 69 N N 
+CGO C6     H6     SING N N 70 N N 
+CGO C5     H5     SING N N 71 N N 
+CGO C14    H14    SING N N 72 N N 
+CGO C13    H13    SING N N 73 N N 
+CGO C8     H8     SING N N 74 N N 
+CGO C11    H11    SING N N 75 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+CGO SMILES           ACDLabs              14.52   '[Na+][O-]S(=O)(=O)c1cc(/N=N/c2ccc(cc2)c2ccc(cc2)/N=N/c2cc(c3ccccc3c2N)S(=O)(=O)[O-][Na+])c(N)c2ccccc12'                                                                                                                                                
+CGO InChI            InChI                1.06    'InChI=1S/C32H24N6O6S2.2Na/c33-31-25-7-3-1-5-23(25)29(45(39,40)41)17-27(31)37-35-21-13-9-19(10-14-21)20-11-15-22(16-12-20)36-38-28-18-30(46(42,43)44)24-6-2-4-8-26(24)32(28)34;;/h1-18H,33-34H2,(H,39,40,41)(H,42,43,44);;/q;2*+1/p-2/b37-35+,38-36+;;' 
+CGO InChIKey         InChI                1.06    IQFVPQOLBLOTPF-HKXUKFGYSA-L                                                                                                                                                                                                                             
+CGO SMILES_CANONICAL CACTVS               3.385   'Nc1c(cc(c2ccccc12)[S](=O)(=O)[O-][Na+])N=Nc3ccc(cc3)c4ccc(cc4)N=Nc5cc(c6ccccc6c5N)[S](=O)(=O)[O-][Na+]'                                                                                                                                                
+CGO SMILES           CACTVS               3.385   'Nc1c(cc(c2ccccc12)[S](=O)(=O)[O-][Na+])N=Nc3ccc(cc3)c4ccc(cc4)N=Nc5cc(c6ccccc6c5N)[S](=O)(=O)[O-][Na+]'                                                                                                                                                
+CGO SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'c1cc2c(cc(c(c2cc1)N)/N=N/c3ccc(cc3)c4ccc(cc4)/N=N/c5c(c6c(c(c5)S(=O)(=O)[O-][Na+])cccc6)N)S(=O)(=O)[O-][Na+]'                                                                                                                                          
+CGO SMILES           'OpenEye OEToolkits' 3.1.0.0 'c1ccc2c(c1)c(cc(c2N)N=Nc3ccc(cc3)c4ccc(cc4)N=Nc5cc(c6ccccc6c5N)S(=O)(=O)[O-][Na+])S(=O)(=O)[O-][Na+]'                                                                                                                                                  
+# 
+_pdbx_chem_comp_identifier.comp_id           CGO 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        "{mu-[3,3'-{[1,1'-biphenyl]-4,4'-diylbis[(E)-diazene-2,1-diyl]}bis(4-aminonaphthalene-1-sulfonato-kappaO)]}disodium" 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      CGO 
+_pdbx_chem_comp_synonyms.name         'congo red' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+CGO 'Create component'         2011-04-21 PDBJ ?   ?                                                              
+CGO 'Modify aromatic_flag'     2011-06-04 RCSB ?   ?                                                              
+CGO 'Modify descriptor'        2011-06-04 RCSB ?   ?                                                              
+CGO 'Modify synonyms'          2021-03-01 PDBE DH  ?                                                              
+CGO 'Other modification'       2024-11-09 PDBJ JS  'Modify atom name'                                             
+CGO 'Other modification'       2024-11-08 RCSB YHL 'modify atom name'                                             
+CGO 'Modify subcomponent list' 2026-05-19 RCSB CS  'Metal remediation. Split NA.'                                 
+CGO 'Other modification'       2026-07-12 RCSB CS  'metallic remediation: update ideal coordinates if applicable' 
+# 

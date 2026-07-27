@@ -1,0 +1,165 @@
+data_QLT
+# 
+_chem_comp.id                                    QLT 
+_chem_comp.name                                  'Triethyltin bromide' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C6 H15 Br Sn' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'bromanyl(triethyl)stannane' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2020-06-29 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        285.797 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     QLT 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6ZJC 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+QLT C01 C1  C  0  1 N N N N N N 3.267  -6.446 24.425 2.990  -0.258 1.384  C01 QLT 1  
+QLT C02 C2  C  -1 1 N N N N N N 2.455  -6.619 23.189 1.523  -0.211 1.722  C02 QLT 2  
+QLT SN1 SN1 SN ?  0 N N N N N N 0.569  -5.981 24.001 0.387  -0.103 -0.088 SN1 QLT 3  
+QLT C04 C3  C  -1 1 N N N N N N 0.452  -7.435 25.515 0.898  1.674  -1.166 C04 QLT 4  
+QLT C05 C4  C  0  1 N N N N N N 0.866  -6.931 26.884 0.487  2.884  -0.369 C05 QLT 5  
+QLT C06 C5  C  -1 1 N N N N N N 0.938  -3.932 24.269 0.842  -1.822 -1.278 C06 QLT 6  
+QLT C07 C6  C  0  1 N N N N N N 2.328  -3.466 23.756 0.444  -3.064 -0.525 C07 QLT 7  
+QLT H1  H1  H  0  1 N N N N N N 4.310  -6.729 24.222 3.160  -1.009 0.792  H1  QLT 8  
+QLT H2  H2  H  0  1 N N N N N N 3.229  -5.394 24.745 3.505  -0.364 2.200  H2  QLT 9  
+QLT H3  H3  H  0  1 N N N N N N 2.862  -7.086 25.222 3.245  0.568  0.943  H3  QLT 10 
+QLT H4  H4  H  0  1 N N N N N N 2.431  -7.664 22.846 1.282  -0.997 2.190  H4  QLT 11 
+QLT H5  H5  H  0  1 N N N N N N 2.798  -5.972 22.368 1.345  0.545  2.260  H5  QLT 12 
+QLT H6  H6  H  0  1 N N N N N N -0.588 -7.789 25.576 0.450  1.678  -1.998 H6  QLT 13 
+QLT H7  H7  H  0  1 N N N N N N 1.109  -8.274 25.241 1.832  1.695  -1.311 H7  QLT 14 
+QLT H8  H8  H  0  1 N N N N N N 0.778  -7.746 27.617 -0.473 2.866  -0.226 H8  QLT 15 
+QLT H9  H9  H  0  1 N N N N N N 1.909  -6.583 26.847 0.727  3.689  -0.857 H9  QLT 16 
+QLT H10 H10 H  0  1 N N N N N N 0.212  -6.098 27.181 0.943  2.876  0.488  H10 QLT 17 
+QLT H11 H11 H  0  1 N N N N N N 0.873  -3.707 25.344 1.770  -1.844 -1.454 H11 QLT 18 
+QLT H12 H12 H  0  1 N N N N N N 0.163  -3.368 23.729 0.367  -1.780 -2.093 H12 QLT 19 
+QLT H13 H13 H  0  1 N N N N N N 2.442  -2.386 23.933 -0.513 -3.047 -0.358 H13 QLT 20 
+QLT H14 H14 H  0  1 N N N N N N 3.118  -4.011 24.293 0.921  -3.096 0.320  H14 QLT 21 
+QLT H15 H15 H  0  1 N N N N N N 2.409  -3.671 22.678 0.667  -3.847 -1.054 H15 QLT 22 
+QLT BR1 BR1 BR -1 0 N Y N N N N ?      ?      ?      -2.063 -0.081 0.456  BR1 QLT 23 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+QLT C02 SN1 SING N N 1  Y N 
+QLT C02 C01 SING N N 2  N N 
+QLT C07 C06 SING N N 3  N N 
+QLT SN1 C06 SING N N 4  Y N 
+QLT SN1 C04 SING N N 5  Y N 
+QLT C04 C05 SING N N 6  N N 
+QLT C01 H1  SING N N 7  N N 
+QLT C01 H2  SING N N 8  N N 
+QLT C01 H3  SING N N 9  N N 
+QLT C02 H4  SING N N 10 N N 
+QLT C02 H5  SING N N 11 N N 
+QLT C04 H6  SING N N 12 N N 
+QLT C04 H7  SING N N 13 N N 
+QLT C05 H8  SING N N 14 N N 
+QLT C05 H9  SING N N 15 N N 
+QLT C05 H10 SING N N 16 N N 
+QLT C06 H11 SING N N 17 N N 
+QLT C06 H12 SING N N 18 N N 
+QLT C07 H13 SING N N 19 N N 
+QLT C07 H14 SING N N 20 N N 
+QLT C07 H15 SING N N 21 N N 
+QLT BR1 SN1 SING N N 22 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+QLT InChI            InChI                1.03  InChI=1S/3C2H5.BrH.Sn/c3*1-2;;/h3*1H2,2H3;1H;/q;;;;+1/p-1 
+QLT InChIKey         InChI                1.03  KQPIFPBKXYBDGV-UHFFFAOYSA-M                               
+QLT SMILES_CANONICAL CACTVS               3.385 'CC[Sn](Br)(CC)CC'                                        
+QLT SMILES           CACTVS               3.385 'CC[Sn](Br)(CC)CC'                                        
+QLT SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CC[Sn](CC)(CC)Br'                                        
+QLT SMILES           'OpenEye OEToolkits' 2.0.7 'CC[Sn](CC)(CC)Br'                                        
+# 
+_pdbx_chem_comp_identifier.comp_id           QLT 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        'bromanyl(triethyl)stannane' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      QLT 
+_pdbx_chem_comp_synonyms.name         'bromanyl(triethyl)stannane' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 QLT SN1 5 'trigonal bipyramid' 'trigonal bipyramidal' TBP FindGeo    6ZJC 
+1 QLT SN1 5 trigonal-bipyramid   'trigonal bipyramidal' TBP MetalCoord 6ZJC 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   QLT 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   SN1 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@TBP{Sn,C,C,S,C,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   6ZJC 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+QLT 'Create component'   2020-06-29 PDBE JT ?                                                                                                                               
+QLT 'Initial release'    2020-11-18 RCSB ?  ?                                                                                                                               
+QLT 'Modify synonyms'    2021-03-01 PDBE DH ?                                                                                                                               
+QLT 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

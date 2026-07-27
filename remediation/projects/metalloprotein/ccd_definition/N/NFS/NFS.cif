@@ -1,0 +1,174 @@
+data_NFS
+# 
+_chem_comp.id                                    NFS 
+_chem_comp.name                                  'FE(4)-NI(1)-S(5) CLUSTER' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'Fe4 Ni S5' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2001-07-31 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   Y 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        442.398 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     NFS 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+NFS NI1 NI1 NI ?  0 N N N N N N 55.027 12.483 47.357 54.964 12.508 47.628 NI1 NFS 1  
+NFS FE1 FE1 FE ?  0 N N N N N N 53.526 13.832 49.327 53.688 14.101 49.175 FE1 NFS 2  
+NFS FE2 FE2 FE ?  0 N N N N N N 54.683 10.303 50.281 54.652 10.359 50.081 FE2 NFS 3  
+NFS FE3 FE3 FE ?  0 N N N N N N 54.626 9.610  47.622 54.630 9.455  47.611 FE3 NFS 4  
+NFS FE4 FE4 FE ?  0 N N N N N N 52.511 10.734 48.695 52.494 10.575 48.670 FE4 NFS 5  
+NFS S1  S1  S  -2 1 N N N N N N 53.012 11.955 50.511 53.173 12.093 50.233 S1  NFS 6  
+NFS S2  S2  S  -2 1 N N N N N N 53.619 14.318 47.007 53.766 14.233 46.852 S2  NFS 7  
+NFS S3  S3  S  -2 1 N N N N N N 53.404 11.087 46.528 53.442 11.153 46.690 S3  NFS 8  
+NFS S4  S4  S  -2 1 N N N N N N 53.370 8.581  49.341 53.425 8.599  49.333 S4  NFS 9  
+NFS S5  S5  S  -2 1 N N N N N N 56.161 10.821 48.580 56.202 10.841 48.477 S5  NFS 10 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+NFS NI1 S2 SING N N 1  Y N 
+NFS NI1 S3 SING N N 2  Y N 
+NFS NI1 S5 SING N N 3  Y N 
+NFS FE1 S1 SING N N 4  Y N 
+NFS FE1 S2 SING N N 5  Y N 
+NFS FE2 S1 SING N N 6  Y N 
+NFS FE2 S4 SING N N 7  Y N 
+NFS FE2 S5 SING N N 8  Y N 
+NFS FE3 S3 SING N N 9  Y N 
+NFS FE3 S4 SING N N 10 Y N 
+NFS FE3 S5 SING N N 11 Y N 
+NFS FE4 S1 SING N N 12 Y N 
+NFS FE4 S3 SING N N 13 Y N 
+NFS FE4 S4 SING N N 14 Y N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+NFS InChI            InChI                1.06  InChI=1S/4Fe.Ni.5S                               
+NFS InChIKey         InChI                1.06  DHBVHUGSWMHFLY-UHFFFAOYSA-N                      
+NFS SMILES_CANONICAL CACTVS               3.385 '[Ni]S[Fe]S[Fe]1S[Fe]S[Fe]S1'                    
+NFS SMILES           CACTVS               3.385 '[Ni]S[Fe]S[Fe]1S[Fe]S[Fe]S1'                    
+NFS SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'S1[Fe][S]2[Fe]3[S@@]4[Ni]1[S@]5[Fe]4[S]3[Fe]52' 
+NFS SMILES           'OpenEye OEToolkits' 2.0.7 'S1[Fe][S]2[Fe]3[S]4[Fe]2[S]5[Fe]4[S]3[Ni]51'    
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 NFS FE1 5 trigonal-bipyramid     'trigonal bipyramidal'   TBP MetalCoord 7XDP 
+2 NFS FE2 4 tetrahedron            tetrahedral              TET FindGeo    1SU8 
+2 NFS FE2 4 tetrahedral            tetrahedral              TET MetalCoord 1SU8 
+3 NFS FE3 4 tetrahedron            tetrahedral              TET FindGeo    1SU8 
+3 NFS FE3 4 tetrahedral            tetrahedral              TET MetalCoord 1SU8 
+4 NFS FE3 4 trigonal-pyramid       'trigonal pyramidal'     TPY MetalCoord 7XDP 
+5 NFS FE4 4 tetrahedron            tetrahedral              TET FindGeo    1SU8 
+5 NFS FE4 4 tetrahedral            tetrahedral              TET MetalCoord 1SU8 
+6 NFS NI1 4 'square plane'         'square planar'          SPL FindGeo    1SU6 
+7 NFS NI1 6 bicapped-square-planar 'square planar bicapped' BSP MetalCoord 8OMX 
+8 NFS NI1 5 square-pyramid         'square pyramidal'       SQP MetalCoord 1SU8 
+9 NFS NI1 5 trigonal-bipyramid     'trigonal bipyramidal'   TBP MetalCoord 7XDP 
+# 
+loop_
+_pdbx_chem_comp_atom_coordination_sphere.id 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor 
+_pdbx_chem_comp_atom_coordination_sphere.provenance 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id 
+1  1 NFS FE1 '@TBP{Fe,S,S,S,N,S}'   MetalCoord 7XDP 
+2  1 NFS FE2 '@TET{Fe,S,S,S,S}'     MetalCoord 1SU8 
+3  2 NFS FE2 '@TET{Fe,S,S,S,S}'     MetalCoord 1SU8 
+4  2 NFS FE3 '@TET{Fe,S,S,S,S}'     MetalCoord 1SU8 
+5  3 NFS FE3 '@TET{Fe,S,S,S,S}'     MetalCoord 1SU8 
+6  3 NFS FE4 '@TET{Fe,S,S,S,S}'     MetalCoord 1SU8 
+7  4 NFS FE3 '@TPY{Fe,S,S,S,S}'     MetalCoord 7XDP 
+8  5 NFS FE4 '@TET{Fe,S,S,S,S}'     MetalCoord 1SU8 
+9  7 NFS NI1 '@BSP{Ni,S,O,O,S,S,S}' MetalCoord 8OMX 
+10 8 NFS NI1 '@SQP{Ni,S,S,S,S,O}'   MetalCoord 1SU8 
+11 9 NFS NI1 '@TBP{Ni,O,S,S,S,S}'   MetalCoord 7XDP 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 NFS CYS None 'Metal coordination' 'Any position' FE1 SG  ? ? 1SU8 'Amino-acid side chain' 
+2 NFS CYS None 'Metal coordination' 'Any position' FE2 SG  ? ? 1SU8 'Amino-acid side chain' 
+3 NFS CYS None 'Metal coordination' 'Any position' FE3 SG  ? ? 1SU8 'Amino-acid side chain' 
+4 NFS CYS None 'Metal coordination' 'Any position' FE4 SG  ? ? 1SU8 'Amino-acid side chain' 
+5 NFS CYS None 'Metal coordination' 'Any position' NI1 SG  ? ? 1SU8 'Amino-acid side chain' 
+6 NFS HIS None 'Metal coordination' 'Any position' FE1 NE2 ? ? 1SU8 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+NFS 'Create component'   2001-07-31 RCSB ?  ?                                                                                                                               
+NFS 'Modify descriptor'  2023-09-23 RCSB CS 'update incorrect InChIKey'                                                                                                     
+NFS 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

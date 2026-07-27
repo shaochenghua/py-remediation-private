@@ -1,0 +1,247 @@
+data_WUP
+# 
+_chem_comp.id                                    WUP 
+_chem_comp.name                                  '5,15-Diphenylporphyrin containing FE' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C32 H20 Fe N4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2017-05-17 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        516.373 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     WUP 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5XIB 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+_chem_comp.pdbx_pcm                              Y 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+WUP C32 C1  C  0  1 Y N N N N N 71.148 -52.894 -10.357 -5.940 -0.858 0.014  C32 WUP 1  
+WUP C31 C2  C  0  1 Y N N N N N 72.365 -52.233 -10.475 -7.314 -0.687 0.057  C31 WUP 2  
+WUP C30 C3  C  0  1 Y N N N N N 72.942 -51.593 -9.382  -7.852 0.573  0.159  C30 WUP 3  
+WUP C29 C4  C  0  1 Y N N N N N 72.294 -51.606 -8.155  -7.022 1.666  0.202  C29 WUP 4  
+WUP C28 C5  C  0  1 Y N N N N N 71.078 -52.274 -8.029  -5.648 1.501  0.156  C28 WUP 5  
+WUP C21 C6  C  0  1 Y N N N N N 70.498 -52.910 -9.127  -5.080 0.238  -0.002 C21 WUP 6  
+WUP C18 C7  C  0  1 N N N N N N 69.183 -53.606 -8.923  -3.577 0.076  -0.011 C18 WUP 7  
+WUP C8  C8  C  0  1 Y N N N N N 67.986 -52.820 -8.566  -2.889 0.741  -1.086 C8  WUP 8  
+WUP C7  C9  C  0  1 Y N N N N N 67.964 -51.430 -8.443  -3.427 1.369  -2.214 C7  WUP 9  
+WUP C6  C10 C  0  1 Y N N N N N 66.688 -51.067 -8.125  -2.416 1.857  -2.945 C6  WUP 10 
+WUP N2  N1  N  -1 1 Y N N N N N 66.743 -53.320 -8.337  -1.519 0.862  -1.163 N2  WUP 11 
+WUP C5  C11 C  0  1 Y N N N N N 66.021 -52.252 -8.014  -1.255 1.558  -2.303 C5  WUP 12 
+WUP C19 C12 C  0  1 N N N N N N 64.577 -52.240 -7.749  0.041  1.921  -2.785 C19 WUP 13 
+WUP C4  C13 C  0  1 N N N N N N 63.727 -53.438 -7.800  1.324  1.588  -2.249 C4  WUP 14 
+WUP N1  N2  N  0  1 N N N N N N 64.151 -54.677 -8.026  1.564  0.731  -1.220 N1  WUP 15 
+WUP C3  C14 C  0  1 N N N N N N 62.379 -53.327 -7.601  2.492  2.135  -2.679 C3  WUP 16 
+WUP C2  C15 C  0  1 N N N N N N 61.925 -54.606 -7.720  3.484  1.612  -1.948 C2  WUP 17 
+WUP C12 C16 C  0  1 N N N N N N 69.122 -55.083 -9.012  -2.937 -0.827 0.911  C12 WUP 18 
+WUP C11 C17 C  0  1 N N N N N N 70.236 -55.895 -9.215  -3.495 -1.615 1.920  C11 WUP 19 
+WUP C10 C18 C  0  1 N N N N N N 69.818 -57.197 -9.214  -2.507 -2.277 2.535  C10 WUP 20 
+WUP N3  N3  N  0  1 N N N N N N 68.010 -55.852 -8.878  -1.570 -1.008 0.961  N3  WUP 21 
+WUP C9  C19 C  0  1 N N N N N N 68.471 -57.104 -8.997  -1.333 -1.904 1.958  C9  WUP 22 
+WUP C17 C20 C  0  1 N N N N N N 67.649 -58.328 -8.959  -0.054 -2.406 2.352  C17 WUP 23 
+WUP C16 C21 C  0  1 N N N N N N 66.188 -58.302 -8.751  1.243  -2.020 1.888  C16 WUP 24 
+WUP C15 C22 C  0  1 N N N N N N 65.496 -59.480 -8.687  2.404  -2.592 2.307  C15 WUP 25 
+WUP C14 C23 C  0  1 N N N N N N 64.204 -59.075 -8.487  3.413  -1.984 1.669  C14 WUP 26 
+WUP N4  N4  N  -1 1 N N N N N N 65.433 -57.197 -8.596  1.509  -1.039 0.982  N4  WUP 27 
+WUP C13 C24 C  0  1 N N N N N N 64.170 -57.675 -8.445  2.880  -0.973 0.868  C13 WUP 28 
+WUP C20 C25 C  0  1 N N N N N N 62.948 -56.883 -8.195  3.578  -0.094 -0.031 C20 WUP 29 
+WUP C1  C26 C  0  1 N N N N N N 63.022 -55.423 -7.982  2.930  0.711  -1.035 C1  WUP 30 
+WUP C22 C27 C  0  1 Y N N N N N 61.624 -57.584 -8.120  5.068  0.082  0.155  C22 WUP 31 
+WUP C27 C28 C  0  1 Y N N N N N 60.822 -57.531 -6.995  5.952  -0.189 -0.887 C27 WUP 32 
+WUP C26 C29 C  0  1 Y N N N N N 59.598 -58.189 -6.978  7.321  -0.071 -0.712 C26 WUP 33 
+WUP C25 C30 C  0  1 Y N N N N N 59.187 -58.916 -8.083  7.836  0.241  0.522  C25 WUP 34 
+WUP C24 C31 C  0  1 Y N N N N N 59.977 -58.969 -9.217  6.987  0.452  1.581  C24 WUP 35 
+WUP C23 C32 C  0  1 Y N N N N N 61.187 -58.289 -9.242  5.617  0.333  1.411  C23 WUP 36 
+WUP FE  FE1 FE ?  0 N N N N N N 66.108 -55.269 -8.495  -0.002 -0.027 -0.037 FE  WUP 37 
+WUP H1  H1  H  0  1 N N N N N N 70.711 -53.390 -11.211 -5.586 -1.726 -0.073 H1  WUP 38 
+WUP H2  H2  H  0  1 N N N N N N 72.871 -52.216 -11.429 -7.881 -1.440 0.028  H2  WUP 39 
+WUP H3  H3  H  0  1 N N N N N N 73.891 -51.088 -9.488  -8.789 0.686  0.200  H3  WUP 40 
+WUP H4  H4  H  0  1 N N N N N N 72.729 -51.102 -7.304  -7.388 2.532  0.272  H4  WUP 41 
+WUP H5  H5  H  0  1 N N N N N N 70.579 -52.300 -7.071  -5.090 2.260  0.173  H5  WUP 42 
+WUP H6  H6  H  0  1 N N N N N N 68.804 -50.764 -8.575  -4.341 1.433  -2.431 H6  WUP 43 
+WUP H7  H7  H  0  1 N N N N N N 66.296 -50.070 -7.992  -2.505 2.327  -3.758 H7  WUP 44 
+WUP H8  H8  H  0  1 N N N N N N 64.113 -51.297 -7.502  0.052  2.456  -3.568 H8  WUP 45 
+WUP H9  H9  H  0  1 N N N N N N 61.807 -52.434 -7.397  2.596  2.767  -3.372 H9  WUP 46 
+WUP H10 H10 H  0  1 N N N N N N 60.898 -54.929 -7.628  4.399  1.814  -2.044 H10 WUP 47 
+WUP H11 H11 H  0  1 N N N N N N 71.252 -55.555 -9.350  -4.410 -1.684 2.126  H11 WUP 48 
+WUP H12 H12 H  0  1 N N N N N N 70.412 -58.089 -9.352  -2.615 -2.881 3.250  H12 WUP 49 
+WUP H13 H13 H  0  1 N N N N N N 68.136 -59.283 -9.089  -0.066 -3.089 3.010  H13 WUP 50 
+WUP H14 H14 H  0  1 N N N N N N 65.877 -60.487 -8.773  2.493  -3.298 2.926  H14 WUP 51 
+WUP H15 H15 H  0  1 N N N N N N 63.350 -59.728 -8.379  4.328  -2.183 1.773  H15 WUP 52 
+WUP H16 H16 H  0  1 N N N N N N 61.148 -56.977 -6.127  5.612  -0.389 -1.743 H16 WUP 53 
+WUP H17 H17 H  0  1 N N N N N N 58.967 -58.133 -6.103  7.901  -0.216 -1.441 H17 WUP 54 
+WUP H18 H18 H  0  1 N N N N N N 58.245 -59.444 -8.059  8.770  0.311  0.642  H18 WUP 55 
+WUP H19 H19 H  0  1 N N N N N N 59.655 -59.536 -10.078 7.337  0.666  2.430  H19 WUP 56 
+WUP H20 H20 H  0  1 N N N N N N 61.794 -58.306 -10.135 5.046  0.497  2.142  H20 WUP 57 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+WUP C31 C32 DOUB Y N 1  N N 
+WUP C31 C30 SING Y N 2  N N 
+WUP C32 C21 SING Y N 3  N N 
+WUP C30 C29 DOUB Y N 4  N N 
+WUP C23 C24 DOUB Y N 5  N N 
+WUP C23 C22 SING Y N 6  N N 
+WUP C24 C25 SING Y N 7  N N 
+WUP C11 C10 DOUB N N 8  N N 
+WUP C11 C12 SING N N 9  N N 
+WUP C10 C9  SING N N 10 N N 
+WUP C21 C18 SING N N 11 N N 
+WUP C21 C28 DOUB Y N 12 N N 
+WUP C12 C18 DOUB N N 13 N N 
+WUP C12 N3  SING N N 14 N N 
+WUP C9  C17 SING N N 15 N N 
+WUP C9  N3  DOUB N N 16 N N 
+WUP C17 C16 DOUB N N 17 N N 
+WUP C18 C8  SING N N 18 N N 
+WUP N3  FE  SING N N 19 Y N 
+WUP C16 C15 SING N N 20 N N 
+WUP C16 N4  SING N N 21 N N 
+WUP C15 C14 DOUB N N 22 N N 
+WUP N4  FE  SING N N 23 Y N 
+WUP N4  C13 SING N N 24 N N 
+WUP C8  C7  DOUB Y N 25 N N 
+WUP C8  N2  SING Y N 26 N N 
+WUP FE  N2  SING N N 27 Y N 
+WUP FE  N1  SING N N 28 Y N 
+WUP C14 C13 SING N N 29 N N 
+WUP C13 C20 DOUB N N 30 N N 
+WUP C7  C6  SING Y N 31 N N 
+WUP N2  C5  SING Y N 32 N N 
+WUP C20 C22 SING N N 33 N N 
+WUP C20 C1  SING N N 34 N N 
+WUP C29 C28 SING Y N 35 N N 
+WUP C6  C5  DOUB Y N 36 N N 
+WUP C22 C27 DOUB Y N 37 N N 
+WUP C25 C26 DOUB Y N 38 N N 
+WUP N1  C1  DOUB N N 39 N N 
+WUP N1  C4  SING N N 40 N N 
+WUP C5  C19 SING N N 41 N N 
+WUP C1  C2  SING N N 42 N N 
+WUP C4  C19 DOUB N N 43 N N 
+WUP C4  C3  SING N N 44 N N 
+WUP C2  C3  DOUB N N 45 N N 
+WUP C27 C26 SING Y N 46 N N 
+WUP C32 H1  SING N N 47 N N 
+WUP C31 H2  SING N N 48 N N 
+WUP C30 H3  SING N N 49 N N 
+WUP C29 H4  SING N N 50 N N 
+WUP C28 H5  SING N N 51 N N 
+WUP C7  H6  SING N N 52 N N 
+WUP C6  H7  SING N N 53 N N 
+WUP C19 H8  SING N N 54 N N 
+WUP C3  H9  SING N N 55 N N 
+WUP C2  H10 SING N N 56 N N 
+WUP C11 H11 SING N N 57 N N 
+WUP C10 H12 SING N N 58 N N 
+WUP C17 H13 SING N N 59 N N 
+WUP C15 H14 SING N N 60 N N 
+WUP C14 H15 SING N N 61 N N 
+WUP C27 H16 SING N N 62 N N 
+WUP C26 H17 SING N N 63 N N 
+WUP C25 H18 SING N N 64 N N 
+WUP C24 H19 SING N N 65 N N 
+WUP C23 H20 SING N N 66 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+WUP InChI            InChI                1.03  'InChI=1S/C32H20N4.Fe/c1-3-7-21(8-4-1)31-27-15-11-23(33-27)19-25-13-17-29(35-25)32(22-9-5-2-6-10-22)30-18-14-26(36-30)20-24-12-16-28(31)34-24;/h1-20H;/q-2;+2/b23-19-,24-20-,25-19-,26-20-,31-27-,31-28-,32-29-,32-30-;' 
+WUP InChIKey         InChI                1.03  XDBKRUAANNGFRW-RIEOGESVSA-N                                                                                                                                                                                              
+WUP SMILES_CANONICAL CACTVS               3.385 '[Fe]1n2c3ccc2C(=C4C=CC(=N4)C=C5C=CC(=C(c6ccccc6)C7=NC(=C3)C=C7)[N@@]15)c8ccccc8'                                                                                                                                        
+WUP SMILES           CACTVS               3.385 '[Fe]1n2c3ccc2C(=C4C=CC(=N4)C=C5C=CC(=C(c6ccccc6)C7=NC(=C3)C=C7)[N]15)c8ccccc8'                                                                                                                                          
+WUP SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.6 'c1ccc(cc1)C2=C3C=CC4=[N]3[Fe]56n7c2ccc7C=C8[N]5=C(C=C8)C(=C9N6C(=C4)C=C9)c1ccccc1'                                                                                                                                      
+WUP SMILES           'OpenEye OEToolkits' 2.0.6 'c1ccc(cc1)C2=C3C=CC4=[N]3[Fe]56n7c2ccc7C=C8[N]5=C(C=C8)C(=C9N6C(=C4)C=C9)c1ccccc1'                                                                                                                                      
+# 
+loop_
+_pdbx_chem_comp_atom_coordination.geometry_id 
+_pdbx_chem_comp_atom_coordination.comp_id 
+_pdbx_chem_comp_atom_coordination.atom_id 
+_pdbx_chem_comp_atom_coordination.number 
+_pdbx_chem_comp_atom_coordination.geometry_calculated 
+_pdbx_chem_comp_atom_coordination.geometry_generic 
+_pdbx_chem_comp_atom_coordination.geometry_abbr 
+_pdbx_chem_comp_atom_coordination.provenance 
+_pdbx_chem_comp_atom_coordination.representative_entry_id 
+1 WUP FE 6 octahedron octahedral OCT FindGeo    9CTE 
+1 WUP FE 6 octahedral octahedral OCT MetalCoord 9CTE 
+# 
+_pdbx_chem_comp_atom_coordination_sphere.id                        1 
+_pdbx_chem_comp_atom_coordination_sphere.geometry_id               1 
+_pdbx_chem_comp_atom_coordination_sphere.comp_id                   WUP 
+_pdbx_chem_comp_atom_coordination_sphere.atom_id                   FE 
+_pdbx_chem_comp_atom_coordination_sphere.descriptor                '@OCT{Fe,N,N,N,N,N,O}' 
+_pdbx_chem_comp_atom_coordination_sphere.provenance                MetalCoord 
+_pdbx_chem_comp_atom_coordination_sphere.representative_entry_id   9CTE 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 WUP HIS None 'Metal coordination' 'Any position' FE NE2 ? ? 9CTE 'Amino-acid side chain' 
+2 WUP TYR None 'Metal coordination' 'Any position' FE OH  ? ? 5XIB 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+WUP 'Create component'   2017-05-17 PDBJ MC ?                                                                                                                               
+WUP 'Initial release'    2017-12-06 RCSB ?  ?                                                                                                                               
+WUP 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

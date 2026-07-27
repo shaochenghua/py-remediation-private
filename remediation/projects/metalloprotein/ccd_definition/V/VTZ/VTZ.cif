@@ -1,0 +1,182 @@
+data_VTZ
+# 
+_chem_comp.id                                    VTZ 
+_chem_comp.name                                  '1-methyl-2-ethyl-3-hydroxy-4(1H)-pyridinone)V(IV)O4' 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C8 H14 N O6 V' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2023-03-31 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        271.141 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ? 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   Y 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        8OMT 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+VTZ C8  C1  C 0  1 N N N N N N -4.146 29.795 1.913  -3.852 29.891 1.867  C8  VTZ 1  
+VTZ C9  C2  C 0  1 N N N N N N -3.520 30.693 2.813  -3.214 30.758 2.805  C9  VTZ 2  
+VTZ C10 C3  C 0  1 N N N N N N -2.986 30.226 4.008  -2.823 30.210 4.050  C10 VTZ 3  
+VTZ C11 C4  C 0  1 N N N N N N -4.197 28.478 2.291  -4.070 28.547 2.191  C11 VTZ 4  
+VTZ C12 C5  C 0  1 N N N N N N -3.037 28.868 4.378  -3.057 28.902 4.319  C12 VTZ 5  
+VTZ C13 C6  C 0  1 N N N N N N -4.786 27.517 1.493  -4.752 27.710 1.138  C13 VTZ 6  
+VTZ C14 C7  C 0  1 N N N N N N -6.106 27.846 1.270  -6.268 27.760 1.217  C14 VTZ 7  
+VTZ O2  O1  O 0  1 N N N N N N -3.674 34.073 1.328  -3.207 33.866 1.133  O2  VTZ 8  
+VTZ O3  O2  O 0  1 N N N N N N -3.413 32.025 2.559  -3.042 31.967 2.456  O3  VTZ 9  
+VTZ V   V1  V ?  1 N N N N N N -4.114 32.458 1.088  -3.558 32.285 0.940  V   VTZ 10 
+VTZ O4  O3  O -1 1 N N N N N N -4.511 30.534 1.050  -4.176 30.431 0.789  O4  VTZ 11 
+VTZ O5  O4  O -2 1 N N N N N N -2.661 32.151 0.318  -2.161 31.850 0.235  O5  VTZ 12 
+VTZ O6  O5  O 0  1 N N N N N N -4.856 32.772 -0.406 -4.371 32.528 -0.906 O6  VTZ 13 
+VTZ NA2 N1  N 0  1 N N N N N N -3.657 27.971 3.492  -3.662 28.067 3.437  NA2 VTZ 14 
+VTZ CN2 C8  C 0  1 N N N N N N -3.777 26.626 3.707  -3.860 26.658 3.850  CN2 VTZ 15 
+VTZ H1  H1  H 0  1 N N N N N N -2.515 30.930 4.678  -2.398 30.757 4.692  H1  VTZ 16 
+VTZ H2  H2  H 0  1 N N N N N N -2.614 28.528 5.311  -2.785 28.564 5.154  H2  VTZ 17 
+VTZ H3  H3  H 0  1 N N N N N N -4.732 26.540 1.996  -4.470 28.007 0.247  H3  VTZ 18 
+VTZ H4  H4  H 0  1 N N N N N N -4.255 27.464 0.531  -4.443 26.783 1.188  H4  VTZ 19 
+VTZ H5  H5  H 0  1 N N N N N N -6.573 27.079 0.634  -6.647 27.195 0.525  H5  VTZ 20 
+VTZ H6  H6  H 0  1 N N N N N N -6.638 27.899 2.231  -6.570 28.673 1.089  H6  VTZ 21 
+VTZ H7  H7  H 0  1 N N N N N N -6.160 28.823 0.767  -6.558 27.443 2.086  H7  VTZ 22 
+VTZ H11 H11 H 0  1 N N N N N N -3.318 26.366 4.672  -3.468 26.498 4.725  H11 VTZ 23 
+VTZ H12 H12 H 0  1 N N N N N N -4.842 26.351 3.722  -3.423 26.065 3.217  H12 VTZ 24 
+VTZ H13 H13 H 0  1 N N N N N N -3.268 26.079 2.900  -4.810 26.459 3.892  H13 VTZ 25 
+VTZ O1  O6  O -2 1 N N N N N N ?      ?      ?      -5.040 32.679 1.469  O1  VTZ 26 
+VTZ H9  H9  H 0  1 N N N N N N -2.810 34.224 0.963  -3.403 34.315 0.423  H9  VTZ 27 
+VTZ H10 H10 H 0  1 N N N N N N -4.303 34.640 0.898  -2.371 34.001 1.301  H10 VTZ 28 
+VTZ H14 H14 H 0  1 N N N N N N -4.220 32.668 -1.104 -5.141 32.139 -0.936 H14 VTZ 29 
+VTZ H15 H15 H 0  1 N N N N N N -5.573 32.163 -0.537 -3.870 32.153 -1.501 H15 VTZ 30 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+VTZ O6  V   SING N N 1  Y N 
+VTZ O5  V   DOUB N N 2  Y N 
+VTZ O4  V   SING N N 3  Y N 
+VTZ O4  C8  SING N N 4  N N 
+VTZ V   O2  SING N N 5  Y N 
+VTZ V   O3  SING N N 6  Y N 
+VTZ C14 C13 SING N N 7  N N 
+VTZ C13 C11 SING N N 8  N N 
+VTZ C8  C11 DOUB N N 9  N N 
+VTZ C8  C9  SING N N 10 N N 
+VTZ C11 NA2 SING N N 11 N N 
+VTZ O3  C9  DOUB N N 12 N N 
+VTZ C9  C10 SING N N 13 N N 
+VTZ NA2 CN2 SING N N 14 N N 
+VTZ NA2 C12 SING N N 15 N N 
+VTZ C10 C12 DOUB N N 16 N N 
+VTZ C10 H1  SING N N 17 N N 
+VTZ C12 H2  SING N N 18 N N 
+VTZ C13 H3  SING N N 19 N N 
+VTZ C13 H4  SING N N 20 N N 
+VTZ C14 H5  SING N N 21 N N 
+VTZ C14 H6  SING N N 22 N N 
+VTZ C14 H7  SING N N 23 N N 
+VTZ CN2 H11 SING N N 24 N N 
+VTZ CN2 H12 SING N N 25 N N 
+VTZ CN2 H13 SING N N 26 N N 
+VTZ V   O1  SING N N 27 Y N 
+VTZ O2  H9  SING N N 28 N N 
+VTZ O2  H10 SING N N 29 N N 
+VTZ O6  H14 SING N N 30 N N 
+VTZ O6  H15 SING N N 31 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+VTZ SMILES           ACDLabs              14.52   '[OH2][V+4]1(O)([OH2])(=O)[O-]C2=C(CC)N(C)C=CC2=O1'                                                  
+VTZ InChI            InChI                1.06    'InChI=1S/C8H11NO2.3H2O.O.V/c1-3-6-8(11)7(10)4-5-9(6)2;;;;;/h4-5,11H,3H2,1-2H3;3*1H2;;/q;;;;;+5/p-2' 
+VTZ InChIKey         InChI                1.06    ZUKORQPKPICXNI-UHFFFAOYSA-L                                                                          
+VTZ SMILES_CANONICAL CACTVS               3.385   'O.O.O.CCC1=C([O-])C(=O)C=CN1C.O=[V+4]'                                                              
+VTZ SMILES           CACTVS               3.385   'O.O.O.CCC1=C([O-])C(=O)C=CN1C.O=[V+4]'                                                              
+VTZ SMILES_CANONICAL 'OpenEye OEToolkits' 3.1.0.0 'CCC1=C2C(=O[V+4](=O)([O-]2)([OH2])([OH2])[O])C=CN1C'                                                
+VTZ SMILES           'OpenEye OEToolkits' 3.1.0.0 'CCC1=C2C(=O[V+4](=O)([O-]2)([OH2])([OH2])[O])C=CN1C'                                                
+# 
+_pdbx_chem_comp_identifier.comp_id           VTZ 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   14.52 
+_pdbx_chem_comp_identifier.identifier        'diaqua[2-ethyl-1-methyl-4-(oxo-kappaO)-1,4-dihydropyridin-3-olato-kappaO]hydroxido(oxido)vanadium(3+)' 
+# 
+_pdbx_chem_comp_atom_coordination.geometry_id               1 
+_pdbx_chem_comp_atom_coordination.comp_id                   VTZ 
+_pdbx_chem_comp_atom_coordination.atom_id                   V 
+_pdbx_chem_comp_atom_coordination.number                    5 
+_pdbx_chem_comp_atom_coordination.geometry_calculated       'square pyramid' 
+_pdbx_chem_comp_atom_coordination.geometry_generic          'square pyramidal' 
+_pdbx_chem_comp_atom_coordination.geometry_abbr             SPY 
+_pdbx_chem_comp_atom_coordination.provenance                FindGeo 
+_pdbx_chem_comp_atom_coordination.representative_entry_id   8OM8 
+# 
+_pdbx_chem_comp_pcm.pcm_id                             1 
+_pdbx_chem_comp_pcm.comp_id                            VTZ 
+_pdbx_chem_comp_pcm.modified_residue_id                ASP 
+_pdbx_chem_comp_pcm.type                               None 
+_pdbx_chem_comp_pcm.category                           'Metal coordination' 
+_pdbx_chem_comp_pcm.polypeptide_position               'Any position' 
+_pdbx_chem_comp_pcm.comp_id_linking_atom               V 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom   OD2 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession     ? 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession      ? 
+_pdbx_chem_comp_pcm.first_instance_model_db_code       8OM8 
+_pdbx_chem_comp_pcm.position                           'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+VTZ 'Create component'     2023-03-31 PDBE SUE ?                                                                                                                               
+VTZ 'Modify aromatic_flag' 2023-05-02 PDBE GE  'Also: modified charge and name'                                                                                                
+VTZ 'Initial release'      2023-06-07 RCSB ?   ?                                                                                                                               
+VTZ 'Other modification'   2026-07-08 RCSB AB  
+;metallic remediation: Alison's correction on chemical representation
+;
+VTZ 'Other modification'   2026-07-17 RCSB CS  'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 

@@ -1,0 +1,206 @@
+data_YOL
+# 
+_chem_comp.id                                    YOL 
+_chem_comp.name                                  "[[2,2'-[4-CARBOXY-1,2-PHENYLENEBIS(NITRILOMETHYLIDYNE)]BIS[PHENOLATO]](2-)-N,N',O,O']-IRON" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C21 H14 Fe N2 O4' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         'SALOPHEN-10-CARBOXYLATE IRON CHELATE' 
+_chem_comp.pdbx_formal_charge                    ? 
+_chem_comp.pdbx_initial_date                     2005-03-09 
+_chem_comp.pdbx_modified_date                    2026-07-17 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        414.192 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     YOL 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        MetalCoord 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  RCSB 
+_chem_comp.pdbx_pcm                              Y 
+_chem_comp.pdbx_comp_type                        'metal-containing ligand' 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YOL O2A O2A O  0  1 N N N N N N -2.907 12.601 43.428 2.963  5.557  0.005  O2A YOL 1  
+YOL CAA CAA C  0  1 N N N N N N -3.596 12.737 42.418 1.721  5.529  -0.453 CAA YOL 2  
+YOL O1A O1A O  0  1 N N N N N N -4.676 13.493 42.466 1.247  6.550  -0.944 O1A YOL 3  
+YOL CC5 CC5 C  0  1 Y N N N N N -3.302 12.075 41.057 0.899  4.256  -0.470 CC5 YOL 4  
+YOL CC6 CC6 C  0  1 Y N N N N N -3.657 12.864 39.889 1.467  3.001  -0.256 CC6 YOL 5  
+YOL CC1 CC1 C  0  1 Y N N N N N -3.221 12.383 38.601 0.686  1.835  -0.364 CC1 YOL 6  
+YOL CC2 CC2 C  0  1 Y N N N N N -2.455 11.152 38.566 -0.702 1.954  -0.462 CC2 YOL 7  
+YOL CC3 CC3 C  0  1 Y N N N N N -2.117 10.366 39.731 -1.273 3.208  -0.665 CC3 YOL 8  
+YOL CC4 CC4 C  0  1 Y N N N N N -2.541 10.831 41.009 -0.483 4.339  -0.650 CC4 YOL 9  
+YOL NA  NA  N  0  1 N N N N N N -3.438 12.959 37.338 1.071  0.498  -0.113 NA  YOL 10 
+YOL CA  CA  C  0  1 N N N N N N -4.279 13.930 37.003 1.952  0.029  0.659  CA  YOL 11 
+YOL CA1 CA1 C  0  1 Y N N N N N -4.717 14.355 35.675 2.280  -1.371 0.627  CA1 YOL 12 
+YOL CA6 CA6 C  0  1 Y N N N N N -5.789 15.224 35.429 3.026  -1.981 -0.392 CA6 YOL 13 
+YOL CA5 CA5 C  0  1 Y N N N N N -6.217 15.625 34.134 3.200  -3.351 -0.383 CA5 YOL 14 
+YOL CA4 CA4 C  0  1 Y N N N N N -5.548 15.143 32.995 2.459  -4.127 0.483  CA4 YOL 15 
+YOL CA3 CA3 C  0  1 Y N N N N N -4.447 14.263 33.175 1.584  -3.541 1.382  CA3 YOL 16 
+YOL CA2 CA2 C  0  1 Y N N N N N -4.027 13.865 34.480 1.440  -2.133 1.443  CA2 YOL 17 
+YOL OA  OA  O  -1 1 N N N N N N -2.969 13.020 34.628 0.642  -1.496 2.180  OA  YOL 18 
+YOL FE  FE  FE ?  0 N N S N N N -1.676 12.534 36.073 -0.529 -1.145 0.830  FE  YOL 19 
+YOL OB  OB  O  -1 1 N N N N N N -0.675 11.425 34.671 -2.108 -1.822 1.443  OB  YOL 20 
+YOL CB2 CB2 C  0  1 Y N N N N N -0.634 10.057 34.652 -2.742 -2.103 0.387  CB2 YOL 21 
+YOL CB3 CB3 C  0  1 Y N N N N N 0.015  9.527  33.502 -3.134 -3.407 -0.003 CB3 YOL 22 
+YOL CB4 CB4 C  0  1 Y N N N N N 0.109  8.119  33.379 -3.733 -3.634 -1.231 CB4 YOL 23 
+YOL CB5 CB5 C  0  1 Y N N N N N -0.418 7.220  34.319 -3.909 -2.603 -2.128 CB5 YOL 24 
+YOL CB6 CB6 C  0  1 Y N N N N N -1.065 7.712  35.445 -3.486 -1.331 -1.799 CB6 YOL 25 
+YOL CB1 CB1 C  0  1 Y N N N N N -1.190 9.104  35.643 -2.825 -1.099 -0.582 CB1 YOL 26 
+YOL CB  CB  C  0  1 N N N N N N -1.871 9.526  36.843 -2.441 0.220  -0.151 CB  YOL 27 
+YOL NB  NB  N  0  1 N N N N N N -2.011 10.678 37.287 -1.310 0.681  -0.467 NB  YOL 28 
+YOL H2A H2A H  0  1 N N N N N N -3.288 13.099 44.141 3.257  4.848  0.425  H2A YOL 29 
+YOL HC6 HC6 H  0  1 N N N N N N -4.226 13.777 39.982 2.394  2.907  -0.158 HC6 YOL 30 
+YOL HC3 HC3 H  0  1 N N N N N N -1.556 9.448  39.635 -2.212 3.281  -0.793 HC3 YOL 31 
+YOL HC4 HC4 H  0  1 N N N N N N -2.308 10.283 41.910 -0.890 5.179  -0.771 HC4 YOL 32 
+YOL HA  HA  H  0  1 N N N N N N -4.699 14.485 37.829 2.400  0.595  1.264  HA  YOL 33 
+YOL HA6 HA6 H  0  1 N N N N N N -6.326 15.615 36.281 3.576  -1.447 -0.939 HA6 YOL 34 
+YOL HA5 HA5 H  0  1 N N N N N N -7.054 16.298 34.025 3.795  -3.756 -0.992 HA5 YOL 35 
+YOL HA4 HA4 H  0  1 N N N N N N -5.864 15.435 32.005 2.546  -5.067 0.464  HA4 YOL 36 
+YOL HA3 HA3 H  0  1 N N N N N N -3.919 13.889 32.310 1.082  -4.079 1.968  HA3 YOL 37 
+YOL HB3 HB3 H  0  1 N N N N N N 0.424  10.179 32.745 -3.020 -4.119 0.602  HB3 YOL 38 
+YOL HB4 HB4 H  0  1 N N N N N N 0.614  7.715  32.514 -4.022 -4.505 -1.453 HB4 YOL 39 
+YOL HB5 HB5 H  0  1 N N N N N N -0.321 6.155  34.168 -4.317 -2.765 -2.963 HB5 YOL 40 
+YOL HB6 HB6 H  0  1 N N N N N N -1.474 7.027  36.172 -3.601 -0.622 -2.409 HB6 YOL 41 
+YOL HB  HB  H  0  1 N N N N N N -2.317 8.738  37.432 -3.037 0.735  0.367  HB  YOL 42 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.pdbx_metal_coordination_flag 
+_chem_comp_bond.pdbx_metal_pi_flag 
+YOL O2A CAA SING N N 1  N N 
+YOL O2A H2A SING N N 2  N N 
+YOL CAA O1A DOUB N N 3  N N 
+YOL CAA CC5 SING N N 4  N N 
+YOL CC5 CC6 SING Y N 5  N N 
+YOL CC5 CC4 DOUB Y N 6  N N 
+YOL CC6 CC1 DOUB Y N 7  N N 
+YOL CC6 HC6 SING N N 8  N N 
+YOL CC1 CC2 SING Y N 9  N N 
+YOL CC1 NA  SING N N 10 N N 
+YOL CC2 CC3 DOUB Y N 11 N N 
+YOL CC2 NB  SING N N 12 N N 
+YOL CC3 CC4 SING Y N 13 N N 
+YOL CC3 HC3 SING N N 14 N N 
+YOL CC4 HC4 SING N N 15 N N 
+YOL NA  CA  DOUB N N 16 N N 
+YOL NA  FE  SING N N 17 Y N 
+YOL CA  CA1 SING N N 18 N N 
+YOL CA  HA  SING N N 19 N N 
+YOL CA1 CA6 DOUB Y N 20 N N 
+YOL CA1 CA2 SING Y N 21 N N 
+YOL CA6 CA5 SING Y N 22 N N 
+YOL CA6 HA6 SING N N 23 N N 
+YOL CA5 CA4 DOUB Y N 24 N N 
+YOL CA5 HA5 SING N N 25 N N 
+YOL CA4 CA3 SING Y N 26 N N 
+YOL CA4 HA4 SING N N 27 N N 
+YOL CA3 CA2 DOUB Y N 28 N N 
+YOL CA3 HA3 SING N N 29 N N 
+YOL CA2 OA  SING N N 30 N N 
+YOL OA  FE  SING N N 31 Y N 
+YOL FE  OB  SING N N 32 Y N 
+YOL FE  NB  SING N N 33 Y N 
+YOL OB  CB2 SING N N 34 N N 
+YOL CB2 CB3 DOUB Y N 35 N N 
+YOL CB2 CB1 SING Y N 36 N N 
+YOL CB3 CB4 SING Y N 37 N N 
+YOL CB3 HB3 SING N N 38 N N 
+YOL CB4 CB5 DOUB Y N 39 N N 
+YOL CB4 HB4 SING N N 40 N N 
+YOL CB5 CB6 SING Y N 41 N N 
+YOL CB5 HB5 SING N N 42 N N 
+YOL CB6 CB1 DOUB Y N 43 N N 
+YOL CB6 HB6 SING N N 44 N N 
+YOL CB1 CB  SING N N 45 N N 
+YOL CB  NB  DOUB N N 46 N N 
+YOL CB  HB  SING N N 47 N N 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YOL SMILES           ACDLabs              10.04 'O=C(O)c6ccc1c([N+]4=Cc5ccccc5O[Fe]24Oc3c(C=[N+]12)cccc3)c6'                                                                                                 
+YOL SMILES_CANONICAL CACTVS               3.341 'OC(=O)c1ccc2c(c1)[N+]3=Cc4ccccc4O[Fe]35Oc6ccccc6C=[N+]25'                                                                                                   
+YOL SMILES           CACTVS               3.341 'OC(=O)c1ccc2c(c1)[N+]3=Cc4ccccc4O[Fe]35Oc6ccccc6C=[N+]25'                                                                                                   
+YOL SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'c1ccc2c(c1)C=[N+]3c4ccc(cc4[N+]5=Cc6ccccc6O[Fe@@]35O2)C(=O)O'                                                                                               
+YOL SMILES           'OpenEye OEToolkits' 1.5.0 'c1ccc2c(c1)C=[N+]3c4ccc(cc4[N+]5=Cc6ccccc6O[Fe]35O2)C(=O)O'                                                                                                 
+YOL InChI            InChI                1.03  'InChI=1S/C21H16N2O4.Fe/c24-19-7-3-1-5-15(19)12-22-17-10-9-14(21(26)27)11-18(17)23-13-16-6-2-4-8-20(16)25;/h1-13,24-25H,(H,26,27);/q;+4/p-2/b22-12+,23-13+;' 
+YOL InChIKey         InChI                1.03  AYPNHSRYHHHKFU-HPUGBGFMSA-L                                                                                                                                  
+# 
+_pdbx_chem_comp_identifier.comp_id           YOL 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           ACDLabs 
+_pdbx_chem_comp_identifier.program_version   10.04 
+_pdbx_chem_comp_identifier.identifier        '[3,4-bis({[2-(hydroxy-kappaO)phenyl]methylidene}amino-kappaN)benzoato(2-)]iron(2+)' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      YOL 
+_pdbx_chem_comp_synonyms.name         'SALOPHEN-10-CARBOXYLATE IRON CHELATE' 
+_pdbx_chem_comp_synonyms.provenance   ? 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
+loop_
+_pdbx_chem_comp_pcm.pcm_id 
+_pdbx_chem_comp_pcm.comp_id 
+_pdbx_chem_comp_pcm.modified_residue_id 
+_pdbx_chem_comp_pcm.type 
+_pdbx_chem_comp_pcm.category 
+_pdbx_chem_comp_pcm.polypeptide_position 
+_pdbx_chem_comp_pcm.comp_id_linking_atom 
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom 
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession 
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession 
+_pdbx_chem_comp_pcm.first_instance_model_db_code 
+_pdbx_chem_comp_pcm.position 
+1 YOL GLU None 'Metal coordination' 'Any position' FE OE2 ? ? 1WZF 'Amino-acid side chain' 
+2 YOL HIS None 'Metal coordination' 'Any position' FE NE2 ? ? 1WZF 'Amino-acid side chain' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YOL 'Create component'   2005-03-09 RCSB ?  ?                                                                                                                               
+YOL 'Modify descriptor'  2011-06-04 RCSB ?  ?                                                                                                                               
+YOL 'Modify synonyms'    2021-03-01 PDBE DH ?                                                                                                                               
+YOL 'Other modification' 2026-07-17 RCSB CS 'metallic remediation: add coordination and coordination sphere annotation, add pcm and update ideal coordinates if applicable' 
+# 
