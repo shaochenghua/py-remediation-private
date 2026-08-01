@@ -47,12 +47,8 @@ class MetalCoordinationProcess(object):
             + " PDB2GLYCAN=" + pdb2glycanPath + "; export PDB2GLYCAN; " \
             + " PRD_PATH=" + cIAppCc.get_site_prd_cvs_path() + "; export PRD_PATH; "
         #
-# CCD definitions are needed for testing since the production CCD archive do not have the updated CCDs yet.
-        self.__topDirPath = os.getenv("TOP_DIRPATH")
-        additionalCompPath = " -additional_comp_path " + os.path.join(self.__topDirPath, "ccd_definition") + " "
-        #
-        self.__remediationProgram = "$RCSBROOT/bin/MetalCoordinationRemediation" + additionalCompPath
-        self.__mergeProgram = "$RCSBROOT/bin/MergeMetalCoordinationAnnotation" + additionalCompPath
+        self.__remediationProgram = "$RCSBROOT/bin/MetalCoordinationRemediation"
+        self.__mergeProgram = "$RCSBROOT/bin/MergeMetalCoordinationAnnotation"
         #
 
     def run(self, inputIdListFile):
@@ -190,8 +186,7 @@ class MetalCoordinationProcess(object):
                 resultList.append(entryTupl[0])
                 rList.append(entryTupl)
                 #
-# comment out for testing
-#               self.__removeDirectory(entryDirPath)
+                self.__removeDirectory(entryDirPath)
             except Exception as e:
                 errList.append(str(e))
             #
@@ -227,8 +222,7 @@ class MetalCoordinationProcess(object):
                 #
                 resultList.append(entryTupl[0])
                 #
-# comment out for testing
-#               self.__removeDirectory(entryDirPath)
+                self.__removeDirectory(entryDirPath)
             except Exception as e:
                 errList.append(str(e))
             #
@@ -368,16 +362,14 @@ class MetalCoordinationProcess(object):
         #
         ret = False
         if os.access(outputFilePath, os.F_OK):
-            ret = True
-# comment out for testing
-#           pI = PathInfo(siteId=self.__siteId, sessionPath=self.__tmpDirPath, verbose=self.__verbose, log=self.__lfh)
-#           pdbxFilePath = pI.getFilePath(entryTupl[0], contentType="model", formatType="pdbx", fileSource="archive", versionId="next", partNumber="1")
-#           shutil.copyfile(outputFilePath, pdbxFilePath)
-#           if os.access(pdbxFilePath, os.F_OK):
-#               if filecmp.cmp(outputFilePath, pdbxFilePath):
-#                   ret = True
-#               #
-#           #
+            pI = PathInfo(siteId=self.__siteId, sessionPath=self.__tmpDirPath, verbose=self.__verbose, log=self.__lfh)
+            pdbxFilePath = pI.getFilePath(entryTupl[0], contentType="model", formatType="pdbx", fileSource="archive", versionId="next", partNumber="1")
+            shutil.copyfile(outputFilePath, pdbxFilePath)
+            if os.access(pdbxFilePath, os.F_OK):
+                if filecmp.cmp(outputFilePath, pdbxFilePath):
+                    ret = True
+                #
+            #
         else:
             msgList.append("Merging metal coordination annotation information failed.")
         #
