@@ -5,24 +5,30 @@ Entries where `_pdbx_database_status.status_code_sf` is `REL` but no structure f
 1. **No SF in the OneDep archive** — status is wrong; clear SF status on the model
 2. **SF present in the OneDep archive but never released** — leave the model alone; release SF manually
 
-RelMod re-release is **out of scope**.
+RelMod re-release is **out of scope** for the status script (done separately).
+
+## Scripts
+
+| Script | Purpose |
+|--------|---------|
+| `fix_status_code_sf.py` | Classify SF presence; clear `status_code_sf` / `date_of_sf_release` when SF is absent |
+| `fix_sf_split_categories.py` | Fix RelMod-blocked SFs with non-contiguous `_reflns` (and any other split pair-categories) |
+| `fix_blocked_other_sf_local.py` | Local one-off: repair `1qlb` / `2izq` SF → `blocked_other/*.V2` |
+| `clear_sf_status_unrecoverable.py` | Force-clear SF status for truncated/empty SF (`1e5i`, `1e9l`, `1gy1`) |
 
 ## Requirements
 
 - OneDep environment activated (`wwpdb.scripts.mmCIF_handling`, `database_handling`, archive access)
+- `gemmi` (for `fix_sf_split_categories.py`)
 
-## Usage
+---
 
-Dry-run (default — classifies entries, does **not** write):
+## 1. Status-code remediation
+
+Dry-run (default):
 
 ```bash
 python fix_status_code_sf.py --entry_file list.txt
-```
-
-If `list.txt` is next to the script, `--entry_file` can be omitted:
-
-```bash
-python fix_status_code_sf.py
 ```
 
 Write next model archive version for no-SF entries:
@@ -31,42 +37,63 @@ Write next model archive version for no-SF entries:
 python fix_status_code_sf.py --entry_file list.txt --write
 ```
 
-Optional comma-separated IDs and output directory:
+For each PDB ID: if SF exists in the OneDep archive → list for manual SF release; if missing → set `status_code_sf` and `date_of_sf_release` (when present) to `?`.
+
+---
+
+## 2. Split-category SF fix (RelMod BLOCKED)
+
+After SF re-release, RelMod may report `Duplicate category name reflns`. That is usually **not** a true duplicate category — `_reflns.*` items are interleaved with other categories (see `example/` V1 vs V4). Items for each category must be contiguous.
+
+### Blocked entry lists (from `re-release_initial_log.txt`)
+
+| File | Count | Notes |
+|------|------:|-------|
+| `blocked_entries.txt` | 65 | All BLOCKED (`pdb`, `depid`, `issue`) |
+| `blocked_split_reflns.txt` | 60 | `Duplicate category name reflns` — handled by the fix script |
+| `blocked_other.txt` | 5 | Other syntax / data-value errors — **not** handled here (`1qlb`, `1e5i`, `1e9l`, `1gy1`, `2izq`) |
+
+### Usage
 
 ```bash
-python fix_status_code_sf.py --entry_list "1dxr,1dyp" --dry-run --output-dir ./output
+# Dry-run
+python fix_sf_split_categories.py --entry_file blocked_split_reflns.txt
+
+# Write next SF archive version
+python fix_sf_split_categories.py --entry_file blocked_split_reflns.txt --write
 ```
 
-## Behaviour
+Local test against the example:
 
-For each PDB ID (or depID):
+```bash
+python fix_sf_split_categories.py \
+  --input-file example/D_1290035089_sf_P1.cif.V1 \
+  --output-file /tmp/fixed.cif --write
+```
 
-1. Resolve depID and locate the latest model / SF via `mmCIF_handling`
-2. If **SF exists** in the OneDep archive → record for **manual SF release** (no model edit)
-3. If **SF is missing**:
-   - Set `_pdbx_database_status.status_code_sf` to `?`
-   - Set `_pdbx_database_status.date_of_sf_release` to `?` when that attribute is present and non-null
-   - With `--write`, write the next model archive version
+### Behaviour
 
-## Output
+1. Detect non-contiguous pair-categories in the latest SF
+2. Rebuild the CIF via gemmi mmCIF categories (contiguous pairs/loops)
+3. With `--write`, copy to the next SF archive version
 
-Timestamped files under `--output-dir` (default: current directory):
+Then re-run RelMod SF re-release for the fixed entries.
 
-| File | Description |
-|------|-------------|
-| `fix_status_code_sf_results_<ts>.csv` | Per-entry details |
-| `needs_manual_sf_release_<ts>.txt` | SF present in archive — release manually (`entry_id<TAB>depid<TAB>reason`) |
-| `no_sf_status_updated_<ts>.txt` | No SF — status cleared / dry-run planned |
-| `failed_<ts>.txt` | Failures |
-| `fix_status_code_sf_<ts>.log` | Full processing log |
+---
 
-### Status values
+## 3. Other blocked SF issues
 
-| status | meaning |
-|--------|---------|
-| `needs_manual_sf_release` | SF found in OneDep archive |
-| `no_sf_updated` | No SF; status fields cleared (or would be, in dry-run) |
-| `skipped` | No SF; fields already `?` / null |
-| `failed` | Missing model, resolve error, etc. |
+From `blocked_other_details.txt` / `blocked_other/`:
 
-`written` is `Y` (next model version written), `dry-run`, or `N`.
+| Entry | Issue | Action |
+|-------|--------|--------|
+| `1qlb` | `_refln` tags mangled into data rows | Fixed → `blocked_other/D_1290004041_sf_P1.cif.V2` (re-upload manually) |
+| `2izq` | 3 rows with `l=0` glued to intensity | Fixed → `blocked_other/D_1290029500_sf_P1.cif.V2` (re-upload manually) |
+| `1e5i`, `1e9l`, `1gy1` | Truncated / empty SF (not recoverable) | Clear model SF status as absent |
+
+```bash
+python clear_sf_status_unrecoverable.py --entry_file unrecoverable_sf.txt
+python clear_sf_status_unrecoverable.py --entry_file unrecoverable_sf.txt --write
+```
+
+This always clears `status_code_sf` / `date_of_sf_release` (does not check archive SF presence).
