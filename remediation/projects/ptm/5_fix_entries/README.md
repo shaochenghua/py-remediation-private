@@ -292,8 +292,22 @@ Testing complete:
 
 5. `add_updated_entry_files_to_OneDep.py`
    - Copies the updated files from the local directory back to the OneDep archive
+   - Default is dry-run (no workflow kill, no copy, no deletion)
+   - `--write` on `run_remediation_2026.py` never kills workflows; only this script
+     with `--copy_to_archive` does
+   - Reads `data/output_summaries/summary_log.csv`, but only copies a dep_id if a
+     local staging file still exists (`.NEW`)
+   - After a successful archive copy, the local `.NEW` file is deleted so a later
+     batch cannot copy it again
+   - Appends `data/output_summaries/archive_copy_log.csv`
    - To avoid accidentally running this, the flag `--copy_to_archive` must be added
-   for the copy to be performed.
+     for the copy to be performed.
+
+   Before wiping the server copy of this folder and re-scp'ing code, retrieve
+   `data/output_summaries/` and any remaining `data/updated_mmcif_files/` (and
+   `data/updated_nmr_files/` if used). Those directories are produced on the
+   server and are not in the laptop checkout. Better: rsync code without deleting
+   those data directories.
                 
 
 ### Input and Output files

@@ -1028,7 +1028,12 @@ def _run_write_loop(
             runtime["run_secondary_structure_update"](mmcif_file_name, mmcif_file_name)
             runtime["run_base_pair_info"](mmcif_file_name, mmcif_file_name)
 
-        log_row.to_csv(summary_log_file, mode="a", index=False, header=False)
+        write_header = (
+            not os.path.isfile(summary_log_file) or os.path.getsize(summary_log_file) == 0
+        )
+        log_row.to_csv(
+            summary_log_file, mode="a", index=False, header=write_header
+        )
 
         written = "Y" if log_row["mmcif_updated"][0] == "Y" else "N"
         results.append(
