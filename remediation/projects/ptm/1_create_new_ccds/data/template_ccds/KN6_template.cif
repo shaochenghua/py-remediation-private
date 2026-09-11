@@ -1,0 +1,93 @@
+data_KN6
+_chem_comp.id                     KN6
+_chem_comp.name                   4-THIOPYRIDINE
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      KN6
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 4YT9
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+KN6 S1 S1 S 0 0 ? N ? N N N 2.551  -0.135 -0.725 ? ? ? S1 KN6 1
+KN6 C1 C1 C 0 0 ? N ? N N N 0.827  -0.035 -0.315 ? ? ? C1 KN6 2
+KN6 C2 C2 C 0 0 ? N ? N N N 0.035  -1.199 -0.237 ? ? ? C2 KN6 3
+KN6 C3 C3 C 0 0 ? N ? N N N -1.304 -1.062 0.087  ? ? ? C3 KN6 4
+KN6 N1 N1 N 0 0 ? N ? N N N -1.894 0.123  0.332  ? ? ? N1 KN6 5
+KN6 C4 C4 C 0 0 ? N ? N N N -1.131 1.229  0.255  ? ? ? C4 KN6 6
+KN6 C5 C5 C 0 0 ? N ? N N N 0.217  1.211  -0.060 ? ? ? C5 KN6 7
+KN6 H1 H1 H 0 0 ? N ? N N N 3.030  0.980  -0.736 ? ? ? H1 KN6 8
+KN6 H2 H2 H 0 0 ? N ? N N N 0.414  -2.047 -0.402 ? ? ? H2 KN6 9
+KN6 H3 H3 H 0 0 ? N ? N N N -1.830 -1.838 0.139  ? ? ? H3 KN6 10
+KN6 H4 H4 H 0 0 ? N ? N N N -1.537 2.059  0.425  ? ? ? H4 KN6 11
+KN6 H5 H5 H 0 0 ? N ? N N N 0.720  2.007  -0.105 ? ? ? H5 KN6 12
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+KN6 S1 C1 SING N N 1
+KN6 C1 C2 DOUB Y N 2
+KN6 C2 C3 SING Y N 3
+KN6 C3 N1 DOUB Y N 4
+KN6 N1 C4 SING Y N 5
+KN6 C4 C5 DOUB Y N 6
+KN6 C1 C5 SING Y N 7
+KN6 S1 H1 SING N N 8
+KN6 C2 H2 SING N N 9
+KN6 C3 H3 SING N N 10
+KN6 C4 H4 SING N N 11
+KN6 C5 H5 SING N N 12
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+KN6 "Create component"   2024-01-22 PDBE MGB ?
+KN6 "Modify descriptor"  2024-01-22 PDBE MGB ?
+KN6 "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+KN6 "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

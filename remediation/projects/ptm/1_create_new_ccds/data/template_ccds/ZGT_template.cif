@@ -1,0 +1,154 @@
+data_ZGT
+_chem_comp.id                     ZGT
+_chem_comp.name                   '5-([2R]-GLYCERYLPHOSPHORYLETHANOLAMINE)-GLUTAMIC ACID'
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id GLU
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        E
+_chem_comp.three_letter_code      ZGT
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 6RA9
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZGT N   N   N 0 0 ? N ? Y Y N 6.991  1.309  -1.000 ? ? ? N   ZGT 1
+ZGT CA  CA  C 0 0 ? N ? Y N N 6.155  1.637  0.157  ? ? ? CA  ZGT 2
+ZGT CB  CB  C 0 0 ? N ? N N N 4.673  1.770  -0.225 ? ? ? CB  ZGT 3
+ZGT CG  CG  C 0 0 ? N ? N N N 4.125  0.634  -1.085 ? ? ? CG  ZGT 4
+ZGT CD  CD  C 0 0 ? N ? N N N 2.619  0.650  -1.231 ? ? ? CD  ZGT 5
+ZGT OE1 OE1 O 0 0 ? N ? N N N 1.950  1.655  -0.951 ? ? ? OE1 ZGT 6
+ZGT N2  N2  N 0 0 ? N ? N N N 2.050  -0.474 -1.690 ? ? ? N2  ZGT 7
+ZGT C5  C5  C 0 0 ? N ? N N N 0.609  -0.652 -1.855 ? ? ? C5  ZGT 8
+ZGT C6  C6  C 0 0 ? N ? N N N -0.095 -0.822 -0.534 ? ? ? C6  ZGT 9
+ZGT O2  O2  O 0 0 ? N ? N N N -1.494 -0.979 -0.731 ? ? ? O2  ZGT 10
+ZGT P1  P1  P 0 0 ? N ? N N N -2.436 -1.279 0.500  ? ? ? P1  ZGT 11
+ZGT O3  O3  O 0 0 ? N ? N N N -2.222 -0.150 1.492  ? ? ? O3  ZGT 12
+ZGT O4  O4  O 0 0 ? N ? N N N -2.190 -2.606 1.105  ? ? ? O4  ZGT 13
+ZGT O5  O5  O 0 0 ? N ? N N N -3.905 -1.115 -0.054 ? ? ? O5  ZGT 14
+ZGT C7  C7  C 0 0 ? N ? N N N -5.027 -1.118 0.852  ? ? ? C7  ZGT 15
+ZGT C8  C8  C 0 0 ? N ? N N N -6.332 -1.117 0.085  ? ? ? C8  ZGT 16
+ZGT O6  O6  O 0 0 ? N ? N N N -6.397 0.059  -0.727 ? ? ? O6  ZGT 17
+ZGT C9  C9  C 0 0 ? N ? N N N -7.536 -1.183 1.001  ? ? ? C9  ZGT 18
+ZGT O7  O7  O 0 0 ? N ? N N N -8.758 -1.182 0.271  ? ? ? O7  ZGT 19
+ZGT C   C   C 0 0 ? N ? Y N Y 6.340  0.632  1.289  ? ? ? C   ZGT 20
+ZGT OXT OXT O 0 0 ? Y ? Y N Y 6.048  1.148  2.459  ? ? ? OXT ZGT 21
+ZGT O   O   O 0 0 ? N ? Y N Y 6.709  -0.510 1.122  ? ? ? O   ZGT 22
+ZGT H   H   H 0 0 ? N ? Y Y N 7.867  1.336  -0.761 ? ? ? H   ZGT 23
+ZGT H2  H2  H 0 0 ? Y ? Y Y N 6.858  1.923  -1.656 ? ? ? H2  ZGT 24
+ZGT HA  HA  H 0 0 ? N ? Y N N 6.460  2.514  0.488  ? ? ? HA  ZGT 25
+ZGT HB2 HB2 H 0 0 ? N ? N N N 4.555  2.614  -0.707 ? ? ? HB2 ZGT 26
+ZGT HB3 HB3 H 0 0 ? N ? N N N 4.145  1.825  0.599  ? ? ? HB3 ZGT 27
+ZGT HG2 HG2 H 0 0 ? N ? N N N 4.391  -0.224 -0.692 ? ? ? HG2 ZGT 28
+ZGT HG3 HG3 H 0 0 ? N ? N N N 4.526  0.686  -1.979 ? ? ? HG3 ZGT 29
+ZGT H8  H8  H 0 0 ? N ? N N N 2.563  -1.147 -1.909 ? ? ? H8  ZGT 30
+ZGT H9  H9  H 0 0 ? N ? N N N 0.453  -1.443 -2.409 ? ? ? H9  ZGT 31
+ZGT H10 H10 H 0 0 ? N ? N N N 0.245  0.129  -2.320 ? ? ? H10 ZGT 32
+ZGT H11 H11 H 0 0 ? N ? N N N 0.068  -0.035 0.033  ? ? ? H11 ZGT 33
+ZGT H12 H12 H 0 0 ? N ? N N N 0.260  -1.615 -0.072 ? ? ? H12 ZGT 34
+ZGT H13 H13 H 0 0 ? N ? N N N -2.746 -0.005 1.980  ? ? ? H13 ZGT 35
+ZGT H14 H14 H 0 0 ? N ? N N N -4.980 -0.327 1.424  ? ? ? H14 ZGT 36
+ZGT H15 H15 H 0 0 ? N ? N N N -4.979 -1.914 1.419  ? ? ? H15 ZGT 37
+ZGT H16 H16 H 0 0 ? N ? N N N -6.350 -1.915 -0.512 ? ? ? H16 ZGT 38
+ZGT H17 H17 H 0 0 ? N ? N N N -7.279 0.053  -1.053 ? ? ? H17 ZGT 39
+ZGT H18 H18 H 0 0 ? N ? N N N -7.522 -0.410 1.608  ? ? ? H18 ZGT 40
+ZGT H19 H19 H 0 0 ? N ? N N N -7.485 -2.002 1.543  ? ? ? H19 ZGT 41
+ZGT H20 H20 H 0 0 ? N ? N N N -9.377 -1.255 1.089  ? ? ? H20 ZGT 42
+ZGT HXT HXT H 0 0 ? Y ? Y N Y 6.132  0.633  3.136  ? ? ? HXT ZGT 43
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZGT N   CA  SING N N 1
+ZGT CA  CB  SING N N 2
+ZGT CB  CG  SING N N 3
+ZGT CG  CD  SING N N 4
+ZGT CD  OE1 DOUB N N 5
+ZGT CD  N2  SING N N 6
+ZGT N2  C5  SING N N 7
+ZGT C5  C6  SING N N 8
+ZGT C6  O2  SING N N 9
+ZGT O2  P1  SING N N 10
+ZGT P1  O3  SING N N 11
+ZGT P1  O4  DOUB N N 12
+ZGT P1  O5  SING N N 13
+ZGT O5  C7  SING N N 14
+ZGT C7  C8  SING N N 15
+ZGT C8  O6  SING N N 16
+ZGT C8  C9  SING N N 17
+ZGT C9  O7  SING N N 18
+ZGT CA  C   SING N N 19
+ZGT C   OXT SING N N 20
+ZGT C   O   DOUB N N 21
+ZGT N   H   SING N N 22
+ZGT N   H2  SING N N 23
+ZGT CA  HA  SING N N 24
+ZGT CB  HB2 SING N N 25
+ZGT CB  HB3 SING N N 26
+ZGT CG  HG2 SING N N 27
+ZGT CG  HG3 SING N N 28
+ZGT N2  H8  SING N N 29
+ZGT C5  H9  SING N N 30
+ZGT C5  H10 SING N N 31
+ZGT C6  H11 SING N N 32
+ZGT C6  H12 SING N N 33
+ZGT O3  H13 SING N N 34
+ZGT C7  H14 SING N N 35
+ZGT C7  H15 SING N N 36
+ZGT C8  H16 SING N N 37
+ZGT O6  H17 SING N N 38
+ZGT C9  H18 SING N N 39
+ZGT C9  H19 SING N N 40
+ZGT O7  H20 SING N N 41
+ZGT OXT HXT SING N N 42
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZGT "Create component"   2024-01-22 PDBE MGB ?
+ZGT "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZGT "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZGT "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

@@ -1,0 +1,121 @@
+data_OII
+# 
+_chem_comp.id                                    OII 
+_chem_comp.name                                  1-BUTANETHIOL 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C4 H10 S" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        90.187 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     OII 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1A2U 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+OII C1  C1  C 0 1 N N N N N N -2.080 0.532  -0.324 3.062  -0.438 0.000  C1  OII 1  
+OII C2  C2  C 0 1 N N N N N N -0.948 -0.393 0.066  1.875  0.527  -0.000 C2  OII 2  
+OII C3  C3  C 0 1 N N N N N N 0.419  0.208  -0.220 0.569  -0.270 0.000  C3  OII 3  
+OII C4  C4  C 0 1 N N N N N N 1.551  -0.697 0.162  -0.618 0.695  -0.000 C4  OII 4  
+OII S1  S1  S 0 1 N N N N N N 3.190  -0.002 -0.168 -2.166 -0.251 0.000  S1  OII 5  
+OII H1  H1  H 0 1 N N N N N N -3.043 0.050  -0.097 3.992  0.131  -0.000 H1  OII 6  
+OII H2  H2  H 0 1 N N N N N N -1.997 1.471  0.242  3.020  -1.066 0.890  H2  OII 7  
+OII H3  H3  H 0 1 N N N N N N -2.023 0.747  -1.401 3.020  -1.066 -0.890 H3  OII 8  
+OII H4  H4  H 0 1 N N N N N N -1.021 -0.606 1.143  1.917  1.155  0.890  H4  OII 9  
+OII H5  H5  H 0 1 N N N N N N -1.047 -1.330 -0.501 1.917  1.155  -0.890 H5  OII 10 
+OII H6  H6  H 0 1 N N N N N N 0.489  0.421  -1.297 0.527  -0.898 -0.890 H6  OII 11 
+OII H7  H7  H 0 1 N N N N N N 0.514  1.146  0.346  0.527  -0.898 0.890  H7  OII 12 
+OII H8  H8  H 0 1 N N N N N N 1.476  -0.910 1.238  -0.576 1.322  0.890  H8  OII 13 
+OII H9  H9  H 0 1 N N N N N N 1.452  -1.634 -0.405 -0.576 1.322  -0.890 H9  OII 14 
+OII H10 H10 H 0 1 N N N N N N 3.975  -0.955 0.240  -3.108 0.709  -0.000 H10 OII 15 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+OII C1 C2  SING N N 1  
+OII C2 C3  SING N N 2  
+OII C3 C4  SING N N 3  
+OII C4 S1  SING N N 4  
+OII C1 H1  SING N N 5  
+OII C1 H2  SING N N 6  
+OII C1 H3  SING N N 7  
+OII C2 H4  SING N N 8  
+OII C2 H5  SING N N 9  
+OII C3 H6  SING N N 10 
+OII C3 H7  SING N N 11 
+OII C4 H8  SING N N 12 
+OII C4 H9  SING N N 13 
+OII S1 H10 SING N N 14 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+OII InChI            InChI                1.06  InChI=1S/C4H10S/c1-2-3-4-5/h5H,2-4H2,1H3 
+OII InChIKey         InChI                1.06  WQAQPCDUOCURKW-UHFFFAOYSA-N              
+OII SMILES_CANONICAL CACTVS               3.385 CCCCS                                    
+OII SMILES           CACTVS               3.385 CCCCS                                    
+OII SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 CCCCS                                    
+OII SMILES           "OpenEye OEToolkits" 2.0.7 CCCCS                                    
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+OII "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 butane-1-thiol 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+OII "Create component"   2024-01-22 PDBE MGB ?                                                                    
+OII "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+OII "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+OII "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

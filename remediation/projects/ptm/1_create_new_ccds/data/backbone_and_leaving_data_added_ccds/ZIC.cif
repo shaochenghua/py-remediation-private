@@ -1,0 +1,159 @@
+data_ZIC
+# 
+_chem_comp.id                                    ZIC 
+_chem_comp.name                                  C-METHYLAMINO-2,2-DIFLUORO-3-HYDROSTATINE 
+_chem_comp.type                                  "PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C9 H18 F2 N2 O3" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        240.248 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZIC 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1APV 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZIC C1   C1   C 0 1 N N N N N N 3.833  1.261  0.856  4.876  -0.475 0.018  C1   ZIC 1  
+ZIC N1   N1   N 0 1 N N N N N N 3.051  0.251  0.166  3.642  0.315  0.034  N1   ZIC 2  
+ZIC C    C    C 0 1 N N N N Y Y 2.720  -0.912 0.730  2.450  -0.300 0.161  C    ZIC 3  
+ZIC O    O    O 0 1 N N N N Y Y 3.045  -1.235 1.881  2.398  -1.508 0.261  O    ZIC 4  
+ZIC CM   CM   C 0 1 N N N N Y N 1.887  -1.885 -0.081 1.181  0.512  0.177  CM   ZIC 5  
+ZIC F1   F1   F 0 1 N N N N N N 2.257  -3.156 0.252  0.934  0.965  1.478  F1   ZIC 6  
+ZIC F2   F2   F 0 1 N N N N N N 2.194  -1.740 -1.403 1.318  1.609  -0.680 F2   ZIC 7  
+ZIC CH   CH   C 0 1 N N N N Y N 0.339  -1.749 0.113  0.012  -0.357 -0.290 CH   ZIC 8  
+ZIC OH1  OH1  O 0 1 N N N N N N 0.062  -1.957 1.464  0.084  -0.531 -1.707 OH1  ZIC 9  
+ZIC OH2  OH2  O 0 1 N N N N N N -0.270 -2.742 -0.652 0.082  -1.633 0.350  OH2  ZIC 10 
+ZIC CA   CA   C 0 1 N N S N Y N -0.215 -0.383 -0.341 -1.309 0.325  0.073  CA   ZIC 11 
+ZIC N    N    N 0 1 N N N Y Y N 0.086  -0.137 -1.766 -1.380 1.636  -0.585 N    ZIC 12 
+ZIC CB   CB   C 0 1 N N N N N N -1.715 -0.220 -0.066 -2.477 -0.545 -0.394 CB   ZIC 13 
+ZIC CG   CG   C 0 1 N N N N N N -2.339 1.116  -0.482 -3.796 0.096  0.041  CG   ZIC 14 
+ZIC CD1  CD1  C 0 1 N N N N N N -3.851 1.054  -0.335 -4.967 -0.693 -0.549 CD1  ZIC 15 
+ZIC CD2  CD2  C 0 1 N N N N N N -1.777 2.283  0.313  -3.891 0.082  1.569  CD2  ZIC 16 
+ZIC H1   H1   H 0 1 N N N N N N 3.979  2.128  0.195  4.964  -1.031 0.952  H1   ZIC 17 
+ZIC H201 H201 H 0 0 N N N N N N 3.301  1.579  1.765  4.849  -1.173 -0.819 H201 ZIC 18 
+ZIC H3   H3   H 0 1 N N N N N N 4.812  0.842  1.132  5.732  0.191  -0.091 H3   ZIC 19 
+ZIC H4   H4   H 0 1 N N N N N N 2.748  0.434  -0.769 3.684  1.281  -0.046 H4   ZIC 20 
+ZIC HH1  HH1  H 0 1 N N N N N N -0.873 -1.880 1.611  0.043  0.296  -2.207 HH1  ZIC 21 
+ZIC HH2  HH2  H 0 1 N N N N N N -1.213 -2.684 -0.554 0.038  -1.592 1.315  HH2  ZIC 22 
+ZIC HA   HA   H 0 1 N N N N Y N 0.306  0.386  0.248  -1.364 0.457  1.154  HA   ZIC 23 
+ZIC H    H    H 0 1 N N N Y Y N -0.282 0.753  -2.036 -0.656 2.251  -0.244 H    ZIC 24 
+ZIC H2   H2   H 0 1 N Y N Y Y N 1.077  -0.143 -1.903 -1.331 1.540  -1.588 H2   ZIC 25 
+ZIC HB2  HB2  H 0 1 N N N N N N -2.244 -1.020 -0.606 -2.456 -0.629 -1.480 HB2  ZIC 26 
+ZIC HB3  HB3  H 0 1 N N N N N N -1.873 -0.341 1.016  -2.392 -1.537 0.049  HB3  ZIC 27 
+ZIC HG   HG   H 0 1 N N N N N N -2.106 1.283  -1.544 -3.835 1.125  -0.316 HG   ZIC 28 
+ZIC HD11 HD11 H 0 0 N N N N N N -4.289 2.017  -0.636 -4.902 -1.733 -0.229 HD11 ZIC 29 
+ZIC HD12 HD12 H 0 0 N N N N N N -4.249 0.254  -0.976 -5.906 -0.264 -0.201 HD12 ZIC 30 
+ZIC HD13 HD13 H 0 0 N N N N N N -4.109 0.846  0.714  -4.925 -0.644 -1.637 HD13 ZIC 31 
+ZIC HD21 HD21 H 0 0 N N N N N N -2.253 3.217  -0.020 -3.057 0.645  1.989  HD21 ZIC 32 
+ZIC HD22 HD22 H 0 0 N N N N N N -1.980 2.129  1.383  -4.830 0.539  1.879  HD22 ZIC 33 
+ZIC HD23 HD23 H 0 0 N N N N N N -0.691 2.347  0.151  -3.852 -0.947 1.926  HD23 ZIC 34 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZIC C1  N1   SING N N 1  
+ZIC N1  C    SING N N 2  
+ZIC C   O    DOUB N N 3  
+ZIC C   CM   SING N N 4  
+ZIC CM  F1   SING N N 5  
+ZIC CM  F2   SING N N 6  
+ZIC CM  CH   SING N N 7  
+ZIC CH  OH1  SING N N 8  
+ZIC CH  OH2  SING N N 9  
+ZIC CH  CA   SING N N 10 
+ZIC CA  N    SING N N 11 
+ZIC CA  CB   SING N N 12 
+ZIC CB  CG   SING N N 13 
+ZIC CG  CD1  SING N N 14 
+ZIC CG  CD2  SING N N 15 
+ZIC C1  H1   SING N N 16 
+ZIC C1  H201 SING N N 17 
+ZIC C1  H3   SING N N 18 
+ZIC N1  H4   SING N N 19 
+ZIC OH1 HH1  SING N N 20 
+ZIC OH2 HH2  SING N N 21 
+ZIC CA  HA   SING N N 22 
+ZIC N   H    SING N N 23 
+ZIC N   H2   SING N N 24 
+ZIC CB  HB2  SING N N 25 
+ZIC CB  HB3  SING N N 26 
+ZIC CG  HG   SING N N 27 
+ZIC CD1 HD11 SING N N 28 
+ZIC CD1 HD12 SING N N 29 
+ZIC CD1 HD13 SING N N 30 
+ZIC CD2 HD21 SING N N 31 
+ZIC CD2 HD22 SING N N 32 
+ZIC CD2 HD23 SING N N 33 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZIC InChI            InChI                1.06  "InChI=1S/C9H18F2N2O3/c1-5(2)4-6(12)9(15,16)8(10,11)7(14)13-3/h5-6,15-16H,4,12H2,1-3H3,(H,13,14)/t6-/m0/s1" 
+ZIC InChIKey         InChI                1.06  KORPIYNQQYXSHN-LURJTMIESA-N                                                                                 
+ZIC SMILES_CANONICAL CACTVS               3.385 "CNC(=O)C(F)(F)C(O)(O)[C@@H](N)CC(C)C"                                                                      
+ZIC SMILES           CACTVS               3.385 "CNC(=O)C(F)(F)C(O)(O)[CH](N)CC(C)C"                                                                        
+ZIC SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C)CC(C(C(C(=O)NC)(F)F)(O)O)N"                                                                           
+ZIC SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C)CC(C(C(C(=O)NC)(F)F)(O)O)N"                                                                           
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZIC "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "4-azanyl-2,2-bis(fluoranyl)-~{N},6-dimethyl-3,3-bis(oxidanyl)heptanamide" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZIC "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZIC "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZIC "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZIC "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

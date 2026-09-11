@@ -1,0 +1,116 @@
+data_ZGH
+_chem_comp.id                     ZGH
+_chem_comp.name                   N-FORMYL-NORLEUCINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id LEU
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        L
+_chem_comp.three_letter_code      ZGH
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 1R1L
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZGH CE  CE  C 0 0 ? N ? N N N -2.704 0.670  -2.234 ? ? ? CE  ZGH 1
+ZGH CD  CD  C 0 0 ? N ? N N N -2.203 0.644  -0.807 ? ? ? CD  ZGH 2
+ZGH CG  CG  C 0 0 ? N ? N N N -0.737 0.265  -0.674 ? ? ? CG  ZGH 3
+ZGH CB  CB  C 0 0 ? N ? N N N -0.279 0.121  0.770  ? ? ? CB  ZGH 4
+ZGH CA  CA  C 0 0 ? N ? Y N N 1.236  -0.093 0.923  ? ? ? CA  ZGH 5
+ZGH N   N   N 0 0 ? N ? Y Y N 1.670  -1.310 0.262  ? ? ? N   ZGH 6
+ZGH C6  C6  C 0 0 ? N ? N N N 2.942  -1.569 -0.046 ? ? ? C6  ZGH 7
+ZGH O1  O1  O 0 0 ? N ? N N N 3.905  -0.839 0.182  ? ? ? O1  ZGH 8
+ZGH C   C   C 0 0 ? N ? Y N Y 1.618  -0.111 2.400  ? ? ? C   ZGH 9
+ZGH OXT OXT O 0 0 ? Y ? Y N Y 1.921  1.083  2.845  ? ? ? OXT ZGH 10
+ZGH O   O   O 0 0 ? N ? Y N Y 1.629  -1.116 3.071  ? ? ? O   ZGH 11
+ZGH HE2 HE2 H 0 0 ? N ? N N N -3.652 0.904  -2.244 ? ? ? HE2 ZGH 12
+ZGH HE3 HE3 H 0 0 ? N ? N N N -2.583 -0.209 -2.639 ? ? ? HE3 ZGH 13
+ZGH H3  H3  H 0 0 ? N ? N N N -2.202 1.334  -2.744 ? ? ? H3  ZGH 14
+ZGH HD2 HD2 H 0 0 ? N ? N N N -2.741 0.003  -0.294 ? ? ? HD2 ZGH 15
+ZGH HD3 HD3 H 0 0 ? N ? N N N -2.336 1.530  -0.408 ? ? ? HD3 ZGH 16
+ZGH HG2 HG2 H 0 0 ? N ? N N N -0.186 0.951  -1.110 ? ? ? HG2 ZGH 17
+ZGH HG3 HG3 H 0 0 ? N ? N N N -0.581 -0.586 -1.138 ? ? ? HG3 ZGH 18
+ZGH HB2 HB2 H 0 0 ? N ? N N N -0.748 -0.639 1.173  ? ? ? HB2 ZGH 19
+ZGH HB3 HB3 H 0 0 ? N ? N N N -0.536 0.928  1.263  ? ? ? HB3 ZGH 20
+ZGH HA  HA  H 0 0 ? N ? Y N N 1.696  0.675  0.489  ? ? ? HA  ZGH 21
+ZGH H   H   H 0 0 ? N ? Y Y N 1.080  -1.905 0.056  ? ? ? H   ZGH 22
+ZGH H12 H12 H 0 0 ? N ? N N N 3.101  -2.395 -0.480 ? ? ? H12 ZGH 23
+ZGH HXT HXT H 0 0 ? Y ? Y N Y 2.148  1.027  3.696  ? ? ? HXT ZGH 24
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZGH CE  CD  SING N N 1
+ZGH CD  CG  SING N N 2
+ZGH CG  CB  SING N N 3
+ZGH CB  CA  SING N N 4
+ZGH CA  N   SING N N 5
+ZGH N   C6  SING N N 6
+ZGH C6  O1  DOUB N N 7
+ZGH CA  C   SING N N 8
+ZGH C   OXT SING N N 9
+ZGH C   O   DOUB N N 10
+ZGH CE  HE2 SING N N 11
+ZGH CE  HE3 SING N N 12
+ZGH CE  H3  SING N N 13
+ZGH CD  HD2 SING N N 14
+ZGH CD  HD3 SING N N 15
+ZGH CG  HG2 SING N N 16
+ZGH CG  HG3 SING N N 17
+ZGH CB  HB2 SING N N 18
+ZGH CB  HB3 SING N N 19
+ZGH CA  HA  SING N N 20
+ZGH N   H   SING N N 21
+ZGH C6  H12 SING N N 22
+ZGH OXT HXT SING N N 23
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZGH "Create component"   2024-01-22 PDBE MGB ?
+ZGH "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZGH "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZGH "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

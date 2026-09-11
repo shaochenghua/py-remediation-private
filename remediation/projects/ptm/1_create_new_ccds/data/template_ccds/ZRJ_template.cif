@@ -1,0 +1,149 @@
+data_ZRJ
+_chem_comp.id                     ZRJ
+_chem_comp.name                   'tert-butyl (2S)-2-amino-2-(3,5-dimethoxyphenyl)acetate'
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      ZRJ
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 8GJV
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZRJ C2    C2    C 0 0 ? N ? N N N 1.926  3.095  -2.238 ? ? ? C2    ZRJ 1
+ZRJ OD2   OD2   O 0 0 ? N ? N N N 2.860  2.040  -2.007 ? ? ? OD2   ZRJ 2
+ZRJ CD2   CD2   C 0 0 ? N ? N N N 2.476  0.990  -1.216 ? ? ? CD2   ZRJ 3
+ZRJ CZ    CZ    C 0 0 ? N ? N N N 3.275  0.685  -0.120 ? ? ? CZ    ZRJ 4
+ZRJ CD1   CD1   C 0 0 ? N ? N N N 2.922  -0.385 0.695  ? ? ? CD1   ZRJ 5
+ZRJ OD1   OD1   O 0 0 ? N ? N N N 3.721  -0.651 1.775  ? ? ? OD1   ZRJ 6
+ZRJ C1    C1    C 0 0 ? N ? N N N 4.263  -1.964 1.913  ? ? ? C1    ZRJ 7
+ZRJ CG1   CG1   C 0 0 ? N ? N N N 1.784  -1.135 0.427  ? ? ? CG1   ZRJ 8
+ZRJ CB    CB    C 0 0 ? N ? N N N 0.983  -0.833 -0.678 ? ? ? CB    ZRJ 9
+ZRJ CG2   CG2   C 0 0 ? N ? N N N 1.345  0.236  -1.502 ? ? ? CG2   ZRJ 10
+ZRJ CA    CA    C 0 0 ? N ? Y N N -0.261 -1.656 -0.988 ? ? ? CA    ZRJ 11
+ZRJ N     N     N 0 0 ? N ? Y Y N -0.180 -2.258 -2.324 ? ? ? N     ZRJ 12
+ZRJ C     C     C 0 0 ? N ? Y N Y -1.502 -0.780 -0.820 ? ? ? C     ZRJ 13
+ZRJ O     O     O 0 0 ? N ? Y N Y -2.133 -0.347 -1.744 ? ? ? O2    ZRJ 14
+ZRJ OXT   OXT   O 0 0 ? Y ? Y N Y -1.754 -0.583 0.480  ? ? ? O1    ZRJ 15
+ZRJ C11   C11   C 0 0 ? N ? N N N -2.880 0.226  1.013  ? ? ? C11   ZRJ 16
+ZRJ C12   C12   C 0 0 ? N ? N N N -2.764 1.663  0.547  ? ? ? C12   ZRJ 17
+ZRJ C13   C13   C 0 0 ? N ? N N N -2.701 0.143  2.511  ? ? ? C13   ZRJ 18
+ZRJ C14   C14   C 0 0 ? N ? N N N -4.198 -0.398 0.605  ? ? ? C14   ZRJ 19
+ZRJ H22   H22   H 0 0 ? N ? N N N 1.552  3.389  -1.391 ? ? ? H22   ZRJ 20
+ZRJ H23   H23   H 0 0 ? N ? N N N 1.213  2.776  -2.815 ? ? ? H23   ZRJ 21
+ZRJ H21   H21   H 0 0 ? N ? N N N 2.380  3.839  -2.666 ? ? ? H21   ZRJ 22
+ZRJ HZ1   HZ1   H 0 0 ? N ? N N N 4.047  1.197  0.068  ? ? ? HZ1   ZRJ 23
+ZRJ H12   H12   H 0 0 ? N ? N N N 4.671  -2.238 1.075  ? ? ? H12   ZRJ 24
+ZRJ H13   H13   H 0 0 ? N ? N N N 3.554  -2.584 2.147  ? ? ? H13   ZRJ 25
+ZRJ H11   H11   H 0 0 ? N ? N N N 4.935  -1.962 2.614  ? ? ? H11   ZRJ 26
+ZRJ H4    H4    H 0 0 ? N ? N N N 1.553  -1.857 0.992  ? ? ? H4    ZRJ 27
+ZRJ HG21  HG21  H 0 0 ? N ? N N N 0.812  0.452  -2.252 ? ? ? HG21  ZRJ 28
+ZRJ HA    HA    H 0 0 ? N ? Y N N -0.313 -2.382 -0.320 ? ? ? HA    ZRJ 29
+ZRJ H2    H2    H 0 0 ? Y ? Y Y N -0.268 -1.653 -2.966 ? ? ? H1    ZRJ 30
+ZRJ H     H     H 0 0 ? N ? Y Y N -0.821 -2.857 -2.450 ? ? ? H     ZRJ 31
+ZRJ H1301 H1301 H 0 0 ? N ? N N N -3.303 2.234  1.119  ? ? ? H1301 ZRJ 32
+ZRJ H14   H14   H 0 0 ? N ? N N N -3.077 1.738  -0.370 ? ? ? H14   ZRJ 33
+ZRJ H15   H15   H 0 0 ? N ? N N N -1.835 1.944  0.594  ? ? ? H15   ZRJ 34
+ZRJ H16   H16   H 0 0 ? N ? N N N -1.831 0.501  2.755  ? ? ? H16   ZRJ 35
+ZRJ H17   H17   H 0 0 ? N ? N N N -2.760 -0.785 2.794  ? ? ? H17   ZRJ 36
+ZRJ H18   H18   H 0 0 ? N ? N N N -3.398 0.660  2.950  ? ? ? H18   ZRJ 37
+ZRJ H19   H19   H 0 0 ? N ? N N N -4.910 -0.046 1.166  ? ? ? H19   ZRJ 38
+ZRJ H20   H20   H 0 0 ? N ? N N N -4.148 -1.362 0.715  ? ? ? H20   ZRJ 39
+ZRJ H2101 H2101 H 0 0 ? N ? N N N -4.388 -0.190 -0.324 ? ? ? H2101 ZRJ 40
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZRJ C2  OD2   SING N N 1
+ZRJ OD2 CD2   SING N N 2
+ZRJ CD2 CZ    DOUB Y N 3
+ZRJ CZ  CD1   SING Y N 4
+ZRJ CD1 OD1   SING N N 5
+ZRJ OD1 C1    SING N N 6
+ZRJ CD1 CG1   DOUB Y N 7
+ZRJ CG1 CB    SING Y N 8
+ZRJ CB  CG2   DOUB Y N 9
+ZRJ CB  CA    SING N N 10
+ZRJ CA  N     SING N N 11
+ZRJ CA  C     SING N N 12
+ZRJ C   O     DOUB N N 13
+ZRJ C   OXT   SING N N 14
+ZRJ OXT C11   SING N N 15
+ZRJ C11 C12   SING N N 16
+ZRJ C11 C13   SING N N 17
+ZRJ C11 C14   SING N N 18
+ZRJ CD2 CG2   SING Y N 19
+ZRJ C2  H22   SING N N 20
+ZRJ C2  H23   SING N N 21
+ZRJ C2  H21   SING N N 22
+ZRJ CZ  HZ1   SING N N 23
+ZRJ C1  H12   SING N N 24
+ZRJ C1  H13   SING N N 25
+ZRJ C1  H11   SING N N 26
+ZRJ CG1 H4    SING N N 27
+ZRJ CG2 HG21  SING N N 28
+ZRJ CA  HA    SING N N 29
+ZRJ N   H2    SING N N 30
+ZRJ N   H     SING N N 31
+ZRJ C12 H1301 SING N N 32
+ZRJ C12 H14   SING N N 33
+ZRJ C12 H15   SING N N 34
+ZRJ C13 H16   SING N N 35
+ZRJ C13 H17   SING N N 36
+ZRJ C13 H18   SING N N 37
+ZRJ C14 H19   SING N N 38
+ZRJ C14 H20   SING N N 39
+ZRJ C14 H2101 SING N N 40
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZRJ "Create component"   2024-01-22 PDBE MGB ?
+ZRJ "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZRJ "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZRJ "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

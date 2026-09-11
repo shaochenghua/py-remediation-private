@@ -1,0 +1,141 @@
+data_ZKT
+# 
+_chem_comp.id                                    ZKT 
+_chem_comp.name                                  O-SUCCINYL-SERINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C7 H11 N O6" 
+_chem_comp.mon_nstd_parent_comp_id               SER 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        205.165 
+_chem_comp.one_letter_code                       S 
+_chem_comp.three_letter_code                     ZKT 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6KJT 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZKT N   N   N 0 1 N N N Y Y N -2.635 0.431  -1.355 2.848  1.797  -0.472 N   ZKT 1  
+ZKT CA  CA  C 0 1 N N S N Y N -2.449 -0.519 -0.262 2.836  0.573  0.340  CA  ZKT 2  
+ZKT CB  CB  C 0 1 N N N N N N -1.590 0.078  0.851  1.657  -0.306 -0.080 CB  ZKT 3  
+ZKT OG  OG  O 0 1 N N N N N N -0.283 0.367  0.301  0.412  0.373  0.230  OG  ZKT 4  
+ZKT C3  C3  C 0 1 N N N N N N 0.647  0.907  1.107  -0.726 -0.269 -0.078 C3  ZKT 5  
+ZKT O2  O2  O 0 1 N N N N N N 0.466  1.172  2.273  -0.683 -1.362 -0.591 O2  ZKT 6  
+ZKT C4  C4  C 0 1 N N N N N N 1.935  1.137  0.372  -2.057 0.374  0.215  C4  ZKT 7  
+ZKT C5  C5  C 0 1 N N N N N N 2.751  -0.120 0.199  -3.184 -0.560 -0.231 C5  ZKT 8  
+ZKT C6  C6  C 0 1 N N N N N N 4.093  0.119  -0.429 -4.515 0.083  0.062  C6  ZKT 9  
+ZKT O3  O3  O 0 1 N N N N N N 4.037  0.270  -1.727 -5.653 -0.559 -0.246 O3  ZKT 10 
+ZKT O4  O4  O 0 1 N N N N N N 5.134  0.170  0.199  -4.558 1.176  0.575  O4  ZKT 11 
+ZKT C   C   C 0 1 N N N N Y Y -3.778 -1.002 0.311  4.124  -0.181 0.131  C   ZKT 12 
+ZKT OXT OXT O 0 1 N Y N N Y Y -3.678 -2.189 0.861  4.524  -1.090 1.034  OXT ZKT 13 
+ZKT O   O   O 0 1 N N N N Y Y -4.803 -0.358 0.264  4.798  0.033  -0.849 O   ZKT 14 
+ZKT H   H   H 0 1 N N N Y Y N -3.200 0.014  -2.067 3.579  2.424  -0.171 H   ZKT 15 
+ZKT H2  H2  H 0 1 N Y N Y Y N -3.088 1.253  -1.009 2.940  1.580  -1.453 H2  ZKT 16 
+ZKT HA  HA  H 0 1 N N N N Y N -1.918 -1.399 -0.654 2.736  0.837  1.393  HA  ZKT 17 
+ZKT HB2 HB2 H 0 1 N N N N N N -2.052 1.005  1.223  1.709  -0.496 -1.153 HB2 ZKT 18 
+ZKT HB3 HB3 H 0 1 N N N N N N -1.496 -0.642 1.677  1.699  -1.253 0.459  HB3 ZKT 19 
+ZKT H6  H6  H 0 1 N N N N N N 1.702  1.543  -0.624 -2.142 0.562  1.285  H6  ZKT 20 
+ZKT H7  H7  H 0 1 N N N N N N 2.534  1.868  0.935  -2.132 1.318  -0.326 H7  ZKT 21 
+ZKT H8  H8  H 0 1 N N N N N N 2.906  -0.574 1.189  -3.099 -0.747 -1.301 H8  ZKT 22 
+ZKT H9  H9  H 0 1 N N N N N N 2.187  -0.816 -0.439 -3.109 -1.503 0.310  H9  ZKT 23 
+ZKT H10 H10 H 0 1 N N N N N N 4.912  0.418  -2.067 -6.482 -0.106 -0.039 H10 ZKT 24 
+ZKT HXT HXT H 0 1 N Y N N Y Y -4.523 -2.451 1.207  5.357  -1.548 0.857  HXT ZKT 25 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZKT N   CA  SING N N 1  
+ZKT CA  CB  SING N N 2  
+ZKT CB  OG  SING N N 3  
+ZKT OG  C3  SING N N 4  
+ZKT C3  O2  DOUB N N 5  
+ZKT C3  C4  SING N N 6  
+ZKT C4  C5  SING N N 7  
+ZKT C5  C6  SING N N 8  
+ZKT C6  O3  SING N N 9  
+ZKT C6  O4  DOUB N N 10 
+ZKT CA  C   SING N N 11 
+ZKT C   OXT SING N N 12 
+ZKT C   O   DOUB N N 13 
+ZKT N   H   SING N N 14 
+ZKT N   H2  SING N N 15 
+ZKT CA  HA  SING N N 16 
+ZKT CB  HB2 SING N N 17 
+ZKT CB  HB3 SING N N 18 
+ZKT C4  H6  SING N N 19 
+ZKT C4  H7  SING N N 20 
+ZKT C5  H8  SING N N 21 
+ZKT C5  H9  SING N N 22 
+ZKT O3  H10 SING N N 23 
+ZKT OXT HXT SING N N 24 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZKT InChI            InChI                1.06  "InChI=1S/C7H11NO6/c8-4(7(12)13)3-14-6(11)2-1-5(9)10/h4H,1-3,8H2,(H,9,10)(H,12,13)/t4-/m0/s1" 
+ZKT InChIKey         InChI                1.06  ZAHSBRLHJRVFAU-BYPYZUCNSA-N                                                                   
+ZKT SMILES_CANONICAL CACTVS               3.385 "N[C@@H](COC(=O)CCC(O)=O)C(O)=O"                                                              
+ZKT SMILES           CACTVS               3.385 "N[CH](COC(=O)CCC(O)=O)C(O)=O"                                                                
+ZKT SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "C(CC(=O)OCC(C(=O)O)N)C(=O)O"                                                                 
+ZKT SMILES           "OpenEye OEToolkits" 2.0.7 "C(CC(=O)OCC(C(=O)O)N)C(=O)O"                                                                 
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZKT "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "4-(2-azanyl-3-oxidanyl-3-oxidanylidene-propoxy)-4-oxidanylidene-butanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZKT "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZKT "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZKT "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZKT "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

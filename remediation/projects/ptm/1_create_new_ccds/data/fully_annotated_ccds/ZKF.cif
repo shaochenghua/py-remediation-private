@@ -1,0 +1,150 @@
+data_ZKF
+# 
+_chem_comp.id                                    ZKF 
+_chem_comp.name                                  N-SUCCINYL-THREONINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C8 H13 N O6' 
+_chem_comp.mon_nstd_parent_comp_id               THR 
+_chem_comp.pdbx_synonyms                         '3-oxidanyl-2-[(4-oxidanyl-4-oxidanylidene-butanoyl)amino]butanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        219.192 
+_chem_comp.one_letter_code                       T 
+_chem_comp.three_letter_code                     ZKF 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZKF CG2  CG2  C 0 1 N N N N N N -3.587 -1.041 0.760  -1.277 2.347  -0.151 CG2  ZKF 1  
+ZKF CB   CB   C 0 1 N N R N N N -2.166 -0.627 1.057  -2.412 1.325  -0.235 CB   ZKF 2  
+ZKF OG1  OG1  O 0 1 N N N N N N -1.413 -1.778 1.436  -2.698 1.042  -1.607 OG1  ZKF 3  
+ZKF CA   CA   C 0 1 N N S N Y N -1.478 0.065  -0.136 -1.992 0.036  0.474  CA   ZKF 4  
+ZKF N    N    N 0 1 N N N Y Y N -0.052 0.263  0.097  -0.729 -0.444 -0.094 N    ZKF 5  
+ZKF C4   C4   C 0 1 N N N N N N 0.841  0.515  -0.879 0.443  0.038  0.364  C4   ZKF 6  
+ZKF O2   O2   O 0 1 N N N N N N 0.520  0.607  -2.070 0.453  0.869  1.247  O2   ZKF 7  
+ZKF C5   C5   C 0 1 N N N N N N 2.278  0.685  -0.440 1.741  -0.456 -0.221 C5   ZKF 8  
+ZKF C6   C6   C 0 1 N N N N N N 2.896  -0.632 -0.034 2.911  0.245  0.471  C6   ZKF 9  
+ZKF C7   C7   C 0 1 N N N N N N 4.362  -0.530 0.271  4.210  -0.249 -0.113 C7   ZKF 10 
+ZKF O3   O3   O 0 1 N N N N N N 4.623  0.209  1.319  5.377  0.231  0.343  O3   ZKF 11 
+ZKF O4   O4   O 0 1 N N N N N N 5.229  -1.077 -0.385 4.200  -1.077 -0.993 O4   ZKF 12 
+ZKF C    C    C 0 1 N N N N Y Y -2.160 1.399  -0.422 -3.058 -1.012 0.286  C    ZKF 13 
+ZKF OXT  OXT  O 0 1 N Y N N Y Y -3.060 1.313  -1.368 -4.304 -0.788 0.732  OXT  ZKF 14 
+ZKF O    O    O 0 1 N N N N Y Y -1.894 2.418  0.171  -2.792 -2.053 -0.266 O    ZKF 15 
+ZKF HG21 HG21 H 0 0 N N N N N N -4.173 -0.158 0.467  -1.577 3.265  -0.657 HG21 ZKF 16 
+ZKF HG22 HG22 H 0 0 N N N N N N -3.592 -1.773 -0.061 -1.059 2.563  0.895  HG22 ZKF 17 
+ZKF HG23 HG23 H 0 0 N N N N N N -4.032 -1.495 1.658  -0.387 1.942  -0.632 HG23 ZKF 18 
+ZKF HB   HB   H 0 1 N N N N N N -2.184 0.086  1.894  -3.302 1.730  0.245  HB   ZKF 19 
+ZKF HG1  HG1  H 0 1 N N N N N N -0.517 -1.523 1.624  -1.949 0.678  -2.098 HG1  ZKF 20 
+ZKF HA   HA   H 0 1 N N N N Y N -1.608 -0.579 -1.018 -1.859 0.233  1.538  HA   ZKF 21 
+ZKF H    H    H 0 1 N N N Y Y N 0.283  0.208  1.038  -0.738 -1.109 -0.800 H    ZKF 22 
+ZKF H8   H8   H 0 1 N N N N N N 2.858  1.109  -1.273 1.821  -1.533 -0.068 H8   ZKF 23 
+ZKF H9   H9   H 0 1 N N N N N N 2.310  1.373  0.417  1.765  -0.237 -1.288 H9   ZKF 24 
+ZKF H10  H10  H 0 1 N N N N N N 2.377  -0.999 0.864  2.831  1.321  0.319  H10  ZKF 25 
+ZKF H11  H11  H 0 1 N N N N N N 2.759  -1.350 -0.856 2.887  0.026  1.539  H11  ZKF 26 
+ZKF H12  H12  H 0 1 N N N N N N 5.562  0.236  1.462  6.183  -0.116 -0.063 H12  ZKF 27 
+ZKF HXT  HXT  H 0 1 N Y N N Y Y -3.458 2.165  -1.506 -4.954 -1.490 0.589  HXT  ZKF 28 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZKF CG2 CB   SING N N 1  
+ZKF CB  OG1  SING N N 2  
+ZKF CB  CA   SING N N 3  
+ZKF CA  N    SING N N 4  
+ZKF N   C4   SING N N 5  
+ZKF C4  O2   DOUB N N 6  
+ZKF C4  C5   SING N N 7  
+ZKF C5  C6   SING N N 8  
+ZKF C6  C7   SING N N 9  
+ZKF C7  O3   SING N N 10 
+ZKF C7  O4   DOUB N N 11 
+ZKF CA  C    SING N N 12 
+ZKF C   OXT  SING N N 13 
+ZKF C   O    DOUB N N 14 
+ZKF CG2 HG21 SING N N 15 
+ZKF CG2 HG22 SING N N 16 
+ZKF CG2 HG23 SING N N 17 
+ZKF CB  HB   SING N N 18 
+ZKF OG1 HG1  SING N N 19 
+ZKF CA  HA   SING N N 20 
+ZKF N   H    SING N N 21 
+ZKF C5  H8   SING N N 22 
+ZKF C5  H9   SING N N 23 
+ZKF C6  H10  SING N N 24 
+ZKF C6  H11  SING N N 25 
+ZKF O3  H12  SING N N 26 
+ZKF OXT HXT  SING N N 27 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZKF InChI            InChI                1.06  'InChI=1S/C8H13NO6/c1-4(10)7(8(14)15)9-5(11)2-3-6(12)13/h4,7,10H,2-3H2,1H3,(H,9,11)(H,12,13)(H,14,15)/t4-,7+/m1/s1' 
+ZKF InChIKey         InChI                1.06  TWNFFKVYMKRDCZ-FBCQKBJTSA-N                                                                                         
+ZKF SMILES_CANONICAL CACTVS               3.385 'C[C@@H](O)[C@H](NC(=O)CCC(O)=O)C(O)=O'                                                                             
+ZKF SMILES           CACTVS               3.385 'C[CH](O)[CH](NC(=O)CCC(O)=O)C(O)=O'                                                                                
+ZKF SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CC(C(C(=O)O)NC(=O)CCC(=O)O)O'                                                                                      
+ZKF SMILES           'OpenEye OEToolkits' 2.0.7 'CC(C(C(=O)O)NC(=O)CCC(=O)O)O'                                                                                      
+# 
+_pdbx_chem_comp_identifier.comp_id           ZKF 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '3-oxidanyl-2-[(4-oxidanyl-4-oxidanylidene-butanoyl)amino]butanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZKF 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZKF 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZKF 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 1RPV.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      ZKF 
+_pdbx_chem_comp_synonyms.name         '3-oxidanyl-2-[(4-oxidanyl-4-oxidanylidene-butanoyl)amino]butanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

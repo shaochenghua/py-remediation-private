@@ -1,0 +1,111 @@
+data_I2Y
+_chem_comp.id                     I2Y
+_chem_comp.name                   '(2S)-2-phenylpropanoic acid'
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      I2Y
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 3U19
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+I2Y C1  C1  C 0 0 ? N ? N N N -1.957 -1.452 0.156  ? ? ? C1  I2Y 1
+I2Y C2  C2  C 0 0 ? N ? N N N -1.401 -0.035 0.226  ? ? ? C2  I2Y 2
+I2Y C3  C3  C 0 0 ? N ? N N N -1.883 0.795  -0.949 ? ? ? C3  I2Y 3
+I2Y O1  O1  O 0 0 ? N ? N N N -2.412 1.941  -0.596 ? ? ? O1  I2Y 4
+I2Y O2  O2  O 0 0 ? N ? N N N -1.789 0.439  -2.105 ? ? ? O2  I2Y 5
+I2Y C4  C4  C 0 0 ? N ? N N N 0.120  0.014  0.280  ? ? ? C4  I2Y 6
+I2Y C5  C5  C 0 0 ? N ? N N N 0.779  0.702  1.299  ? ? ? C5  I2Y 7
+I2Y C6  C6  C 0 0 ? N ? N N N 2.170  0.744  1.345  ? ? ? C6  I2Y 8
+I2Y C7  C7  C 0 0 ? N ? N N N 2.917  0.102  0.376  ? ? ? C7  I2Y 9
+I2Y C8  C8  C 0 0 ? N ? N N N 2.280  -0.583 -0.640 ? ? ? C8  I2Y 10
+I2Y C9  C9  C 0 0 ? N ? N N N 0.890  -0.628 -0.689 ? ? ? C9  I2Y 11
+I2Y H1  H1  H 0 0 ? N ? N N N -1.588 -1.982 0.883  ? ? ? H1  I2Y 12
+I2Y H2  H2  H 0 0 ? N ? N N N -1.715 -1.859 -0.693 ? ? ? H2  I2Y 13
+I2Y H3  H3  H 0 0 ? N ? N N N -2.925 -1.426 0.236  ? ? ? H3  I2Y 14
+I2Y H4  H4  H 0 0 ? N ? N N N -1.752 0.384  1.056  ? ? ? H4  I2Y 15
+I2Y H5  H5  H 0 0 ? N ? N N N -2.596 2.410  -1.331 ? ? ? H5  I2Y 16
+I2Y H6  H6  H 0 0 ? N ? N N N 0.277  1.143  1.965  ? ? ? H6  I2Y 17
+I2Y H7  H7  H 0 0 ? N ? N N N 2.603  1.212  2.041  ? ? ? H7  I2Y 18
+I2Y H8  H8  H 0 0 ? N ? N N N 3.860  0.131  0.409  ? ? ? H8  I2Y 19
+I2Y H9  H9  H 0 0 ? N ? N N N 2.788  -1.023 -1.303 ? ? ? H9  I2Y 20
+I2Y H10 H10 H 0 0 ? N ? N N N 0.462  -1.098 -1.387 ? ? ? H10 I2Y 21
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+I2Y C1 C2  SING N N 1
+I2Y C2 C3  SING N N 2
+I2Y C3 O1  SING N N 3
+I2Y C3 O2  DOUB N N 4
+I2Y C2 C4  SING N N 5
+I2Y C4 C5  DOUB Y N 6
+I2Y C5 C6  SING Y N 7
+I2Y C6 C7  DOUB Y N 8
+I2Y C7 C8  SING Y N 9
+I2Y C8 C9  DOUB Y N 10
+I2Y C4 C9  SING Y N 11
+I2Y C1 H1  SING N N 12
+I2Y C1 H2  SING N N 13
+I2Y C1 H3  SING N N 14
+I2Y C2 H4  SING N N 15
+I2Y O1 H5  SING N N 16
+I2Y C5 H6  SING N N 17
+I2Y C6 H7  SING N N 18
+I2Y C7 H8  SING N N 19
+I2Y C8 H9  SING N N 20
+I2Y C9 H10 SING N N 21
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+I2Y "Create component"   2024-01-22 PDBE MGB ?
+I2Y "Modify descriptor"  2024-01-22 PDBE MGB ?
+I2Y "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+I2Y "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

@@ -1,0 +1,137 @@
+data_A1LUP
+# 
+_chem_comp.id                                    A1LUP 
+_chem_comp.name                                  4-HYDROXY-LEUCINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C6 H13 N O3" 
+_chem_comp.mon_nstd_parent_comp_id               LEU 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        147.172 
+_chem_comp.one_letter_code                       L 
+_chem_comp.three_letter_code                     A1LUP 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LUP CD1  CD1  C 0 1 N N N N N N -2.216 -0.703 0.976  1.893  0.705  1.349  CD1  A1LUP 1  
+A1LUP CG   CG   C 0 1 N N N N N N -1.259 -0.085 -0.031 1.752  0.186  -0.083 CG   A1LUP 2  
+A1LUP CD2  CD2  C 0 1 N N N N N N -1.650 1.357  -0.316 2.748  0.913  -0.990 CD2  A1LUP 3  
+A1LUP O1   O1   O 0 1 N N N N N N -1.395 -0.807 -1.220 2.021  -1.217 -0.109 O1   A1LUP 4  
+A1LUP CB   CB   C 0 1 N N N N N N 0.197  -0.206 0.460  0.328  0.441  -0.581 CB   A1LUP 5  
+A1LUP CA   CA   C 0 1 N N S N Y N 1.276  0.195  -0.554 -0.672 -0.181 0.395  CA   A1LUP 6  
+A1LUP N    N    N 0 1 N N N Y Y N 1.270  -0.630 -1.766 -0.516 -1.642 0.392  N    A1LUP 7  
+A1LUP C    C    C 0 1 N N N N Y Y 2.643  0.161  0.120  -2.074 0.175  -0.028 C    A1LUP 8  
+A1LUP OXT  OXT  O 0 1 N Y N N Y Y 2.904  1.270  0.770  -2.581 1.381  0.274  OXT  A1LUP 9  
+A1LUP O    O    O 0 1 N N N N Y Y 3.395  -0.787 0.063  -2.742 -0.625 -0.639 O    A1LUP 10 
+A1LUP HD11 HD11 H 0 0 N N N N N N -1.921 -1.744 1.172  1.688  1.776  1.369  HD11 A1LUP 11 
+A1LUP HD12 HD12 H 0 0 N N N N N N -2.181 -0.130 1.914  1.184  0.187  1.995  HD12 A1LUP 12 
+A1LUP HD13 HD13 H 0 0 N N N N N N -3.238 -0.682 0.571  2.908  0.523  1.704  HD13 A1LUP 13 
+A1LUP HD21 HD21 H 0 0 N N N N N N -0.950 1.790  -1.045 3.762  0.731  -0.635 HD21 A1LUP 14 
+A1LUP HD22 HD22 H 0 0 N N N N N N -2.670 1.386  -0.726 2.648  0.543  -2.010 HD22 A1LUP 15 
+A1LUP HD23 HD23 H 0 0 N N N N N N -1.613 1.938  0.617  2.543  1.983  -0.970 HD23 A1LUP 16 
+A1LUP H7   H7   H 0 1 N N N N N N -0.810 -0.449 -1.877 2.909  -1.454 0.194  H7   A1LUP 17 
+A1LUP HB2  HB2  H 0 1 N N N N N N 0.310  0.437  1.345  0.153  1.515  -0.645 HB2  A1LUP 18 
+A1LUP HB3  HB3  H 0 1 N N N N N N 0.372  -1.254 0.743  0.202  -0.007 -1.566 HB3  A1LUP 19 
+A1LUP HA   HA   H 0 1 N N N N Y N 1.079  1.237  -0.847 -0.488 0.202  1.398  HA   A1LUP 20 
+A1LUP H    H    H 0 1 N N N Y Y N 1.993  -0.320 -2.384 -1.121 -2.072 1.075  H    A1LUP 21 
+A1LUP H2   H2   H 0 1 N Y N Y Y N 1.430  -1.586 -1.519 -0.682 -2.021 -0.528 H2   A1LUP 22 
+A1LUP HXT  HXT  H 0 1 N Y N N Y Y 3.760  1.205  1.177  -3.484 1.563  -0.019 HXT  A1LUP 23 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LUP CD1 CG   SING N N 1  
+A1LUP CG  CD2  SING N N 2  
+A1LUP CG  O1   SING N N 3  
+A1LUP CG  CB   SING N N 4  
+A1LUP CB  CA   SING N N 5  
+A1LUP CA  N    SING N N 6  
+A1LUP CA  C    SING N N 7  
+A1LUP C   OXT  SING N N 8  
+A1LUP C   O    DOUB N N 9  
+A1LUP CD1 HD11 SING N N 10 
+A1LUP CD1 HD12 SING N N 11 
+A1LUP CD1 HD13 SING N N 12 
+A1LUP CD2 HD21 SING N N 13 
+A1LUP CD2 HD22 SING N N 14 
+A1LUP CD2 HD23 SING N N 15 
+A1LUP O1  H7   SING N N 16 
+A1LUP CB  HB2  SING N N 17 
+A1LUP CB  HB3  SING N N 18 
+A1LUP CA  HA   SING N N 19 
+A1LUP N   H    SING N N 20 
+A1LUP N   H2   SING N N 21 
+A1LUP OXT HXT  SING N N 22 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LUP InChI            InChI                1.06  "InChI=1S/C6H13NO3/c1-6(2,10)3-4(7)5(8)9/h4,10H,3,7H2,1-2H3,(H,8,9)/t4-/m0/s1" 
+A1LUP InChIKey         InChI                1.06  KEEQSWOXTDTQJV-BYPYZUCNSA-N                                                    
+A1LUP SMILES_CANONICAL CACTVS               3.385 "CC(C)(O)C[C@H](N)C(O)=O"                                                      
+A1LUP SMILES           CACTVS               3.385 "CC(C)(O)C[CH](N)C(O)=O"                                                       
+A1LUP SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C)(CC(C(=O)O)N)O"                                                          
+A1LUP SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C)(CC(C(=O)O)N)O"                                                          
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+A1LUP "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-azanyl-4-methyl-4-oxidanyl-pentanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LUP "Create component"   2024-01-22 PDBE MGB ?                                                                    
+A1LUP "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+A1LUP "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+A1LUP "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

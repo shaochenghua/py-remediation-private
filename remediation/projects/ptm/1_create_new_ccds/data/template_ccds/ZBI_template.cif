@@ -1,0 +1,137 @@
+data_ZBI
+_chem_comp.id                     ZBI
+_chem_comp.name                   N-BENZOYL-NORLEUCINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id LEU
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        L
+_chem_comp.three_letter_code      ZBI
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 2FP7
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZBI CE  CE  C 0 0 ? N ? N N N -3.481 1.632  -1.896 ? ? ? CE  ZBI 1
+ZBI CD  CD  C 0 0 ? N ? N N N -3.710 1.065  -0.512 ? ? ? CD  ZBI 2
+ZBI CG  CG  C 0 0 ? N ? N N N -2.457 0.505  0.140  ? ? ? CG  ZBI 3
+ZBI CB  CB  C 0 0 ? N ? N N N -2.104 -0.901 -0.324 ? ? ? CB  ZBI 4
+ZBI CA  CA  C 0 0 ? N ? Y N N -0.898 -1.511 0.410  ? ? ? CA  ZBI 5
+ZBI N   N   N 0 0 ? N ? Y Y N 0.318  -0.756 0.130  ? ? ? N   ZBI 6
+ZBI C6  C6  C 0 0 ? N ? N N N 1.393  -0.724 0.937  ? ? ? C6  ZBI 7
+ZBI O1  O1  O 0 0 ? N ? N N N 1.461  -1.381 1.977  ? ? ? O1  ZBI 8
+ZBI C7  C7  C 0 0 ? N ? N N N 2.532  0.170  0.531  ? ? ? C7  ZBI 9
+ZBI C8  C8  C 0 0 ? N ? N N N 2.312  1.466  0.071  ? ? ? C8  ZBI 10
+ZBI C9  C9  C 0 0 ? N ? N N N 3.381  2.271  -0.297 ? ? ? C9  ZBI 11
+ZBI C10 C10 C 0 0 ? N ? N N N 4.676  1.793  -0.209 ? ? ? C10 ZBI 12
+ZBI C11 C11 C 0 0 ? N ? N N N 4.904  0.508  0.248  ? ? ? C11 ZBI 13
+ZBI C12 C12 C 0 0 ? N ? N N N 3.839  -0.302 0.617  ? ? ? C12 ZBI 14
+ZBI C   C   C 0 0 ? N ? Y N Y -0.723 -2.979 0.036  ? ? ? C   ZBI 15
+ZBI OXT OXT O 0 0 ? Y ? Y N Y -1.418 -3.771 0.811  ? ? ? OXT ZBI 16
+ZBI O   O   O 0 0 ? N ? Y N Y -0.024 -3.353 -0.877 ? ? ? O   ZBI 17
+ZBI HE2 HE2 H 0 0 ? N ? N N N -4.320 1.989  -2.246 ? ? ? HE2 ZBI 18
+ZBI HE3 HE3 H 0 0 ? N ? N N N -3.157 0.928  -2.488 ? ? ? HE3 ZBI 19
+ZBI H3  H3  H 0 0 ? N ? N N N -2.819 2.348  -1.850 ? ? ? H3  ZBI 20
+ZBI HD2 HD2 H 0 0 ? N ? N N N -4.381 0.351  -0.569 ? ? ? HD2 ZBI 21
+ZBI HD3 HD3 H 0 0 ? N ? N N N -4.074 1.771  0.063  ? ? ? HD3 ZBI 22
+ZBI HG2 HG2 H 0 0 ? N ? N N N -2.581 0.491  1.114  ? ? ? HG2 ZBI 23
+ZBI HG3 HG3 H 0 0 ? N ? N N N -1.700 1.099  -0.058 ? ? ? HG3 ZBI 24
+ZBI HB2 HB2 H 0 0 ? N ? N N N -1.910 -0.875 -1.284 ? ? ? HB2 ZBI 25
+ZBI HB3 HB3 H 0 0 ? N ? N N N -2.883 -1.480 -0.190 ? ? ? HB3 ZBI 26
+ZBI HA  HA  H 0 0 ? N ? Y N N -1.085 -1.453 1.386  ? ? ? HA  ZBI 27
+ZBI H   H   H 0 0 ? N ? Y Y N 0.330  -0.318 -0.630 ? ? ? H   ZBI 28
+ZBI H12 H12 H 0 0 ? N ? N N N 1.433  1.798  0.008  ? ? ? H12 ZBI 29
+ZBI H13 H13 H 0 0 ? N ? N N N 3.223  3.147  -0.608 ? ? ? H13 ZBI 30
+ZBI H14 H14 H 0 0 ? N ? N N N 5.402  2.342  -0.460 ? ? ? H14 ZBI 31
+ZBI H15 H15 H 0 0 ? N ? N N N 5.786  0.180  0.309  ? ? ? H15 ZBI 32
+ZBI H16 H16 H 0 0 ? N ? N N N 4.002  -1.176 0.927  ? ? ? H16 ZBI 33
+ZBI HXT HXT H 0 0 ? Y ? Y N Y -1.395 -4.611 0.457  ? ? ? HXT ZBI 34
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZBI CE  CD  SING N N 1
+ZBI CD  CG  SING N N 2
+ZBI CG  CB  SING N N 3
+ZBI CB  CA  SING N N 4
+ZBI CA  N   SING N N 5
+ZBI N   C6  SING N N 6
+ZBI C6  O1  DOUB N N 7
+ZBI C6  C7  SING N N 8
+ZBI C7  C8  DOUB Y N 9
+ZBI C8  C9  SING Y N 10
+ZBI C9  C10 DOUB Y N 11
+ZBI C10 C11 SING Y N 12
+ZBI C11 C12 DOUB Y N 13
+ZBI CA  C   SING N N 14
+ZBI C   OXT SING N N 15
+ZBI C   O   DOUB N N 16
+ZBI C7  C12 SING Y N 17
+ZBI CE  HE2 SING N N 18
+ZBI CE  HE3 SING N N 19
+ZBI CE  H3  SING N N 20
+ZBI CD  HD2 SING N N 21
+ZBI CD  HD3 SING N N 22
+ZBI CG  HG2 SING N N 23
+ZBI CG  HG3 SING N N 24
+ZBI CB  HB2 SING N N 25
+ZBI CB  HB3 SING N N 26
+ZBI CA  HA  SING N N 27
+ZBI N   H   SING N N 28
+ZBI C8  H12 SING N N 29
+ZBI C9  H13 SING N N 30
+ZBI C10 H14 SING N N 31
+ZBI C11 H15 SING N N 32
+ZBI C12 H16 SING N N 33
+ZBI OXT HXT SING N N 34
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZBI "Create component"   2024-01-22 PDBE MGB ?
+ZBI "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZBI "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZBI "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

@@ -1,0 +1,141 @@
+data_ZPK
+_chem_comp.id                     ZPK
+_chem_comp.name                   N-(TERT-BUTYLOXYCARBONYL)-HISTIDINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id HIS
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        H
+_chem_comp.three_letter_code      ZPK
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 2ER7
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZPK C1  C1  C 0 0 ? N ? N N N -4.654 -0.269 -0.750 ? ? ? C1  ZPK 1
+ZPK C2  C2  C 0 0 ? N ? N N N -3.657 -0.043 0.364  ? ? ? C2  ZPK 2
+ZPK C3  C3  C 0 0 ? N ? N N N -3.883 1.310  1.006  ? ? ? C3  ZPK 3
+ZPK C4  C4  C 0 0 ? N ? N N N -3.735 -1.171 1.372  ? ? ? C4  ZPK 4
+ZPK O1  O1  O 0 0 ? N ? N N N -2.348 -0.075 -0.332 ? ? ? O1  ZPK 5
+ZPK C5  C5  C 0 0 ? N ? N N N -1.157 0.096  0.279  ? ? ? C5  ZPK 6
+ZPK O2  O2  O 0 0 ? N ? N N N -0.976 0.297  1.468  ? ? ? O2  ZPK 7
+ZPK N   N   N 0 0 ? N ? Y Y N -0.167 0.018  -0.636 ? ? ? N   ZPK 8
+ZPK CA  CA  C 0 0 ? N ? Y N N 1.240  0.155  -0.300 ? ? ? CA  ZPK 9
+ZPK CB  CB  C 0 0 ? N ? N N N 2.136  -0.419 -1.425 ? ? ? CB  ZPK 10
+ZPK CG  CG  C 0 0 ? N ? N N N 3.533  -0.681 -0.979 ? ? ? CG  ZPK 11
+ZPK CD2 CD2 C 0 0 ? N ? N N N 4.687  -0.084 -1.305 ? ? ? CD2 ZPK 12
+ZPK NE2 NE2 N 0 0 ? N ? N N N 5.691  -0.708 -0.611 ? ? ? NE2 ZPK 13
+ZPK CE1 CE1 C 0 0 ? N ? N N N 5.168  -1.665 0.125  ? ? ? CE1 ZPK 14
+ZPK ND1 ND1 N 1 0 ? N ? N N N 3.858  -1.672 -0.078 ? ? ? ND1 ZPK 15
+ZPK C   C   C 0 0 ? N ? Y N Y 1.592  1.614  -0.035 ? ? ? C   ZPK 16
+ZPK OXT OXT O 0 0 ? Y ? Y N Y 2.454  1.755  0.939  ? ? ? OXT ZPK 17
+ZPK O   O   O 0 0 ? N ? Y N Y 1.124  2.534  -0.664 ? ? ? O   ZPK 18
+ZPK H1  H1  H 0 0 ? N ? N N N -4.443 -1.099 -1.211 ? ? ? H1  ZPK 19
+ZPK H2  H2  H 0 0 ? N ? N N N -4.611 0.470  -1.379 ? ? ? H2  ZPK 20
+ZPK H3  H3  H 0 0 ? N ? N N N -5.550 -0.325 -0.378 ? ? ? H3  ZPK 21
+ZPK H4  H4  H 0 0 ? N ? N N N -3.575 2.009  0.406  ? ? ? H4  ZPK 22
+ZPK H5  H5  H 0 0 ? N ? N N N -3.391 1.364  1.842  ? ? ? H5  ZPK 23
+ZPK H6  H6  H 0 0 ? N ? N N N -4.831 1.431  1.182  ? ? ? H6  ZPK 24
+ZPK H7  H7  H 0 0 ? N ? N N N -3.363 -1.980 0.983  ? ? ? H7  ZPK 25
+ZPK H8  H8  H 0 0 ? N ? N N N -4.663 -1.326 1.614  ? ? ? H8  ZPK 26
+ZPK H9  H9  H 0 0 ? N ? N N N -3.231 -0.936 2.169  ? ? ? H9  ZPK 27
+ZPK H   H   H 0 0 ? N ? Y Y N -0.370 -0.118 -1.478 ? ? ? H   ZPK 28
+ZPK HA  HA  H 0 0 ? N ? Y N N 1.413  -0.366 0.541  ? ? ? HA  ZPK 29
+ZPK HB2 HB2 H 0 0 ? N ? N N N 2.152  0.215  -2.176 ? ? ? HB2 ZPK 30
+ZPK HB3 HB3 H 0 0 ? N ? N N N 1.741  -1.260 -1.747 ? ? ? HB3 ZPK 31
+ZPK HD2 HD2 H 0 0 ? N ? N N N 4.797  0.632  -1.900 ? ? ? HD2 ZPK 32
+ZPK HE2 HE2 H 0 0 ? N ? N N N 6.542  -0.504 -0.650 ? ? ? HE2 ZPK 33
+ZPK HE1 HE1 H 0 0 ? N ? N N N 5.640  -2.246 0.696  ? ? ? HE1 ZPK 34
+ZPK HD1 HD1 H 0 0 ? N ? N N N 3.286  -2.223 0.302  ? ? ? HD1 ZPK 35
+ZPK HXT HXT H 0 0 ? Y ? Y N Y 2.251  2.634  1.276  ? ? ? HXT ZPK 36
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZPK C1  C2  SING N N 1
+ZPK C2  C3  SING N N 2
+ZPK C2  C4  SING N N 3
+ZPK C2  O1  SING N N 4
+ZPK O1  C5  SING N N 5
+ZPK C5  O2  DOUB N N 6
+ZPK C5  N   SING N N 7
+ZPK N   CA  SING N N 8
+ZPK CA  CB  SING N N 9
+ZPK CB  CG  SING N N 10
+ZPK CG  CD2 DOUB Y N 11
+ZPK CD2 NE2 SING Y N 12
+ZPK NE2 CE1 SING Y N 13
+ZPK CE1 ND1 DOUB Y N 14
+ZPK CA  C   SING N N 15
+ZPK C   OXT SING N N 16
+ZPK C   O   DOUB N N 17
+ZPK CG  ND1 SING Y N 18
+ZPK C1  H1  SING N N 19
+ZPK C1  H2  SING N N 20
+ZPK C1  H3  SING N N 21
+ZPK C3  H4  SING N N 22
+ZPK C3  H5  SING N N 23
+ZPK C3  H6  SING N N 24
+ZPK C4  H7  SING N N 25
+ZPK C4  H8  SING N N 26
+ZPK C4  H9  SING N N 27
+ZPK N   H   SING N N 28
+ZPK CA  HA  SING N N 29
+ZPK CB  HB2 SING N N 30
+ZPK CB  HB3 SING N N 31
+ZPK CD2 HD2 SING N N 32
+ZPK NE2 HE2 SING N N 33
+ZPK CE1 HE1 SING N N 34
+ZPK ND1 HD1 SING N N 35
+ZPK OXT HXT SING N N 36
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZPK "Create component"   2024-01-22 PDBE MGB ?
+ZPK "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZPK "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZPK "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

@@ -1,0 +1,112 @@
+data_A1LUX
+_chem_comp.id                     A1LUX
+_chem_comp.name                   'O-METHYL-GLUTAMIC ACID'
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id GLU
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        E
+_chem_comp.three_letter_code      A1LUX
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+A1LUX C1   C1   C 0 0 ? N ? N N N 3.399  1.515  -0.703 ? ? ? C1   A1LUX 1
+A1LUX OE1  OE1  O 0 0 ? N ? N N N 2.258  0.801  -0.165 ? ? ? OE1  A1LUX 2
+A1LUX CD   CD   C 0 0 ? N ? N N N 1.797  -0.269 -0.836 ? ? ? CD   A1LUX 3
+A1LUX OE2  OE2  O 0 0 ? N ? N N N 2.275  -0.679 -1.868 ? ? ? OE2  A1LUX 4
+A1LUX CG   CG   C 0 0 ? N ? N N N 0.618  -0.881 -0.137 ? ? ? CG   A1LUX 5
+A1LUX CB   CB   C 0 0 ? N ? N N N -0.663 -0.062 -0.274 ? ? ? CB   A1LUX 6
+A1LUX CA   CA   C 0 0 ? N ? Y N N -1.936 -0.816 0.130  ? ? ? CA   A1LUX 7
+A1LUX N    N    N 0 0 ? N ? Y Y N -3.134 -0.120 -0.343 ? ? ? N    A1LUX 8
+A1LUX C    C    C 0 0 ? N ? Y N Y -1.978 -1.051 1.634  ? ? ? C    A1LUX 9
+A1LUX OXT  OXT  O 0 0 ? Y ? Y N Y -2.200 0.049  2.316  ? ? ? OXT  A1LUX 10
+A1LUX O    O    O 0 0 ? N ? Y N Y -1.821 -2.143 2.135  ? ? ? O    A1LUX 11
+A1LUX H1   H1   H 0 0 ? N ? N N N 3.182  1.853  -1.587 ? ? ? H1   A1LUX 12
+A1LUX H201 H201 H 0 0 ? N ? N N N 4.160  0.913  -0.761 ? ? ? H201 A1LUX 13
+A1LUX H3   H3   H 0 0 ? N ? N N N 3.619  2.258  -0.118 ? ? ? H3   A1LUX 14
+A1LUX HG2  HG2  H 0 0 ? N ? N N N 0.833  -0.982 0.814  ? ? ? HG2  A1LUX 15
+A1LUX HG3  HG3  H 0 0 ? N ? N N N 0.465  -1.778 -0.503 ? ? ? HG3  A1LUX 16
+A1LUX HB2  HB2  H 0 0 ? N ? N N N -0.756 0.228  -1.206 ? ? ? HB2  A1LUX 17
+A1LUX HB3  HB3  H 0 0 ? N ? N N N -0.585 0.743  0.280  ? ? ? HB3  A1LUX 18
+A1LUX HA   HA   H 0 0 ? N ? Y N N -1.917 -1.699 -0.307 ? ? ? HA   A1LUX 19
+A1LUX H    H    H 0 0 ? N ? Y Y N -3.130 0.735  -0.037 ? ? ? H    A1LUX 20
+A1LUX H2   H2   H 0 0 ? Y ? Y Y N -3.134 -0.096 -1.250 ? ? ? H2   A1LUX 21
+A1LUX HXT  HXT  H 0 0 ? Y ? Y N Y -2.224 -0.106 3.159  ? ? ? HXT  A1LUX 22
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+A1LUX C1  OE1  SING N N 1
+A1LUX OE1 CD   SING N N 2
+A1LUX CD  OE2  DOUB N N 3
+A1LUX CD  CG   SING N N 4
+A1LUX CG  CB   SING N N 5
+A1LUX CB  CA   SING N N 6
+A1LUX CA  N    SING N N 7
+A1LUX CA  C    SING N N 8
+A1LUX C   OXT  SING N N 9
+A1LUX C   O    DOUB N N 10
+A1LUX C1  H1   SING N N 11
+A1LUX C1  H201 SING N N 12
+A1LUX C1  H3   SING N N 13
+A1LUX CG  HG2  SING N N 14
+A1LUX CG  HG3  SING N N 15
+A1LUX CB  HB2  SING N N 16
+A1LUX CB  HB3  SING N N 17
+A1LUX CA  HA   SING N N 18
+A1LUX N   H    SING N N 19
+A1LUX N   H2   SING N N 20
+A1LUX OXT HXT  SING N N 21
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+A1LUX "Create component"   2024-01-22 PDBE MGB ?
+A1LUX "Modify descriptor"  2024-01-22 PDBE MGB ?
+A1LUX "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+A1LUX "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

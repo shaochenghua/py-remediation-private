@@ -1,0 +1,150 @@
+data_ZSE
+# 
+_chem_comp.id                                    ZSE 
+_chem_comp.name                                  'DIHYDRO-LIPOIC ACID' 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               'C8 H16 O2 S2' 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         '6,8-bis(sulfanyl)octanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        208.341 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZSE 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZSE O1  O1  O 0 1 N Y N N N N 4.836  0.343  -0.178 6.053  -0.176 -0.350 O1  ZSE 1  
+ZSE C1  C1  C 0 1 N N N N N N 3.844  -0.060 -0.929 4.856  0.315  0.008  C1  ZSE 2  
+ZSE O2  O2  O 0 1 N N N N N N 3.645  0.370  -2.050 4.790  1.295  0.712  O2  ZSE 3  
+ZSE C2  C2  C 0 1 N N N N N N 2.982  -1.101 -0.268 3.593  -0.357 -0.468 C2  ZSE 4  
+ZSE C3  C3  C 0 1 N N N N N N 2.124  -0.585 0.873  2.378  0.396  0.079  C3  ZSE 5  
+ZSE C4  C4  C 0 1 N N N N N N 0.843  0.087  0.400  1.097  -0.286 -0.405 C4  ZSE 6  
+ZSE C5  C5  C 0 1 N N N N N N -0.287 -0.837 -0.059 -0.118 0.466  0.142  C5  ZSE 7  
+ZSE C6  C6  C 0 1 N N R N N N -1.631 -0.184 -0.345 -1.400 -0.216 -0.341 C6  ZSE 8  
+ZSE S1  S1  S 0 1 N N N N N N -2.574 -1.106 -1.598 -1.505 -1.880 0.373  S1  ZSE 9  
+ZSE C7  C7  C 0 1 N N N N N N -2.453 0.070  0.911  -2.612 0.606  0.100  C7  ZSE 10 
+ZSE C8  C8  C 0 1 N N N N N N -3.481 1.169  0.774  -3.885 -0.007 -0.487 C8  ZSE 11 
+ZSE S2  S2  S 0 1 N N N N N N -2.792 2.839  0.878  -5.323 0.968  0.036  S2  ZSE 12 
+ZSE H1  H1  H 0 1 N Y N N N N 5.342  0.997  -0.646 6.834  0.289  -0.021 H1  ZSE 13 
+ZSE H2  H2  H 0 1 N N N N N N 2.315  -1.529 -1.031 3.566  -0.349 -1.558 H2  ZSE 14 
+ZSE H3  H3  H 0 1 N N N N N N 3.640  -1.889 0.127  3.573  -1.387 -0.112 H3  ZSE 15 
+ZSE H4  H4  H 0 1 N N N N N N 1.856  -1.433 1.521  2.406  0.387  1.168  H4  ZSE 16 
+ZSE H5  H5  H 0 1 N N N N N N 2.710  0.146  1.449  2.398  1.426  -0.278 H5  ZSE 17 
+ZSE H6  H6  H 0 1 N N N N N N 0.459  0.696  1.232  1.069  -0.278 -1.494 H6  ZSE 18 
+ZSE H7  H7  H 0 1 N N N N N N 1.102  0.742  -0.445 1.077  -1.316 -0.048 H7  ZSE 19 
+ZSE H8  H8  H 0 1 N N N N N N 0.044  -1.335 -0.982 -0.091 0.458  1.231  H8  ZSE 20 
+ZSE H9  H9  H 0 1 N N N N N N -0.443 -1.589 0.728  -0.098 1.496  -0.214 H9  ZSE 21 
+ZSE H10 H10 H 0 1 N N N N N N -1.432 0.792  -0.812 -1.386 -0.287 -1.429 H10 ZSE 22 
+ZSE H11 H11 H 0 1 N N N N N N -3.661 -0.399 -1.693 -1.514 -1.642 1.696  H11 ZSE 23 
+ZSE H12 H12 H 0 1 N N N N N N -2.978 -0.861 1.173  -2.677 0.603  1.188  H12 ZSE 24 
+ZSE H13 H13 H 0 1 N N N N N N -1.764 0.343  1.724  -2.505 1.631  -0.255 H13 ZSE 25 
+ZSE H14 H14 H 0 1 N N N N N N -3.976 1.059  -0.202 -3.821 -0.004 -1.576 H14 ZSE 26 
+ZSE H15 H15 H 0 1 N N N N N N -4.223 1.050  1.577  -3.993 -1.032 -0.133 H15 ZSE 27 
+ZSE H16 H16 H 0 1 N N N N N N -3.852 3.578  0.735  -6.352 0.325  -0.544 H16 ZSE 28 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZSE O1 C1  SING N N 1  
+ZSE C1 O2  DOUB N N 2  
+ZSE C1 C2  SING N N 3  
+ZSE C2 C3  SING N N 4  
+ZSE C3 C4  SING N N 5  
+ZSE C4 C5  SING N N 6  
+ZSE C5 C6  SING N N 7  
+ZSE C6 S1  SING N N 8  
+ZSE C6 C7  SING N N 9  
+ZSE C7 C8  SING N N 10 
+ZSE C8 S2  SING N N 11 
+ZSE O1 H1  SING N N 12 
+ZSE C2 H2  SING N N 13 
+ZSE C2 H3  SING N N 14 
+ZSE C3 H4  SING N N 15 
+ZSE C3 H5  SING N N 16 
+ZSE C4 H6  SING N N 17 
+ZSE C4 H7  SING N N 18 
+ZSE C5 H8  SING N N 19 
+ZSE C5 H9  SING N N 20 
+ZSE C6 H10 SING N N 21 
+ZSE S1 H11 SING N N 22 
+ZSE C7 H12 SING N N 23 
+ZSE C7 H13 SING N N 24 
+ZSE C8 H14 SING N N 25 
+ZSE C8 H15 SING N N 26 
+ZSE S2 H16 SING N N 27 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZSE InChI            InChI                1.06  'InChI=1S/C8H16O2S2/c9-8(10)4-2-1-3-7(12)5-6-11/h7,11-12H,1-6H2,(H,9,10)/t7-/m1/s1' 
+ZSE InChIKey         InChI                1.06  IZFHEQBZOYJLPK-SSDOTTSWSA-N                                                         
+ZSE SMILES_CANONICAL CACTVS               3.385 'OC(=O)CCCC[C@@H](S)CCS'                                                            
+ZSE SMILES           CACTVS               3.385 'OC(=O)CCCC[CH](S)CCS'                                                              
+ZSE SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(CCC(=O)O)CC(CCS)S'                                                               
+ZSE SMILES           'OpenEye OEToolkits' 2.0.7 'C(CCC(=O)O)CC(CCS)S'                                                               
+# 
+_pdbx_chem_comp_identifier.comp_id           ZSE 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '6,8-bis(sulfanyl)octanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZSE 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZSE 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZSE 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 3CRK.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      ZSE 
+_pdbx_chem_comp_synonyms.name         '6,8-bis(sulfanyl)octanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

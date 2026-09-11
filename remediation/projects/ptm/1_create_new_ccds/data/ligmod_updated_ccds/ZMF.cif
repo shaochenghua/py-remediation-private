@@ -1,0 +1,142 @@
+data_ZMF
+# 
+_chem_comp.id                                    ZMF 
+_chem_comp.name                                  "(2R)-2-(phenylsulfanyl)butanedioic acid" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C10 H10 O4 S" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        226.249 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     ZMF 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        6FKZ 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZMF O1  O1  O 0 1 N N N N N N -1.016 -2.628 -1.363 4.293  1.287  0.236  O1  ZMF 1  
+ZMF C1  C1  C 0 1 N N N N N N -1.703 -2.488 -0.258 2.996  0.963  0.360  C1  ZMF 2  
+ZMF O2  O2  O 0 1 N N N N N N -1.689 -3.312 0.637  2.205  1.782  0.762  O2  ZMF 3  
+ZMF C2  C2  C 0 1 N N N N N N -2.504 -1.212 -0.214 2.528  -0.423 -0.004 C2  ZMF 4  
+ZMF C3  C3  C 0 1 N N R N N N -1.663 0.001  0.165  1.019  -0.528 0.228  C3  ZMF 5  
+ZMF S1  S1  S 0 1 N N N N N N -0.459 0.424  -1.143 0.154  0.586  -0.913 S1  ZMF 6  
+ZMF C4  C4  C 0 1 Y N N N N N 1.172  0.494  -0.448 -1.505 0.549  -0.320 C4  ZMF 7  
+ZMF C5  C5  C 0 1 Y N N N N N 1.746  1.728  -0.122 -2.513 1.189  -1.031 C5  ZMF 8  
+ZMF C6  C6  C 0 1 Y N N N N N 3.022  1.775  0.421  -3.812 1.158  -0.563 C6  ZMF 9  
+ZMF C7  C7  C 0 1 Y N N N N N 3.733  0.609  0.643  -4.110 0.493  0.612  C7  ZMF 10 
+ZMF C8  C8  C 0 1 Y N N N N N 3.170  -0.614 0.322  -3.109 -0.144 1.323  C8  ZMF 11 
+ZMF C9  C9  C 0 1 Y N N N N N 1.896  -0.681 -0.221 -1.809 -0.124 0.857  C9  ZMF 12 
+ZMF C10 C10 C 0 1 N N N N N N -2.546 1.194  0.487  0.571  -1.946 -0.018 C10 ZMF 13 
+ZMF O3  O3  O 0 1 N N N N N N -3.278 1.604  -0.523 0.812  -2.530 -1.202 O3  ZMF 14 
+ZMF O4  O4  O 0 1 N N N N N N -2.565 1.714  1.581  -0.004 -2.557 0.851  O4  ZMF 15 
+ZMF H1  H1  H 0 1 N N N N N N -0.534 -3.446 -1.335 4.546  2.187  0.482  H1  ZMF 16 
+ZMF H2  H2  H 0 1 N N N N N N -2.943 -1.038 -1.207 2.749  -0.618 -1.053 H2  ZMF 17 
+ZMF H3  H3  H 0 1 N N N N N N -3.308 -1.327 0.527  3.043  -1.155 0.618  H3  ZMF 18 
+ZMF H4  H4  H 0 1 N N N N N N -1.062 -0.247 1.052  0.789  -0.247 1.255  H4  ZMF 19 
+ZMF H5  H5  H 0 1 N N N N N N 1.197  2.642  -0.293 -2.281 1.709  -1.948 H5  ZMF 20 
+ZMF H6  H6  H 0 1 N N N N N N 3.463  2.728  0.672  -4.596 1.655  -1.115 H6  ZMF 21 
+ZMF H7  H7  H 0 1 N N N N N N 4.726  0.653  1.066  -5.127 0.471  0.976  H7  ZMF 22 
+ZMF H8  H8  H 0 1 N N N N N N 3.727  -1.523 0.496  -3.345 -0.663 2.240  H8  ZMF 23 
+ZMF H9  H9  H 0 1 N N N N N N 1.463  -1.639 -0.468 -1.029 -0.626 1.410  H9  ZMF 24 
+ZMF H10 H10 H 0 1 N N N N N N -3.802 2.349  -0.253 0.505  -3.441 -1.313 H10 ZMF 25 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZMF O1  C1  SING N N 1  
+ZMF C1  O2  DOUB N N 2  
+ZMF C1  C2  SING N N 3  
+ZMF C2  C3  SING N N 4  
+ZMF C3  S1  SING N N 5  
+ZMF S1  C4  SING N N 6  
+ZMF C4  C5  DOUB Y N 7  
+ZMF C5  C6  SING Y N 8  
+ZMF C6  C7  DOUB Y N 9  
+ZMF C7  C8  SING Y N 10 
+ZMF C8  C9  DOUB Y N 11 
+ZMF C3  C10 SING N N 12 
+ZMF C10 O3  SING N N 13 
+ZMF C10 O4  DOUB N N 14 
+ZMF C4  C9  SING Y N 15 
+ZMF O1  H1  SING N N 16 
+ZMF C2  H2  SING N N 17 
+ZMF C2  H3  SING N N 18 
+ZMF C3  H4  SING N N 19 
+ZMF C5  H5  SING N N 20 
+ZMF C6  H6  SING N N 21 
+ZMF C7  H7  SING N N 22 
+ZMF C8  H8  SING N N 23 
+ZMF C9  H9  SING N N 24 
+ZMF O3  H10 SING N N 25 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZMF InChI            InChI                1.06  "InChI=1S/C10H10O4S/c11-9(12)6-8(10(13)14)15-7-4-2-1-3-5-7/h1-5,8H,6H2,(H,11,12)(H,13,14)/t8-/m1/s1" 
+ZMF InChIKey         InChI                1.06  AOQFKRZIMJECFM-MRVPVSSYSA-N                                                                          
+ZMF SMILES_CANONICAL CACTVS               3.385 "OC(=O)C[C@@H](Sc1ccccc1)C(O)=O"                                                                     
+ZMF SMILES           CACTVS               3.385 "OC(=O)C[CH](Sc1ccccc1)C(O)=O"                                                                       
+ZMF SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "c1ccc(cc1)SC(CC(=O)O)C(=O)O"                                                                        
+ZMF SMILES           "OpenEye OEToolkits" 2.0.7 "c1ccc(cc1)SC(CC(=O)O)C(=O)O"                                                                        
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZMF "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-phenylsulfanylbutanedioic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZMF "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZMF "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZMF "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZMF "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

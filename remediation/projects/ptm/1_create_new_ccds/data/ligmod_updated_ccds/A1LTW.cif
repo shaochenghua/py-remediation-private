@@ -1,0 +1,143 @@
+data_A1LTW
+# 
+_chem_comp.id                                    A1LTW 
+_chem_comp.name                                  "N-(PYRUVATE 2-IMINYL)-VALINE" 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C8 H13 N O4" 
+_chem_comp.mon_nstd_parent_comp_id               VAL 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        187.193 
+_chem_comp.one_letter_code                       V 
+_chem_comp.three_letter_code                     A1LTW 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LTW CG1  CG1  C 0 1 N N N N N N -2.042 1.767  0.056  -0.685 2.444  0.904  CG1  A1LTW 1  
+A1LTW CB   CB   C 0 1 N N N N N N -1.666 0.564  0.921  -1.557 1.232  0.571  CB   A1LTW 2  
+A1LTW CG2  CG2  C 0 1 N N N N N N -2.895 -0.283 1.233  -2.421 1.545  -0.653 CG2  A1LTW 3  
+A1LTW CA   CA   C 0 1 N N S N Y N -0.525 -0.285 0.299  -0.663 0.027  0.268  CA   A1LTW 4  
+A1LTW N    N    N 0 1 N N N Y Y N 0.734  0.450  0.320  0.202  0.336  -0.874 N    A1LTW 5  
+A1LTW C5   C5   C 0 1 N N N N N N 2.001  0.022  0.219  1.471  0.209  -0.768 C5   A1LTW 6  
+A1LTW C6   C6   C 0 1 N N N N N N 3.050  1.092  0.276  2.363  0.564  -1.930 C6   A1LTW 7  
+A1LTW C7   C7   C 0 1 N N N N N N 2.431  -1.355 0.065  2.064  -0.287 0.497  C7   A1LTW 8  
+A1LTW O1   O1   O 0 1 N N N N N N 3.721  -1.565 -0.016 2.145  -1.611 0.729  O1   A1LTW 9  
+A1LTW O2   O2   O 0 1 N N N N N N 1.692  -2.313 0.007  2.476  0.500  1.323  O2   A1LTW 10 
+A1LTW C    C    C 0 1 N N N N Y Y -0.873 -0.775 -1.103 -1.522 -1.166 -0.060 C    A1LTW 11 
+A1LTW OXT  OXT  O 0 1 N Y N N Y Y -1.444 -1.953 -1.096 -2.398 -1.632 0.844  OXT  A1LTW 12 
+A1LTW O    O    O 0 1 N N N N Y Y -0.647 -0.139 -2.106 -1.422 -1.705 -1.137 O    A1LTW 13 
+A1LTW HG11 HG11 H 0 0 N N N N N N -1.142 2.362  -0.156 -0.070 2.220  1.775  HG11 A1LTW 14 
+A1LTW HG12 HG12 H 0 0 N N N N N N -2.480 1.416  -0.890 -0.042 2.673  0.054  HG12 A1LTW 15 
+A1LTW HG13 HG13 H 0 0 N N N N N N -2.775 2.389  0.591  -1.322 3.301  1.119  HG13 A1LTW 16 
+A1LTW HB   HB   H 0 1 N N N N N N -1.289 0.956  1.877  -2.200 1.002  1.420  HB   A1LTW 17 
+A1LTW HG21 HG21 H 0 0 N N N N N N -2.601 -1.141 1.855  -1.778 1.775  -1.503 HG21 A1LTW 18 
+A1LTW HG22 HG22 H 0 0 N N N N N N -3.633 0.327  1.775  -3.042 0.682  -0.890 HG22 A1LTW 19 
+A1LTW HG23 HG23 H 0 0 N N N N N N -3.338 -0.646 0.294  -3.058 2.403  -0.437 HG23 A1LTW 20 
+A1LTW HA   HA   H 0 1 N N N N Y N -0.408 -1.176 0.934  -0.048 -0.196 1.140  HA   A1LTW 21 
+A1LTW H9   H9   H 0 1 N N N N N N 4.046  0.635  0.185  2.646  1.614  -1.864 H9   A1LTW 22 
+A1LTW H10  H10  H 0 1 N N N N N N 2.895  1.801  -0.550 3.259  -0.056 -1.903 H10  A1LTW 23 
+A1LTW H11  H11  H 0 1 N N N N N N 2.978  1.625  1.235  1.829  0.389  -2.864 H11  A1LTW 24 
+A1LTW H12  H12  H 0 1 N N N N N N 3.885  -2.496 -0.114 2.539  -1.887 1.568  H12  A1LTW 25 
+A1LTW HXT  HXT  H 0 1 N Y N N Y Y -1.644 -2.214 -1.987 -2.927 -2.400 0.588  HXT  A1LTW 26 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LTW CG1 CB   SING N N 1  
+A1LTW CB  CG2  SING N N 2  
+A1LTW CB  CA   SING N N 3  
+A1LTW CA  N    SING N N 4  
+A1LTW N   C5   DOUB N N 5  
+A1LTW C5  C6   SING N N 6  
+A1LTW C5  C7   SING N N 7  
+A1LTW C7  O1   SING N N 8  
+A1LTW C7  O2   DOUB N N 9  
+A1LTW CA  C    SING N N 10 
+A1LTW C   OXT  SING N N 11 
+A1LTW C   O    DOUB N N 12 
+A1LTW CG1 HG11 SING N N 13 
+A1LTW CG1 HG12 SING N N 14 
+A1LTW CG1 HG13 SING N N 15 
+A1LTW CB  HB   SING N N 16 
+A1LTW CG2 HG21 SING N N 17 
+A1LTW CG2 HG22 SING N N 18 
+A1LTW CG2 HG23 SING N N 19 
+A1LTW CA  HA   SING N N 20 
+A1LTW C6  H9   SING N N 21 
+A1LTW C6  H10  SING N N 22 
+A1LTW C6  H11  SING N N 23 
+A1LTW O1  H12  SING N N 24 
+A1LTW OXT HXT  SING N N 25 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LTW InChI            InChI                1.06  "InChI=1S/C8H13NO4/c1-4(2)6(8(12)13)9-5(3)7(10)11/h4,6H,1-3H3,(H,10,11)(H,12,13)/b9-5-/t6-/m0/s1" 
+A1LTW InChIKey         InChI                1.06  KYSHPDIRAWAMGU-OHGWLYEESA-N                                                                       
+A1LTW SMILES_CANONICAL CACTVS               3.385 "CC(C)[C@H](N=C(C)C(O)=O)C(O)=O"                                                                  
+A1LTW SMILES           CACTVS               3.385 "CC(C)[CH](N=C(C)C(O)=O)C(O)=O"                                                                   
+A1LTW SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C)C(C(=O)O)/N=C(/C)\C(=O)O"                                                                   
+A1LTW SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C)C(C(=O)O)N=C(C)C(=O)O"                                                                      
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+A1LTW "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "3-methyl-2-[(~{Z})-(1-oxidanyl-1-oxidanylidene-propan-2-ylidene)amino]butanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LTW "Create component"   2024-01-22 PDBE MGB ?                                                                    
+A1LTW "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+A1LTW "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+A1LTW "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

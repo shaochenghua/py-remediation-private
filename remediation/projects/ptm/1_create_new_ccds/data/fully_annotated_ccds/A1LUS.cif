@@ -1,0 +1,133 @@
+data_A1LUS
+# 
+_chem_comp.id                                    A1LUS 
+_chem_comp.name                                  '(3R,4R)-3,4-DIHYDROXY-PROLINE' 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C5 H9 N O4' 
+_chem_comp.mon_nstd_parent_comp_id               PRO 
+_chem_comp.pdbx_synonyms                         '3,4-bis(oxidanyl)pyrrolidine-2-carboxylic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        147.129 
+_chem_comp.one_letter_code                       P 
+_chem_comp.three_letter_code                     A1LUS 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LUS O1  O1  O 0 1 N N N N N N -2.065 1.305  1.301  2.413  -0.231 -1.234 O1  A1LUS 1  
+A1LUS CG  CG  C 0 1 N N R N N N -1.428 0.591  0.262  1.868  0.198  0.015  CG  A1LUS 2  
+A1LUS CD  CD  C 0 1 N N N N N N -1.556 -0.907 0.490  1.635  -1.013 0.943  CD  A1LUS 3  
+A1LUS N   N   N 0 1 N N N Y Y N -0.312 -1.486 -0.044 0.210  -1.378 0.732  N   A1LUS 4  
+A1LUS CA  CA  C 0 1 N N S N Y N 0.637  -0.427 -0.431 -0.489 -0.072 0.624  CA  A1LUS 5  
+A1LUS CB  CB  C 0 1 N N R N N N 0.087  0.825  0.255  0.471  0.818  -0.195 CB  A1LUS 6  
+A1LUS O2  O2  O 0 1 N N N N N N 0.457  1.958  -0.509 0.444  2.160  0.295  O2  A1LUS 7  
+A1LUS C   C   C 0 1 N N N N Y Y 2.054  -0.764 0.012  -1.801 -0.235 -0.100 C   A1LUS 8  
+A1LUS OXT OXT O 0 1 N Y N N Y Y 2.966  -0.310 -0.823 -2.751 0.706  0.012  OXT A1LUS 9  
+A1LUS O   O   O 0 1 N N N N Y Y 2.315  -1.379 1.023  -1.997 -1.214 -0.781 O   A1LUS 10 
+A1LUS H1  H1  H 0 1 N N N N N N -1.977 2.238  1.145  3.272  -0.669 -1.159 H1  A1LUS 11 
+A1LUS HG2 HG2 H 0 1 N N N N N N -1.847 0.855  -0.720 2.535  0.917  0.491  HG2 A1LUS 12 
+A1LUS HD2 HD2 H 0 1 N N N N N N -1.654 -1.127 1.563  2.285  -1.840 0.659  HD2 A1LUS 13 
+A1LUS HD3 HD3 H 0 1 N N N N N N -2.429 -1.306 -0.047 1.805  -0.733 1.983  HD3 A1LUS 14 
+A1LUS H   H   H 0 1 N Y N Y Y N 0.108  -2.062 0.657  0.097  -1.919 -0.113 H   A1LUS 15 
+A1LUS HA  HA  H 0 1 N N N N Y N 0.619  -0.283 -1.521 -0.651 0.355  1.614  HA  A1LUS 16 
+A1LUS HB2 HB2 H 0 1 N N N N N N 0.464  0.887  1.287  0.201  0.794  -1.251 HB2 A1LUS 17 
+A1LUS H8  H8  H 0 1 N N N N N N 0.121  2.744  -0.094 1.061  2.754  -0.153 H8  A1LUS 18 
+A1LUS HXT HXT H 0 1 N Y N N Y Y 3.831  -0.541 -0.505 -3.576 0.557  -0.471 HXT A1LUS 19 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LUS O1  CG  SING N N 1  
+A1LUS CG  CD  SING N N 2  
+A1LUS CD  N   SING N N 3  
+A1LUS N   CA  SING N N 4  
+A1LUS CA  CB  SING N N 5  
+A1LUS CB  O2  SING N N 6  
+A1LUS CA  C   SING N N 7  
+A1LUS C   OXT SING N N 8  
+A1LUS C   O   DOUB N N 9  
+A1LUS CG  CB  SING N N 10 
+A1LUS O1  H1  SING N N 11 
+A1LUS CG  HG2 SING N N 12 
+A1LUS CD  HD2 SING N N 13 
+A1LUS CD  HD3 SING N N 14 
+A1LUS N   H   SING N N 15 
+A1LUS CA  HA  SING N N 16 
+A1LUS CB  HB2 SING N N 17 
+A1LUS O2  H8  SING N N 18 
+A1LUS OXT HXT SING N N 19 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LUS InChI            InChI                1.06  'InChI=1S/C5H9NO4/c7-2-1-6-3(4(2)8)5(9)10/h2-4,6-8H,1H2,(H,9,10)/t2-,3+,4+/m1/s1' 
+A1LUS InChIKey         InChI                1.06  HWNGLKPRXKKTPK-UZBSEBFBSA-N                                                       
+A1LUS SMILES_CANONICAL CACTVS               3.385 'O[C@@H]1CN[C@@H]([C@H]1O)C(O)=O'                                                 
+A1LUS SMILES           CACTVS               3.385 'O[CH]1CN[CH]([CH]1O)C(O)=O'                                                      
+A1LUS SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C1C(C(C(N1)C(=O)O)O)O'                                                           
+A1LUS SMILES           'OpenEye OEToolkits' 2.0.7 'C1C(C(C(N1)C(=O)O)O)O'                                                           
+# 
+_pdbx_chem_comp_identifier.comp_id           A1LUS 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '3,4-bis(oxidanyl)pyrrolidine-2-carboxylic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LUS 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUS 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUS 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      A1LUS 
+_pdbx_chem_comp_synonyms.name         '3,4-bis(oxidanyl)pyrrolidine-2-carboxylic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

@@ -1,0 +1,108 @@
+data_Z1N
+_chem_comp.id                     Z1N
+_chem_comp.name                   O-METHYLSULFONYL-SERINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id SER
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        S
+_chem_comp.three_letter_code      Z1N
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 5EHX
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+Z1N C1   C1   C 0 0 ? N ? N N N 3.167  -1.575 0.565  ? ? ? C1   Z1N 1
+Z1N S1   S1   S 0 0 ? N ? N N N 2.263  -0.263 -0.267 ? ? ? S1   Z1N 2
+Z1N O1   O1   O 0 0 ? N ? N N N 2.128  -0.580 -1.642 ? ? ? O1   Z1N 3
+Z1N O2   O2   O 0 0 ? N ? N N N 2.805  0.993  0.102  ? ? ? O2   Z1N 4
+Z1N OG   OG   O 0 0 ? N ? N N N 0.830  -0.358 0.375  ? ? ? OG   Z1N 5
+Z1N CB   CB   C 0 0 ? N ? N N N -0.185 0.548  -0.080 ? ? ? CB   Z1N 6
+Z1N CA   CA   C 0 0 ? N ? Y N N -1.496 0.301  0.667  ? ? ? CA   Z1N 7
+Z1N N    N    N 0 0 ? N ? Y Y N -1.994 -1.055 0.440  ? ? ? N    Z1N 8
+Z1N C    C    C 0 0 ? N ? Y N Y -2.523 1.354  0.276  ? ? ? C    Z1N 9
+Z1N OXT  OXT  O 0 0 ? Y ? Y N Y -2.917 1.235  -0.971 ? ? ? OXT  Z1N 10
+Z1N O    O    O 0 0 ? N ? Y N Y -2.925 2.203  1.040  ? ? ? O    Z1N 11
+Z1N H1   H1   H 0 0 ? N ? N N N 2.573  -2.030 1.183  ? ? ? H1   Z1N 12
+Z1N H201 H201 H 0 0 ? N ? N N N 3.913  -1.191 1.052  ? ? ? H201 Z1N 13
+Z1N H3   H3   H 0 0 ? N ? N N N 3.497  -2.205 -0.095 ? ? ? H3   Z1N 14
+Z1N HB2  HB2  H 0 0 ? N ? N N N -0.328 0.424  -1.043 ? ? ? HB2  Z1N 15
+Z1N HB3  HB3  H 0 0 ? N ? N N N 0.109  1.472  0.071  ? ? ? HB3  Z1N 16
+Z1N HA   HA   H 0 0 ? N ? Y N N -1.316 0.402  1.630  ? ? ? HA   Z1N 17
+Z1N H    H    H 0 0 ? N ? Y Y N -2.169 -1.172 -0.443 ? ? ? H    Z1N 18
+Z1N H2   H2   H 0 0 ? Y ? Y Y N -1.361 -1.658 0.685  ? ? ? H2   Z1N 19
+Z1N HXT  HXT  H 0 0 ? Y ? Y N Y -3.495 1.855  -1.171 ? ? ? HXT  Z1N 20
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+Z1N C1  S1   SING N N 1
+Z1N S1  O1   DOUB N N 2
+Z1N S1  O2   DOUB N N 3
+Z1N S1  OG   SING N N 4
+Z1N OG  CB   SING N N 5
+Z1N CB  CA   SING N N 6
+Z1N CA  N    SING N N 7
+Z1N CA  C    SING N N 8
+Z1N C   OXT  SING N N 9
+Z1N C   O    DOUB N N 10
+Z1N C1  H1   SING N N 11
+Z1N C1  H201 SING N N 12
+Z1N C1  H3   SING N N 13
+Z1N CB  HB2  SING N N 14
+Z1N CB  HB3  SING N N 15
+Z1N CA  HA   SING N N 16
+Z1N N   H    SING N N 17
+Z1N N   H2   SING N N 18
+Z1N OXT HXT  SING N N 19
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+Z1N "Create component"   2024-01-22 PDBE MGB ?
+Z1N "Modify descriptor"  2024-01-22 PDBE MGB ?
+Z1N "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+Z1N "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

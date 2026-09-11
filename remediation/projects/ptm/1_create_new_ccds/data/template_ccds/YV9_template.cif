@@ -1,0 +1,108 @@
+data_YV9
+_chem_comp.id                     YV9
+_chem_comp.name                   4-HYDROXY-4-METHYL-2-PENTANONE
+_chem_comp.type                   NON-POLYMER
+_chem_comp.pdbx_type              HETAIN
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      YV9
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 3NXF
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+YV9 C1  C1  C 0 0 ? N ? N N N 2.477  0.626  0.786  ? ? ? C1  YV9 1
+YV9 C2  C2  C 0 0 ? N ? N N N 1.723  -0.041 -0.318 ? ? ? C2  YV9 2
+YV9 O1  O1  O 0 0 ? N ? N N N 2.108  -0.001 -1.464 ? ? ? O1  YV9 3
+YV9 C3  C3  C 0 0 ? N ? N N N 0.460  -0.765 0.080  ? ? ? C3  YV9 4
+YV9 C4  C4  C 0 0 ? N ? N N N -0.831 0.036  -0.108 ? ? ? C4  YV9 5
+YV9 C5  C5  C 0 0 ? N ? N N N -1.087 0.322  -1.580 ? ? ? C5  YV9 6
+YV9 C6  C6  C 0 0 ? N ? N N N -2.008 -0.705 0.500  ? ? ? C6  YV9 7
+YV9 O2  O2  O 0 0 ? N ? N N N -0.733 1.300  0.573  ? ? ? O2  YV9 8
+YV9 H1  H1  H 0 0 ? N ? N N N 3.147  1.217  0.411  ? ? ? H1  YV9 9
+YV9 H2  H2  H 0 0 ? N ? N N N 2.912  -0.045 1.333  ? ? ? H2  YV9 10
+YV9 H3  H3  H 0 0 ? N ? N N N 1.866  1.140  1.334  ? ? ? H3  YV9 11
+YV9 H4  H4  H 0 0 ? N ? N N N 0.530  -1.026 1.025  ? ? ? H4  YV9 12
+YV9 H5  H5  H 0 0 ? N ? N N N 0.394  -1.592 -0.448 ? ? ? H5  YV9 13
+YV9 H6  H6  H 0 0 ? N ? N N N -2.014 0.602  -1.702 ? ? ? H6  YV9 14
+YV9 H7  H7  H 0 0 ? N ? N N N -0.920 -0.484 -2.103 ? ? ? H7  YV9 15
+YV9 H8  H8  H 0 0 ? N ? N N N -0.493 1.034  -1.882 ? ? ? H8  YV9 16
+YV9 H9  H9  H 0 0 ? N ? N N N -1.825 -0.890 1.440  ? ? ? H9  YV9 17
+YV9 H10 H10 H 0 0 ? N ? N N N -2.144 -1.545 0.024  ? ? ? H10 YV9 18
+YV9 H11 H11 H 0 0 ? N ? N N N -2.811 -0.157 0.427  ? ? ? H11 YV9 19
+YV9 H12 H12 H 0 0 ? N ? N N N -0.103 1.710  0.358  ? ? ? H12 YV9 20
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+YV9 C1 C2  SING N N 1
+YV9 C2 O1  DOUB N N 2
+YV9 C2 C3  SING N N 3
+YV9 C3 C4  SING N N 4
+YV9 C4 C5  SING N N 5
+YV9 C4 C6  SING N N 6
+YV9 C4 O2  SING N N 7
+YV9 C1 H1  SING N N 8
+YV9 C1 H2  SING N N 9
+YV9 C1 H3  SING N N 10
+YV9 C3 H4  SING N N 11
+YV9 C3 H5  SING N N 12
+YV9 C5 H6  SING N N 13
+YV9 C5 H7  SING N N 14
+YV9 C5 H8  SING N N 15
+YV9 C6 H9  SING N N 16
+YV9 C6 H10 SING N N 17
+YV9 C6 H11 SING N N 18
+YV9 O2 H12 SING N N 19
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+YV9 "Create component"   2024-01-22 PDBE MGB ?
+YV9 "Modify descriptor"  2024-01-22 PDBE MGB ?
+YV9 "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+YV9 "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

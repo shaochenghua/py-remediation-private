@@ -1,0 +1,124 @@
+data_YV5
+# 
+_chem_comp.id                                    YV5 
+_chem_comp.name                                  "(S)-4-AMINO-4,5-DIHYDRO-2-THIOPHENECARBOXYLIC ACID" 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C5 H7 N O2 S" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        145.180 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     YV5 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        2Q7W 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YV5 N1 N1 N 0 1 N Y N N N N -1.942 1.437  0.122  -2.808 1.337  0.391  N1 YV5 1  
+YV5 C1 C1 C 0 1 N N S N N N -1.068 0.572  -0.650 -1.904 0.467  -0.372 C1 YV5 2  
+YV5 C2 C2 C 0 1 N N N N N N -1.602 -0.866 -0.722 -1.978 -0.973 0.190  C2 YV5 3  
+YV5 S1 S1 S 0 1 N N N N N N -0.159 -1.916 -0.502 -0.247 -1.525 -0.068 S1 YV5 4  
+YV5 C3 C3 C 0 1 N N N N N N 0.946  -0.700 0.054  0.477  0.096  -0.098 C3 YV5 5  
+YV5 C4 C4 C 0 1 N N N N N N 0.345  0.590  -0.061 -0.503 0.981  -0.256 C4 YV5 6  
+YV5 C5 C5 C 0 1 N N N N N N 2.296  -1.036 0.577  1.912  0.406  0.031  C5 YV5 7  
+YV5 O1 O1 O 0 1 N N N N N N 3.037  -0.031 0.958  2.806  -0.590 0.187  O1 YV5 8  
+YV5 O2 O2 O 0 1 N N N N N N 2.676  -2.201 0.641  2.290  1.561  -0.004 O2 YV5 9  
+YV5 H1 H1 H 0 1 N Y N N N N -1.561 2.361  0.145  -2.778 2.284  0.044  H1 YV5 10 
+YV5 H2 H2 H 0 1 N Y N N N N -2.847 1.460  -0.302 -3.751 0.978  0.380  H2 YV5 11 
+YV5 H3 H3 H 0 1 N N N N N N -1.007 0.958  -1.678 -2.202 0.464  -1.420 H3 YV5 12 
+YV5 H4 H4 H 0 1 N N N N N N -2.335 -1.046 0.078  -2.238 -0.970 1.248  H4 YV5 13 
+YV5 H5 H5 H 0 1 N Y N N N N -2.071 -1.055 -1.699 -2.676 -1.583 -0.383 H5 YV5 14 
+YV5 H6 H6 H 0 1 N N N N N N 0.844  1.499  0.241  -0.294 2.039  -0.300 H6 YV5 15 
+YV5 H7 H7 H 0 1 N N N N N N 3.872  -0.355 1.274  3.736  -0.338 0.267  H7 YV5 16 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+YV5 N1 C1 SING N N 1  
+YV5 C1 C2 SING N N 2  
+YV5 C2 S1 SING N N 3  
+YV5 S1 C3 SING N N 4  
+YV5 C3 C4 DOUB N N 5  
+YV5 C3 C5 SING N N 6  
+YV5 C5 O1 SING N N 7  
+YV5 C5 O2 DOUB N N 8  
+YV5 C1 C4 SING N N 9  
+YV5 N1 H1 SING N N 10 
+YV5 N1 H2 SING N N 11 
+YV5 C1 H3 SING N N 12 
+YV5 C2 H4 SING N N 13 
+YV5 C2 H5 SING N N 14 
+YV5 C4 H6 SING N N 15 
+YV5 O1 H7 SING N N 16 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YV5 InChI            InChI                1.06  "InChI=1S/C5H7NO2S/c6-3-1-4(5(7)8)9-2-3/h1,3H,2,6H2,(H,7,8)/t3-/m0/s1" 
+YV5 InChIKey         InChI                1.06  UPSMRUXNZUWKMB-VKHMYHEASA-N                                            
+YV5 SMILES_CANONICAL CACTVS               3.385 "N[C@@H]1CSC(=C1)C(O)=O"                                               
+YV5 SMILES           CACTVS               3.385 "N[CH]1CSC(=C1)C(O)=O"                                                 
+YV5 SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "C1C(C=C(S1)C(=O)O)N"                                                  
+YV5 SMILES           "OpenEye OEToolkits" 2.0.7 "C1C(C=C(S1)C(=O)O)N"                                                  
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+YV5 "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "3-azanyl-2,3-dihydrothiophene-5-carboxylic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YV5 "Create component"   2024-01-22 PDBE MGB ?                                                                    
+YV5 "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+YV5 "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+YV5 "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

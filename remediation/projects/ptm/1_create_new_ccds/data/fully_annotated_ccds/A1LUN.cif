@@ -1,0 +1,136 @@
+data_A1LUN
+# 
+_chem_comp.id                                    A1LUN 
+_chem_comp.name                                  ALLYSINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C6 H11 N O3' 
+_chem_comp.mon_nstd_parent_comp_id               LYS 
+_chem_comp.pdbx_synonyms                         '2-azanyl-6-oxidanylidene-hexanoic acid' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        145.156 
+_chem_comp.one_letter_code                       K 
+_chem_comp.three_letter_code                     A1LUN 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+A1LUN CE  CE  C 0 1 N N N N N N 3.601  0.188  -0.122 -3.688 0.253  -0.304 CE  A1LUN 1  
+A1LUN O1  O1  O 0 1 N N N N N N 3.899  0.510  -1.232 -4.561 -0.251 0.361  O1  A1LUN 2  
+A1LUN CD  CD  C 0 1 N N N N N N 2.297  0.486  0.550  -2.382 0.642  0.338  CD  A1LUN 3  
+A1LUN CG  CG  C 0 1 N N N N N N 1.096  -0.126 -0.179 -1.226 -0.023 -0.413 CG  A1LUN 4  
+A1LUN CB  CB  C 0 1 N N N N N N -0.255 0.230  0.430  0.100  0.372  0.239  CB  A1LUN 5  
+A1LUN CA  CA  C 0 1 N N S N Y N -1.416 -0.660 -0.034 1.256  -0.293 -0.512 CA  A1LUN 6  
+A1LUN N   N   N 0 1 N N N Y Y N -1.724 -0.460 -1.452 1.166  -1.751 -0.357 N   A1LUN 7  
+A1LUN C   C   C 0 1 N N N N Y Y -2.649 -0.433 0.829  2.566  0.192  0.051  C   A1LUN 8  
+A1LUN OXT OXT O 0 1 N Y N N Y Y -3.143 0.776  0.691  3.056  1.385  -0.320 OXT A1LUN 9  
+A1LUN O   O   O 0 1 N N N N Y Y -3.113 -1.280 1.559  3.177  -0.493 0.838  O   A1LUN 10 
+A1LUN HE2 HE2 H 0 1 N N N N N N 4.334  -0.365 0.446  -3.842 0.420  -1.360 HE2 A1LUN 11 
+A1LUN HD2 HD2 H 0 1 N N N N N N 2.329  0.083  1.573  -2.265 1.725  0.297  HD2 A1LUN 12 
+A1LUN HD3 HD3 H 0 1 N N N N N N 2.164  1.577  0.590  -2.376 0.315  1.377  HD3 A1LUN 13 
+A1LUN HG2 HG2 H 0 1 N N N N N N 1.108  0.228  -1.221 -1.342 -1.106 -0.373 HG2 A1LUN 14 
+A1LUN HG3 HG3 H 0 1 N N N N N N 1.204  -1.221 -0.162 -1.232 0.304  -1.453 HG3 A1LUN 15 
+A1LUN HB2 HB2 H 0 1 N N N N N N -0.172 0.145  1.524  0.217  1.455  0.198  HB2 A1LUN 16 
+A1LUN HB3 HB3 H 0 1 N N N N N N -0.490 1.270  0.160  0.106  0.045  1.278  HB3 A1LUN 17 
+A1LUN HA  HA  H 0 1 N N N N Y N -1.103 -1.705 0.105  1.197  -0.036 -1.570 HA  A1LUN 18 
+A1LUN H   H   H 0 1 N N N Y Y N -2.483 -1.055 -1.716 1.880  -2.217 -0.896 H   A1LUN 19 
+A1LUN H2  H2  H 0 1 N Y N Y Y N -1.980 0.494  -1.606 1.217  -2.015 0.616  H2  A1LUN 20 
+A1LUN HXT HXT H 0 1 N Y N N Y Y -3.907 0.872  1.247  3.900  1.654  0.068  HXT A1LUN 21 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+A1LUN CE  O1  DOUB N N 1  
+A1LUN CE  CD  SING N N 2  
+A1LUN CD  CG  SING N N 3  
+A1LUN CG  CB  SING N N 4  
+A1LUN CB  CA  SING N N 5  
+A1LUN CA  N   SING N N 6  
+A1LUN CA  C   SING N N 7  
+A1LUN C   OXT SING N N 8  
+A1LUN C   O   DOUB N N 9  
+A1LUN CE  HE2 SING N N 10 
+A1LUN CD  HD2 SING N N 11 
+A1LUN CD  HD3 SING N N 12 
+A1LUN CG  HG2 SING N N 13 
+A1LUN CG  HG3 SING N N 14 
+A1LUN CB  HB2 SING N N 15 
+A1LUN CB  HB3 SING N N 16 
+A1LUN CA  HA  SING N N 17 
+A1LUN N   H   SING N N 18 
+A1LUN N   H2  SING N N 19 
+A1LUN OXT HXT SING N N 20 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+A1LUN InChI            InChI                1.06  'InChI=1S/C6H11NO3/c7-5(6(9)10)3-1-2-4-8/h4-5H,1-3,7H2,(H,9,10)/t5-/m0/s1' 
+A1LUN InChIKey         InChI                1.06  GFXYTQPNNXGICT-YFKPBYRVSA-N                                                
+A1LUN SMILES_CANONICAL CACTVS               3.385 'N[C@@H](CCCC=O)C(O)=O'                                                    
+A1LUN SMILES           CACTVS               3.385 'N[CH](CCCC=O)C(O)=O'                                                      
+A1LUN SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C(CC=O)CC(C(=O)O)N'                                                       
+A1LUN SMILES           'OpenEye OEToolkits' 2.0.7 'C(CC=O)CC(C(=O)O)N'                                                       
+# 
+_pdbx_chem_comp_identifier.comp_id           A1LUN 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-azanyl-6-oxidanylidene-hexanoic acid' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+A1LUN 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUN 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                 
+A1LUN 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      A1LUN 
+_pdbx_chem_comp_synonyms.name         '2-azanyl-6-oxidanylidene-hexanoic acid' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 

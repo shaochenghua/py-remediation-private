@@ -1,0 +1,100 @@
+data_ZJL
+_chem_comp.id                     ZJL
+_chem_comp.name                   '(2R)-2-amino-3-(cyanodisulfanyl)propanoic acid'
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id CYS
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        C
+_chem_comp.three_letter_code      ZJL
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 5K0P
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZJL N   N   N 0 0 ? N ? Y Y N -0.890 -0.329 -1.484 ? ? ? N   ZJL 1
+ZJL CA  CA  C 0 0 ? N ? Y N N -0.883 -0.805 -0.101 ? ? ? CA  ZJL 2
+ZJL CB  CB  C 0 0 ? N ? N N N 0.437  -0.476 0.596  ? ? ? CB  ZJL 3
+ZJL SG  SG  S 0 0 ? N ? N N N 1.880  -1.232 -0.208 ? ? ? SG  ZJL 4
+ZJL S2  S2  S 0 0 ? N ? N N N 2.699  0.287  -1.289 ? ? ? S2  ZJL 5
+ZJL C3  C3  C 0 0 ? N ? N N N 3.679  1.234  -0.281 ? ? ? C3  ZJL 6
+ZJL N2  N2  N 0 0 ? N ? N N N 4.304  1.851  0.434  ? ? ? N2  ZJL 7
+ZJL C   C   C 0 0 ? N ? Y N Y -2.052 -0.243 0.696  ? ? ? C   ZJL 8
+ZJL OXT OXT O 0 0 ? Y ? Y N Y -2.088 1.069  0.682  ? ? ? OXT ZJL 9
+ZJL O   O   O 0 0 ? N ? Y N Y -2.855 -0.941 1.274  ? ? ? O   ZJL 10
+ZJL H   H   H 0 0 ? N ? Y Y N -0.809 0.575  -1.496 ? ? ? H   ZJL 11
+ZJL H2  H2  H 0 0 ? Y ? Y Y N -0.183 -0.682 -1.932 ? ? ? H2  ZJL 12
+ZJL HA  HA  H 0 0 ? N ? Y N N -0.975 -1.785 -0.117 ? ? ? HA  ZJL 13
+ZJL HB2 HB2 H 0 0 ? N ? N N N 0.393  -0.789 1.524  ? ? ? HB2 ZJL 14
+ZJL HB3 HB3 H 0 0 ? N ? N N N 0.556  0.497  0.608  ? ? ? HB3 ZJL 15
+ZJL HXT HXT H 0 0 ? Y ? Y N Y -2.773 1.301  1.253  ? ? ? HXT ZJL 16
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZJL N   CA  SING N N 1
+ZJL CA  CB  SING N N 2
+ZJL CB  SG  SING N N 3
+ZJL SG  S2  SING N N 4
+ZJL S2  C3  SING N N 5
+ZJL C3  N2  TRIP N N 6
+ZJL CA  C   SING N N 7
+ZJL C   OXT SING N N 8
+ZJL C   O   DOUB N N 9
+ZJL N   H   SING N N 10
+ZJL N   H2  SING N N 11
+ZJL CA  HA  SING N N 12
+ZJL CB  HB2 SING N N 13
+ZJL CB  HB3 SING N N 14
+ZJL OXT HXT SING N N 15
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZJL "Create component"   2024-01-22 PDBE MGB ?
+ZJL "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZJL "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZJL "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

@@ -1,0 +1,125 @@
+data_ZIK
+# 
+_chem_comp.id                                    ZIK 
+_chem_comp.name                                  C-METHYLAMINO-ALANINE 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C4 H10 N2 O" 
+_chem_comp.mon_nstd_parent_comp_id               ALA 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        102.135 
+_chem_comp.one_letter_code                       A 
+_chem_comp.three_letter_code                     ZIK 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1V6D 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZIK C1   C1   C 0 1 N N N N N N 2.522  0.137  0.861  2.672  0.160  0.059  C1   ZIK 1  
+ZIK N1   N1   N 0 1 N N N N N N 1.130  -0.155 0.568  1.314  0.609  -0.260 N1   ZIK 2  
+ZIK C    C    C 0 1 N N N N Y Y 0.455  0.462  -0.406 0.271  -0.227 -0.093 C    ZIK 3  
+ZIK O    O    O 0 1 N N N N Y Y 0.947  1.322  -1.133 0.456  -1.352 0.322  O    ZIK 4  
+ZIK CA   CA   C 0 1 N N S N Y N -0.997 0.050  -0.590 -1.125 0.235  -0.421 CA   ZIK 5  
+ZIK CB   CB   C 0 1 N N N N N N -1.819 0.536  0.574  -1.479 1.445  0.446  CB   ZIK 6  
+ZIK N    N    N 0 1 N N N Y Y N -1.149 -1.413 -0.689 -2.076 -0.853 -0.154 N    ZIK 7  
+ZIK H1   H1   H 0 1 N N N N N N 2.860  -0.491 1.699  3.378  0.967  -0.139 H1   ZIK 8  
+ZIK H201 H201 H 0 0 N N N N N N 3.136  -0.075 -0.027 2.725  -0.119 1.111  H201 ZIK 9  
+ZIK H3   H3   H 0 1 N N N N N N 2.625  1.198  1.133  2.924  -0.702 -0.559 H3   ZIK 10 
+ZIK H4   H4   H 0 1 N N N N N N 0.658  -0.845 1.117  1.166  1.509  -0.592 H4   ZIK 11 
+ZIK HA   HA   H 0 1 N N N N Y N -1.379 0.515  -1.511 -1.178 0.514  -1.473 HA   ZIK 12 
+ZIK HB1  HB1  H 0 1 N N N N N N -2.868 0.235  0.434  -0.774 2.252  0.249  HB1  ZIK 13 
+ZIK HB2  HB2  H 0 1 N N N N N N -1.432 0.096  1.505  -2.489 1.779  0.209  HB2  ZIK 14 
+ZIK HB3  HB3  H 0 1 N N N N N N -1.758 1.633  0.634  -1.426 1.166  1.499  HB3  ZIK 15 
+ZIK H    H    H 0 1 N N N Y Y N -2.115 -1.641 -0.809 -2.001 -1.173 0.800  H    ZIK 16 
+ZIK H2   H2   H 0 1 N Y N Y Y N -0.627 -1.750 -1.473 -3.020 -0.568 -0.366 H2   ZIK 17 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZIK C1 N1   SING N N 1  
+ZIK N1 C    SING N N 2  
+ZIK C  O    DOUB N N 3  
+ZIK C  CA   SING N N 4  
+ZIK CA CB   SING N N 5  
+ZIK CA N    SING N N 6  
+ZIK C1 H1   SING N N 7  
+ZIK C1 H201 SING N N 8  
+ZIK C1 H3   SING N N 9  
+ZIK N1 H4   SING N N 10 
+ZIK CA HA   SING N N 11 
+ZIK CB HB1  SING N N 12 
+ZIK CB HB2  SING N N 13 
+ZIK CB HB3  SING N N 14 
+ZIK N  H    SING N N 15 
+ZIK N  H2   SING N N 16 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZIK InChI            InChI                1.06  "InChI=1S/C4H10N2O/c1-3(5)4(7)6-2/h3H,5H2,1-2H3,(H,6,7)/t3-/m0/s1" 
+ZIK InChIKey         InChI                1.06  CKQYFZPCICOPMQ-VKHMYHEASA-N                                        
+ZIK SMILES_CANONICAL CACTVS               3.385 "CNC(=O)[C@H](C)N"                                                 
+ZIK SMILES           CACTVS               3.385 "CNC(=O)[CH](C)N"                                                  
+ZIK SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "CC(C(=O)NC)N"                                                     
+ZIK SMILES           "OpenEye OEToolkits" 2.0.7 "CC(C(=O)NC)N"                                                     
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZIK "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-azanyl-~{N}-methyl-propanamide" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZIK "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZIK "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZIK "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZIK "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

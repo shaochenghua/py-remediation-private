@@ -1,0 +1,116 @@
+data_Z5U
+_chem_comp.id                     Z5U
+_chem_comp.name                   'O-ACETYL-GLUTAMIC ACID'
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id GLU
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        E
+_chem_comp.three_letter_code      Z5U
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 4EU6
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+Z5U C1   C1   C 0 0 ? N ? N N N 3.351  1.743  -1.274 ? ? ? C1   Z5U 1
+Z5U C2   C2   C 0 0 ? N ? N N N 3.247  0.378  -0.687 ? ? ? C2   Z5U 2
+Z5U O1   O1   O 0 0 ? N ? N N N 4.126  -0.446 -0.700 ? ? ? O1   Z5U 3
+Z5U OE1  OE1  O 0 0 ? N ? N N N 2.012  0.181  -0.126 ? ? ? OE1  Z5U 4
+Z5U CD   CD   C 0 0 ? N ? N N N 1.537  -0.955 0.514  ? ? ? CD   Z5U 5
+Z5U OE2  OE2  O 0 0 ? N ? N N N 2.174  -1.953 0.666  ? ? ? OE2  Z5U 6
+Z5U CG   CG   C 0 0 ? N ? N N N 0.123  -0.762 0.986  ? ? ? CG   Z5U 7
+Z5U CB   CB   C 0 0 ? N ? N N N -0.872 -0.515 -0.144 ? ? ? CB   Z5U 8
+Z5U CA   CA   C 0 0 ? N ? Y N N -2.339 -0.719 0.256  ? ? ? CA   Z5U 9
+Z5U N    N    N 0 0 ? N ? Y Y N -3.200 -0.799 -0.925 ? ? ? N    Z5U 10
+Z5U C    C    C 0 0 ? N ? Y N Y -2.794 0.383  1.206  ? ? ? C    Z5U 11
+Z5U OXT  OXT  O 0 0 ? Y ? Y N Y -2.605 0.071  2.467  ? ? ? OXT  Z5U 12
+Z5U O    O    O 0 0 ? N ? Y N Y -3.272 1.430  0.829  ? ? ? O    Z5U 13
+Z5U H1   H1   H 0 0 ? N ? N N N 2.548  1.941  -1.778 ? ? ? H1   Z5U 14
+Z5U H201 H201 H 0 0 ? N ? N N N 4.119  1.784  -1.864 ? ? ? H201 Z5U 15
+Z5U H3   H3   H 0 0 ? N ? N N N 3.455  2.394  -0.564 ? ? ? H3   Z5U 16
+Z5U HG2  HG2  H 0 0 ? N ? N N N 0.099  -0.001 1.605  ? ? ? HG2  Z5U 17
+Z5U HG3  HG3  H 0 0 ? N ? N N N -0.153 -1.559 1.487  ? ? ? HG3  Z5U 18
+Z5U HB2  HB2  H 0 0 ? N ? N N N -0.666 -1.119 -0.888 ? ? ? HB2  Z5U 19
+Z5U HB3  HB3  H 0 0 ? N ? N N N -0.761 0.404  -0.468 ? ? ? HB3  Z5U 20
+Z5U HA   HA   H 0 0 ? N ? Y N N -2.410 -1.579 0.731  ? ? ? HA   Z5U 21
+Z5U H    H    H 0 0 ? N ? Y Y N -3.079 -0.061 -1.441 ? ? ? H    Z5U 22
+Z5U H2   H2   H 0 0 ? Y ? Y Y N -2.974 -1.528 -1.418 ? ? ? H2   Z5U 23
+Z5U HXT  HXT  H 0 0 ? Y ? Y N Y -2.617 1.526  2.738  ? ? ? HXT  Z5U 24
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+Z5U C1  C2   SING N N 1
+Z5U C2  O1   DOUB N N 2
+Z5U C2  OE1  SING N N 3
+Z5U OE1 CD   SING N N 4
+Z5U CD  OE2  DOUB N N 5
+Z5U CD  CG   SING N N 6
+Z5U CG  CB   SING N N 7
+Z5U CB  CA   SING N N 8
+Z5U CA  N    SING N N 9
+Z5U CA  C    SING N N 10
+Z5U C   OXT  SING N N 11
+Z5U C   O    DOUB N N 12
+Z5U C1  H1   SING N N 13
+Z5U C1  H201 SING N N 14
+Z5U C1  H3   SING N N 15
+Z5U CG  HG2  SING N N 16
+Z5U CG  HG3  SING N N 17
+Z5U CB  HB2  SING N N 18
+Z5U CB  HB3  SING N N 19
+Z5U CA  HA   SING N N 20
+Z5U N   H    SING N N 21
+Z5U N   H2   SING N N 22
+Z5U OXT HXT  SING N N 23
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+Z5U "Create component"   2024-01-22 PDBE MGB ?
+Z5U "Modify descriptor"  2024-01-22 PDBE MGB ?
+Z5U "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+Z5U "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

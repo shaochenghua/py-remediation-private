@@ -1,0 +1,147 @@
+data_ZIX
+_chem_comp.id                     ZIX
+_chem_comp.name                   C-METHYLAMINO-2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-CYTOSINE
+_chem_comp.type                   'PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-02-09
+_chem_comp.pdbx_modified_date     2024-02-09
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        ?
+_chem_comp.three_letter_code      ZIX
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 2K4G
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZIX C1  C1  C 0 0 ? N ? N N N -2.848 -3.622 -1.240 ? ? ? C1  ZIX 1
+ZIX N1  N1  N 0 0 ? N ? N N N -2.554 -2.397 -0.518 ? ? ? N1  ZIX 2
+ZIX C   C   C 0 0 ? N ? Y N Y -3.114 -1.229 -0.824 ? ? ? C   ZIX 3
+ZIX O   O   O 0 0 ? N ? Y N Y -3.934 -1.081 -1.744 ? ? ? O   ZIX 4
+ZIX C3  C3  C 0 0 ? N ? Y N N -2.698 -0.039 0.021  ? ? ? C3  ZIX 5
+ZIX N2  N2  N 0 0 ? N ? Y N N -1.400 0.497  -0.382 ? ? ? N2  ZIX 6
+ZIX C4  C4  C 0 0 ? N ? Y N N -1.460 1.657  -1.295 ? ? ? C4  ZIX 7
+ZIX C5  C5  C 0 0 ? N ? Y N N -1.476 2.970  -0.538 ? ? ? C5  ZIX 8
+ZIX N   N   N 1 0 ? N ? Y Y N -1.088 4.104  -1.419 ? ? ? N   ZIX 9
+ZIX C6  C6  C 0 0 ? N ? N N N -0.239 -0.079 0.051  ? ? ? C6  ZIX 10
+ZIX O2  O2  O 0 0 ? N ? N N N -0.265 -1.126 0.693  ? ? ? O2  ZIX 11
+ZIX C7  C7  C 0 0 ? N ? N N N 1.105  0.600  -0.248 ? ? ? C7  ZIX 12
+ZIX N4  N4  N 0 0 ? N ? N N N 2.210  -0.024 0.489  ? ? ? N4  ZIX 13
+ZIX C8  C8  C 0 0 ? N ? N N N 3.041  -0.899 -0.146 ? ? ? C8  ZIX 14
+ZIX C9  C9  C 0 0 ? N ? N N N 4.068  -1.500 0.480  ? ? ? C9  ZIX 15
+ZIX C10 C10 C 0 0 ? N ? N N N 4.263  -1.190 1.856  ? ? ? C10 ZIX 16
+ZIX N5  N5  N 0 0 ? N ? N N N 5.255  -1.741 2.547  ? ? ? N5  ZIX 17
+ZIX N6  N6  N 0 0 ? N ? N N N 3.448  -0.329 2.491  ? ? ? N6  ZIX 18
+ZIX C11 C11 C 0 0 ? N ? N N N 2.414  0.271  1.842  ? ? ? C11 ZIX 19
+ZIX O3  O3  O 0 0 ? N ? N N N 1.661  1.064  2.433  ? ? ? O3  ZIX 20
+ZIX H1  H1  H 0 0 ? N ? N N N -2.723 -3.475 -2.191 ? ? ? H1  ZIX 21
+ZIX H11 H11 H 0 0 ? N ? N N N -3.766 -3.885 -1.072 ? ? ? H11 ZIX 22
+ZIX H12 H12 H 0 0 ? N ? N N N -2.251 -4.325 -0.941 ? ? ? H12 ZIX 23
+ZIX H4  H4  H 0 0 ? N ? N N N -1.986 -2.441 0.142  ? ? ? H4  ZIX 24
+ZIX H5  H5  H 0 0 ? N ? Y N N -2.667 -0.313 0.965  ? ? ? H5  ZIX 25
+ZIX H6  H6  H 0 0 ? N ? Y N N -3.385 0.660  -0.061 ? ? ? H6  ZIX 26
+ZIX H7  H7  H 0 0 ? N ? Y N N -2.266 1.600  -1.843 ? ? ? H7  ZIX 27
+ZIX H8  H8  H 0 0 ? N ? Y N N -0.695 1.646  -1.899 ? ? ? H8  ZIX 28
+ZIX H9  H9  H 0 0 ? N ? Y N N -0.856 2.922  0.214  ? ? ? H9  ZIX 29
+ZIX H10 H10 H 0 0 ? N ? Y N N -2.373 3.132  -0.186 ? ? ? H10 ZIX 30
+ZIX H   H   H 0 0 ? N ? Y Y N -1.145 4.883  -0.960 ? ? ? H   ZIX 31
+ZIX H2  H2  H 0 0 ? N ? Y Y N -1.642 4.140  -2.135 ? ? ? H2  ZIX 32
+ZIX H3  H3  H 0 0 ? N ? Y Y N -0.237 3.991  -1.708 ? ? ? H3  ZIX 33
+ZIX H14 H14 H 0 0 ? N ? N N N 1.052  1.536  -0.010 ? ? ? H14 ZIX 34
+ZIX H15 H15 H 0 0 ? N ? N N N 1.281  0.546  -1.199 ? ? ? H15 ZIX 35
+ZIX H16 H16 H 0 0 ? N ? N N N 2.889  -1.088 -1.061 ? ? ? H16 ZIX 36
+ZIX H17 H17 H 0 0 ? N ? N N N 4.635  -2.102 0.028  ? ? ? H17 ZIX 37
+ZIX H18 H18 H 0 0 ? N ? N N N 5.371  -1.540 3.392  ? ? ? H18 ZIX 38
+ZIX H19 H19 H 0 0 ? N ? N N N 5.794  -2.309 2.155  ? ? ? H19 ZIX 39
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZIX C1  N1  SING N N 1
+ZIX N1  C   SING N N 2
+ZIX C   O   DOUB N N 3
+ZIX C   C3  SING N N 4
+ZIX C3  N2  SING N N 5
+ZIX N2  C4  SING N N 6
+ZIX C4  C5  SING N N 7
+ZIX C5  N   SING N N 8
+ZIX N2  C6  SING N N 9
+ZIX C6  O2  DOUB N N 10
+ZIX C6  C7  SING N N 11
+ZIX C7  N4  SING N N 12
+ZIX N4  C8  SING Y N 13
+ZIX C8  C9  DOUB Y N 14
+ZIX C9  C10 SING Y N 15
+ZIX C10 N5  SING N N 16
+ZIX C10 N6  DOUB Y N 17
+ZIX N6  C11 SING Y N 18
+ZIX C11 O3  DOUB N N 19
+ZIX N4  C11 SING Y N 20
+ZIX C1  H1  SING N N 21
+ZIX C1  H11 SING N N 22
+ZIX C1  H12 SING N N 23
+ZIX N1  H4  SING N N 24
+ZIX C3  H5  SING N N 25
+ZIX C3  H6  SING N N 26
+ZIX C4  H7  SING N N 27
+ZIX C4  H8  SING N N 28
+ZIX C5  H9  SING N N 29
+ZIX C5  H10 SING N N 30
+ZIX N   H   SING N N 31
+ZIX N   H2  SING N N 32
+ZIX N   H3  SING N N 33
+ZIX C7  H14 SING N N 34
+ZIX C7  H15 SING N N 35
+ZIX C8  H16 SING N N 36
+ZIX C9  H17 SING N N 37
+ZIX N5  H18 SING N N 38
+ZIX N5  H19 SING N N 39
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZIX "Create component"   2024-02-09 PDBE MGB ?
+ZIX "Modify descriptor"  2024-02-09 PDBE MGB ?
+ZIX "Other modification" 2024-02-09 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZIX "Other modification" 2024-02-09 PDBE MGB "CCD created and modified as part of PTM remediation project"

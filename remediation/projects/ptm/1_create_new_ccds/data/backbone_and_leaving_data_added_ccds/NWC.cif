@@ -1,0 +1,131 @@
+data_NWC
+# 
+_chem_comp.id                                    NWC 
+_chem_comp.name                                  S-CARBOXYMETHYL-D-CYSTEINE 
+_chem_comp.type                                  "D-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C5 H9 N O4 S" 
+_chem_comp.mon_nstd_parent_comp_id               CYS 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        179.194 
+_chem_comp.one_letter_code                       C 
+_chem_comp.three_letter_code                     NWC 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        1BZH 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+NWC N   N   N 0 1 N N N Y Y N -1.688 -1.522 -0.698 -1.942 1.737  -0.271 N   NWC 1  
+NWC CA  CA  C 0 1 N N S N Y N -1.353 -0.145 -0.332 -1.930 0.403  0.346  CA  NWC 2  
+NWC CB  CB  C 0 1 N N N N N N -0.559 -0.091 0.972  -0.747 -0.400 -0.199 CB  NWC 3  
+NWC SG  SG  S 0 1 N N N N N N 1.022  -0.971 0.922  0.805  0.383  0.319  SG  NWC 4  
+NWC C3  C3  C 0 1 N N N N N N 2.100  0.253  0.133  2.069  -0.694 -0.411 C3  NWC 5  
+NWC C4  C4  C 0 1 N N N N N N 3.531  -0.208 0.021  3.438  -0.169 -0.064 C4  NWC 6  
+NWC O1  O1  O 0 1 N N N N N N 3.666  -1.242 -0.769 4.534  -0.810 -0.501 O1  NWC 7  
+NWC O2  O2  O 0 1 N N N N N N 4.456  0.326  0.605  3.550  0.830  0.606  O2  NWC 8  
+NWC C   C   C 0 1 N N N N Y Y -2.596 0.728  -0.230 -3.215 -0.313 0.020  C   NWC 9  
+NWC OXT OXT O 0 1 N Y N N Y Y -3.479 0.252  0.617  -3.615 -1.349 0.773  OXT NWC 10 
+NWC O   O   O 0 1 N N N N Y Y -2.742 1.749  -0.865 -3.886 0.047  -0.918 O   NWC 11 
+NWC H   H   H 0 1 N N N Y Y N -2.206 -1.523 -1.553 -2.031 1.670  -1.274 H   NWC 12 
+NWC H2  H2  H 0 1 N Y N Y Y N -0.847 -2.049 -0.817 -2.676 2.309  0.120  H2  NWC 13 
+NWC HA  HA  H 0 1 N N N N Y N -0.716 0.277  -1.124 -1.834 0.504  1.427  HA  NWC 14 
+NWC HB2 HB2 H 0 1 N N N N N N -0.358 0.964  1.209  -0.788 -1.417 0.190  HB2 NWC 15 
+NWC HB3 HB3 H 0 1 N N N N N N -1.175 -0.535 1.768  -0.796 -0.425 -1.288 HB3 NWC 16 
+NWC H6  H6  H 0 1 N N N N N N 1.717  0.457  -0.878 1.957  -1.704 -0.016 H6  NWC 17 
+NWC H7  H7  H 0 1 N N N N N N 2.075  1.178  0.728  1.950  -0.712 -1.494 H7  NWC 18 
+NWC H8  H8  H 0 1 N N N N N N 4.581  -1.495 -0.806 5.390  -0.435 -0.253 H8  NWC 19 
+NWC HXT HXT H 0 1 N Y N N Y Y -4.233 0.829  0.647  -4.447 -1.777 0.526  HXT NWC 20 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+NWC N   CA  SING N N 1  
+NWC CA  CB  SING N N 2  
+NWC CB  SG  SING N N 3  
+NWC SG  C3  SING N N 4  
+NWC C3  C4  SING N N 5  
+NWC C4  O1  SING N N 6  
+NWC C4  O2  DOUB N N 7  
+NWC CA  C   SING N N 8  
+NWC C   OXT SING N N 9  
+NWC C   O   DOUB N N 10 
+NWC N   H   SING N N 11 
+NWC N   H2  SING N N 12 
+NWC CA  HA  SING N N 13 
+NWC CB  HB2 SING N N 14 
+NWC CB  HB3 SING N N 15 
+NWC C3  H6  SING N N 16 
+NWC C3  H7  SING N N 17 
+NWC O1  H8  SING N N 18 
+NWC OXT HXT SING N N 19 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+NWC InChI            InChI                1.06  "InChI=1S/C5H9NO4S/c6-3(5(9)10)1-11-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)/t3-/m1/s1" 
+NWC InChIKey         InChI                1.06  GBFLZEXEOZUWRN-GSVOUGTGSA-N                                                        
+NWC SMILES_CANONICAL CACTVS               3.385 "N[C@H](CSCC(O)=O)C(O)=O"                                                          
+NWC SMILES           CACTVS               3.385 "N[CH](CSCC(O)=O)C(O)=O"                                                           
+NWC SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "C(C(C(=O)O)N)SCC(=O)O"                                                            
+NWC SMILES           "OpenEye OEToolkits" 2.0.7 "C(C(C(=O)O)N)SCC(=O)O"                                                            
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+NWC "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "2-azanyl-3-(2-hydroxy-2-oxoethylsulfanyl)propanoic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+NWC "Create component"   2024-01-22 PDBE MGB ?                                                                    
+NWC "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+NWC "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+NWC "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

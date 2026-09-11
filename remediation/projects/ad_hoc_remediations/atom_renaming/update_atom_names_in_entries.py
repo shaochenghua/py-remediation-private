@@ -259,7 +259,6 @@ def run(mapping_path=ATOM_MAPPING_APPLIED):
         "HPUB",
         "REFI",
         "WAIT",
-        "POLC",
         "PROC",
         "REPL",
     ]

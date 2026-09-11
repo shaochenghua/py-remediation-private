@@ -1,0 +1,150 @@
+data_ZNR
+# 
+_chem_comp.id                                    ZNR 
+_chem_comp.name                                  "(2S,3S)-3-{[(2E)-4-hydroxybut-2-en-1-yl]oxy}pyrrolidine-2-carboxylic acid" 
+_chem_comp.type                                  "L-PEPTIDE LINKING" 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               "C9 H15 N O4" 
+_chem_comp.mon_nstd_parent_comp_id               PRO 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        201.220 
+_chem_comp.one_letter_code                       P 
+_chem_comp.three_letter_code                     ZNR 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7S5G 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZNR O1  O1  O 0 1 N N N N N N 5.553  0.443  0.056  5.738  0.529  -0.472 O1  ZNR 1  
+ZNR C1  C1  C 0 1 N N N N N N 4.743  -0.686 0.306  4.930  -0.619 -0.205 C1  ZNR 2  
+ZNR C2  C2  C 0 1 N N N N N N 3.429  -0.578 -0.382 3.664  -0.191 0.492  C2  ZNR 3  
+ZNR C3  C3  C 0 1 N N N N N N 2.286  -0.275 0.212  2.509  -0.679 0.111  C3  ZNR 4  
+ZNR C4  C4  C 0 1 N N N N N N 0.959  -0.169 -0.481 1.244  -0.251 0.808  C4  ZNR 5  
+ZNR O2  O2  O 0 1 N N N N N N -0.119 0.026  0.459  0.237  0.035  -0.165 O2  ZNR 6  
+ZNR CB  CB  C 0 1 N N S N N N -1.430 0.012  -0.090 -1.010 0.452  0.394  CB  ZNR 7  
+ZNR CG  CG  C 0 1 N N N N N N -1.958 -1.420 -0.235 -1.053 1.989  0.520  CG  ZNR 8  
+ZNR CD  CD  C 0 1 N N N N N N -3.441 -1.304 0.082  -2.236 2.431  -0.367 CD  ZNR 9  
+ZNR N   N   N 0 1 N N N Y Y N -3.678 0.082  0.532  -3.115 1.236  -0.443 N   ZNR 10 
+ZNR CA  CA  C 0 1 N N S N Y N -2.385 0.672  0.907  -2.171 0.095  -0.560 CA  ZNR 11 
+ZNR C   C   C 0 1 N N N N Y Y -2.380 2.190  0.808  -2.836 -1.184 -0.122 C   ZNR 12 
+ZNR OXT OXT O 0 1 N Y N N Y Y -1.216 2.702  1.150  -2.281 -2.368 -0.428 OXT ZNR 13 
+ZNR O   O   O 0 1 N N N N Y Y -3.331 2.855  0.456  -3.868 -1.145 0.504  O   ZNR 14 
+ZNR H1  H1  H 0 1 N N N N N N 6.383  0.344  0.508  6.571  0.328  -0.920 H1  ZNR 15 
+ZNR H2  H2  H 0 1 N Y N N N N 5.263  -1.586 -0.055 4.678  -1.112 -1.144 H2  ZNR 16 
+ZNR H3  H3  H 0 1 N N N N N N 4.573  -0.771 1.389  5.479  -1.311 0.433  H3  ZNR 17 
+ZNR H4  H4  H 0 1 N N N N N N 3.406  -0.761 -1.446 3.708  0.519  1.305  H4  ZNR 18 
+ZNR H5  H5  H 0 1 N N N N N N 2.310  -0.090 1.276  2.465  -1.388 -0.702 H5  ZNR 19 
+ZNR H6  H6  H 0 1 N N N N N N 0.986  0.684  -1.175 0.900  -1.053 1.462  H6  ZNR 20 
+ZNR H7  H7  H 0 1 N N N N N N 0.777  -1.095 -1.046 1.440  0.642  1.401  H7  ZNR 21 
+ZNR HB2 HB2 H 0 1 N N N N N N -1.473 0.532  -1.058 -1.162 -0.012 1.368  HB2 ZNR 22 
+ZNR HG2 HG2 H 0 1 N N N N N N -1.806 -1.790 -1.260 -1.228 2.279  1.556  HG2 ZNR 23 
+ZNR HG3 HG3 H 0 1 N N N N N N -1.458 -2.094 0.476  -0.123 2.425  0.156  HG3 ZNR 24 
+ZNR HD2 HD2 H 0 1 N N N N N N -4.038 -1.517 -0.817 -2.767 3.265  0.094  HD2 ZNR 25 
+ZNR HD3 HD3 H 0 1 N N N N N N -3.714 -2.012 0.879  -1.884 2.707  -1.361 HD3 ZNR 26 
+ZNR H   H   H 0 1 N Y N Y Y N -4.090 0.613  -0.209 -3.683 1.152  0.387  H   ZNR 27 
+ZNR HA  HA  H 0 1 N N N N Y N -2.112 0.370  1.929  -1.808 0.006  -1.584 HA  ZNR 28 
+ZNR HXT HXT H 0 1 N Y N N Y Y -1.252 3.648  1.075  -2.744 -3.161 -0.126 HXT ZNR 29 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZNR O1  C1  SING N N 1  
+ZNR C1  C2  SING N N 2  
+ZNR C2  C3  DOUB N E 3  
+ZNR C3  C4  SING N N 4  
+ZNR C4  O2  SING N N 5  
+ZNR O2  CB  SING N N 6  
+ZNR CB  CG  SING N N 7  
+ZNR CG  CD  SING N N 8  
+ZNR CD  N   SING N N 9  
+ZNR N   CA  SING N N 10 
+ZNR CA  C   SING N N 11 
+ZNR C   OXT SING N N 12 
+ZNR C   O   DOUB N N 13 
+ZNR CB  CA  SING N N 14 
+ZNR O1  H1  SING N N 15 
+ZNR C1  H2  SING N N 16 
+ZNR C1  H3  SING N N 17 
+ZNR C2  H4  SING N N 18 
+ZNR C3  H5  SING N N 19 
+ZNR C4  H6  SING N N 20 
+ZNR C4  H7  SING N N 21 
+ZNR CB  HB2 SING N N 22 
+ZNR CG  HG2 SING N N 23 
+ZNR CG  HG3 SING N N 24 
+ZNR CD  HD2 SING N N 25 
+ZNR CD  HD3 SING N N 26 
+ZNR N   H   SING N N 27 
+ZNR CA  HA  SING N N 28 
+ZNR OXT HXT SING N N 29 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZNR InChI            InChI                1.06  "InChI=1S/C9H15NO4/c11-5-1-2-6-14-7-3-4-10-8(7)9(12)13/h1-2,7-8,10-11H,3-6H2,(H,12,13)/b2-1+/t7-,8-/m0/s1" 
+ZNR InChIKey         InChI                1.06  OOTFRNAQOGQXBI-HIQWKFPQSA-N                                                                                
+ZNR SMILES_CANONICAL CACTVS               3.385 "OC\C=C\CO[C@H]1CCN[C@@H]1C(O)=O"                                                                          
+ZNR SMILES           CACTVS               3.385 "OCC=CCO[CH]1CCN[CH]1C(O)=O"                                                                               
+ZNR SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "C1CNC(C1OC/C=C/CO)C(=O)O"                                                                                 
+ZNR SMILES           "OpenEye OEToolkits" 2.0.7 "C1CNC(C1OCC=CCO)C(=O)O"                                                                                   
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+ZNR "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 "3-[(~{E})-4-oxidanylbut-2-enoxy]pyrrolidine-2-carboxylic acid" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZNR "Create component"   2024-01-22 PDBE MGB ?                                                                    
+ZNR "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+ZNR "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+ZNR "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

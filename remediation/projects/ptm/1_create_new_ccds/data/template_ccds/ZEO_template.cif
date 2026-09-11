@@ -1,0 +1,153 @@
+data_ZEO
+_chem_comp.id                     ZEO
+_chem_comp.name                   N6-(4-HYDROXYCINNAMYL)-LYSINE
+_chem_comp.type                   'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type              ATOMP
+_chem_comp.formula                ?
+_chem_comp.mon_nstd_parent_comp_id LYS
+_chem_comp.pdbx_synonyms          ?
+_chem_comp.pdbx_formal_charge     ?
+_chem_comp.pdbx_initial_date      2024-01-22
+_chem_comp.pdbx_modified_date     2024-01-22
+_chem_comp.pdbx_ambiguous_flag    N
+_chem_comp.pdbx_release_status    HOLD
+_chem_comp.pdbx_replaced_by       ?
+_chem_comp.pdbx_replaces          ?
+_chem_comp.formula_weight         ?
+_chem_comp.one_letter_code        K
+_chem_comp.three_letter_code      ZEO
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag ?
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag ?
+_chem_comp.pdbx_model_coordinates_db_code 1OTD
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site   PDBE
+
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+ZEO N   N   N 0 0 ? N ? Y Y N -6.422 0.925  0.242  ? ? ? N   ZEO 1
+ZEO CA  CA  C 0 0 ? N ? Y N N -4.959 0.972  0.224  ? ? ? CA  ZEO 2
+ZEO CB  CB  C 0 0 ? N ? N N N -4.373 -0.294 -0.416 ? ? ? CB  ZEO 3
+ZEO CG  CG  C 0 0 ? N ? N N N -2.874 -0.475 -0.213 ? ? ? CG  ZEO 4
+ZEO CD  CD  C 0 0 ? N ? N N N -2.386 -1.899 -0.451 ? ? ? CD  ZEO 5
+ZEO CE  CE  C 0 0 ? N ? N N N -0.880 -2.090 -0.337 ? ? ? CE  ZEO 6
+ZEO NZ  NZ  N 1 0 ? N ? N N N -0.306 -1.818 1.032  ? ? ? NZ  ZEO 7
+ZEO C6  C6  C 0 0 ? N ? N N N 1.150  -2.048 1.054  ? ? ? C6  ZEO 8
+ZEO O1  O1  O 0 0 ? N ? N N N 1.582  -3.148 1.400  ? ? ? O1  ZEO 9
+ZEO C7  C7  C 0 0 ? N ? N N N 2.041  -0.948 0.655  ? ? ? C7  ZEO 10
+ZEO C8  C8  C 0 0 ? N ? N N N 3.371  -0.994 0.620  ? ? ? C8  ZEO 11
+ZEO C9  C9  C 0 0 ? N ? N N N 4.296  0.070  0.222  ? ? ? C9  ZEO 12
+ZEO C10 C10 C 0 0 ? N ? N N N 5.595  0.098  0.742  ? ? ? C10 ZEO 13
+ZEO C11 C11 C 0 0 ? N ? N N N 6.497  1.087  0.386  ? ? ? C11 ZEO 14
+ZEO C12 C12 C 0 0 ? N ? N N N 6.119  2.079  -0.511 ? ? ? C12 ZEO 15
+ZEO O2  O2  O 0 0 ? N ? N N N 7.005  3.056  -0.866 ? ? ? O2  ZEO 16
+ZEO C13 C13 C 0 0 ? N ? N N N 4.836  2.072  -1.046 ? ? ? C13 ZEO 17
+ZEO C14 C14 C 0 0 ? N ? N N N 3.942  1.079  -0.683 ? ? ? C14 ZEO 18
+ZEO C   C   C 0 0 ? N ? Y N Y -4.444 2.223  -0.475 ? ? ? C   ZEO 19
+ZEO OXT OXT O 0 0 ? Y ? Y N Y -4.940 2.373  -1.681 ? ? ? OXT ZEO 20
+ZEO O   O   O 0 0 ? N ? Y N Y -3.659 2.989  0.039  ? ? ? O   ZEO 21
+ZEO H   H   H 0 0 ? N ? Y Y N -6.733 0.784  -0.600 ? ? ? H   ZEO 22
+ZEO H2  H2  H 0 0 ? Y ? Y Y N -6.699 0.237  0.765  ? ? ? H2  ZEO 23
+ZEO HA  HA  H 0 0 ? N ? Y N N -4.654 1.008  1.160  ? ? ? HA  ZEO 24
+ZEO HB2 HB2 H 0 0 ? N ? N N N -4.556 -0.273 -1.379 ? ? ? HB2 ZEO 25
+ZEO HB3 HB3 H 0 0 ? N ? N N N -4.834 -1.075 -0.042 ? ? ? HB3 ZEO 26
+ZEO HG2 HG2 H 0 0 ? N ? N N N -2.649 -0.210 0.706  ? ? ? HG2 ZEO 27
+ZEO HG3 HG3 H 0 0 ? N ? N N N -2.400 0.131  -0.824 ? ? ? HG3 ZEO 28
+ZEO HD2 HD2 H 0 0 ? N ? N N N -2.669 -2.181 -1.348 ? ? ? HD2 ZEO 29
+ZEO HD3 HD3 H 0 0 ? N ? N N N -2.825 -2.493 0.197  ? ? ? HD3 ZEO 30
+ZEO HE2 HE2 H 0 0 ? N ? N N N -0.424 -1.490 -0.965 ? ? ? HE2 ZEO 31
+ZEO HE3 HE3 H 0 0 ? N ? N N N -0.648 -3.015 -0.570 ? ? ? HE3 ZEO 32
+ZEO HZ1 HZ1 H 0 0 ? N ? N N N -0.676 -2.339 1.665  ? ? ? HZ1 ZEO 33
+ZEO HZ2 HZ2 H 0 0 ? N ? N N N -0.449 -0.970 1.297  ? ? ? HZ2 ZEO 34
+ZEO H14 H14 H 0 0 ? N ? N N N 1.612  -0.142 0.406  ? ? ? H14 ZEO 35
+ZEO H15 H15 H 0 0 ? N ? N N N 3.770  -1.808 0.883  ? ? ? H15 ZEO 36
+ZEO H16 H16 H 0 0 ? N ? N N N 5.861  -0.568 1.352  ? ? ? H16 ZEO 37
+ZEO H17 H17 H 0 0 ? N ? N N N 7.364  1.088  0.751  ? ? ? H17 ZEO 38
+ZEO H18 H18 H 0 0 ? N ? N N N 6.672  3.562  -1.445 ? ? ? H18 ZEO 39
+ZEO H19 H19 H 0 0 ? N ? N N N 4.576  2.742  -1.654 ? ? ? H19 ZEO 40
+ZEO H20 H20 H 0 0 ? N ? N N N 3.075  1.085  -1.052 ? ? ? H20 ZEO 41
+ZEO HXT HXT H 0 0 ? Y ? Y N Y -4.846 2.956  -2.205 ? ? ? HXT ZEO 42
+
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+ZEO N   CA  SING N N 1
+ZEO CA  CB  SING N N 2
+ZEO CB  CG  SING N N 3
+ZEO CG  CD  SING N N 4
+ZEO CD  CE  SING N N 5
+ZEO CE  NZ  SING N N 6
+ZEO NZ  C6  SING N N 7
+ZEO C6  O1  DOUB N N 8
+ZEO C6  C7  SING N N 9
+ZEO C7  C8  DOUB N N 10
+ZEO C8  C9  SING N N 11
+ZEO C9  C10 DOUB Y N 12
+ZEO C10 C11 SING Y N 13
+ZEO C11 C12 DOUB Y N 14
+ZEO C12 O2  SING N N 15
+ZEO C12 C13 SING Y N 16
+ZEO C13 C14 DOUB Y N 17
+ZEO CA  C   SING N N 18
+ZEO C   OXT SING N N 19
+ZEO C   O   DOUB N N 20
+ZEO C9  C14 SING Y N 21
+ZEO N   H   SING N N 22
+ZEO N   H2  SING N N 23
+ZEO CA  HA  SING N N 24
+ZEO CB  HB2 SING N N 25
+ZEO CB  HB3 SING N N 26
+ZEO CG  HG2 SING N N 27
+ZEO CG  HG3 SING N N 28
+ZEO CD  HD2 SING N N 29
+ZEO CD  HD3 SING N N 30
+ZEO CE  HE2 SING N N 31
+ZEO CE  HE3 SING N N 32
+ZEO NZ  HZ1 SING N N 33
+ZEO NZ  HZ2 SING N N 34
+ZEO C7  H14 SING N N 35
+ZEO C8  H15 SING N N 36
+ZEO C10 H16 SING N N 37
+ZEO C11 H17 SING N N 38
+ZEO O2  H18 SING N N 39
+ZEO C13 H19 SING N N 40
+ZEO C14 H20 SING N N 41
+ZEO OXT HXT SING N N 42
+
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+_pdbx_chem_comp_audit.annotator
+_pdbx_chem_comp_audit.details
+ZEO "Create component"   2024-01-22 PDBE MGB ?
+ZEO "Modify descriptor"  2024-01-22 PDBE MGB ?
+ZEO "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model"
+ZEO "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"

@@ -1,0 +1,127 @@
+data_YST
+# 
+_chem_comp.id                                    YST 
+_chem_comp.name                                  1-PENTANETHIOL 
+_chem_comp.type                                  NON-POLYMER 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C5 H12 S" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-09 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        104.214 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     YST 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        5NUC 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+YST C1  C1  C 0 1 N N N N N N 2.236  0.972  0.202  3.776  -0.162 0.000  C1  YST 1  
+YST C2  C2  C 0 1 N N N N N N 1.539  0.014  1.143  2.441  0.586  -0.000 C2  YST 2  
+YST C3  C3  C 0 1 N N N N N N 0.391  -0.752 0.505  1.291  -0.423 0.000  C3  YST 3  
+YST C4  C4  C 0 1 N N N N N N -0.846 0.091  0.221  -0.044 0.325  -0.000 C4  YST 4  
+YST C5  C5  C 0 1 N N N N N N -2.003 -0.711 -0.292 -1.194 -0.684 0.000  C5  YST 5  
+YST S1  S1  S 0 1 N N N N N N -3.456 0.281  -0.717 -2.776 0.203  -0.000 S1  YST 6  
+YST H1  H1  H 0 1 N N N N N N 3.050  1.485  0.736  4.595  0.557  -0.000 H1  YST 7  
+YST H2  H2  H 0 1 N N N N N N 2.652  0.413  -0.649 3.842  -0.788 0.890  H2  YST 8  
+YST H3  H3  H 0 1 N N N N N N 1.513  1.715  -0.166 3.842  -0.788 -0.890 H3  YST 9  
+YST H4  H4  H 0 1 N N N N N N 2.280  -0.713 1.508  2.375  1.212  0.890  H4  YST 10 
+YST H5  H5  H 0 1 N N N N N N 1.141  0.590  1.992  2.375  1.212  -0.890 H5  YST 11 
+YST H6  H6  H 0 1 N N N N N N 0.746  -1.174 -0.447 1.357  -1.049 -0.890 H6  YST 12 
+YST H7  H7  H 0 1 N N N N N N 0.103  -1.568 1.184  1.357  -1.049 0.890  H7  YST 13 
+YST H8  H8  H 0 1 N N N N N N -1.152 0.588  1.153  -0.109 0.951  0.890  H8  YST 14 
+YST H9  H9  H 0 1 N N N N N N -0.586 0.850  -0.531 -0.109 0.951  -0.890 H9  YST 15 
+YST H10 H10 H 0 1 N N N N N N -1.677 -1.251 -1.193 -1.128 -1.310 -0.890 H10 YST 16 
+YST H11 H11 H 0 1 N N N N N N -2.293 -1.435 0.484  -1.128 -1.310 0.890  H11 YST 17 
+YST H12 H12 H 0 1 N N N N N N -4.293 -0.626 -1.124 -3.681 -0.792 0.000  H12 YST 18 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+YST C1 C2  SING N N 1  
+YST C2 C3  SING N N 2  
+YST C3 C4  SING N N 3  
+YST C4 C5  SING N N 4  
+YST C5 S1  SING N N 5  
+YST C1 H1  SING N N 6  
+YST C1 H2  SING N N 7  
+YST C1 H3  SING N N 8  
+YST C2 H4  SING N N 9  
+YST C2 H5  SING N N 10 
+YST C3 H6  SING N N 11 
+YST C3 H7  SING N N 12 
+YST C4 H8  SING N N 13 
+YST C4 H9  SING N N 14 
+YST C5 H10 SING N N 15 
+YST C5 H11 SING N N 16 
+YST S1 H12 SING N N 17 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+YST InChI            InChI                1.06  InChI=1S/C5H12S/c1-2-3-4-5-6/h6H,2-5H2,1H3 
+YST InChIKey         InChI                1.06  ZRKMQKLGEQPLNS-UHFFFAOYSA-N                
+YST SMILES_CANONICAL CACTVS               3.385 CCCCCS                                     
+YST SMILES           CACTVS               3.385 CCCCCS                                     
+YST SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 CCCCCS                                     
+YST SMILES           "OpenEye OEToolkits" 2.0.7 CCCCCS                                     
+# 
+loop_
+_pdbx_chem_comp_identifier.comp_id 
+_pdbx_chem_comp_identifier.type 
+_pdbx_chem_comp_identifier.program 
+_pdbx_chem_comp_identifier.program_version 
+_pdbx_chem_comp_identifier.identifier 
+YST "SYSTEMATIC NAME" "OpenEye OEToolkits" 2.0.7 pentane-1-thiol 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+YST "Create component"   2024-01-22 PDBE MGB ?                                                                    
+YST "Modify descriptor"  2024-01-22 PDBE MGB ?                                                                    
+YST "Other modification" 2024-01-22 PDBE MGB "The model coordinates were created with ACEDRG so are pseudo-model" 
+YST "Other modification" 2024-01-22 PDBE MGB "CCD created and modified as part of PTM remediation project"        
+# 

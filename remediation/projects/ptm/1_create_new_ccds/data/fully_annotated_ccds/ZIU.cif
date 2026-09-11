@@ -1,0 +1,149 @@
+data_ZIU
+# 
+_chem_comp.id                                    ZIU 
+_chem_comp.name                                  C-METHYLAMINO-PHENYLALANINE 
+_chem_comp.type                                  'L-PEPTIDE LINKING' 
+_chem_comp.pdbx_type                             ATOMP 
+_chem_comp.formula                               'C10 H14 N2 O' 
+_chem_comp.mon_nstd_parent_comp_id               PHE 
+_chem_comp.pdbx_synonyms                         '2-azanyl-~{N}-methyl-3-phenyl-propanamide' 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2024-01-22 
+_chem_comp.pdbx_modified_date                    2024-02-14 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   HOLD 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        178.231 
+_chem_comp.one_letter_code                       F 
+_chem_comp.three_letter_code                     ZIU 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        ? 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBE 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_n_terminal_atom_flag 
+_chem_comp_atom.pdbx_backbone_atom_flag 
+_chem_comp_atom.pdbx_c_terminal_atom_flag 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+ZIU C1   C1   C 0 1 N N N N N N 3.341  1.565  -0.424 4.444  1.078  0.171  C1   ZIU 1  
+ZIU N1   N1   N 0 1 N N N N N N 2.600  0.365  -0.079 3.015  1.000  -0.146 N1   ZIU 2  
+ZIU C    C    C 0 1 N N N N Y Y 1.570  -0.078 -0.804 2.384  -0.190 -0.123 C    ZIU 3  
+ZIU O    O    O 0 1 N N N N Y Y 1.163  0.485  -1.819 2.997  -1.197 0.161  O    ZIU 4  
+ZIU CA   CA   C 0 1 N N S N Y N 0.888  -1.357 -0.314 0.914  -0.270 -0.449 CA   ZIU 5  
+ZIU N    N    N 0 1 N N N Y Y N 1.858  -2.416 -0.044 0.570  -1.648 -0.823 N    ZIU 6  
+ZIU CB   CB   C 0 1 N N N N N N 0.072  -1.059 0.953  0.097  0.145  0.776  CB   ZIU 7  
+ZIU CG   CG   C 0 1 Y N N N N N -1.193 -0.249 0.698  -1.365 0.184  0.415  CG   ZIU 8  
+ZIU CD1  CD1  C 0 1 Y N N N N N -2.344 -0.859 0.200  -2.145 -0.948 0.565  CD1  ZIU 9  
+ZIU CE1  CE1  C 0 1 Y N N N N N -3.499 -0.118 -0.033 -3.486 -0.913 0.234  CE1  ZIU 10 
+ZIU CZ   CZ   C 0 1 Y N N N N N -3.518 1.239  0.229  -4.049 0.255  -0.249 CZ   ZIU 11 
+ZIU CE2  CE2  C 0 1 Y N N N N N -2.386 1.859  0.722  -3.269 1.387  -0.399 CE2  ZIU 12 
+ZIU CD2  CD2  C 0 1 Y N N N N N -1.230 1.121  0.956  -1.929 1.352  -0.063 CD2  ZIU 13 
+ZIU H1   H1   H 0 1 N N N N N N 4.139  1.729  0.315  4.611  0.711  1.183  H1   ZIU 14 
+ZIU H201 H201 H 0 0 N N N N N N 3.785  1.447  -1.423 5.006  0.467  -0.535 H201 ZIU 15 
+ZIU H3   H3   H 0 1 N N N N N N 2.660  2.429  -0.425 4.775  2.114  0.101  H3   ZIU 16 
+ZIU H4   H4   H 0 1 N N N N N N 2.872  -0.150 0.734  2.524  1.806  -0.373 H4   ZIU 17 
+ZIU HA   HA   H 0 1 N N N N Y N 0.193  -1.697 -1.096 0.690  0.399  -1.279 HA   ZIU 18 
+ZIU H    H    H 0 1 N N N Y Y N 1.379  -3.234 0.273  0.770  -2.288 -0.069 H    ZIU 19 
+ZIU H2   H2   H 0 1 N Y N Y Y N 2.361  -2.628 -0.882 -0.395 -1.715 -1.109 H2   ZIU 20 
+ZIU HB2  HB2  H 0 1 N N N N N N -0.217 -2.016 1.412  0.254  -0.576 1.579  HB2  ZIU 21 
+ZIU HB3  HB3  H 0 1 N N N N N N 0.709  -0.495 1.650  0.415  1.133  1.108  HB3  ZIU 22 
+ZIU HD1  HD1  H 0 1 N N N N N N -2.339 -1.919 -0.007 -1.706 -1.860 0.942  HD1  ZIU 23 
+ZIU HE1  HE1  H 0 1 N N N N N N -4.382 -0.605 -0.419 -4.095 -1.797 0.351  HE1  ZIU 24 
+ZIU HZ   HZ   H 0 1 N N N N N N -4.415 1.813  0.049  -5.096 0.282  -0.509 HZ   ZIU 25 
+ZIU HE2  HE2  H 0 1 N N N N N N -2.399 2.919  0.926  -3.708 2.298  -0.776 HE2  ZIU 26 
+ZIU HD2  HD2  H 0 1 N N N N N N -0.351 1.615  1.342  -1.321 2.238  -0.176 HD2  ZIU 27 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ZIU C1  N1   SING N N 1  
+ZIU N1  C    SING N N 2  
+ZIU C   O    DOUB N N 3  
+ZIU C   CA   SING N N 4  
+ZIU CA  N    SING N N 5  
+ZIU CA  CB   SING N N 6  
+ZIU CB  CG   SING N N 7  
+ZIU CG  CD1  DOUB Y N 8  
+ZIU CD1 CE1  SING Y N 9  
+ZIU CE1 CZ   DOUB Y N 10 
+ZIU CZ  CE2  SING Y N 11 
+ZIU CE2 CD2  DOUB Y N 12 
+ZIU CG  CD2  SING Y N 13 
+ZIU C1  H1   SING N N 14 
+ZIU C1  H201 SING N N 15 
+ZIU C1  H3   SING N N 16 
+ZIU N1  H4   SING N N 17 
+ZIU CA  HA   SING N N 18 
+ZIU N   H    SING N N 19 
+ZIU N   H2   SING N N 20 
+ZIU CB  HB2  SING N N 21 
+ZIU CB  HB3  SING N N 22 
+ZIU CD1 HD1  SING N N 23 
+ZIU CE1 HE1  SING N N 24 
+ZIU CZ  HZ   SING N N 25 
+ZIU CE2 HE2  SING N N 26 
+ZIU CD2 HD2  SING N N 27 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+ZIU InChI            InChI                1.06  'InChI=1S/C10H14N2O/c1-12-10(13)9(11)7-8-5-3-2-4-6-8/h2-6,9H,7,11H2,1H3,(H,12,13)/t9-/m0/s1' 
+ZIU InChIKey         InChI                1.06  BVRKOQJETMBIDK-VIFPVBQESA-N                                                                  
+ZIU SMILES_CANONICAL CACTVS               3.385 'CNC(=O)[C@@H](N)Cc1ccccc1'                                                                  
+ZIU SMILES           CACTVS               3.385 'CNC(=O)[CH](N)Cc1ccccc1'                                                                    
+ZIU SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CNC(=O)C(Cc1ccccc1)N'                                                                       
+ZIU SMILES           'OpenEye OEToolkits' 2.0.7 'CNC(=O)C(Cc1ccccc1)N'                                                                       
+# 
+_pdbx_chem_comp_identifier.comp_id           ZIU 
+_pdbx_chem_comp_identifier.type              'SYSTEMATIC NAME' 
+_pdbx_chem_comp_identifier.program           'OpenEye OEToolkits' 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        '2-azanyl-~{N}-methyl-3-phenyl-propanamide' 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+_pdbx_chem_comp_audit.annotator 
+_pdbx_chem_comp_audit.details 
+ZIU 'Create component'   2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZIU 'Modify descriptor'  2024-02-14 PDBE MGB ?                                                                                                                                                       
+ZIU 'Other modification' 2024-02-14 PDBE MGB 'The model coordinates were created with ACEDRG so are pseudo-model. CCD created and modified as part of PTM remediation project. First model is 2G5Z.' 
+# 
+_pdbx_chem_comp_synonyms.ordinal      1 
+_pdbx_chem_comp_synonyms.comp_id      ZIU 
+_pdbx_chem_comp_synonyms.name         '2-azanyl-~{N}-methyl-3-phenyl-propanamide' 
+_pdbx_chem_comp_synonyms.provenance   PDB 
+_pdbx_chem_comp_synonyms.type         ? 
+# 
