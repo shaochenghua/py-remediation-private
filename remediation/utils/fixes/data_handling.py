@@ -42,51 +42,48 @@ def filter_df_by_ccds_and_entries(df, pdb_id, ccds_affected, ccd_col):
     return df
 
 
-def check_all_atom_mappings_exist(map_type, df_summary, df_map):
-    """Check that the required atom mappings exist for a given process
+def _mapping_id_suffix(mapping_id):
+    """Drop the leading numeric prefix from a mapping_id (e.g. 42_CME_to_...)."""
+    if mapping_id is None:
+        return ""
+    text = str(mapping_id)
+    if "_" not in text:
+        return text
+    prefix, suffix = text.split("_", 1)
+    return suffix if prefix.isdigit() else text
+
+
+def check_all_atom_mappings_exist(map_type, df_summary, df_map, fatal=True):
+    """Check that the required atom mappings exist for a given process.
+
+    Mapping IDs are compared without the leading numeric prefix, so a row
+    inserted in the summary CSV does not invalidate later mappings.
 
     Args:
         map_type (str): Type of mapping (split, merge or replace)
         df_summary (pd.DataFrame): DF summarising mappings required
         df_map (pd.DataFrame): DF containing atom mapping
+        fatal (bool): If True, exit when mappings are missing. If False, return
+            the missing suffixes.
 
     Returns:
-        None
-
+        list: Missing mapping suffixes (empty if all present)
     """
-
-    error_message = f"Error: Missing atom mappings required for processes:\n"
-
-    missing_map_ids = []
 
     if map_type == "split":
         expected_ids = set(
             (
-                (df_summary.index + 1).astype(str)
-                + "_"
-                + df_summary["ccd_id_to_split"]
+                df_summary["ccd_id_to_split"]
                 + "_to_"
                 + df_summary["ccd_id_split_1"]
                 + "_"
                 + df_summary["ccd_id_split_2"]
             ).tolist()
         )
-
-        existing_ids = set(
-            df_map["mapping_id"].tolist()
-        )
-
-        missing_map_ids = list(expected_ids - existing_ids)
-        missing_map_ids = sorted(
-            missing_map_ids, key=lambda f: int(f.split("_")[0])
-        )
-
-    if map_type == "merge":
+    elif map_type == "merge":
         expected_ids = set(
             (
-                (df_summary.index + 1).astype(str)
-                + "_"
-                + df_summary["ccd_id_merged"]
+                df_summary["ccd_id_merged"]
                 + "_to_"
                 + df_summary["ccd_id_to_merge_with"]
                 + "_"
@@ -97,38 +94,28 @@ def check_all_atom_mappings_exist(map_type, df_summary, df_map):
                 + df_summary["link_atom_2"]
             ).tolist()
         )
-
-        # Find existing mapping IDs and remove atom link info
-        existing_ids = df_map["mapping_id"].tolist()
-        existing_ids = set(existing_ids)
-
-        missing_map_ids = list(expected_ids - existing_ids)
-        missing_map_ids = sorted(
-            missing_map_ids, key=lambda f: int(f.split("_")[0])
-        )
-
-    if map_type == "replace":
+    elif map_type == "replace":
         expected_ids = set(
             (
-                (df_summary.index + 1).astype(str)
-                + "_"
-                + df_summary["ccd_id_to_replace"]
-                + "_to_"
-                + df_summary["ccd_id_new"]
+                df_summary["ccd_id_to_replace"] + "_to_" + df_summary["ccd_id_new"]
             ).tolist()
         )
+    else:
+        raise ValueError(f"Unknown mapping type: {map_type}")
 
-        existing_ids = set(df_map["mapping_id"].tolist())
-
-        missing_map_ids = list(expected_ids - existing_ids)
-        missing_map_ids = sorted(
-            missing_map_ids, key=lambda f: int(f.split("_")[0])
-        )
+    existing_ids = set(df_map["mapping_id"].map(_mapping_id_suffix).tolist())
+    missing_map_ids = sorted(expected_ids - existing_ids)
 
     if missing_map_ids:
-        error_message += f"Missing {map_type} atom mappings: {missing_map_ids}\n"
+        error_message = (
+            f"{'Error' if fatal else 'Warning'}: Missing {map_type} atom mappings: "
+            f"{missing_map_ids}\n"
+        )
         print(error_message)
-        sys.exit(1)
+        if fatal:
+            sys.exit(1)
+
+    return missing_map_ids
 
 
 def find_struct_conns_by_ccd(mmcif_obj, ccd_id):

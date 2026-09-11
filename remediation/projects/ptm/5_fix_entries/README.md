@@ -251,6 +251,28 @@ Testing complete:
      - To run merge split replace use command:
      - `python run_remediation.py --merge --split --replace`
 
+   This historical script was used for the earlier PTM stages. Do not change it.
+   For remaining split/merge work, use `run_remediation_2026.py`.
+
+1b. `run_remediation_2026.py`
+   - Same processes as `run_remediation.py`, with OpenBind-style entry lists and dry-run
+   - Default is dry-run (no files written). Pass `--write` to apply local mmCIF updates
+   - With `--entry-list` / `--entry-file`, atom-mapping checks only require recipes
+     used by those entries. A full run (no ID list) still checks the whole catalog.
+   - Extra flags:
+     - `--entry-file` / `--csv` — IDs in a text/CSV file
+     - `--entry-list` — comma-separated PDB IDs or deposition IDs
+     - `--dry-run` / `--write`
+     - `--input-file` — local mmCIF to inspect during dry-run
+     - `--limit` — process at most N entries
+   - Examples:
+
+     ```bash
+     python run_remediation_2026.py --merge --entry-list 139L
+     python run_remediation_2026.py --merge --split --entry-file subset.txt
+     python run_remediation_2026.py --merge --entry-list 139L --write
+     ```
+
 
 2. All the functions that perform the remediation fixes are stored in:
    - `py-remediation/remediation/utils/fixes`
