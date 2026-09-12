@@ -134,6 +134,42 @@ def _configure_logging(log_path: str, loglevel: int) -> None:
     )
 
 
+def _iter_entry_progress(df_entries: pd.DataFrame, desc: str):
+    """Yield (1-based index, row, progress bar or None)."""
+    total = len(df_entries)
+    try:
+        from tqdm import tqdm
+    except ImportError:
+        logger.info(
+            "%s: %s entries (pip install tqdm for a progress bar)", desc, total
+        )
+        for index, (_, row) in enumerate(df_entries.iterrows(), start=1):
+            yield index, row, None
+        return
+
+    bar = tqdm(
+        df_entries.iterrows(),
+        total=total,
+        desc=desc,
+        unit="entry",
+        dynamic_ncols=True,
+        mininterval=0.2,
+    )
+    for index, (_, row) in enumerate(bar, start=1):
+        bar.set_postfix_str(
+            f"{row.get('entry_id', '')} {row.get('dep_id', '')}".strip(),
+            refresh=False,
+        )
+        yield index, row, bar
+
+
+def _progress_print(message: str, progress=None) -> None:
+    if progress is not None:
+        progress.write(message)
+    else:
+        print(message)
+
+
 def read_entry_ids(
     entry_file: Optional[str] = None, entry_list: Optional[str] = None
 ) -> List[str]:
@@ -701,7 +737,7 @@ def run_dry(
     rows: List[Dict[str, str]] = []
     total = len(df_entries)
     logger.info("Dry-run for %s entry(ies); no files will be written", total)
-    for index, (_, row) in enumerate(df_entries.iterrows(), start=1):
+    for index, row, progress in _iter_entry_progress(df_entries, "dry-run"):
         result = plan_row(
             row,
             processes_to_run,
@@ -711,6 +747,11 @@ def run_dry(
         )
         rows.append(result)
         log_plan_result(index, total, result)
+        if progress is not None:
+            progress.set_postfix_str(
+                f"{result.get('entry_id', '')} {result.get('status', '')}".strip(),
+                refresh=False,
+            )
     return rows
 
 
@@ -880,10 +921,10 @@ def _run_write_loop(
     logger.info("%s entries being fixed by the script", len(df_entries))
     results: List[Dict[str, str]] = []
 
-    for _, row in df_entries.iterrows():
+    for _, row, progress in _iter_entry_progress(df_entries, "write"):
         dep_id = row["dep_id"]
         logger.info("Running fixes for %s", dep_id)
-        print(f"Running fixes for {dep_id}")
+        _progress_print(f"Running fixes for {dep_id}", progress)
         mmcif_file_name = f"{dep_id}_MMCIF.cif.NEW"
 
         cif = runtime["mmcifHandling"](depID=dep_id)
@@ -1036,6 +1077,7 @@ def _run_write_loop(
         )
 
         written = "Y" if log_row["mmcif_updated"][0] == "Y" else "N"
+        status = "updated" if written == "Y" else "unchanged"
         results.append(
             _empty_result(
                 entry_id=row.get("entry_id", ""),
@@ -1043,12 +1085,17 @@ def _run_write_loop(
                 re_release_status=row.get("re_release_status", ""),
                 batch_number=row.get("batch_number", ""),
                 process_site=row.get("process_site", ""),
-                status="updated" if written == "Y" else "unchanged",
+                status=status,
                 processes_would_run=",".join(processes_for_row(row, processes_to_run)),
                 written=written,
                 reason="local mmCIF written" if written == "Y" else "no mmCIF change",
             )
         )
+        if progress is not None:
+            progress.set_postfix_str(
+                f"{row.get('entry_id', '')} {dep_id} {status}".strip(),
+                refresh=False,
+            )
 
     return results
 

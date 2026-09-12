@@ -265,6 +265,7 @@ Testing complete:
      - `--dry-run` / `--write`
      - `--input-file` — local mmCIF to inspect during dry-run
      - `--limit` — process at most N entries
+     - Progress bar if `tqdm` is installed (`pip install tqdm`)
    - Examples:
 
      ```bash
