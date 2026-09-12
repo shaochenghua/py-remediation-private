@@ -308,6 +308,23 @@ Testing complete:
    `data/updated_nmr_files/` if used). Those directories are produced on the
    server and are not in the laptop checkout. Better: rsync code without deleting
    those data directories.
+
+6. `update_inventory.py`
+   - Run only on the inventory copy (not at partner sites)
+   - Consumes partner step-5 logs and/or OneDep `release_details.txt` and updates
+     `re_release_status` in `data/input_datasets/ptm_remediation_list_of_affected_entries.csv`
+   - Status is never downgraded: `OK` > `ARCHIVED` > `WRITTEN` > `TODO`
+     - `summary_log.csv` / results CSV with `written=Y` → `WRITTEN`
+     - `archive_copy_log.csv` with `status=ok` → `ARCHIVED`
+     - release log `Entry D_... pdb_...: OK` → `OK`
+   - Default is dry-run. Pass `--write` to save.
+   - Examples:
+
+     ```bash
+     python update_inventory.py --summary-log path/summary_log.csv
+     python update_inventory.py --release-log path/release_details.txt
+     python update_inventory.py --logs-dir path/to/partner_logs --write
+     ```
                 
 
 ### Input and Output files
