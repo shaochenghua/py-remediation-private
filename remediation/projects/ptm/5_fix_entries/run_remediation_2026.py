@@ -905,6 +905,181 @@ def run_write(
     return results
 
 
+def _write_one_entry(
+    runtime,
+    processes_to_run,
+    handling_data_dict,
+    row,
+    mapping_path,
+    summary_log_file,
+    rm_struct_conns_log_path,
+    add_to_polypeptide_log,
+    rm_from_polypeptide_log,
+) -> Dict[str, str]:
+    dep_id = row["dep_id"]
+    mmcif_file_name = f"{dep_id}_MMCIF.cif.NEW"
+
+    cif = runtime["mmcifHandling"](depID=dep_id)
+    latest_model_path = cif.get_latest_model()
+    cif.set_input_mmcif(latest_model_path)
+    cif.set_output_mmcif(mmcif_file_name)
+    cif.parse_mmcif()
+    cif.write_mmcif()
+
+    log_row = pd.DataFrame(
+        {
+            "dep_id": [dep_id],
+            "struct_conns_removed": ["N"],
+            "ccds_split": ["N"],
+            "ccds_merged": ["N"],
+            "ccds_replaced": ["N"],
+            "ccds_added_to_polymer": ["N"],
+            "ccds_removed_from_polymer": ["N"],
+            "ccds_reparented": ["N"],
+            "ccds_one_letter_code_updated": ["N"],
+            "mmcif_updated": ["N"],
+            "prds_updated": ["N"],
+            "nmr_files_updated": ["N"],
+            "str_updated": ["N"],
+            "cs_updated": ["N"],
+            "mr_updated": ["N"],
+        }
+    )
+
+    if ("rm_struct_conns" in processes_to_run) and (
+        row["has_struct_conns_likely_to_remove"] == "Y"
+    ):
+        link_removed = runtime["remove_struct_conns"].run(
+            handling_data_dict["links_to_remove_data"],
+            dep_id,
+            mmcif_file_name,
+            mmcif_file_name,
+            rm_struct_conns_log_path,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "struct_conns_removed"] = (
+            "Y" if link_removed else "N"
+        )
+
+    if ("reparent" in processes_to_run) and (row["has_ccds_to_reparent"] == "Y"):
+        ccds_reparented = runtime["reparent_ccds_in_entry"].run(
+            mmcif_file_name,
+            mmcif_file_name,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_reparented"] = (
+            "Y" if ccds_reparented else "N"
+        )
+
+    if ("update_one_letter_code" in processes_to_run) and (
+        row["has_ccds_with_one_letter_code_change"] == "Y"
+    ):
+        ccds_one_letter_code_updated = runtime["reparent_ccds_in_entry"].run(
+            mmcif_file_name,
+            mmcif_file_name,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_one_letter_code_updated"] = (
+            "Y" if ccds_one_letter_code_updated else "N"
+        )
+
+    if ("add_to_polymer" in processes_to_run) and (
+        row["has_ccds_to_add_to_polypeptide"] == "Y"
+    ):
+        ccds_to_add_to_polymer = literal_eval(row["ccds_to_add_to_polypeptide"])
+        ccds_added_to_polymer = runtime["add_ccds_to_polymer_in_entry"].run(
+            handling_data_dict["polypeptide_add_data"],
+            ccds_to_add_to_polymer,
+            mmcif_file_name,
+            mmcif_file_name,
+            add_to_polypeptide_log,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_added_to_polymer"] = (
+            "Y" if ccds_added_to_polymer else "N"
+        )
+
+    if ("rm_from_polymer" in processes_to_run) and (
+        row["has_ccds_to_remove_from_polypeptide"] == "Y"
+    ):
+        ccds_to_remove_from_polymer = literal_eval(
+            row["ccds_to_remove_from_polypeptide"]
+        )
+        ccds_removed_from_polymer = runtime["remove_ccds_from_polymer_in_entry"].run(
+            ccds_to_remove_from_polymer,
+            mmcif_file_name,
+            mmcif_file_name,
+            rm_from_polypeptide_log,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_removed_from_polymer"] = (
+            "Y" if ccds_removed_from_polymer else "N"
+        )
+
+    if ("split" in processes_to_run) and (row["has_ccds_to_split"] == "Y"):
+        ccds_to_split = literal_eval(row["ccds_to_split"])
+        ccds_split = runtime["split_ccds_in_entry"].run(
+            handling_data_dict["split_data"],
+            ccds_to_split,
+            mapping_path,
+            mmcif_file_name,
+            mmcif_file_name,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_split"] = (
+            "Y" if ccds_split else "N"
+        )
+
+    if ("merge" in processes_to_run) and (row["has_ccds_to_merge"] == "Y"):
+        ccds_to_merge = literal_eval(row["ccds_to_merge"])
+        ccds_merged = runtime["merge_ccds_in_entry"].run(
+            handling_data_dict["merge_data"],
+            ccds_to_merge,
+            handling_data_dict["merge_atom_mappings"],
+            mmcif_file_name,
+            mmcif_file_name,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_merged"] = (
+            "Y" if ccds_merged else "N"
+        )
+
+    if ("replace" in processes_to_run) and (row["has_ccds_to_replace"] == "Y"):
+        ccds_to_replace = literal_eval(row["ccds_to_replace"])
+        ccds_replaced = runtime["replace_ccds_in_entry"].run(
+            handling_data_dict["replace_data"],
+            ccds_to_replace,
+            handling_data_dict["replace_atom_mappings"],
+            mmcif_file_name,
+            mmcif_file_name,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "ccds_replaced"] = (
+            "Y" if ccds_replaced else "N"
+        )
+
+    if (log_row.iloc[:, 1:9] == "Y").values.any():
+        log_row.loc[:, "mmcif_updated"] = "Y"
+
+    if log_row["mmcif_updated"][0] == "Y":
+        runtime["run_struct_conn_and_pcm_gen"](mmcif_file_name, mmcif_file_name)
+        runtime["run_geometry_update"](mmcif_file_name, mmcif_file_name)
+        runtime["run_solvent_update"](mmcif_file_name, mmcif_file_name)
+        runtime["run_distant_solvent_update"](mmcif_file_name, mmcif_file_name)
+        runtime["run_secondary_structure_update"](mmcif_file_name, mmcif_file_name)
+        runtime["run_base_pair_info"](mmcif_file_name, mmcif_file_name)
+
+    write_header = (
+        not os.path.isfile(summary_log_file) or os.path.getsize(summary_log_file) == 0
+    )
+    log_row.to_csv(summary_log_file, mode="a", index=False, header=write_header)
+
+    written = "Y" if log_row["mmcif_updated"][0] == "Y" else "N"
+    return _empty_result(
+        entry_id=row.get("entry_id", ""),
+        dep_id=dep_id,
+        re_release_status=row.get("re_release_status", ""),
+        batch_number=row.get("batch_number", ""),
+        process_site=row.get("process_site", ""),
+        status="updated" if written == "Y" else "unchanged",
+        processes_would_run=",".join(processes_for_row(row, processes_to_run)),
+        written=written,
+        reason="local mmCIF written" if written == "Y" else "no mmCIF change",
+    )
+
+
 def _run_write_loop(
     runtime,
     processes_to_run,
@@ -925,175 +1100,36 @@ def _run_write_loop(
         dep_id = row["dep_id"]
         logger.info("Running fixes for %s", dep_id)
         _progress_print(f"Running fixes for {dep_id}", progress)
-        mmcif_file_name = f"{dep_id}_MMCIF.cif.NEW"
-
-        cif = runtime["mmcifHandling"](depID=dep_id)
-        latest_model_path = cif.get_latest_model()
-        cif.set_input_mmcif(latest_model_path)
-        cif.set_output_mmcif(mmcif_file_name)
-        cif.parse_mmcif()
-        cif.write_mmcif()
-
-        log_row = pd.DataFrame(
-            {
-                "dep_id": [dep_id],
-                "struct_conns_removed": ["N"],
-                "ccds_split": ["N"],
-                "ccds_merged": ["N"],
-                "ccds_replaced": ["N"],
-                "ccds_added_to_polymer": ["N"],
-                "ccds_removed_from_polymer": ["N"],
-                "ccds_reparented": ["N"],
-                "ccds_one_letter_code_updated": ["N"],
-                "mmcif_updated": ["N"],
-                "prds_updated": ["N"],
-                "nmr_files_updated": ["N"],
-                "str_updated": ["N"],
-                "cs_updated": ["N"],
-                "mr_updated": ["N"],
-            }
-        )
-
-        if ("rm_struct_conns" in processes_to_run) and (
-            row["has_struct_conns_likely_to_remove"] == "Y"
-        ):
-            link_removed = runtime["remove_struct_conns"].run(
-                handling_data_dict["links_to_remove_data"],
-                dep_id,
-                mmcif_file_name,
-                mmcif_file_name,
-                rm_struct_conns_log_path,
+        try:
+            result = _write_one_entry(
+                runtime=runtime,
+                processes_to_run=processes_to_run,
+                handling_data_dict=handling_data_dict,
+                row=row,
+                mapping_path=mapping_path,
+                summary_log_file=summary_log_file,
+                rm_struct_conns_log_path=rm_struct_conns_log_path,
+                add_to_polypeptide_log=add_to_polypeptide_log,
+                rm_from_polypeptide_log=rm_from_polypeptide_log,
             )
-            log_row.loc[log_row["dep_id"] == dep_id, "struct_conns_removed"] = (
-                "Y" if link_removed else "N"
-            )
-
-        if ("reparent" in processes_to_run) and (row["has_ccds_to_reparent"] == "Y"):
-            ccds_reparented = runtime["reparent_ccds_in_entry"].run(
-                mmcif_file_name,
-                mmcif_file_name,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_reparented"] = (
-                "Y" if ccds_reparented else "N"
-            )
-
-        if ("update_one_letter_code" in processes_to_run) and (
-            row["has_ccds_with_one_letter_code_change"] == "Y"
-        ):
-            ccds_one_letter_code_updated = runtime["reparent_ccds_in_entry"].run(
-                mmcif_file_name,
-                mmcif_file_name,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_one_letter_code_updated"] = (
-                "Y" if ccds_one_letter_code_updated else "N"
-            )
-
-        if ("add_to_polymer" in processes_to_run) and (
-            row["has_ccds_to_add_to_polypeptide"] == "Y"
-        ):
-            ccds_to_add_to_polymer = literal_eval(row["ccds_to_add_to_polypeptide"])
-            ccds_added_to_polymer = runtime["add_ccds_to_polymer_in_entry"].run(
-                handling_data_dict["polypeptide_add_data"],
-                ccds_to_add_to_polymer,
-                mmcif_file_name,
-                mmcif_file_name,
-                add_to_polypeptide_log,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_added_to_polymer"] = (
-                "Y" if ccds_added_to_polymer else "N"
-            )
-
-        if ("rm_from_polymer" in processes_to_run) and (
-            row["has_ccds_to_remove_from_polypeptide"] == "Y"
-        ):
-            ccds_to_remove_from_polymer = literal_eval(
-                row["ccds_to_remove_from_polypeptide"]
-            )
-            ccds_removed_from_polymer = runtime["remove_ccds_from_polymer_in_entry"].run(
-                ccds_to_remove_from_polymer,
-                mmcif_file_name,
-                mmcif_file_name,
-                rm_from_polypeptide_log,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_removed_from_polymer"] = (
-                "Y" if ccds_removed_from_polymer else "N"
-            )
-
-        if ("split" in processes_to_run) and (row["has_ccds_to_split"] == "Y"):
-            ccds_to_split = literal_eval(row["ccds_to_split"])
-            ccds_split = runtime["split_ccds_in_entry"].run(
-                handling_data_dict["split_data"],
-                ccds_to_split,
-                mapping_path,
-                mmcif_file_name,
-                mmcif_file_name,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_split"] = (
-                "Y" if ccds_split else "N"
-            )
-
-        if ("merge" in processes_to_run) and (row["has_ccds_to_merge"] == "Y"):
-            ccds_to_merge = literal_eval(row["ccds_to_merge"])
-            ccds_merged = runtime["merge_ccds_in_entry"].run(
-                handling_data_dict["merge_data"],
-                ccds_to_merge,
-                handling_data_dict["merge_atom_mappings"],
-                mmcif_file_name,
-                mmcif_file_name,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_merged"] = (
-                "Y" if ccds_merged else "N"
-            )
-
-        if ("replace" in processes_to_run) and (row["has_ccds_to_replace"] == "Y"):
-            ccds_to_replace = literal_eval(row["ccds_to_replace"])
-            ccds_replaced = runtime["replace_ccds_in_entry"].run(
-                handling_data_dict["replace_data"],
-                ccds_to_replace,
-                handling_data_dict["replace_atom_mappings"],
-                mmcif_file_name,
-                mmcif_file_name,
-            )
-            log_row.loc[log_row["dep_id"] == dep_id, "ccds_replaced"] = (
-                "Y" if ccds_replaced else "N"
-            )
-
-        if (log_row.iloc[:, 1:9] == "Y").values.any():
-            log_row.loc[:, "mmcif_updated"] = "Y"
-
-        if log_row["mmcif_updated"][0] == "Y":
-            runtime["run_struct_conn_and_pcm_gen"](mmcif_file_name, mmcif_file_name)
-            runtime["run_geometry_update"](mmcif_file_name, mmcif_file_name)
-            runtime["run_solvent_update"](mmcif_file_name, mmcif_file_name)
-            runtime["run_distant_solvent_update"](mmcif_file_name, mmcif_file_name)
-            runtime["run_secondary_structure_update"](mmcif_file_name, mmcif_file_name)
-            runtime["run_base_pair_info"](mmcif_file_name, mmcif_file_name)
-
-        write_header = (
-            not os.path.isfile(summary_log_file) or os.path.getsize(summary_log_file) == 0
-        )
-        log_row.to_csv(
-            summary_log_file, mode="a", index=False, header=write_header
-        )
-
-        written = "Y" if log_row["mmcif_updated"][0] == "Y" else "N"
-        status = "updated" if written == "Y" else "unchanged"
-        results.append(
-            _empty_result(
+        except Exception as exc:
+            logger.exception("Failed on %s", dep_id)
+            _progress_print(f"FAILED {dep_id}: {exc}", progress)
+            result = _empty_result(
                 entry_id=row.get("entry_id", ""),
                 dep_id=dep_id,
                 re_release_status=row.get("re_release_status", ""),
                 batch_number=row.get("batch_number", ""),
                 process_site=row.get("process_site", ""),
-                status=status,
+                status="failed",
                 processes_would_run=",".join(processes_for_row(row, processes_to_run)),
-                written=written,
-                reason="local mmCIF written" if written == "Y" else "no mmCIF change",
+                written="N",
+                reason=f"{type(exc).__name__}: {exc}",
             )
-        )
+        results.append(result)
         if progress is not None:
             progress.set_postfix_str(
-                f"{row.get('entry_id', '')} {dep_id} {status}".strip(),
+                f"{result.get('entry_id', '')} {dep_id} {result.get('status', '')}".strip(),
                 refresh=False,
             )
 

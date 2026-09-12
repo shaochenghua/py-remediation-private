@@ -34,9 +34,14 @@ def find_links(ccd_to_merge_df, mmcif_obj):
     """
 
     # Get struct_conn info for covalent links
-    struct_conn = mmcif_obj.get_category_list_of_dictionaries("struct_conn")
-
+    struct_conn = mmcif_obj.get_category_list_of_dictionaries("struct_conn") or []
     struct_conn_df = pd.DataFrame(struct_conn)
+    if struct_conn_df.empty or "conn_type_id" not in struct_conn_df.columns:
+        print(
+            "Warning: no _struct_conn category (or no conn_type_id); "
+            "cannot find covale links to merge"
+        )
+        return pd.DataFrame()
 
     covale_df = struct_conn_df[struct_conn_df["conn_type_id"] == "covale"]
 
