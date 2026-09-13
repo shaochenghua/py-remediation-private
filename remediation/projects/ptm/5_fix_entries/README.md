@@ -315,7 +315,9 @@ Testing complete:
    - Consumes partner step-5 logs and/or OneDep `release_details.txt` and updates
      `re_release_status` in `data/input_datasets/ptm_remediation_list_of_affected_entries.csv`
    - Status is never downgraded: `OK` > `ARCHIVED` > `WRITTEN` > `TODO`
-     - `summary_log.csv` / results CSV with `written=Y` → `WRITTEN`
+     - `summary_log.csv` / results CSV with a written mmCIF (`written=Y` / `mmcif_updated=Y`) → `WRITTEN`
+     - same logs with a successful no-op (`status=unchanged` / all update flags `N`) → `OK`
+       (nothing to copy or re-release; a no-op `OK` does not replace `WRITTEN`/`ARCHIVED`)
      - `archive_copy_log.csv` with `status=ok` → `ARCHIVED`
      - release log `Entry D_... pdb_...: OK` → `OK`
    - Default is dry-run. Pass `--write` to save.

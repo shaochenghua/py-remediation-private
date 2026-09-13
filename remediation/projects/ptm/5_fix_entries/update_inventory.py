@@ -5,12 +5,18 @@ Partners run step 5 at their site and send logs. This script is meant to be
 run only on the inventory copy, not at every site.
 
 Sources (any combination):
-  - summary_log.csv from run_remediation_2026.py --write  -> WRITTEN
-  - run_remediation_2026_results_*.csv with written=Y     -> WRITTEN
+  - summary_log.csv from run_remediation_2026.py --write
+      mmcif/str/cs/mr updated=Y -> WRITTEN
+      processed with no mmCIF/NMR change -> OK (nothing to do)
+  - run_remediation_2026_results_*.csv
+      written=Y / status=updated -> WRITTEN
+      status=unchanged -> OK
+      dry-run (would_update) and failed rows are ignored
   - archive_copy_log.csv with status=ok                   -> ARCHIVED
   - OneDep release_details.txt ("Entry D_... pdb_...: OK") -> OK
 
 Status is never downgraded (OK > ARCHIVED > WRITTEN > TODO).
+A no-op OK from step-5 logs does not replace WRITTEN or ARCHIVED.
 BLOCKED rows are left alone unless --include-blocked.
 
 Default is dry-run. Pass --write to save the inventory.
@@ -60,26 +66,33 @@ def parse_summary_log(path: str) -> Dict[str, str]:
     flags = [c for c in ("mmcif_updated", "str_updated", "cs_updated", "mr_updated") if c in df.columns]
     if not flags:
         raise ValueError(f"{path} has no mmcif_updated/str_updated/cs_updated/mr_updated columns")
-    out: Dict[str, str] = {}
+    written: set = set()
+    seen: set = set()
     for _, row in df.iterrows():
+        dep = _norm_dep(row["dep_id"])
+        if not dep.startswith("D_"):
+            continue
+        seen.add(dep)
         if any(str(row.get(col, "N")) == "Y" for col in flags):
-            out[_norm_dep(row["dep_id"])] = "WRITTEN"
-    return out
+            written.add(dep)
+    return {dep: ("WRITTEN" if dep in written else "OK") for dep in seen}
 
 
 def parse_results_csv(path: str) -> Dict[str, str]:
     df = pd.read_csv(path, keep_default_na=False, dtype=str)
-    out: Dict[str, str] = {}
-    if "written" in df.columns:
-        updated = df[df["written"].astype(str).str.upper() == "Y"]
-    elif "status" in df.columns:
-        updated = df[df["status"].astype(str).str.lower() == "updated"]
-    else:
+    if "dep_id" not in df.columns:
         raise ValueError(f"{path} is not a step-5 results CSV")
-    for _, row in updated.iterrows():
+    out: Dict[str, str] = {}
+    for _, row in df.iterrows():
         dep = _norm_dep(row.get("dep_id", ""))
-        if dep.startswith("D_"):
+        if not dep.startswith("D_"):
+            continue
+        written = str(row.get("written", "")).strip().upper()
+        status = str(row.get("status", "")).strip().lower()
+        if written == "Y" or status == "updated":
             out[dep] = "WRITTEN"
+        elif status == "unchanged" and out.get(dep) != "WRITTEN":
+            out[dep] = "OK"
     return out
 
 
@@ -118,6 +131,18 @@ def _detect_and_parse(path: str) -> Tuple[str, Dict[str, str]]:
     raise ValueError(f"Unrecognised log file: {path}")
 
 
+def _apply_proposed(proposed: Dict[str, str], dep_id: str, status: str, kind: str) -> None:
+    current = proposed.get(dep_id, "TODO")
+    if (
+        status == "OK"
+        and kind != "release_log"
+        and STATUS_RANK.get(current, 0) >= STATUS_RANK["WRITTEN"]
+    ):
+        return
+    if _better(status, current):
+        proposed[dep_id] = status
+
+
 def collect_from_paths(paths: Sequence[str]) -> Tuple[Dict[str, str], List[str]]:
     """Merge proposed statuses from log files. Higher rank wins."""
     proposed: Dict[str, str] = {}
@@ -126,9 +151,7 @@ def collect_from_paths(paths: Sequence[str]) -> Tuple[Dict[str, str], List[str]]
         kind, parsed = _detect_and_parse(path)
         used.append(f"{kind}:{path} ({len(parsed)} id(s))")
         for dep_id, status in parsed.items():
-            current = proposed.get(dep_id, "TODO")
-            if _better(status, current):
-                proposed[dep_id] = status
+            _apply_proposed(proposed, dep_id, status, kind)
     return proposed, used
 
 
@@ -253,13 +276,13 @@ def main() -> int:
         "--summary-log",
         action="append",
         default=[],
-        help="summary_log.csv from --write (repeatable)",
+        help="summary_log.csv from --write (updated=Y -> WRITTEN, no change -> OK)",
     )
     parser.add_argument(
         "--results-csv",
         action="append",
         default=[],
-        help="run_remediation_2026_results_*.csv with written=Y (repeatable)",
+        help="run_remediation_2026_results_*.csv (written=Y -> WRITTEN, unchanged -> OK)",
     )
     parser.add_argument(
         "--archive-copy-log",
@@ -336,6 +359,11 @@ def main() -> int:
     for line in used:
         print(f"  {line}")
     print(f"Proposed unique dep_ids: {len(proposed)}")
+    if proposed:
+        counts = pd.Series(list(proposed.values())).value_counts()
+        print("Proposed statuses:")
+        for status, count in counts.items():
+            print(f"  {status}: {count}")
     print(f"Would update: {n_updated}" if not args.write else f"Updated: {n_updated}")
     if n_blocked:
         print(f"Skipped BLOCKED: {n_blocked}")
