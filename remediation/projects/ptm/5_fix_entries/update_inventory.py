@@ -10,11 +10,11 @@ Entries (`ptm_remediation_list_of_affected_entries.csv`):
     archive_copy_log.csv status=ok -> ARCHIVED
     OneDep release_details.txt -> OK
 
-PRDs (`ptm_remediation_list_of_affected_prds.csv`):
-  dict_status only: COMMITTED > WRITTEN > TODO  (N/A if prd_prdcc_id_remap=N)
+PRDs: read-only `ptm_remediation_list_of_affected_prds.csv`. Dictionary status is
+  written to a separate file (`ptm_prd_dict_status.csv`), never to the PRD list.
+  dict_status: COMMITTED > WRITTEN > TODO  (N/A if prd_prdcc_id_remap=N)
     prd_summary_log.csv prd/prdcc updated=Y -> WRITTEN
     CVS commit log "{id} successfully committed" -> COMMITTED
-  re_release_status on this file is unused; do not update it.
 
 CCDs (`4_update_ccds_names_and_parents/.../ptm_remediation_list_of_affected_ccds.csv`):
   dict_status: COMMITTED > WRITTEN > TODO
@@ -43,6 +43,9 @@ DEFAULT_ENTRY_INVENTORY = os.path.join(
 )
 DEFAULT_PRD_INVENTORY = os.path.join(
     SCRIPT_DIR, "data", "input_datasets", "ptm_remediation_list_of_affected_prds.csv"
+)
+DEFAULT_PRD_DICT_STATUS = os.path.join(
+    SCRIPT_DIR, "data", "input_datasets", "ptm_prd_dict_status.csv"
 )
 DEFAULT_CCD_INVENTORY = os.path.join(
     STAGE4_DIR, "data", "input_datasets", "ptm_remediation_list_of_affected_ccds.csv"
@@ -452,16 +455,34 @@ def apply_dict_status(
     return inventory, pd.DataFrame(changes)
 
 
-def ensure_prd_dict_status(prd_df: pd.DataFrame) -> pd.DataFrame:
-    if "dict_status" in prd_df.columns:
-        return prd_df
-    remap = prd_df["prd_prdcc_id_remap"].astype(str).str.upper()
-    prd_df = prd_df.copy()
-    prd_df["dict_status"] = remap.map({"Y": "TODO", "N": "N/A"}).fillna("N/A")
-    cols = [c for c in prd_df.columns if c != "dict_status"]
-    insert_at = cols.index("prd_prdcc_id_remap") + 1 if "prd_prdcc_id_remap" in cols else len(cols)
-    cols = cols[:insert_at] + ["dict_status"] + cols[insert_at:]
-    return prd_df[cols]
+def load_prd_dict_status(prd_list_path: str, status_path: str) -> pd.DataFrame:
+    """Read the PRD list (never written) and optional sidecar status file."""
+    prd_df = pd.read_csv(prd_list_path, keep_default_na=False, dtype=str)
+    if "prd_id" not in prd_df.columns:
+        raise ValueError(f"{prd_list_path} has no prd_id column")
+    remap = prd_df["prd_prdcc_id_remap"].astype(str).str.upper() if "prd_prdcc_id_remap" in prd_df.columns else None
+    out = pd.DataFrame({"prd_id": prd_df["prd_id"].astype(str)})
+    if remap is not None:
+        out["dict_status"] = remap.map({"Y": "TODO", "N": "N/A"}).fillna("N/A")
+    else:
+        out["dict_status"] = "TODO"
+    if os.path.isfile(status_path):
+        saved = pd.read_csv(status_path, keep_default_na=False, dtype=str)
+        if "prd_id" in saved.columns and "dict_status" in saved.columns:
+            saved_map = {
+                _norm_id(row["prd_id"]): str(row["dict_status"])
+                for _, row in saved.iterrows()
+            }
+            out["dict_status"] = [
+                saved_map.get(_norm_id(prd_id), status)
+                for prd_id, status in zip(out["prd_id"], out["dict_status"])
+            ]
+    return out
+
+
+def write_prd_dict_status(prd_df: pd.DataFrame, status_path: str) -> None:
+    os.makedirs(os.path.dirname(status_path) or ".", exist_ok=True)
+    prd_df[["prd_id", "dict_status"]].to_csv(status_path, index=False)
 
 
 def build_ccd_inventory() -> pd.DataFrame:
@@ -541,7 +562,12 @@ def main() -> int:
     parser.add_argument(
         "--prd-inventory",
         default=DEFAULT_PRD_INVENTORY,
-        help="path to ptm_remediation_list_of_affected_prds.csv",
+        help="read-only PRD list (never overwritten)",
+    )
+    parser.add_argument(
+        "--prd-dict-status",
+        default=DEFAULT_PRD_DICT_STATUS,
+        help="sidecar CSV for PRD dict_status (default: data/input_datasets/ptm_prd_dict_status.csv)",
     )
     parser.add_argument(
         "--ccd-inventory",
@@ -671,9 +697,7 @@ def main() -> int:
     if prd_proposed:
         if not os.path.isfile(args.prd_inventory):
             parser.error(f"Missing PRD inventory: {args.prd_inventory}")
-        prd_df = ensure_prd_dict_status(
-            pd.read_csv(args.prd_inventory, keep_default_na=False, dtype=str)
-        )
+        prd_df = load_prd_dict_status(args.prd_inventory, args.prd_dict_status)
         prd_df, prd_log = apply_dict_status(
             prd_df, "prd_id", "prd", prd_proposed, skip_na=True
         )
@@ -709,8 +733,8 @@ def main() -> int:
             entry_df.to_csv(args.inventory, index=False)
             print(f"Wrote inventory: {args.inventory}")
         if prd_df is not None:
-            prd_df.to_csv(args.prd_inventory, index=False)
-            print(f"Wrote PRD inventory: {args.prd_inventory}")
+            write_prd_dict_status(prd_df, args.prd_dict_status)
+            print(f"Wrote PRD dict_status: {args.prd_dict_status}")
         if ccd_df is not None:
             os.makedirs(os.path.dirname(args.ccd_inventory) or ".", exist_ok=True)
             ccd_df.to_csv(args.ccd_inventory, index=False)

@@ -21,8 +21,8 @@ These are ligand-dictionary CIFs (`prd-v3` / `prdcc-v3`), not PDB entry files. T
 
 The PRD list has 103 IDs because those dictionaries sit on entries in the PTM inventory. Only **split / merge / replace** change residue IDs inside the PRD/PRDCC CIF. The writer only runs those.
 
-- **82** (`prd_prdcc_id_remap=Y`) — Comp_IDs in the dictionary must change (e.g. DNP → DPP). Run `update_prds.py`. `dict_status` starts as `TODO`.
-- **21** (`N`) — the linked entries still need PTM work (rename, reparent, 1-letter, add/remove polymer, drop struct_conn), but **no residue ID in the PRD file changes**. Do not rewrite those dictionaries. `dict_status` is `N/A`. Stage 4 and/or stage 5 still handle the entries.
+- **82** (`prd_prdcc_id_remap=Y`) — Comp_IDs in the dictionary must change (e.g. DNP → DPP). Run `update_prds.py`.
+- **21** (`N`) — the linked entries still need PTM work (rename, reparent, 1-letter, add/remove polymer, drop struct_conn), but **no residue ID in the PRD file changes**. Do not rewrite those dictionaries. Stage 4 and/or stage 5 still handle the entries.
 
 List: `5_fix_entries/data/input_datasets/ptm_remediation_list_of_affected_prds.csv`
 
@@ -224,7 +224,7 @@ Run this **only on the inventory copy** (this git checkout), not at partner site
 
 From `remediation/projects/ptm/5_fix_entries`.
 
-**PRD dictionaries** — `dict_status` on `ptm_remediation_list_of_affected_prds.csv` (`TODO` → `WRITTEN` → `COMMITTED`). The 21 remap=`N` rows stay `N/A`. Do not use this script to change PRD `re_release_status`.
+**PRD dictionaries** — `dict_status` in `data/input_datasets/ptm_prd_dict_status.csv` (`TODO` → `WRITTEN` → `COMMITTED`). The 21 remap=`N` rows stay `N/A`. This does **not** rewrite `ptm_remediation_list_of_affected_prds.csv`.
 
 - After `update_prds.py --write` on OneDep:
 

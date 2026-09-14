@@ -365,9 +365,10 @@ Testing complete:
    - Entries: partner step-5 logs and/or OneDep `release_details.txt` update
      `re_release_status` in `ptm_remediation_list_of_affected_entries.csv`
      (`OK` > `ARCHIVED` > `WRITTEN` > `TODO`)
-   - PRDs: `prd_summary_log.csv` / CVS commit log update `dict_status` only
+   - PRDs: `prd_summary_log.csv` / CVS commit log update `dict_status` in
+     `data/input_datasets/ptm_prd_dict_status.csv`
      (`COMMITTED` > `WRITTEN` > `TODO`; `N/A` if no Comp_ID remap).
-     Do not update `re_release_status` on the PRD list.
+     Never overwrites `ptm_remediation_list_of_affected_prds.csv`.
    - CCDs: stage-4 `update_ccd_summary.csv` / CCD CVS commit log update `dict_status`
      on `4_update_ccds_names_and_parents/data/input_datasets/ptm_remediation_list_of_affected_ccds.csv`
    - Default is dry-run. Pass `--write` to save.
@@ -389,7 +390,7 @@ All files required for the entry remediation are stored in:
 
 This includes the following files:
 - `ptm_remediation_list_of_affected_entries.csv` - Describes all REL entries that require remediation
-- `ptm_remediation_list_of_affected_prds.csv` - Unique PRDs from that inventory, with split/merge/replace remaps vs entry-only flags, plus `dict_status`
+- `ptm_remediation_list_of_affected_prds.csv` - Unique PRDs from that inventory, with split/merge/replace remaps vs entry-only flags (read-only for inventory updates)
 - `complete_link_review_data.csv` - Contains data for identfying the struct_conns to remove
 - `ccds_with_parents_to_update.csv` - Describes CCDs to reparent
 - `ccds_with_one_letter_codes_to_update.csv` - Describes CCDs to update 1-letter code 
