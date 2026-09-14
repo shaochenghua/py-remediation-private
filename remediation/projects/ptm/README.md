@@ -53,3 +53,6 @@ Within this project, the stages have been split into subdirectories:
 Within each directory there is a `README.md` that describes the rollout process for this 
 stage.
 
+How to run the remaining PDBe work (PRD dictionaries, stage 4 CCDs, stage 5
+entries + NMR) is in `HOW_TO_RUN.md`.
+

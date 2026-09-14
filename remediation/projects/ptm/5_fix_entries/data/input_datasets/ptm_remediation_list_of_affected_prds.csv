@@ -1,0 +1,104 @@
+prd_id,n_entries,entries,process_sites,re_release_status,prd_prdcc_id_remap,identity_processes,id_remap,other_entry_or_ccd_flags,n_nmr_entries
+PRD_000106,1,1R9V,RCSB,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),"rename,reparent",1
+PRD_000109,1,1S1O,RCSB,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),"rename,reparent",1
+PRD_000155,1,1TKQ,RCSB,TODO:1,Y,merge,SIN+VAL->ZJQ,,1
+PRD_000187,1,1OKX,PDBE,TODO:1,Y,merge,1BO+ALA->Z28,"rename,reparent",0
+PRD_000204,1,1FVM,PDBJ,TODO:1,Y,split,DLS->ACE+ALY(in_seq Y/Y),"one_letter,reparent",0
+PRD_000212,1,1FJM,BNL,TODO:1,Y,merge,BME+CYS->CME,"rename,reparent",0
+PRD_000213,1,2BCD,RCSB,TODO:1,Y,merge,BME+CYS->CME,reparent,0
+PRD_000264,1,1GVW,PDBE,TODO:1,Y,split,SUI->SNN+GLY(in_seq Y/Y),,0
+PRD_000266,1,1OEX,PDBE,TODO:1,Y,"split,merge",SUI->SNN+GLY(in_seq Y/Y); BOC + linked residue -> merged CCD (9 all-entry recipes),,0
+PRD_000267,2,"1GKT,2ER7","BNL,PDBE",TODO:2,Y,"split,merge",SUI->SNN+GLY(in_seq Y/Y); BOC + linked residue -> merged CCD (9 all-entry recipes),,1
+PRD_000268,1,2ER9,BNL,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),,0
+PRD_000278,2,"1P8J,5JMO","PDBE,RCSB",TODO:2,N,,,rm_polymer,0
+PRD_000321,2,"3B7V,3B80",RCSB,TODO:2,Y,split,LNT->ZHC+THR(in_seq Y/Y),,0
+PRD_000332,1,2C2O,PDBE,TODO:1,Y,split,MX3->MY0+271(in_seq Y/Y),,0
+PRD_000336,1,2C2Z,PDBE,TODO:1,Y,split,MX5->ZOJ+ZOR(in_seq Y/Y),,0
+PRD_000346,1,1GVX,PDBE,TODO:1,Y,split,SUI->SNN+GLY(in_seq Y/Y),,0
+PRD_000352,1,2IXP,PDBE,TODO:1,Y,merge,SIN+ALA->X5P,,0
+PRD_000361,3,"2JJI,2JJJ,2VS2",PDBE,TODO:3,Y,split,SUI->SNN+GLY(in_seq Y/Y),,1
+PRD_000387,2,"1P11,1P12",BNL,TODO:2,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),rename,0
+PRD_000393,1,1HPG,BNL,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),,0
+PRD_000400,2,"1LOP,1V9T","BNL,PDBJ",TODO:2,Y,merge,SIN+ALA->X5P,,0
+PRD_000401,2,"1NH0,1U8G",RCSB,TODO:2,Y,"split,merge",KI2->P6S+00M(in_seq Y/Y); BME+CYS->CME,,0
+PRD_000404,3,"1JAN,1JAP,1QJJ","BNL,PDBE",TODO:3,Y,merge,HOA+GLY->ZMU,,0
+PRD_000405,2,"1NJT,1NKK",RCSB,TODO:2,Y,merge,CFT+ALA->ZEF,,0
+PRD_000414,1,1PPG,BNL,TODO:1,Y,replace,HMB->MSU(residue),,0
+PRD_000430,1,1GVU,PDBE,TODO:1,Y,split,SUI->SNN+GLY(in_seq Y/Y),,0
+PRD_000432,1,1GVT,PDBE,TODO:1,Y,split,SUI->SNN+GLY(in_seq Y/Y),,0
+PRD_000434,3,"3KFP,3KFR,3KFS",RCSB,TODO:3,Y,merge,BME+CYS->CME,,0
+PRD_000454,3,"3K4V,3NDT,3NDU",RCSB,TODO:3,Y,merge,ARF+PRO->98V,,0
+PRD_000480,6,"1NZQ,1O0D,2A2X,2ANK,2FEQ,2FES",RCSB,TODO:6,Y,merge,SIN+TYR->ZKB,rename,0
+PRD_000481,6,"1OYT,2CF8,2CF9,2CN0,2V3H,2V3O","PDBE,RCSB",TODO:6,Y,merge,SIN+PHE->ZKN,,0
+PRD_000503,6,"3KTI,3MT6,5DKP,7FEP,7FER,8XOP","PDBJ,RCSB",TODO:6,N,,,rm_polymer,0
+PRD_000505,11,"1SM1,2Z2P,4U1U,4U26,6I9R,6ZS9,6ZSB,6ZSC,6ZSD,6ZSE,6ZSG","PDBE,PDBJ,RCSB",TODO:11,Y,merge,MHT+MHV->ZHI,rm_struct_conn,0
+PRD_000507,1,1XKH,PDBJ,TODO:1,N,,,"add_polymer,rename,reparent",0
+PRD_000557,1,4EJD,RCSB,TODO:1,Y,merge,BME+CYS->CME,,0
+PRD_000612,1,2FEQ,RCSB,TODO:1,Y,merge,SIN+TYR->ZKB,rename,0
+PRD_000613,1,2FES,RCSB,TODO:1,Y,merge,SIN+TYR->ZKB,rename,0
+PRD_000672,1,2CNL,PDBE,TODO:1,Y,split,MY3->MY0+ABN(in_seq Y/Y),,0
+PRD_000674,1,2CDR,PDBE,TODO:1,Y,split,MY1->MY0+00Z(in_seq Y/Y),,0
+PRD_000723,2,"2IAH,2W16","PDBE,RCSB",TODO:2,N,,,"add_polymer,rename,reparent",0
+PRD_000724,1,2W77,PDBE,TODO:1,N,,,"add_polymer,rename,reparent",0
+PRD_000725,1,2W76,PDBE,TODO:1,N,,,"add_polymer,rename,reparent",0
+PRD_000727,1,2W6U,PDBE,TODO:1,N,,,"add_polymer,rename,reparent",0
+PRD_000728,1,2W6T,PDBE,TODO:1,N,,,"add_polymer,rename,reparent",0
+PRD_000755,1,1P11,BNL,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),rename,0
+PRD_000776,1,4GVU,RCSB,TODO:1,N,,,"rename,reparent,rm_polymer",0
+PRD_000833,1,3THS,RCSB,TODO:1,Y,merge,BME+CYS->CME,,0
+PRD_000843,1,3LOX,RCSB,TODO:1,Y,merge,BME+CYS->CME,,0
+PRD_000854,1,3URL,RCSB,TODO:1,Y,split,SUI->SNN+GLY(in_seq Y/Y),,0
+PRD_000855,1,3URI,RCSB,TODO:1,Y,split,SUI->SNN+GLY(in_seq Y/Y),,0
+PRD_000892,1,3UQP,PDBJ,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),"one_letter,rename,reparent",0
+PRD_000910,1,3VB4,PDBJ,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),,0
+PRD_000958,1,2OBO,RCSB,TODO:1,Y,merge,BME+CYS->CME,,0
+PRD_000988,2,"2FP7,3U1I","PDBJ,RCSB",TODO:2,Y,merge,BEZ+NLE->ZBI,rename,0
+PRD_001016,1,4FZG,RCSB,TODO:1,N,,,rm_polymer,0
+PRD_001018,1,4FZC,RCSB,TODO:1,N,,,rm_polymer,0
+PRD_001044,1,4JSU,PDBJ,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),rename,0
+PRD_001047,1,4GK7,RCSB,TODO:1,N,,,"rename,reparent,rm_polymer",0
+PRD_001096,1,1JD2,RCSB,TODO:1,N,,,"rename,rm_polymer",0
+PRD_001097,1,3P8F,PDBJ,TODO:1,Y,merge,GSH+CYS->CGL,,0
+PRD_001098,1,3NZW,RCSB,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),rename,0
+PRD_001103,1,3NZJ,RCSB,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),,0
+PRD_001104,1,4L3O,PDBJ,TODO:1,Y,"replace,split",ACY->ACE(residue); FAK->LYS+TFA(in_seq Y/N),,0
+PRD_001105,1,3NZX,RCSB,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),rename,0
+PRD_001125,1,4KTY,RCSB,TODO:1,Y,replace,ACY->ACE(residue),reparent,0
+PRD_001129,1,3H9G,RCSB,TODO:1,Y,split,XSN->ASP+NH2(in_seq Y/Y),,0
+PRD_001171,2,"2M9P,2M9Q",RCSB,TODO:2,Y,merge,BEZ+NLE->ZBI,reparent,2
+PRD_001191,1,4NMV,RCSB,TODO:1,Y,split,2KP->LYS+Z82(in_seq Y/N),,0
+PRD_001192,1,4NMT,RCSB,TODO:1,Y,split,FAK->LYS+TFA(in_seq Y/N),,0
+PRD_001193,1,4NMS,RCSB,TODO:1,Y,split,2KK->LYS+1Y6(in_seq Y/N),,0
+PRD_001237,1,4QBY,RCSB,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),"rename,reparent",0
+PRD_001241,1,2RUI,PDBJ,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),one_letter,1
+PRD_001257,1,4RYD,RCSB,TODO:1,Y,replace,2UE->3U0(residue),,0
+PRD_002106,1,4TRY,PDBJ,TODO:1,Y,split,36D->Z3I+NVA(in_seq Y/Y),,0
+PRD_002111,1,4U0G,RCSB,TODO:1,N,,,"one_letter,rm_polymer,rm_struct_conn",0
+PRD_002127,1,4WHH,PDBJ,TODO:1,Y,split,QAC->E5X+BAL(in_seq Y/Y),,0
+PRD_002133,1,4WVT,RCSB,TODO:1,Y,merge,3V7+PHE->Z3T,,0
+PRD_002139,1,4WVP,RCSB,TODO:1,N,,,"reparent,rm_polymer",0
+PRD_002159,1,4ZAR,RCSB,TODO:1,Y,split,PCS->PHE+0QE(in_seq Y/Y),,0
+PRD_002162,1,4YV8,RCSB,TODO:1,Y,merge,AG2+URE->ZOX,,0
+PRD_002174,2,"4RSP,4ZRO",RCSB,TODO:2,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),,0
+PRD_002200,1,5DZK,RCSB,TODO:1,Y,merge,BEZ+LEU->S0R,,0
+PRD_002234,1,5O0Z,PDBE,TODO:1,Y,replace,DNP->DPP(residue),"rename,reparent,rm_polymer",0
+PRD_002239,1,5L20,RCSB,TODO:1,N,,,"reparent,rm_polymer",0
+PRD_002261,1,5U66,RCSB,TODO:1,Y,merge,SIN+PHE->ZKN,"rename,reparent",0
+PRD_002274,1,5VZ2,RCSB,TODO:1,N,,,rm_polymer,0
+PRD_002277,1,5W4K,RCSB,TODO:1,Y,replace,9VD->THR(residue),one_letter,0
+PRD_002298,1,5ZMS,PDBJ,TODO:1,Y,replace,2UE->3U0(residue),,0
+PRD_002304,1,5ZOB,PDBJ,TODO:1,Y,replace,2UE->3U0(residue),,0
+PRD_002312,1,6DN8,RCSB,TODO:1,Y,split,CY3->CYS+NH2(in_seq Y/Y); GZJ->ACE+ABA(in_seq Y/Y),,0
+PRD_002326,1,6MGQ,RCSB,TODO:1,Y,merge,2X0+7GA->Z3B,,0
+PRD_002338,1,6N4T,RCSB,TODO:1,Y,merge,GSH+CYS->CGL,,0
+PRD_002357,1,6PMD,RCSB,TODO:1,N,,,"one_letter,rm_polymer",0
+PRD_002379,1,7XZQ,PDBJ,TODO:1,Y,merge,BB9+MOH->ZI4,rename,0
+PRD_002381,1,7XZR,PDBJ,TODO:1,Y,merge,BB9+MOH->ZI4,rename,0
+PRD_002387,2,"7Z3U,8C3D",PDBE,TODO:2,Y,replace,EJM->2DO(residue),,0
+PRD_002390,2,"6WX4,7LFV",RCSB,TODO:2,Y,replace,ACY->ACE(residue),rename,0
+PRD_002411,1,7ZV7,PDBE,TODO:1,Y,merge,BOC + linked residue -> merged CCD (9 all-entry recipes),rename,0
+PRD_002431,1,8QJK,PDBE,TODO:1,N,,,add_polymer,0
+PRD_002454,1,7KLD,RCSB,TODO:1,Y,split,PCS->PHE+0QE(in_seq Y/Y),,0
+PRD_002509,1,8DEV,RCSB,TODO:1,N,,,rm_polymer,0
+PRD_002510,1,8DL7,RCSB,TODO:1,N,,,"one_letter,rename,reparent,rm_polymer",0
+PRD_002554,1,8FPO,RCSB,TODO:1,Y,merge,NME+ALA->0NC,rename,0

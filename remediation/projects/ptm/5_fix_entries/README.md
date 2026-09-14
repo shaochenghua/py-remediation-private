@@ -101,11 +101,22 @@ DONE FOR MULTIPLE CASES THE ENTITIES ARE HANDLED CORRECTLY,
     - Updating the CCD parent and one-letter code in the entry files
 
     
-- There is currently no code to update the NMR and PRD files affected by the remediation
-  process. These might need to be fixed manually rather than automatically. 
-  - If not explicitly run using the `--fix_nmr_and_prd_entries` flag, then all entries 
-    where NMR or PRD files are affected are skipped. There are only ~200 entries where 
-    NMR/PRD files are affected.
+- NMR STR/CS/MR files are remapped for split / merge / replace (CCD identity
+  changes). Rename, parent, and one-letter updates stay on the CCD then
+  re-release; they do not rewrite NMR files.
+  - `--nmr` is a normal process on `run_remediation_2026.py` (on by default
+    when no process flags are given). Inventory `nmr_files_to_update=Y` gates
+    which entries get it. `has_prd_likely_affected=Y` does not skip anything.
+  - If STR is in the archive, only STR is remapped (CS and MR are left
+    unchanged). If there is no STR, CS and/or MR are remapped when they exist.
+    MR is a best-effort regex remap.
+  - Split keeps one NMR sequence slot: the in-seq product keeps the seq id;
+    out-of-seq atoms (e.g. WP9 → 4HH + BE2) stay at the same seq id with the new
+    Comp_ID. No new NMR entity is created.
+  - PRD / PRDCC dictionaries are a separate step (`update_prds.py`), not the
+    entry loop. Local NMR test: `update_nmr_local.py` (writes `{dep_id}_*.NEW`).
+    Archive copy of STR/CS/MR uses `add_updated_entry_files_to_OneDep.py`.
+    PRD/PRDCC CVS copy uses `add_updated_prds_to_cvs.py`.
 
 
 - Test runs of all scripts at all sites
@@ -259,10 +270,12 @@ Testing complete:
    - Default is dry-run (no files written). Pass `--write` to apply local mmCIF updates
    - With `--entry-list` / `--entry-file`, atom-mapping checks only require recipes
      used by those entries. A full run (no ID list) still checks the whole catalog.
-   - If no `--split` / `--merge` / … flag is given, every process is enabled.
+   - If no `--split` / `--merge` / `--nmr` / … flag is given, every process is enabled.
      Each entry still only runs the tasks its inventory columns call for
-     (so `--entry-list 2YII --write` does merge and struct-conn removal).
-     NMR/PRD entries stay skipped unless `--fix_nmr_and_prd_entries`.
+     (so `--entry-list 2YII --write` does merge and struct-conn removal;
+     `--entry-list 8QRX --write` also remaps NMR).
+     `--nmr` remaps STR if present, else CS and/or MR. PRD-affected rows are not
+     skipped; PRD dictionaries are updated with `update_prds.py`, not this script.
    - Extra flags:
      - `--entry-file` / `--csv` — IDs in a text/CSV file
      - `--entry-list` — comma-separated PDB IDs or deposition IDs
@@ -282,6 +295,26 @@ Testing complete:
      python run_remediation_2026.py --merge --entry-list 139L
      python run_remediation_2026.py --merge --split --entry-file subset.txt
      python run_remediation_2026.py --merge --entry-list 139L --write
+     python run_remediation_2026.py --split --nmr --entry-list 8QRX --write
+     python run_remediation_2026.py --replace --entry-list 5O0Z --write
+     ```
+
+   Local NMR remap without OneDep (`update_nmr_local.py`). Output is
+   `{dep_id}_STR.cif.NEW` / `_CS.cif.NEW` / `_MR.mr.NEW`, same as OneDep staging:
+
+     ```bash
+     python update_nmr_local.py --pdb-id 8QRX --str path/to/D_1292133649_nmr-data-str_P1.cif.V7 --out-dir out
+     python update_nmr_local.py --pdb-id 5MGQ --cs path/to/cs.cif --mr path/to/file.mr --out-dir out
+     ```
+
+   PRD / PRDCC dictionaries (`update_prds.py`; independent of the entry loop):
+
+     ```bash
+     python update_prds.py --prd-id PRD_002234
+     python update_prds.py --prd-id PRD_002234 --write
+     python update_prds.py --prd-id PRD_002234 --prd path/to/PRD_002234.cif --prdcc path/to/PRDCC_002234.cif --out-dir out --write
+     python add_updated_prds_to_cvs.py
+     python add_updated_prds_to_cvs.py --copy_to_cvs
      ```
 
 
@@ -308,11 +341,18 @@ Testing complete:
      with `--copy_to_archive` does
    - Reads `data/output_summaries/summary_log.csv`, but only copies a dep_id if a
      local staging file still exists (`.NEW`)
+   - Also copies `{dep_id}_STR.cif.NEW`, `_CS.cif.NEW`, `_MR.mr.NEW` from
+     `data/updated_nmr_files/` when the summary log says those were updated
    - After a successful archive copy, the local `.NEW` file is deleted so a later
      batch cannot copy it again
    - Appends `data/output_summaries/archive_copy_log.csv`
    - To avoid accidentally running this, the flag `--copy_to_archive` must be added
      for the copy to be performed.
+
+5b. `add_updated_prds_to_cvs.py`
+   - Copies remapped PRD and PRDCC CIFs from `data/updated_prd_files/` into local
+     prd-v3 / prdcc-v3. Reads `data/output_summaries/prd_summary_log.csv` from
+     `update_prds.py`. Default is dry-run; `--copy_to_cvs` writes.
 
    Before wiping the server copy of this folder and re-scp'ing code, retrieve
    `data/output_summaries/` and any remaining `data/updated_mmcif_files/` (and
@@ -347,6 +387,7 @@ All files required for the entry remediation are stored in:
 
 This includes the following files:
 - `ptm_remediation_list_of_affected_entries.csv` - Describes all REL entries that require remediation
+- `ptm_remediation_list_of_affected_prds.csv` - Unique PRDs from that inventory, with split/merge/replace remaps vs entry-only flags
 - `complete_link_review_data.csv` - Contains data for identfying the struct_conns to remove
 - `ccds_with_parents_to_update.csv` - Describes CCDs to reparent
 - `ccds_with_one_letter_codes_to_update.csv` - Describes CCDs to update 1-letter code 
@@ -360,7 +401,8 @@ This includes the following files:
 
 Output files are written to the following subdirectories:
 - `data/updated_mmcif_files` - All updated mmCIF model files
-- `data/updated_nmr_files` - All updated NMR model files
+- `data/updated_nmr_files` - Remapped NMR STR / CS / MR files
+- `data/updated_prd_files` - Remapped PRD (`PRD_*.cif`) and PRDCC (`PRDCC_*.cif`) files
 - `data/output_summaries` - CSV summaries outlining which processes performed
 
 ### Perform remediation to remove struct_conns - All sites

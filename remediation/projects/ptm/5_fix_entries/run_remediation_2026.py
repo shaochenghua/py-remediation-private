@@ -2,7 +2,7 @@
 """
 File:    run_remediation_2026.py
 Summary:
-  Master script to coordinate PTM entry fixes (split, merge, replace, etc.).
+  Master script to coordinate PTM entry fixes (split, merge, replace, NMR, etc.).
 
   Successor to run_remediation.py for remaining split/merge work. The original
   script is kept unchanged as a historical record.
@@ -13,11 +13,13 @@ Summary:
   Dry-run reads the input CSVs only and does not need OneDep. --write requires
   a OneDep production environment.
 
-  If no --split/--merge/--replace/... flag is given, every process is enabled
-  and each entry only runs the ones its inventory columns call for.
+  If no --split/--merge/--replace/--nmr/... flag is given, every process is
+  enabled and each entry only runs the ones its inventory columns call for.
+  NMR is one of those processes (nmr_files_to_update=Y). PRD dictionary
+  updates are a separate script (update_prds.py) and do not skip entries.
 
 Example usage:
-  # Dry-run one entry (no OneDep); all applicable processes
+  # Dry-run one entry (no OneDep); all applicable processes, including NMR
   python run_remediation_2026.py --entry-list 2YII
 
   # Dry-run one entry, merge only
@@ -31,6 +33,7 @@ Example usage:
 
   # Apply locally (OneDep; does not copy back to archive)
   python run_remediation_2026.py --entry-list 2YII --write
+  python run_remediation_2026.py --split --nmr --entry-list 8QRX --write
 
   With --entry-list/--entry-file, mapping checks only require recipes for those
   entries. A full run (no ID list) still checks the whole catalog.
@@ -67,6 +70,7 @@ PROCESS_FLAGS = [
     "merge",
     "replace",
     "rm_struct_conns",
+    "nmr",
 ]
 
 MAP_ARG_KEYS_WITH_CSV_COLS = {
@@ -78,6 +82,7 @@ MAP_ARG_KEYS_WITH_CSV_COLS = {
     "split": "has_ccds_to_split",
     "merge": "has_ccds_to_merge",
     "replace": "has_ccds_to_replace",
+    "nmr": "nmr_files_to_update",
 }
 
 CCD_LIST_COLS = {
@@ -265,7 +270,7 @@ def parse_list_cell(value: Any) -> List[str]:
 
 def check_input_dict_format(list_dict_keys, input_dict):
     """Checks if input dict in correct format and raises error if it is not"""
-    if (len(input_dict) != 8) | (set(input_dict.keys()) != set(list_dict_keys)):
+    if set(input_dict.keys()) != set(list_dict_keys):
         raise ValueError("Process dictionary has incorrect format")
     return None
 
@@ -498,13 +503,11 @@ def plan_row(
     row: pd.Series,
     processes_to_run: Sequence[str],
     handling_data_dict: Dict[str, pd.DataFrame],
-    fix_nmr_and_prd_entries: bool,
     input_file: Optional[str] = None,
 ) -> Dict[str, str]:
     would_run = processes_for_row(row, processes_to_run)
     nmr = str(row.get("nmr_files_to_update", "N"))
     prd = str(row.get("has_prd_likely_affected", "N"))
-    skip_nmr_prd = (not fix_nmr_and_prd_entries) and (nmr == "Y" or prd == "Y")
 
     ccds_by_process = []
     recipe_lines: List[str] = []
@@ -536,17 +539,15 @@ def plan_row(
 
     reasons: List[str] = []
     status = "would_update"
-    if skip_nmr_prd:
-        status = "skipped"
-        reasons.append("NMR/PRD entry skipped without --fix_nmr_and_prd_entries")
-        would_run = []
-    elif not would_run:
+    if not would_run:
         status = "skipped"
         reasons.append("no selected processes apply")
     elif str(row.get("re_release_status", "")) != "TODO":
         reasons.append(
             f"re_release_status={row.get('re_release_status')} (not TODO)"
         )
+    if "nmr" in would_run:
+        reasons.append("NMR remap (STR if present, else CS and/or MR)")
 
     if input_file and "merge" in processes_for_row(row, processes_to_run):
         merge_ccds = parse_list_cell(row.get("ccds_to_merge", ""))
@@ -627,6 +628,8 @@ def data_paths() -> Dict[str, str]:
         "data_dir": data_dir,
         "input_dir": os.path.join(data_dir, "input_datasets"),
         "output_dir": os.path.join(data_dir, "updated_mmcif_files"),
+        "nmr_dir": os.path.join(data_dir, "updated_nmr_files"),
+        "prd_dir": os.path.join(data_dir, "updated_prd_files"),
         "mapping_dir": os.path.join(data_dir, "mappings"),
         "log_dir": os.path.join(data_dir, "output_summaries"),
     }
@@ -640,16 +643,12 @@ def load_rel_entries(input_dir: str) -> pd.DataFrame:
     )
 
 
-def apply_process_and_nmr_filters(
+def apply_process_filters(
     df_entries: pd.DataFrame,
     processes_to_run: Sequence[str],
-    fix_nmr_and_prd_entries: bool,
 ) -> pd.DataFrame:
     cols_to_filter_by = [MAP_ARG_KEYS_WITH_CSV_COLS[key] for key in processes_to_run]
     df_entries = df_entries[df_entries[cols_to_filter_by].eq("Y").any(axis=1)]
-    if not fix_nmr_and_prd_entries:
-        nmr_prd_cols = ["has_prd_likely_affected", "nmr_files_to_update"]
-        df_entries = df_entries[~df_entries[nmr_prd_cols].eq("Y").any(axis=1)]
     return df_entries.reset_index(drop=True)
 
 
@@ -737,7 +736,6 @@ def run_dry(
     processes_to_run: Sequence[str],
     handling_data_dict: Dict[str, pd.DataFrame],
     df_entries: pd.DataFrame,
-    fix_nmr_and_prd_entries: bool,
     input_file: Optional[str],
 ) -> List[Dict[str, str]]:
     rows: List[Dict[str, str]] = []
@@ -748,7 +746,6 @@ def run_dry(
             row,
             processes_to_run,
             handling_data_dict,
-            fix_nmr_and_prd_entries,
             input_file=input_file,
         )
         rows.append(result)
@@ -780,6 +777,7 @@ def _import_onedep_runtime():
         split_ccds_in_entry,
         merge_ccds_in_entry,
         replace_ccds_in_entry,
+        update_nmr_files,
     )
     from remediation.utils.fixes.split_ccds_in_entry import write_split_mapping_cifs
     from find_unrel_entry_data import populate_unrel_rows
@@ -800,6 +798,7 @@ def _import_onedep_runtime():
         "split_ccds_in_entry": split_ccds_in_entry,
         "merge_ccds_in_entry": merge_ccds_in_entry,
         "replace_ccds_in_entry": replace_ccds_in_entry,
+        "update_nmr_files": update_nmr_files,
         "write_split_mapping_cifs": write_split_mapping_cifs,
         "populate_unrel_rows": populate_unrel_rows,
     }
@@ -810,7 +809,6 @@ def run_write(
     handling_data_dict: Dict[str, pd.DataFrame],
     df_rel_entries: pd.DataFrame,
     requested_ids: Optional[Sequence[str]],
-    fix_nmr_and_prd_entries: bool,
     paths: Dict[str, str],
     limit: int = 0,
 ) -> List[Dict[str, str]]:
@@ -820,6 +818,7 @@ def run_write(
     mapping_path = paths["mapping_dir"]
     log_dir = paths["log_dir"]
     os.makedirs(output_dir, exist_ok=True)
+    os.makedirs(paths["nmr_dir"], exist_ok=True)
     os.makedirs(mapping_path, exist_ok=True)
     os.makedirs(log_dir, exist_ok=True)
 
@@ -883,9 +882,7 @@ def run_write(
         )
         df_entries = pd.concat([df_entries, df_unrel_entries], ignore_index=True)
 
-    df_entries = apply_process_and_nmr_filters(
-        df_entries, processes_to_run, fix_nmr_and_prd_entries
-    )
+    df_entries = apply_process_filters(df_entries, processes_to_run)
     if requested_ids:
         df_entries, still_unmatched = filter_df_to_requested(df_entries, requested_ids)
         for token in still_unmatched:
@@ -905,6 +902,7 @@ def run_write(
             df_entries=df_entries,
             mapping_path=mapping_path,
             log_dir=log_dir,
+            nmr_dir=paths["nmr_dir"],
         )
     finally:
         os.chdir(previous_cwd)
@@ -921,6 +919,7 @@ def _write_one_entry(
     rm_struct_conns_log_path,
     add_to_polypeptide_log,
     rm_from_polypeptide_log,
+    nmr_dir,
 ) -> Dict[str, str]:
     dep_id = row["dep_id"]
     mmcif_file_name = f"{dep_id}_MMCIF.cif.NEW"
@@ -945,6 +944,7 @@ def _write_one_entry(
             "ccds_one_letter_code_updated": ["N"],
             "mmcif_updated": ["N"],
             "prds_updated": ["N"],
+            "prdcc_updated": ["N"],
             "nmr_files_updated": ["N"],
             "str_updated": ["N"],
             "cs_updated": ["N"],
@@ -1069,12 +1069,29 @@ def _write_one_entry(
         runtime["run_secondary_structure_update"](mmcif_file_name, mmcif_file_name)
         runtime["run_base_pair_info"](mmcif_file_name, mmcif_file_name)
 
+    pdb_id = str(row.get("entry_id", ""))
+    if "nmr" in processes_to_run and str(row.get("nmr_files_to_update", "N")) == "Y":
+        nmr_status = runtime["update_nmr_files"].run_for_entry(
+            dep_id,
+            pdb_id,
+            row,
+            handling_data_dict,
+            nmr_dir,
+            processes=("split", "merge", "replace"),
+        )
+        for col, value in nmr_status.items():
+            log_row.loc[log_row["dep_id"] == dep_id, col] = value
+        if any(value == "Y" for value in nmr_status.values()):
+            log_row.loc[:, "nmr_files_updated"] = "Y"
+
     write_header = (
         not os.path.isfile(summary_log_file) or os.path.getsize(summary_log_file) == 0
     )
     log_row.to_csv(summary_log_file, mode="a", index=False, header=write_header)
 
-    written = "Y" if log_row["mmcif_updated"][0] == "Y" else "N"
+    written = "N"
+    if log_row["mmcif_updated"][0] == "Y" or log_row["nmr_files_updated"][0] == "Y":
+        written = "Y"
     return _empty_result(
         entry_id=row.get("entry_id", ""),
         dep_id=dep_id,
@@ -1084,7 +1101,7 @@ def _write_one_entry(
         status="updated" if written == "Y" else "unchanged",
         processes_would_run=",".join(processes_for_row(row, processes_to_run)),
         written=written,
-        reason="local mmCIF written" if written == "Y" else "no mmCIF change",
+        reason="local mmCIF/NMR written" if written == "Y" else "no mmCIF/NMR change",
     )
 
 
@@ -1095,6 +1112,7 @@ def _run_write_loop(
     df_entries,
     mapping_path,
     log_dir,
+    nmr_dir,
 ) -> List[Dict[str, str]]:
     summary_log_file = f"{log_dir}/summary_log.csv"
     rm_struct_conns_log_path = f"{log_dir}/rm_struct_conns_log.csv"
@@ -1119,6 +1137,7 @@ def _run_write_loop(
                 rm_struct_conns_log_path=rm_struct_conns_log_path,
                 add_to_polypeptide_log=add_to_polypeptide_log,
                 rm_from_polypeptide_log=rm_from_polypeptide_log,
+                nmr_dir=nmr_dir,
             )
         except Exception as exc:
             logger.exception("Failed on %s", dep_id)
@@ -1146,7 +1165,6 @@ def _run_write_loop(
 
 def run(
     processes_dict,
-    fix_nmr_and_prd_entries=False,
     requested_ids=None,
     write=False,
     limit=0,
@@ -1167,9 +1185,7 @@ def run(
             logger.warning("Requested ID not in affected-entries CSV: %s", token)
     elif not write:
         df_entries = df_entries[df_entries["re_release_status"] == "TODO"]
-        df_entries = apply_process_and_nmr_filters(
-            df_entries, processes_to_run, fix_nmr_and_prd_entries
-        )
+        df_entries = apply_process_filters(df_entries, processes_to_run)
 
     check_mappings_for_processes(
         processes_to_run,
@@ -1192,7 +1208,6 @@ def run(
             handling_data_dict=handling_data_dict,
             df_rel_entries=df_entries if requested_ids else load_rel_entries(paths["input_dir"]),
             requested_ids=requested_ids,
-            fix_nmr_and_prd_entries=fix_nmr_and_prd_entries,
             paths=paths,
             limit=limit,
         )
@@ -1204,7 +1219,6 @@ def run(
         processes_to_run,
         handling_data_dict,
         df_entries,
-        fix_nmr_and_prd_entries,
         input_file,
     )
 
@@ -1217,21 +1231,22 @@ def main() -> int:
         )
     )
     for arg_name in PROCESS_FLAGS:
+        help_text = (
+            f"Include '{arg_name}' processes. "
+            "If no process flags are given, all are enabled."
+        )
+        if arg_name == "nmr":
+            help_text = (
+                "Remap NMR STR/CS/MR when nmr_files_to_update=Y. "
+                "If STR exists, only STR is updated; otherwise CS and/or MR. "
+                "If no process flags are given, all are enabled."
+            )
         parser.add_argument(
             f"--{arg_name}",
             default=False,
-            help=(
-                f"Include '{arg_name}' processes. "
-                "If no process flags are given, all are enabled."
-            ),
+            help=help_text,
             action="store_true",
         )
-    parser.add_argument(
-        "--fix_nmr_and_prd_entries",
-        default=False,
-        help="If set, NMR and PRD affected entries are also fixed",
-        action="store_true",
-    )
     parser.add_argument(
         "--csv",
         "--entry-file",
@@ -1329,7 +1344,6 @@ def main() -> int:
     try:
         rows = run(
             processes_dict=processes_dict,
-            fix_nmr_and_prd_entries=args.fix_nmr_and_prd_entries,
             requested_ids=requested_ids,
             write=args.write,
             limit=args.limit,
