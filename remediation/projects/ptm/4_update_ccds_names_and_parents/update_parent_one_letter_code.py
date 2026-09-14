@@ -7,7 +7,7 @@ Processing steps:
 - For each CCD ID in this file:
     - Reads the CCD file
     - Check if old 1-letter parent in CSV matches the current value in cif file.
-    Process CCD if they are the same.
+    Skip (and log) if they differ.
     - Updates CCD parent with 1-letter code new parent
     - Convert updated 1-letter name to 3-letter name. Check if it matches the current
     3- letter name in cif file.
@@ -19,6 +19,7 @@ Processing steps:
 
 
 from datetime import datetime
+import os
 import pandas as pd
 import sys
 
@@ -27,6 +28,18 @@ sys.path.append("../../../../")
 from remediation.utils.ligand import std_amino_acids_one_to_three_letter_dict
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.ligand import add_audit_row
+
+MISMATCH_LOG = "data/output_summaries/parent_update_mismatches.csv"
+
+
+def _record_mismatch(row_dict):
+    os.makedirs(os.path.dirname(MISMATCH_LOG), exist_ok=True)
+    write_header = (
+        not os.path.isfile(MISMATCH_LOG) or os.path.getsize(MISMATCH_LOG) == 0
+    )
+    pd.DataFrame([row_dict]).to_csv(
+        MISMATCH_LOG, mode="a", index=False, header=write_header
+    )
 
 
 def check_old_parent_in_cif(ccd_obj, old_one_letter_parent):
@@ -40,37 +53,35 @@ def check_old_parent_in_cif(ccd_obj, old_one_letter_parent):
         old_one_letter_parent (str): Old parent One-letter code from CSV file.
 
     Returns:
-        Bool: Returns True if old parent is the same as in one_letter_code,
-              False otherwise.
+        tuple: (matches, cif_one_letter). matches is True if CSV current_parent
+              matches chem_comp.one_letter_code.
     """
 
     chem_comp = ccd_obj.get_category_list_of_dictionaries("chem_comp")[0]
     ccd_id = chem_comp["id"]
 
     # Parent in Cif file
-    ccd_one_letter_parent = chem_comp["one_letter_code"]
+    ccd_one_letter_parent = chem_comp.get("one_letter_code", "")
 
-    # Check if old parent matches the Cif file
+    # Check if old parent matches the Cif file (?, None, UNK, empty count as null)
     null_values = ("", "?", "None", "UNK")
-    if old_one_letter_parent in null_values and ccd_one_letter_parent != "":
+    csv_null = old_one_letter_parent in null_values
+    cif_null = ccd_one_letter_parent in null_values
+    if csv_null and not cif_null:
         mismatch = True
-    elif (
-            old_one_letter_parent not in null_values
-            and old_one_letter_parent != ccd_one_letter_parent
-    ):
+    elif not csv_null and old_one_letter_parent != ccd_one_letter_parent:
         mismatch = True
     else:
         mismatch = False
 
     if mismatch:
         print(
-            f"Mismatch - CCD {ccd_id}, old parent: {old_one_letter_parent}, "
-            f"in CIF file: {ccd_one_letter_parent}\n"
+            f"SKIP {ccd_id}: one-letter mismatch (CSV={old_one_letter_parent!r}, "
+            f"CIF={ccd_one_letter_parent!r})"
         )
-        return False
+        return False, ccd_one_letter_parent
 
-    else:
-        return True
+    return True, ccd_one_letter_parent
 
 
 def update_one_letter_parent(ccd_obj, new_parent):
@@ -176,7 +187,15 @@ def check_three_letter_parent(ccd_obj):
         )
 
 
-def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
+def run(
+    ccd_csv_path,
+    ccd_input_dir,
+    ccd_output_dir,
+    summary_output_path,
+    annotator="MGB",
+    processing_site="PDBE",
+    details="PTM remediation",
+):
     """Updates CCD parent.
 
     Updates CCD parent with new value provided in CSV file.
@@ -206,6 +225,9 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
     # Open output summary CSV file
     df_summary = pd.read_csv(summary_output_path, dtype=str, keep_default_na=False)
 
+    n_updated = 0
+    n_skipped = 0
+
     for _, row in df.iterrows():
         # Open CCD CIF file
         ccd_id = row["ccd_id"]
@@ -215,12 +237,25 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
         ccd_path = f"{ccd_input_dir}/{ccd_id}.cif"
         ccd_obj = mmcifHandling.read_cif(ccd_path)
 
-        # Check if old name matches the one in the cif file
-        if not check_old_parent_in_cif(ccd_obj, row["current_parent"]):
-            print(
-                "Warning there is a mismatch in the current parent 1 letter code "
-                "between input CSV and current CCD value"
+        matches, cif_one_letter = check_old_parent_in_cif(
+            ccd_obj, row["current_parent"]
+        )
+        if not matches:
+            n_skipped += 1
+            _record_mismatch(
+                {
+                    "ccd_id": ccd_id,
+                    "process": "parent_one_letter",
+                    "csv_old": row["current_parent"],
+                    "cif_value": cif_one_letter,
+                    "csv_new": row["new_parent"],
+                    "action": "skipped",
+                }
             )
+            df_summary.loc[
+                df_summary["ccd_id"] == ccd_id, "parent_one_letter_code_updated"
+            ] = "SKIPPED_MISMATCH"
+            continue
 
         # Add new parent
         new_parent = row["new_parent"]
@@ -233,9 +268,9 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
                 ccd_obj,
                 "Modify one letter code",
                 date,
-                "PDBE",
-                "MGB",
-                "PTM remediation",
+                processing_site,
+                annotator,
+                details,
             )
 
             # Update modification date
@@ -250,19 +285,33 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
             df_summary.loc[
                 df_summary["ccd_id"] == ccd_id, "parent_one_letter_code_updated"
             ] = "Y"
+            n_updated += 1
 
     # Write output summary
     df_summary.to_csv(summary_output_path, index=False)
+    print(
+        f"Parent 1-letter: updated {n_updated}, skipped {n_skipped} "
+        f"(mismatches in {MISMATCH_LOG})"
+    )
 
 
 if __name__ == "__main__":
+    import argparse
 
-    # Inputs path
-    ccd_input_path = "data/updated_ccd_files"
-    summary_csv_path = "data/input_datasets/ccds_with_one_letter_codes_to_update.csv"
+    from audit_cli import add_audit_arguments
 
-    # Output path
-    ccd_output_path = "data/updated_ccd_files"
-    output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
+    parser = argparse.ArgumentParser(
+        description="Update CCD parent 1-letter codes."
+    )
+    add_audit_arguments(parser)
+    args = parser.parse_args()
 
-    run(summary_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)
+    run(
+        "data/input_datasets/ccds_with_one_letter_codes_to_update.csv",
+        "data/updated_ccd_files",
+        "data/updated_ccd_files",
+        "data/output_summaries/update_ccd_summary.csv",
+        annotator=args.annotator,
+        processing_site=args.processing_site,
+        details=args.details,
+    )

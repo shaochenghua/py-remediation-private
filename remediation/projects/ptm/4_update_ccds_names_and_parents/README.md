@@ -17,12 +17,29 @@ before being committed to the remote CVS.
 
 ### OUTSTANDING ISSUES TO FIX
 
-- Does the update_parent_three_letter_code script need to check if it was updated in the 
-same way as it is done for the one letter code script?
+- Parent 3-letter and 1-letter updates now skip a CCD when CSV "old" does not
+  match the current CIF, and append `data/output_summaries/parent_update_mismatches.csv`.
 
 - Just before the remediation, copy over all the most recent input datasets from the 
 `ptm_analysis` repo to `data/input_datasets`
   - This will ensure that the data is correct and up-to-date
+
+### Audit fields
+
+The three CCD update scripts write `pdbx_chem_comp_audit` from CLI flags (defaults
+remain MGB / PDBE / PTM remediation):
+
+```
+python update_parent_one_letter_code.py --annotator DH --processing-site PDBE --details "PTM remediation: parent 1-letter codes"
+python update_parent_three_letter_code.py --annotator DH --processing-site PDBE --details "PTM remediation: parent 3-letter codes"
+python update_ccd_names_and_synonyms.py --annotator DH --processing-site PDBE --details "PTM remediation: names and synonyms"
+```
+
+Or pass the same values through `run_pt1.sh`:
+
+```
+ANNOTATOR=DH PROCESSING_SITE=PDBE AUDIT_DETAILS="PTM remediation: names, parents, 1-letter" bash run_pt1.sh
+```
 
 ### Testing
 

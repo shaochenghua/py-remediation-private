@@ -175,7 +175,15 @@ def check_old_name_in_cif(ccd_obj, old_name):
     return True
 
 
-def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
+def run(
+    ccd_csv_path,
+    ccd_input_dir,
+    ccd_output_dir,
+    summary_output_path,
+    annotator="MGB",
+    processing_site="PDBE",
+    details="PTM remediation",
+):
     """Updates CCD names and synonyms.
 
     Updates order number after modifications has been done to pdbx_chem_comp_synonyms.
@@ -231,7 +239,7 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
         ccd_obj.set_item("chem_comp", "name", new_name)
 
         # Update audit
-        add_audit_row(ccd_obj, "Modify name", date, "PDBE", "MGB", "PTM remediation")
+        add_audit_row(ccd_obj, "Modify name", date, processing_site, annotator, details)
 
         # Update modification date
         ccd_obj.set_item("chem_comp", "pdbx_modified_date", date)
@@ -258,7 +266,7 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
 
             # Update audit
             add_audit_row(
-                ccd_obj, "Modify synonyms", date, "PDBE", "MGB", "PTM remediation"
+                ccd_obj, "Modify synonyms", date, processing_site, annotator, details
             )
 
             # Update synonym number order
@@ -279,12 +287,22 @@ def run(ccd_csv_path, ccd_input_dir, ccd_output_dir, summary_output_path):
 
 
 if __name__ == "__main__":
-    # Inputs path
-    ccd_input_path = "data/updated_ccd_files"
-    summary_csv_path = "data/input_datasets/ccds_with_names_to_update.csv"
+    import argparse
 
-    # Outputs path
-    ccd_output_path = "data/updated_ccd_files"
-    output_summary_csv_path = "data/output_summaries/update_ccd_summary.csv"
+    from audit_cli import add_audit_arguments
 
-    run(summary_csv_path, ccd_input_path, ccd_output_path, output_summary_csv_path)
+    parser = argparse.ArgumentParser(
+        description="Update CCD chemical names and synonyms."
+    )
+    add_audit_arguments(parser)
+    args = parser.parse_args()
+
+    run(
+        "data/input_datasets/ccds_with_names_to_update.csv",
+        "data/updated_ccd_files",
+        "data/updated_ccd_files",
+        "data/output_summaries/update_ccd_summary.csv",
+        annotator=args.annotator,
+        processing_site=args.processing_site,
+        details=args.details,
+    )

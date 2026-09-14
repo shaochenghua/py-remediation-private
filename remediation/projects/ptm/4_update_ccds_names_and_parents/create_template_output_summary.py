@@ -1,6 +1,10 @@
 """Create template of output summary dataset"""
 
+import os
+
 import pandas as pd
+
+MISMATCH_LOG = "data/output_summaries/parent_update_mismatches.csv"
 
 
 def run():
@@ -22,7 +26,10 @@ def run():
             "parent_three_letter_code_updated",
         ],
     )
+    os.makedirs("data/output_summaries", exist_ok=True)
     df_summary.to_csv("data/output_summaries/update_ccd_summary.csv", index=False)
+    if os.path.isfile(MISMATCH_LOG):
+        os.remove(MISMATCH_LOG)
 
 
 if __name__ == "__main__":
