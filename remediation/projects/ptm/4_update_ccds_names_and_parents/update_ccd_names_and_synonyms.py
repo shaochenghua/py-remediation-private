@@ -24,6 +24,7 @@ import sys
 sys.path.append("../../../../")
 from remediation.utils.mmcif import mmcifHandling
 from remediation.utils.ligand import add_audit_row
+from audit_cli import filter_df_to_ccds
 
 
 def add_synonym(ccd_obj, synonym, comp_id):
@@ -183,6 +184,7 @@ def run(
     annotator="MGB",
     processing_site="PDBE",
     details="PTM remediation",
+    ccd_ids=None,
 ):
     """Updates CCD names and synonyms.
 
@@ -211,6 +213,7 @@ def run(
 
     # Open CSV file to Pandas data frame.
     df = pd.read_csv(ccd_csv_path, dtype=str, keep_default_na=False, na_values=["_"])
+    df = filter_df_to_ccds(df, ccd_ids)
 
     # Open output summary CSV file
     df_summary = pd.read_csv(summary_output_path, dtype=str, keep_default_na=False)
@@ -289,12 +292,13 @@ def run(
 if __name__ == "__main__":
     import argparse
 
-    from audit_cli import add_audit_arguments
+    from audit_cli import add_audit_arguments, add_ccd_argument, parse_ccd_ids
 
     parser = argparse.ArgumentParser(
         description="Update CCD chemical names and synonyms."
     )
     add_audit_arguments(parser)
+    add_ccd_argument(parser)
     args = parser.parse_args()
 
     run(
@@ -305,4 +309,5 @@ if __name__ == "__main__":
         annotator=args.annotator,
         processing_site=args.processing_site,
         details=args.details,
+        ccd_ids=parse_ccd_ids(args.ccd),
     )

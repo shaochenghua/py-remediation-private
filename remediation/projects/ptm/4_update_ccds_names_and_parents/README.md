@@ -41,6 +41,14 @@ Or pass the same values through `run_pt1.sh`:
 ANNOTATOR=DH PROCESSING_SITE=PDBE AUDIT_DETAILS="PTM remediation: names, parents, 1-letter" bash run_pt1.sh
 ```
 
+To test a subset, pass `--ccd` (comma-separated) on the copy/update scripts, or `CCD=` for `run_pt1.sh`. Scripts that do not have that ID in their CSV skip it.
+
+```
+CCD=EO2 ANNOTATOR=DH PROCESSING_SITE=PDBE AUDIT_DETAILS="PTM remediation test EO2" bash run_pt1.sh
+python update_parent_three_letter_code.py --ccd EO2 --annotator DH --processing-site PDBE --details "PTM remediation test EO2"
+python update_ccd_names_and_synonyms.py --ccd EO2,6CV --annotator DH
+```
+
 ### Testing
 
 Scripts where testing complete:
