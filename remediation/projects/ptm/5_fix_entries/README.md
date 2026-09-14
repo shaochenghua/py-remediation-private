@@ -362,19 +362,21 @@ Testing complete:
 
 6. `update_inventory.py`
    - Run only on the inventory copy (not at partner sites)
-   - Consumes partner step-5 logs and/or OneDep `release_details.txt` and updates
-     `re_release_status` in `data/input_datasets/ptm_remediation_list_of_affected_entries.csv`
-   - Status is never downgraded: `OK` > `ARCHIVED` > `WRITTEN` > `TODO`
-     - `summary_log.csv` / results CSV with a written mmCIF (`written=Y` / `mmcif_updated=Y`) → `WRITTEN`
-     - same logs with a successful no-op (`status=unchanged` / all update flags `N`) → `OK`
-       (nothing to copy or re-release; a no-op `OK` does not replace `WRITTEN`/`ARCHIVED`)
-     - `archive_copy_log.csv` with `status=ok` → `ARCHIVED`
-     - release log `Entry D_... pdb_...: OK` → `OK`
+   - Entries: partner step-5 logs and/or OneDep `release_details.txt` update
+     `re_release_status` in `ptm_remediation_list_of_affected_entries.csv`
+     (`OK` > `ARCHIVED` > `WRITTEN` > `TODO`)
+   - PRDs: `prd_summary_log.csv` / CVS commit log update `dict_status` only
+     (`COMMITTED` > `WRITTEN` > `TODO`; `N/A` if no Comp_ID remap).
+     Do not update `re_release_status` on the PRD list.
+   - CCDs: stage-4 `update_ccd_summary.csv` / CCD CVS commit log update `dict_status`
+     on `4_update_ccds_names_and_parents/data/input_datasets/ptm_remediation_list_of_affected_ccds.csv`
    - Default is dry-run. Pass `--write` to save.
    - Examples:
 
      ```bash
      python update_inventory.py --summary-log path/summary_log.csv
+     python update_inventory.py --prd-summary-log path/prd_summary_log.csv
+     python update_inventory.py --ccd-summary path/update_ccd_summary.csv
      python update_inventory.py --release-log path/release_details.txt
      python update_inventory.py --logs-dir path/to/partner_logs --write
      ```
@@ -387,7 +389,7 @@ All files required for the entry remediation are stored in:
 
 This includes the following files:
 - `ptm_remediation_list_of_affected_entries.csv` - Describes all REL entries that require remediation
-- `ptm_remediation_list_of_affected_prds.csv` - Unique PRDs from that inventory, with split/merge/replace remaps vs entry-only flags
+- `ptm_remediation_list_of_affected_prds.csv` - Unique PRDs from that inventory, with split/merge/replace remaps vs entry-only flags, plus `dict_status`
 - `complete_link_review_data.csv` - Contains data for identfying the struct_conns to remove
 - `ccds_with_parents_to_update.csv` - Describes CCDs to reparent
 - `ccds_with_one_letter_codes_to_update.csv` - Describes CCDs to update 1-letter code 

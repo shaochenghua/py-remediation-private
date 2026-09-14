@@ -21,8 +21,8 @@ These are ligand-dictionary CIFs (`prd-v3` / `prdcc-v3`), not PDB entry files. T
 
 The PRD list has 103 IDs because those dictionaries sit on entries in the PTM inventory. Only **split / merge / replace** change residue IDs inside the PRD/PRDCC CIF. The writer only runs those.
 
-- **82** (`prd_prdcc_id_remap=Y`) — Comp_IDs in the dictionary must change (e.g. DNP → DPP). Run `update_prds.py`.
-- **21** (`N`) — the linked entries still need PTM work (rename, reparent, 1-letter, add/remove polymer, drop struct_conn), but **no residue ID in the PRD file changes**. Do not rewrite those dictionaries. Stage 4 and/or stage 5 still handle the entries.
+- **82** (`prd_prdcc_id_remap=Y`) — Comp_IDs in the dictionary must change (e.g. DNP → DPP). Run `update_prds.py`. `dict_status` starts as `TODO`.
+- **21** (`N`) — the linked entries still need PTM work (rename, reparent, 1-letter, add/remove polymer, drop struct_conn), but **no residue ID in the PRD file changes**. Do not rewrite those dictionaries. `dict_status` is `N/A`. Stage 4 and/or stage 5 still handle the entries.
 
 List: `5_fix_entries/data/input_datasets/ptm_remediation_list_of_affected_prds.csv`
 
@@ -75,6 +75,8 @@ python add_updated_prds_to_cvs.py --copy_to_cvs
 
 Commit from that `prd-v3` / `prdcc-v3` tree (same idea as `peptide_backbone/commit_prds_to_cvs.py`; there is no PTM wrapper yet). Commit one PRD first, then the rest.
 
+Then run `update_inventory.py` for PRD dictionary status (see **When to run update_inventory.py**).
+
 
 2. Stage 4 — CCD names, parents, 1-letter
 -----------------------------------------
@@ -121,6 +123,12 @@ bash run_pt4.sh   # commit the full list
 ```
 
 After a successful commit, check out a couple of CCDs from remote CVS. Keep a copy of `data/` as a record.
+
+Tracking list (757 CCDs; do not add status columns to the three recipe CSVs):
+
+`data/input_datasets/ptm_remediation_list_of_affected_ccds.csv`
+
+Then run `update_inventory.py` for CCD dictionary status (see **When to run update_inventory.py**).
 
 
 3. Stage 5 — entries and NMR
@@ -191,7 +199,7 @@ Staging on OneDep:
 - `data/updated_mmcif_files/{dep_id}_MMCIF.cif.NEW`
 - `data/updated_nmr_files/{dep_id}_STR.cif.NEW` (or `_CS.cif.NEW` / `_MR.mr.NEW`)
 
-### Checks, copy to archive, inventory
+### Checks and copy to archive
 
 ```
 python run_checks.py
@@ -204,14 +212,71 @@ python add_updated_entry_files_to_OneDep.py
 python add_updated_entry_files_to_OneDep.py --copy_to_archive
 ```
 
-Update `re_release_status` on the **inventory copy** (not at partner sites). Status never goes backwards: OK > ARCHIVED > WRITTEN > TODO.
+Partner sites: copy off `data/output_summaries/` (and any leftover `updated_mmcif_files` / `updated_nmr_files`) before wiping a server checkout. Do not rsync-delete those directories.
+
+Then run `update_inventory.py` for entry status (see **When to run update_inventory.py**).
+
+
+When to run update_inventory.py
+-------------------------------
+
+Run this **only on the inventory copy** (this git checkout), not at partner sites. Dry-run first; add `--write` when the proposed updates look right. Status never goes backwards.
+
+From `remediation/projects/ptm/5_fix_entries`.
+
+**PRD dictionaries** — `dict_status` on `ptm_remediation_list_of_affected_prds.csv` (`TODO` → `WRITTEN` → `COMMITTED`). The 21 remap=`N` rows stay `N/A`. Do not use this script to change PRD `re_release_status`.
+
+- After `update_prds.py --write` on OneDep:
 
 ```
-python update_inventory.py --summary-log path/summary_log.csv
+python update_inventory.py --prd-summary-log data/output_summaries/prd_summary_log.csv --write
+```
+
+- After those PRDs are committed to ligand CVS:
+
+```
+python update_inventory.py --commit-log path/to/prd_cvs_commit_output.log --write
+```
+
+**CCD dictionaries** — `dict_status` on `4_update_ccds_names_and_parents/data/input_datasets/ptm_remediation_list_of_affected_ccds.csv`.
+
+- After `run_pt1.sh` (local CCD files written):
+
+```
+python update_inventory.py --ccd-summary ../4_update_ccds_names_and_parents/data/output_summaries/update_ccd_summary.csv --write
+```
+
+- After `run_pt3.sh` / `run_pt4.sh` (CVS commit):
+
+```
+python update_inventory.py --commit-log ../4_update_ccds_names_and_parents/data/cvs_commit_logs/ccd_cvs_commit_output.log --write
+```
+
+**Entries** — `re_release_status` on `ptm_remediation_list_of_affected_entries.csv` (`TODO` → `WRITTEN` → `ARCHIVED` → `OK`). Partners send logs; you apply them here.
+
+- After `run_remediation_2026.py --write` (local mmCIF/NMR written):
+
+```
+python update_inventory.py --summary-log path/summary_log.csv --write
+```
+
+- After `--copy_to_archive`:
+
+```
+python update_inventory.py --archive-copy-log path/archive_copy_log.csv --write
+```
+
+- After OneDep re-release:
+
+```
+python update_inventory.py --release-log path/release_details.txt --write
+```
+
+Several logs at once (auto-detects the files above):
+
+```
 python update_inventory.py --logs-dir path/to/partner_logs --write
 ```
-
-Partner sites: copy off `data/output_summaries/` (and any leftover `updated_mmcif_files` / `updated_nmr_files`) before wiping a server checkout. Do not rsync-delete those directories.
 
 
 Not in this file
