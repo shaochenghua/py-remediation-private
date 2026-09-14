@@ -13,8 +13,14 @@ Summary:
   Dry-run reads the input CSVs only and does not need OneDep. --write requires
   a OneDep production environment.
 
+  If no --split/--merge/--replace/... flag is given, every process is enabled
+  and each entry only runs the ones its inventory columns call for.
+
 Example usage:
-  # Dry-run one entry (no OneDep)
+  # Dry-run one entry (no OneDep); all applicable processes
+  python run_remediation_2026.py --entry-list 2YII
+
+  # Dry-run one entry, merge only
   python run_remediation_2026.py --merge --entry-list 139L
 
   # Dry-run against a list file
@@ -24,7 +30,7 @@ Example usage:
   python run_remediation_2026.py --merge --entry-list 139L --input-file 139l.cif
 
   # Apply locally (OneDep; does not copy back to archive)
-  python run_remediation_2026.py --merge --entry-list 139L --write
+  python run_remediation_2026.py --entry-list 2YII --write
 
   With --entry-list/--entry-file, mapping checks only require recipes for those
   entries. A full run (no ID list) still checks the whole catalog.
@@ -53,7 +59,6 @@ from remediation.utils.fixes.data_handling import check_all_atom_mappings_exist
 logger = logging.getLogger(__name__)
 
 PROCESS_FLAGS = [
-    "rm_struct_conns",
     "reparent",
     "update_one_letter_code",
     "add_to_polymer",
@@ -61,6 +66,7 @@ PROCESS_FLAGS = [
     "split",
     "merge",
     "replace",
+    "rm_struct_conns",
 ]
 
 MAP_ARG_KEYS_WITH_CSV_COLS = {
@@ -946,20 +952,6 @@ def _write_one_entry(
         }
     )
 
-    if ("rm_struct_conns" in processes_to_run) and (
-        row["has_struct_conns_likely_to_remove"] == "Y"
-    ):
-        link_removed = runtime["remove_struct_conns"].run(
-            handling_data_dict["links_to_remove_data"],
-            dep_id,
-            mmcif_file_name,
-            mmcif_file_name,
-            rm_struct_conns_log_path,
-        )
-        log_row.loc[log_row["dep_id"] == dep_id, "struct_conns_removed"] = (
-            "Y" if link_removed else "N"
-        )
-
     if ("reparent" in processes_to_run) and (row["has_ccds_to_reparent"] == "Y"):
         ccds_reparented = runtime["reparent_ccds_in_entry"].run(
             mmcif_file_name,
@@ -1048,6 +1040,22 @@ def _write_one_entry(
         )
         log_row.loc[log_row["dep_id"] == dep_id, "ccds_replaced"] = (
             "Y" if ccds_replaced else "N"
+        )
+
+    # After split/merge/replace (annot-pack rewrites the mmCIF). The skip loop
+    # must still be present when GetLinkAndSSBond runs, or removed covales return.
+    if ("rm_struct_conns" in processes_to_run) and (
+        row["has_struct_conns_likely_to_remove"] == "Y"
+    ):
+        link_removed = runtime["remove_struct_conns"].run(
+            handling_data_dict["links_to_remove_data"],
+            dep_id,
+            mmcif_file_name,
+            mmcif_file_name,
+            rm_struct_conns_log_path,
+        )
+        log_row.loc[log_row["dep_id"] == dep_id, "struct_conns_removed"] = (
+            "Y" if link_removed else "N"
         )
 
     if (log_row.iloc[:, 1:9] == "Y").values.any():
@@ -1212,7 +1220,10 @@ def main() -> int:
         parser.add_argument(
             f"--{arg_name}",
             default=False,
-            help=f"Include '{arg_name}' processes",
+            help=(
+                f"Include '{arg_name}' processes. "
+                "If no process flags are given, all are enabled."
+            ),
             action="store_true",
         )
     parser.add_argument(
@@ -1277,9 +1288,10 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    user_specified_processes = any(getattr(args, name) for name in PROCESS_FLAGS)
     processes_dict = {name: getattr(args, name) for name in PROCESS_FLAGS}
-    if not any(processes_dict.values()):
-        parser.error("At least one process must be specified, e.g. --merge")
+    if not user_specified_processes:
+        processes_dict = {name: True for name in PROCESS_FLAGS}
     if args.write and args.input_file:
         parser.error("--input-file is for dry-run inspection; --write reads the OneDep archive")
     if args.limit < 0:
@@ -1308,6 +1320,11 @@ def main() -> int:
         "write" if args.write else "dry-run",
         ",".join(requested_ids) if requested_ids else "all matching",
     )
+    if not user_specified_processes:
+        logger.info(
+            "No process flags given; enabling all processes. "
+            "Each entry still only runs tasks flagged Y in the inventory."
+        )
 
     try:
         rows = run(

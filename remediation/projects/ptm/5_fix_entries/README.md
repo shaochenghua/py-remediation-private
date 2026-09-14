@@ -259,6 +259,10 @@ Testing complete:
    - Default is dry-run (no files written). Pass `--write` to apply local mmCIF updates
    - With `--entry-list` / `--entry-file`, atom-mapping checks only require recipes
      used by those entries. A full run (no ID list) still checks the whole catalog.
+   - If no `--split` / `--merge` / … flag is given, every process is enabled.
+     Each entry still only runs the tasks its inventory columns call for
+     (so `--entry-list 2YII --write` does merge and struct-conn removal).
+     NMR/PRD entries stay skipped unless `--fix_nmr_and_prd_entries`.
    - Extra flags:
      - `--entry-file` / `--csv` — IDs in a text/CSV file
      - `--entry-list` — comma-separated PDB IDs or deposition IDs
@@ -266,9 +270,15 @@ Testing complete:
      - `--input-file` — local mmCIF to inspect during dry-run
      - `--limit` — process at most N entries
      - Progress bar if `tqdm` is installed (`pip install tqdm`)
+   - `--rm_struct_conns` runs after split/merge/replace so the `link / skip`
+     loop is still in the mmCIF when PCM/`GetLinkAndSSBond` runs. Combining
+     `--merge --rm_struct_conns` is the intended way to drop leftover covales
+     (e.g. BME–MDO) after a merge.
    - Examples:
 
      ```bash
+     python run_remediation_2026.py --entry-list 2YII
+     python run_remediation_2026.py --entry-list 2YII --write
      python run_remediation_2026.py --merge --entry-list 139L
      python run_remediation_2026.py --merge --split --entry-file subset.txt
      python run_remediation_2026.py --merge --entry-list 139L --write
