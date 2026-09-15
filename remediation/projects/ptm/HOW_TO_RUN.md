@@ -48,7 +48,7 @@ python update_prds.py --prd-id PRD_002234 \
   --write
 ```
 
-Check `out/PRD_002234.cif` and `out/PRDCC_002234.cif`. Residue IDs should change (example: DNP → DPP). Unique PRDCC atom IDs such as `N2` should not.
+Check `out/PRD_002234.cif` and `out/PRDCC_002234.cif`. Residue IDs should change (example: DNP → DPP). Unique PRDCC atom IDs such as `N2` should not. Add a `pdbx_prd_audit` row on the PRD file only; do not add audit to PRDCC.
 
 ### On OneDep server
 

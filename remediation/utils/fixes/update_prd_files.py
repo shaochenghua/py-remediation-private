@@ -2,6 +2,7 @@
 
 Nothing in the entry mmCIF is a PRD file. PRDCC remaps
 pdbx_component_comp_id / pdbx_component_atom_id (not the unique PRDCC atom_id).
+Audit rows go on PRD files only (`pdbx_prd_audit`), not PRDCC.
 """
 
 from __future__ import annotations
@@ -345,12 +346,8 @@ def run_on_local_file(
         prd_obj.set_output_mmcif(output_path)
         changed = remap_prd_object(prd_obj, atom_map, seq_map, file_type=file_type)
         if changed:
-            date = datetime.today().strftime("%Y-%m-%d")
-            if file_type == "PRDCC":
-                add_prdcc_audit_row(
-                    prd_obj, date, processing_site, annotator, details
-                )
-            else:
+            if file_type != "PRDCC":
+                date = datetime.today().strftime("%Y-%m-%d")
                 add_prd_audit_row(
                     prd_obj, date, processing_site, annotator, details
                 )
@@ -361,21 +358,13 @@ def run_on_local_file(
         from remediation.utils.fixes.update_nmr_files import remap_nmr_star_file
 
         changed = remap_nmr_star_file(input_path, output_path, atom_map, seq_map)
-        if changed:
-            if file_type == "PRDCC":
-                add_prdcc_audit_gemmi(
-                    output_path,
-                    annotator=annotator,
-                    processing_site=processing_site,
-                    details=details,
-                )
-            else:
-                add_prd_audit_gemmi(
-                    output_path,
-                    annotator=annotator,
-                    processing_site=processing_site,
-                    details=details,
-                )
+        if changed and file_type != "PRDCC":
+            add_prd_audit_gemmi(
+                output_path,
+                annotator=annotator,
+                processing_site=processing_site,
+                details=details,
+            )
         return changed
 
 
