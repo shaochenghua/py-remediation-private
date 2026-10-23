@@ -1,0 +1,109 @@
+# DAOTHER-11145 — recover rolled-back based-on-previous coordinates
+
+On coordinate re-upload, based-on-previous merged metadata into tempdep
+`model_P1.cif.V1` (the previous model) and deposited those old coordinates.
+The new upload was converted, then discarded (DAOTHER-11144).
+
+This script rebuilds the file that should have been deposited and writes it as
+the **next archive model version**. Annotators then reprocess from the start of
+the annotation pipeline.
+
+## What is written
+
+For each deposition ID:
+
+1. Fingerprint `_atom_site` on:
+   - latest archive `model`
+   - latest deposit-ui `model-upload-convert` (fallback: `model-upload`)
+   - original `model-upload` V1 (fallback: `model` V1)
+2. Skip unless archive still matches the original/V1 coordinates and **not**
+   the latest convert
+3. Build recovered mmCIF:
+   - **coordinates / polymers** from convert
+   - **imported metadata** from the rolled-back archive model (authors,
+     citation, funding, EM, keywords, `_pdbx_database_status`, `_database_2`,
+     `_entry`, `_exptl`, …)
+4. With `--write`, copy that file to archive `Vnext`
+
+Polymer / `atom_site` tables from the rolled-back model are **not** copied.
+
+Default is dry-run. `--force` writes even when the fingerprint is inconclusive.
+
+## Requirements
+
+- `gemmi`
+- OneDep environment (`wwpdb.scripts.mmCIF_handling`, PathInfo, archive access)
+  for batch archive runs
+- `wwpdb.apps.workmanager.db_access.StatusDbApi` only if `--start-valmod`
+- `tqdm` optional
+
+Local `--convert-file` / `--archive-file` needs only Python 3 and `gemmi`.
+
+## Usage
+
+Activate the OneDep site environment, then run on a host that can see
+deposit-ui and archive.
+
+### Dry-run (default)
+
+```bash
+python recover_based_on_previous_coords.py --entry_file affected_entries.txt
+```
+
+### Write next archive model versions
+
+```bash
+python recover_based_on_previous_coords.py --entry_file affected_entries.txt --write
+```
+
+Then start annotation from the beginning in WFM. To queue ValMod the same way
+as the per-entry Run button:
+
+```bash
+python recover_based_on_previous_coords.py --entry_file affected_entries.txt \
+  --write --start-valmod
+```
+
+### One deposition
+
+```bash
+python recover_based_on_previous_coords.py --entry_list D_1292161768 --write
+```
+
+### Local files (no archive)
+
+```bash
+python recover_based_on_previous_coords.py \
+  --convert-file D_1292161768_model-upload-convert_P1.cif.V3 \
+  --archive-file D_1292161768_model-deposit_P1.cif.V1 \
+  --output-file /tmp/D_1292161768_recovered.cif \
+  --write
+```
+
+## Input list
+
+`affected_entries.txt` is one `D_` ID per line (`#` comments allowed). A scan
+CSV with a `dep_set_id` column also works.
+
+## Output
+
+Each run writes timestamped files in the current directory:
+
+- `recover_based_on_previous_coords_YYYYMMDD_HHMMSS.log`
+- `recover_based_on_previous_coords_results_YYYYMMDD_HHMMSS.csv`
+
+| Column | Meaning |
+|--------|---------|
+| `status` | `updated`, `skipped`, `failed`, or `updated_valmod_failed` |
+| `n_atoms_*` / `coord_sig_*` | fingerprints for old / convert / archive |
+| `categories_copied` | metadata categories taken from the rolled-back archive |
+| `written` | `Y` only when `--write` created archive `Vnext` |
+| `valmod` | `Y` / `failed` / `N` |
+
+## Tests
+
+From this directory:
+
+```bash
+python -m unittest tests.test_recover_based_on_previous_coords -v
+```
