@@ -18,14 +18,20 @@ For each deposition ID:
    - original `model-upload` V1 (fallback: `model` V1)
 2. Skip unless archive still matches the original/V1 coordinates and **not**
    the latest convert
-3. Build recovered mmCIF:
-   - **coordinates / polymers** from convert
-   - **imported metadata** from the rolled-back archive model (authors,
-     citation, funding, EM, keywords, `_pdbx_database_status`, `_database_2`,
-     `_entry`, `_exptl`, …)
+3. Build recovered mmCIF from the rolled-back **archive V1**:
+   - always replace `_atom_site` from convert
+   - never replace `_entity` (keep V1 names / src-linked ids)
+   - replace `_struct_asym`, `_entity_poly`, `_entity_poly_seq`, and
+     `_pdbx_poly_seq_scheme` from convert **only when they differ** and the
+     chain→entity mapping still matches V1
+   - if that mapping was remapped (convert entity ids are a different
+     assignment), keep V1 entity tables and rewrite
+     `atom_site.label_entity_id` onto the V1 `_struct_asym` map
+   - copy convert secondary-structure and `_pdbx_unobs_or_zero_occ_atoms`
+     when present (`_struct_conn` is left on V1; annotation rebuilds it)
+   - all other categories stay from V1 (EM assembly, `_entity_src_gen`,
+     depUI flags, depositor seq info, authors, …)
 4. With `--write`, copy that file to archive `Vnext`
-
-Polymer / `atom_site` tables from the rolled-back model are **not** copied.
 
 Default is dry-run. `--force` writes even when the fingerprint is inconclusive.
 
@@ -89,7 +95,7 @@ Each run writes timestamped files in the current directory:
 |--------|---------|
 | `status` | `updated`, `skipped`, or `failed` |
 | `n_atoms_*` / `coord_sig_*` | fingerprints for old / convert / archive |
-| `categories_copied` | metadata categories taken from the rolled-back archive |
+| `categories_copied` | convert categories actually copied (varies per entry) |
 | `written` | `Y` only when `--write` created archive `Vnext` |
 
 ## Tests

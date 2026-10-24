@@ -10,9 +10,12 @@ Summary:
   For each deposition:
     1. Confirm the latest archive model still matches the original/V1
        coordinates, not the latest model-upload-convert (or model-upload).
-    2. Build a recovered mmCIF: new coordinates from convert, plus imported
-       metadata (authors, citation, funding, EM, keywords, database status)
-       from the rolled-back archive model.
+    2. Build a recovered mmCIF from the rolled-back archive model:
+       always take _atom_site from convert; keep _entity from V1; take
+       _struct_asym / _entity_poly / _entity_poly_seq / _pdbx_poly_seq_scheme
+       from convert only when they differ and entity numbering still matches.
+       If chain→entity numbering was remapped, rewrite atom_site.label_entity_id
+       onto the archive mapping instead of swapping entity tables.
     3. With --write, copy that file to the next archive model version.
 
   Annotators then reprocess from the start of the annotation pipeline.
@@ -37,7 +40,7 @@ import os
 import re
 import sys
 from datetime import datetime
-from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
+from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
 logger = logging.getLogger(__name__)
 
@@ -56,47 +59,37 @@ MODEL_FILE_RX = re.compile(
     re.IGNORECASE,
 )
 
-# Categories based-on-previous imports onto the receiving model, plus
-# processing/status items annotators need on archive Vnext. Polymer /
-# coordinate tables stay on the convert file.
-METADATA_PREFIXES = (
-    "_audit",
-    "_citation",
-    "_database_2",
-    "_diffrn",
-    "_em_",
-    "_entry",
-    "_exptl",
-    "_pdbx_audit",
-    "_pdbx_contact",
-    "_pdbx_database",
-    "_pdbx_deposit",
-    "_pdbx_entry_details",
-    "_pdbx_related",
-    "_struct_keywords",
+# Always taken from convert. _entity stays on archive V1 (names, formula_weight).
+ALWAYS_FROM_CONVERT = ("_atom_site",)
+
+# Taken from convert only when entity numbering still matches archive V1 and
+# the convert table actually differs (or archive is missing it).
+POLYMER_FROM_CONVERT_IF_CHANGED = (
+    "_struct_asym",
+    "_entity_poly",
+    "_entity_poly_seq",
+)
+SCHEME_FROM_CONVERT = ("_pdbx_poly_seq_scheme",)
+
+# Secondary structure / unobs atoms follow the new coordinates. Annotation
+# rebuilds them; copying convert avoids leaving V1 ranges on new numbering.
+COORD_DERIVED_FROM_CONVERT = (
+    "_struct_conf",
+    "_struct_sheet",
+    "_struct_sheet_range",
+    "_struct_sheet_order",
+    "_pdbx_struct_sheet_hbond",
+    "_pdbx_unobs_or_zero_occ_atoms",
 )
 
-# Parent macromolecule tables describe the old polymer; keep convert's.
-MACROMOLECULE_SKIP = frozenset(
-    {
-        "_entity",
-        "_entity_name_com",
-        "_entity_poly",
-        "_entity_poly_seq",
-        "_entity_src_nat",
-        "_entity_src_gen",
-        "_pdbx_entity_src_syn",
-        "_struct_ref",
-        "_struct_ref_seq",
-        "_struct_ref_seq_dif",
-        "_em_entity_assembly",
-        "_em_entity_assembly_naturalsource",
-        "_em_entity_assembly_molwt",
-        "_em_entity_assembly_recombinant",
-        "_em_virus_entity",
-        "_em_virus_natural_host",
-        "_em_virus_shell",
-    }
+NA_TOKEN_RX = re.compile(r"\((D?[ACGTU])\)", re.IGNORECASE)
+
+# Categories that may be copied from convert. _entity and _struct_conn are never copied.
+STRUCTURE_FROM_CONVERT = (
+    ALWAYS_FROM_CONVERT
+    + POLYMER_FROM_CONVERT_IF_CHANGED
+    + SCHEME_FROM_CONVERT
+    + COORD_DERIVED_FROM_CONVERT
 )
 
 CSV_COLUMNS = [
@@ -150,35 +143,8 @@ def _require_gemmi():
     return gemmi
 
 
-def _item_category(item: Any) -> Optional[str]:
-    if item.pair is not None:
-        return item.pair[0].split(".", 1)[0]
-    if item.loop is not None and item.loop.tags:
-        return item.loop.tags[0].split(".", 1)[0]
-    return None
-
-
-def categories_in_block(block: Any) -> List[str]:
-    seen: Set[str] = set()
-    names: List[str] = []
-    for item in block:
-        cat = _item_category(item)
-        if cat and cat not in seen:
-            seen.add(cat)
-            names.append(cat)
-    return names
-
-
-def should_copy_category(category: str) -> bool:
-    if category in MACROMOLECULE_SKIP:
-        return False
-    return any(
-        category == prefix or category.startswith(prefix) for prefix in METADATA_PREFIXES
-    )
-
-
-def metadata_categories_to_copy(archive_block: Any) -> List[str]:
-    return [cat for cat in categories_in_block(archive_block) if should_copy_category(cat)]
+def should_replace_from_convert(category: str) -> bool:
+    return category in STRUCTURE_FROM_CONVERT
 
 
 def _mmcif_cat_name(category: str) -> str:
@@ -186,22 +152,184 @@ def _mmcif_cat_name(category: str) -> str:
     return name if name.endswith(".") else f"{name}."
 
 
-def copy_metadata_categories(convert_block: Any, archive_block: Any) -> List[str]:
-    """Replace metadata categories on convert_block with archive_block values."""
-    copied: List[str] = []
-    if archive_block.name:
-        convert_block.name = archive_block.name
-    for category in metadata_categories_to_copy(archive_block):
-        mmcif_name = _mmcif_cat_name(category)
-        try:
-            data = archive_block.get_mmcif_category(mmcif_name)
-        except (KeyError, RuntimeError, ValueError, AttributeError):
-            data = {}
-        if not data:
+def _get_category(block: Any, category: str) -> Dict[str, List[Any]]:
+    try:
+        data = block.get_mmcif_category(_mmcif_cat_name(category))
+    except (KeyError, RuntimeError, ValueError, AttributeError, TypeError):
+        data = None
+    if not data:
+        return {}
+    return {key: list(values) for key, values in data.items()}
+
+
+def _n_rows(data: Dict[str, List[Any]]) -> int:
+    if not data:
+        return 0
+    first = next(iter(data.values()))
+    return len(first) if first is not None else 0
+
+
+def _set_category(block: Any, category: str, data: Dict[str, List[Any]]) -> None:
+    block.set_mmcif_category(_mmcif_cat_name(category), data)
+
+
+def _copy_category(archive_block: Any, convert_block: Any, category: str) -> bool:
+    data = _get_category(convert_block, category)
+    if _n_rows(data) == 0:
+        return False
+    _set_category(archive_block, category, data)
+    return True
+
+
+def _cell(value: Any) -> str:
+    if value is None:
+        return ""
+    text = str(value).strip()
+    if text in {".", "?"}:
+        return ""
+    return "".join(text.split())
+
+
+def _one_letter(seq: Any) -> str:
+    text = _cell(seq)
+    if "(" in text:
+        tokens = NA_TOKEN_RX.findall(text)
+        if tokens:
+            return "".join(token.upper().lstrip("D") for token in tokens)
+    return text
+
+
+def chain_entity_map(block: Any) -> Dict[str, str]:
+    data = _get_category(block, "_struct_asym")
+    mapping: Dict[str, str] = {}
+    for asym_id, entity_id in zip(data.get("id") or [], data.get("entity_id") or []):
+        if asym_id is None or entity_id is None:
             continue
-        convert_block.set_mmcif_category(mmcif_name, data)
-        copied.append(category)
-    return copied
+        mapping[str(asym_id)] = str(entity_id)
+    return mapping
+
+
+def entity_numbering_incompatible(archive_block: Any, convert_block: Any) -> bool:
+    """True when convert chain→entity numbering does not match archive V1."""
+    archive_map = chain_entity_map(archive_block)
+    convert_map = chain_entity_map(convert_block)
+    return bool(archive_map and convert_map and archive_map != convert_map)
+
+
+def _entity_poly_signature(block: Any) -> Tuple[Tuple[str, str, str], ...]:
+    data = _get_category(block, "_entity_poly")
+    entity_ids = data.get("entity_id") or []
+    types = data.get("type") or []
+    can = data.get("pdbx_seq_one_letter_code_can") or []
+    code = data.get("pdbx_seq_one_letter_code") or []
+    rows = []
+    for index, entity_id in enumerate(entity_ids):
+        seq_can = can[index] if index < len(can) else ""
+        seq_code = code[index] if index < len(code) else ""
+        seq = _one_letter(seq_can) or _one_letter(seq_code)
+        poly_type = _cell(types[index] if index < len(types) else "")
+        rows.append((_cell(entity_id), poly_type, seq))
+    return tuple(rows)
+
+
+def _entity_poly_seq_signature(block: Any) -> Tuple[Tuple[str, str, str], ...]:
+    data = _get_category(block, "_entity_poly_seq")
+    if _n_rows(data) == 0:
+        return tuple()
+    rows = zip(
+        data.get("entity_id") or [],
+        data.get("num") or [],
+        data.get("mon_id") or [],
+    )
+    return tuple((_cell(entity_id), _cell(num), _cell(mon_id)) for entity_id, num, mon_id in rows)
+
+
+def _remap_atom_site_entity_ids(
+    atom_site: Dict[str, List[Any]], archive_map: Dict[str, str]
+) -> Tuple[Dict[str, List[Any]], int]:
+    if not archive_map or "label_entity_id" not in atom_site:
+        return atom_site, 0
+    chains = atom_site.get("label_asym_id") or atom_site.get("auth_asym_id")
+    if not chains:
+        return atom_site, 0
+    updated = 0
+    unknown = set()
+    entity_ids = atom_site["label_entity_id"]
+    for index, chain in enumerate(chains):
+        key = "" if chain is None else str(chain)
+        mapped = archive_map.get(key)
+        if mapped is None:
+            unknown.add(key)
+            continue
+        if index >= len(entity_ids):
+            continue
+        if str(entity_ids[index] or "") != mapped:
+            entity_ids[index] = mapped
+            updated += 1
+    if unknown:
+        logger.warning(
+            "atom_site chains not present in archive _struct_asym: %s",
+            ", ".join(sorted(unknown)),
+        )
+    return atom_site, updated
+
+
+def apply_convert_structure(archive_block: Any, convert_block: Any) -> List[str]:
+    """Overlay convert coordinates onto archive V1 metadata.
+
+    _entity is never taken from convert. Polymer/asym tables are copied only
+    when chain→entity numbering still matches. If numbering was remapped,
+    atom_site.label_entity_id is rewritten to the archive mapping.
+    """
+    replaced: List[str] = []
+    incompatible = entity_numbering_incompatible(archive_block, convert_block)
+    if incompatible:
+        logger.info(
+            "convert chain→entity mapping differs from archive; keeping archive "
+            "_entity / _struct_asym / _entity_poly* and remapping atom_site entity ids"
+        )
+
+    atom_site = _get_category(convert_block, "_atom_site")
+    if _n_rows(atom_site) == 0:
+        raise ValueError("convert file has no _atom_site")
+    remapped = 0
+    if incompatible:
+        atom_site, remapped = _remap_atom_site_entity_ids(
+            atom_site, chain_entity_map(archive_block)
+        )
+        if remapped:
+            logger.info("rewrote %s atom_site.label_entity_id value(s) to archive struct_asym", remapped)
+    _set_category(archive_block, "_atom_site", atom_site)
+    replaced.append("_atom_site")
+
+    if not incompatible:
+        archive_asym = chain_entity_map(archive_block)
+        convert_asym = chain_entity_map(convert_block)
+        if convert_asym and convert_asym != archive_asym:
+            if _copy_category(archive_block, convert_block, "_struct_asym"):
+                replaced.append("_struct_asym")
+
+        copied_polymer = False
+        if _entity_poly_signature(convert_block) != _entity_poly_signature(archive_block):
+            if _copy_category(archive_block, convert_block, "_entity_poly"):
+                replaced.append("_entity_poly")
+                copied_polymer = True
+        if _entity_poly_seq_signature(convert_block) != _entity_poly_seq_signature(archive_block):
+            if _copy_category(archive_block, convert_block, "_entity_poly_seq"):
+                replaced.append("_entity_poly_seq")
+                copied_polymer = True
+        if copied_polymer:
+            if _copy_category(archive_block, convert_block, "_pdbx_poly_seq_scheme"):
+                replaced.append("_pdbx_poly_seq_scheme")
+
+    for category in COORD_DERIVED_FROM_CONVERT:
+        if _copy_category(archive_block, convert_block, category):
+            replaced.append(category)
+    return replaced
+
+
+def replace_structure_categories(archive_block: Any, convert_block: Any) -> List[str]:
+    return apply_convert_structure(archive_block, convert_block)
 
 
 def fingerprint_block(block: Any) -> Optional[Dict[str, Any]]:
@@ -275,8 +403,8 @@ def build_recovered_document(convert_path: str, archive_path: str):
         raise ValueError(f"no data block in convert file: {convert_path}")
     if len(archive_doc) == 0:
         raise ValueError(f"no data block in archive file: {archive_path}")
-    copied = copy_metadata_categories(convert_doc[0], archive_doc[0])
-    return convert_doc, copied
+    replaced = replace_structure_categories(archive_doc[0], convert_doc[0])
+    return archive_doc, replaced
 
 
 def write_cif(doc: Any, path: str, require_onedep_format: bool = True) -> None:
@@ -680,7 +808,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(
         description=(
             "DAOTHER-11145: recover rolled-back coordinates after based-on-previous "
-            "on a coordinate re-upload. Writes archive Vnext from convert + imported metadata."
+            "on a coordinate re-upload. Writes archive Vnext from archive V1 with "
+            "convert _atom_site (and polymer tables only when they differ and "
+            "entity numbering still matches)."
         )
     )
     parser.add_argument("--entry_file", help="deposition IDs, one D_xxx per line (or scan CSV)")
