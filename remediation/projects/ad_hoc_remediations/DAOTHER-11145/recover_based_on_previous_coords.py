@@ -16,7 +16,6 @@ Summary:
     3. With --write, copy that file to the next archive model version.
 
   Annotators then reprocess from the start of the annotation pipeline.
-  --start-valmod queues ValMod the same way as the WFM Run button.
 
 Requires gemmi. Archive I/O requires the OneDep environment.
 
@@ -37,7 +36,6 @@ import logging
 import os
 import re
 import sys
-import time
 from datetime import datetime
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
 
@@ -117,7 +115,6 @@ CSV_COLUMNS = [
     "categories_copied",
     "written",
     "output_path",
-    "valmod",
     "reason",
 ]
 
@@ -137,7 +134,6 @@ def _empty_result(depid: str = "", **overrides: Any) -> Dict[str, str]:
     row["depid"] = depid
     row["status"] = "failed"
     row["written"] = "N"
-    row["valmod"] = "N"
     row.update({k: str(v) if v is not None else "" for k, v in overrides.items()})
     return row
 
@@ -507,34 +503,6 @@ def _import_onedep():
     return mmCIF_handling, PathInfo, ConfigInfo, getSiteId
 
 
-def start_valmod(depid: str) -> Tuple[bool, str]:
-    try:
-        from wwpdb.apps.workmanager.db_access.StatusDbApi import StatusDbApi
-        from wwpdb.utils.config.ConfigInfo import getSiteId
-    except ImportError as exc:
-        return False, f"WFM StatusDbApi not available: {exc}"
-
-    try:
-        sdb = StatusDbApi(siteId=getSiteId(), verbose=False, log=sys.stderr)
-        class_info = sdb.getWfClassByID(classID="ValMod")
-        if not class_info or not class_info.get("class_file"):
-            return False, "Start 'ValMod' workflow failed (class not found)."
-        msg = sdb.insertCommunicationCommand(
-            depositionid=depid,
-            instid="None",
-            classid="ValMod",
-            command="restartGoWF",
-            classname=class_info["class_file"],
-            dataversion="latest",
-        )
-        if msg == "OK":
-            return True, "ValMod Run requested via WFM (restartGoWF)"
-        return False, msg
-    except Exception as exc:
-        logger.exception("%s: failed to start ValMod", depid)
-        return False, str(exc)
-
-
 def process_archive_entry(
     depid: str,
     write: bool = False,
@@ -637,25 +605,6 @@ def process_archive_entries(
     return rows
 
 
-def start_valmod_for_written(rows: Sequence[Dict[str, str]], delay: float = 0.0) -> None:
-    targets = [row for row in rows if row.get("written") == "Y"]
-    if not targets:
-        logger.info("No written models; skipping ValMod")
-        return
-    logger.info("Starting ValMod for %s written deposition(s)", len(targets))
-    for index, row in enumerate(targets, start=1):
-        depid = row["depid"]
-        ok, message = start_valmod(depid)
-        row["valmod"] = "Y" if ok else "failed"
-        row["reason"] = f"{row.get('reason', '')}; {message}".lstrip("; ").strip()
-        if not ok:
-            row["status"] = "updated_valmod_failed"
-        _stamp(row)
-        logger.info("[%s/%s] %s ValMod: %s", index, len(targets), depid, message)
-        if delay > 0 and index < len(targets):
-            time.sleep(delay)
-
-
 def read_entry_ids(entry_file: Optional[str], entry_list: Optional[str]) -> List[str]:
     entries: List[str] = []
     if entry_list:
@@ -749,12 +698,6 @@ def main() -> int:
         action="store_true",
         help="write even if the fingerprint does not confirm a V1 rollback",
     )
-    parser.add_argument(
-        "--start-valmod",
-        action="store_true",
-        help="after a successful archive write, queue ValMod (WFM Run)",
-    )
-    parser.add_argument("--valmod-delay", type=float, default=0.0, help="seconds between ValMod requests")
     parser.add_argument("--limit", type=int, default=0, help="process at most N IDs (0 = all)")
     parser.add_argument("--results-csv", help="results CSV path")
     parser.add_argument("--log-file", help="log file path")
@@ -772,10 +715,6 @@ def main() -> int:
     local_mode = bool(args.convert_file or args.archive_file)
     if local_mode and not (args.convert_file and args.archive_file):
         parser.error("local mode requires both --convert-file and --archive-file")
-    if args.start_valmod and not args.write:
-        parser.error("--start-valmod requires --write")
-    if args.start_valmod and local_mode:
-        parser.error("--start-valmod cannot be used with local files")
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     log_path = args.log_file or f"recover_based_on_previous_coords_{stamp}.log"
@@ -821,14 +760,12 @@ def main() -> int:
             path_info=path_info,
             c_info=c_info,
         )
-        if args.start_valmod:
-            start_valmod_for_written(rows, delay=args.valmod_delay)
 
     write_results_csv(results_path, rows)
     logger.info("Wrote results CSV: %s", os.path.abspath(results_path))
     logger.info("Log file: %s", os.path.abspath(log_path))
     _summarize(rows, write=args.write)
-    failed = [row for row in rows if row["status"] in ("failed", "updated_valmod_failed")]
+    failed = [row for row in rows if row["status"] == "failed"]
     return 1 if failed else 0
 
 

@@ -34,7 +34,6 @@ Default is dry-run. `--force` writes even when the fingerprint is inconclusive.
 - `gemmi`
 - OneDep environment (`wwpdb.scripts.mmCIF_handling`, PathInfo, archive access)
   for batch archive runs
-- `wwpdb.apps.workmanager.db_access.StatusDbApi` only if `--start-valmod`
 - `tqdm` optional
 
 Local `--convert-file` / `--archive-file` needs only Python 3 and `gemmi`.
@@ -56,13 +55,7 @@ python recover_based_on_previous_coords.py --entry_file affected_entries.txt
 python recover_based_on_previous_coords.py --entry_file affected_entries.txt --write
 ```
 
-Then start annotation from the beginning in WFM. To queue ValMod the same way
-as the per-entry Run button:
-
-```bash
-python recover_based_on_previous_coords.py --entry_file affected_entries.txt \
-  --write --start-valmod
-```
+Then restart annotation from the beginning in WFM.
 
 ### One deposition
 
@@ -94,11 +87,10 @@ Each run writes timestamped files in the current directory:
 
 | Column | Meaning |
 |--------|---------|
-| `status` | `updated`, `skipped`, `failed`, or `updated_valmod_failed` |
+| `status` | `updated`, `skipped`, or `failed` |
 | `n_atoms_*` / `coord_sig_*` | fingerprints for old / convert / archive |
 | `categories_copied` | metadata categories taken from the rolled-back archive |
 | `written` | `Y` only when `--write` created archive `Vnext` |
-| `valmod` | `Y` / `failed` / `N` |
 
 ## Tests
 
