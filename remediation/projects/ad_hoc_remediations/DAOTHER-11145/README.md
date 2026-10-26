@@ -79,6 +79,36 @@ python recover_based_on_previous_coords.py \
   --write
 ```
 
+## Inspect candidates (read-only)
+
+Fingerprint hashes fail after annotation. Use this before `--write` on
+scan `CANDIDATE` / recovery `skipped` rows.
+
+It compares `_atom_site` on three files:
+
+| Role | File |
+|------|------|
+| current | latest archive `model` (else latest tempdep `model`) |
+| convert | latest `model-upload-convert` (else latest `model-upload`) |
+| old | `model-upload` V1 |
+
+It checks (1) whether convert-only / V1-only atom identities are in the
+current file, (2) which file the current xyz are closer to, (3) whether
+the convert xyz themselves are still present. Hydrogens are skipped.
+
+```bash
+python inspect_based_on_previous_coords.py --entry_list D_1292147278,D_1292149752,D_1292149833,D_1292158406
+```
+
+| `verdict` | `action` |
+|-----------|----------|
+| `NOT_AFFECTED` | `skip` |
+| `AFFECTED` and current is archive | `recover` — then recovery `--write` for that ID, if locked PROC/AUTH/HPUB/REL |
+| `AFFECTED` and current is tempdep / no archive | `depositor_reupload` |
+| `INCONCLUSIVE` | `inspect` |
+
+Do not pass `action=recover` IDs to recovery `--write` if they are unlocked or WDRN.
+
 ## Input list
 
 `affected_entries.txt` is one `D_` ID per line (`#` comments allowed). A scan
@@ -103,5 +133,5 @@ Each run writes timestamped files in the current directory:
 From this directory:
 
 ```bash
-python -m unittest tests.test_recover_based_on_previous_coords -v
+python -m unittest tests.test_recover_based_on_previous_coords tests.test_inspect_based_on_previous_coords -v
 ```
