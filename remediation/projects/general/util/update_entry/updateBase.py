@@ -60,7 +60,7 @@ class UpdateOne(Entry):
             logger.warning("failed to kill WF for %s with status %s", self.dep_id, status)
             return False
 
-    def write(self, filepath_out, b_first=True):
+    def write(self, filepath_out, b_first=False):
         try:
             if self.writeEntry(filepath_out, b_first=b_first):
                 logger.info("wrote file to %s" % filepath_out)

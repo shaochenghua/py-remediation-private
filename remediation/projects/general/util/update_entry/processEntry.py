@@ -344,7 +344,7 @@ class Entry(object):
             logger.error(e)
             return False
     
-    def writeEntry(self, filepath_out, b_first=True):
+    def writeEntry(self, filepath_out, b_first=False):
         try:
             if b_first:
                 logger.info("to write the 1st data block only to %s", filepath_out)

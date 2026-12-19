@@ -1,0 +1,29 @@
+_software
+_em_software category name version, details
+refinement "MODEL REFINEMENT"/RECONSTRUCTION
+"data scaling" "CRYSTALLOGRAPHY MERGING"
+"data reduction" "DIFFRACTION INDEXING"
+"data processing" "SYMMETRY DETERMINATION"
+phasing "MOLECULAR REPLACEMENT"
+"model building" "MODEL FITTING"
+"data collection" "IMAGE ACQUISITION"
+
+to classfication, name, version, description
+
+
+_pdbx_initial_refinement_model
+_em_3d_fitting_list.pdb_entry_id                  5kxv 
+_em_3d_fitting_list.details                       "Molecular replacement" 
+_em_3d_fitting_list.source_name                   PDB 
+_em_3d_fitting_list.type                          "experimental model" 
+_em_3d_fitting_list.accession_code                5kxv 
+
+
+detector that should not be added:
+GENERIC CCD
+GENERIC FILM
+GENERIC GATAN
+OTHER
+
+detector not in dictionary:
+GATAN K3 BIOQUANTUM

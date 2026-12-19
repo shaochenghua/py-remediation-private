@@ -1,0 +1,1921 @@
+data_D_1000254793
+# 
+loop_
+_pdbx_contact_author.id 
+_pdbx_contact_author.address_1 
+_pdbx_contact_author.address_2 
+_pdbx_contact_author.address_3 
+_pdbx_contact_author.legacy_address 
+_pdbx_contact_author.city 
+_pdbx_contact_author.state_province 
+_pdbx_contact_author.postal_code 
+_pdbx_contact_author.email 
+_pdbx_contact_author.fax 
+_pdbx_contact_author.name_first 
+_pdbx_contact_author.name_last 
+_pdbx_contact_author.name_mi 
+_pdbx_contact_author.name_salutation 
+_pdbx_contact_author.country 
+_pdbx_contact_author.continent 
+_pdbx_contact_author.phone 
+_pdbx_contact_author.role 
+_pdbx_contact_author.organization_type 
+_pdbx_contact_author.identifier_ORCID 
+1 ? ? ? ? ? ? ? loganrichards@g.ucla.edu ? Logan Richards  S. . 'United States' ? 8059082346 'responsible scientist'               academic 0000-0002-1694-1652 
+2 ? ? ? ? ? ? ? flmaria@ucla.edu         ? Maria Flores    D. . 'United States' ? 8123691269 'responsible scientist'               academic 0000-0002-4483-087X 
+3 ? ? ? ? ? ? ? jrodriguez@mbi.ucla.edu  ? Jose  Rodriguez A. . 'United States' ? 3107298416 'principal investigator/group leader' academic 0000-0001-8471-2504 
+# 
+loop_
+_audit_author.address 
+_audit_author.name 
+_audit_author.pdbx_ordinal 
+_audit_author.identifier_ORCID 
+? 'Flores, M.D.'        1 0000-0002-4483-087X 
+? 'Richards, L.S.'      2 0000-0002-1694-1652 
+? 'Zee, C.T.'           3 0000-0002-6630-706X 
+? 'Glynn, C.'           4 0000-0002-2197-2357 
+? 'Gallagher-Jones, M.' 5 0000-0003-4227-917X 
+? 'Sawaya, M.R.'        6 0000-0003-0874-9043 
+# 
+_struct.entry_id                     D_1000254793 
+_struct.title                        'MicroED structure of human CPEB3 segment (154-161) straight polymorph phased by ARCIMBOLDO-BORGES' 
+_struct.pdbx_descriptor              GLN-ILE-GLY-LEU-ALA-GLN-THR-GLN 
+_struct.pdbx_model_details           ? 
+_struct.pdbx_formula_weight          ? 
+_struct.pdbx_formula_weight_method   ? 
+_struct.pdbx_model_type_details      ? 
+_struct.pdbx_CASP_flag               N 
+_struct.pdbx_details                 ? 
+_struct.pdbx_title_text              ? 
+_struct.pdbx_center_of_mass_x        1.363269775899176 
+_struct.pdbx_center_of_mass_y        2.4962969383016187 
+_struct.pdbx_center_of_mass_z        2.6421055028994784 
+# 
+loop_
+_database_2.database_id 
+_database_2.database_code 
+_database_2.pdbx_database_accession 
+_database_2.pdbx_DOI 
+PDB   7N2F         pdb_00007n2f 10.2210/pdb7n2f/pdb 
+WWPDB D_1000254793 ?            ?                   
+# 
+_struct_keywords.entry_id        D_1000254793 
+_struct_keywords.text            'functional amyloid, MicroED, amyloid, PROTEIN FIBRIL' 
+_struct_keywords.pdbx_keywords   'PROTEIN FIBRIL' 
+_struct_keywords.pdbx_details    ? 
+# 
+_exptl.absorpt_coefficient_mu     ? 
+_exptl.absorpt_correction_T_max   ? 
+_exptl.absorpt_correction_T_min   ? 
+_exptl.absorpt_correction_type    ? 
+_exptl.absorpt_process_details    ? 
+_exptl.entry_id                   D_1000254793 
+_exptl.crystals_number            ? 
+_exptl.details                    ? 
+_exptl.method                     'ELECTRON CRYSTALLOGRAPHY' 
+_exptl.method_details             ? 
+# 
+_pdbx_database_status.status_code                          REL 
+_pdbx_database_status.author_release_status_code           HPUB 
+_pdbx_database_status.status_code_sf                       REL 
+_pdbx_database_status.status_code_mr                       ? 
+_pdbx_database_status.dep_release_code_coordinates         'HOLD FOR PUBLICATION' 
+_pdbx_database_status.dep_release_code_sequence            'HOLD FOR RELEASE' 
+_pdbx_database_status.dep_release_code_struct_fact         ? 
+_pdbx_database_status.dep_release_code_nmr_constraints     ? 
+_pdbx_database_status.entry_id                             D_1000254793 
+_pdbx_database_status.recvd_deposit_form                   ? 
+_pdbx_database_status.date_deposition_form                 ? 
+_pdbx_database_status.date_begin_deposition                ? 
+_pdbx_database_status.date_begin_processing                2021-06-01 
+_pdbx_database_status.date_end_processing                  ? 
+_pdbx_database_status.date_begin_release_preparation       . 
+_pdbx_database_status.date_author_release_request          ? 
+_pdbx_database_status.recvd_coordinates                    Y 
+_pdbx_database_status.date_coordinates                     2021-05-29 
+_pdbx_database_status.recvd_struct_fact                    Y 
+_pdbx_database_status.date_struct_fact                     2021-05-29 
+_pdbx_database_status.recvd_nmr_constraints                ? 
+_pdbx_database_status.date_nmr_constraints                 ? 
+_pdbx_database_status.recvd_internal_approval              ? 
+_pdbx_database_status.recvd_manuscript                     ? 
+_pdbx_database_status.date_manuscript                      ? 
+_pdbx_database_status.name_depositor                       ? 
+_pdbx_database_status.recvd_author_approval                N 
+_pdbx_database_status.author_approval_type                 implicit 
+_pdbx_database_status.date_author_approval                 2021-06-28 
+_pdbx_database_status.recvd_initial_deposition_date        2021-05-29 
+_pdbx_database_status.date_submitted                       ? 
+_pdbx_database_status.date_of_sf_release                   2022-06-01 
+_pdbx_database_status.date_of_mr_release                   ? 
+_pdbx_database_status.date_of_PDB_release                  ? 
+_pdbx_database_status.date_hold_coordinates                . 
+_pdbx_database_status.date_hold_struct_fact                . 
+_pdbx_database_status.date_hold_nmr_constraints            ? 
+_pdbx_database_status.hold_for_publication                 Y 
+_pdbx_database_status.SG_entry                             N 
+_pdbx_database_status.pdb_date_of_author_approval          ? 
+_pdbx_database_status.deposit_site                         RCSB 
+_pdbx_database_status.process_site                         RCSB 
+_pdbx_database_status.dep_release_code_chemical_shifts     ? 
+_pdbx_database_status.recvd_chemical_shifts                ? 
+_pdbx_database_status.date_chemical_shifts                 ? 
+_pdbx_database_status.date_hold_chemical_shifts            ? 
+_pdbx_database_status.status_code_cs                       ? 
+_pdbx_database_status.date_of_cs_release                   ? 
+_pdbx_database_status.date_nmr_data                        ? 
+_pdbx_database_status.date_hold_nmr_data                   ? 
+_pdbx_database_status.date_of_nmr_data_release             ? 
+_pdbx_database_status.dep_release_code_nmr_data            ? 
+_pdbx_database_status.recvd_nmr_data                       ? 
+_pdbx_database_status.status_code_nmr_data                 ? 
+_pdbx_database_status.methods_development_category         ? 
+_pdbx_database_status.pdb_format_compatible                Y 
+_pdbx_database_status.post_rel_status                      ? 
+_pdbx_database_status.post_rel_recvd_coord                 ? 
+_pdbx_database_status.post_rel_recvd_coord_date            ? 
+_pdbx_database_status.auth_req_rel_date                    ? 
+_pdbx_database_status.ndb_tid                              ? 
+_pdbx_database_status.status_coordinates_in_NDB            ? 
+_pdbx_database_status.date_revised                         ? 
+_pdbx_database_status.replaced_entry_id                    ? 
+_pdbx_database_status.revision_id                          ? 
+_pdbx_database_status.revision_description                 ? 
+_pdbx_database_status.pdbx_annotator                       BH 
+_pdbx_database_status.date_of_NDB_release                  2022-06-01 
+_pdbx_database_status.date_released_to_PDB                 ? 
+_pdbx_database_status.skip_PDB_REMARK_500                  ? 
+_pdbx_database_status.skip_PDB_REMARK                      ? 
+_pdbx_database_status.title_suppression                    N 
+_pdbx_database_status.date_accepted_terms_and_conditions   ? 
+# 
+loop_
+_pdbx_database_proc.entry_id 
+_pdbx_database_proc.cycle_id 
+_pdbx_database_proc.date_begin_cycle 
+_pdbx_database_proc.date_end_cycle 
+_pdbx_database_proc.details 
+D_1000254793 1 2022-05-23 2022-05-23 'Change status to REL. BH'        
+D_1000254793 2 2023-05-02 2023-05-02 'Citation updated. Updated by BH' 
+# 
+_citation.abstract                  ? 
+_citation.abstract_id_CAS           ? 
+_citation.book_id_ISBN              ? 
+_citation.book_publisher            ? 
+_citation.book_publisher_city       ? 
+_citation.book_title                ? 
+_citation.coordinate_linkage        ? 
+_citation.country                   US 
+_citation.database_id_Medline       ? 
+_citation.details                   ? 
+_citation.id                        primary 
+_citation.journal_abbrev            'Acs Bio Med Chem Au' 
+_citation.journal_id_ASTM           ? 
+_citation.journal_id_CSD            ? 
+_citation.journal_id_ISSN           2694-2437 
+_citation.journal_full              ? 
+_citation.journal_issue             ? 
+_citation.journal_volume            3 
+_citation.language                  ? 
+_citation.page_first                201 
+_citation.page_last                 210 
+_citation.title                     'Fragment-Based Ab Initio Phasing of Peptidic Nanocrystals by MicroED.' 
+_citation.year                      2023 
+_citation.database_id_CSD           ? 
+_citation.pdbx_database_id_DOI      10.1021/acsbiomedchemau.2c00082 
+_citation.pdbx_database_id_PubMed   37096030 
+_citation.pdbx_database_id_patent   ? 
+_citation.unpublished_flag          ? 
+# 
+loop_
+_citation_author.citation_id 
+_citation_author.name 
+_citation_author.ordinal 
+_citation_author.identifier_ORCID 
+primary 'Richards, L.S.'      1  ?                   
+primary 'Flores, M.D.'        2  ?                   
+primary 'Millan, C.'          3  ?                   
+primary 'Glynn, C.'           4  ?                   
+primary 'Zee, C.T.'           5  ?                   
+primary 'Sawaya, M.R.'        6  0000-0003-0874-9043 
+primary 'Gallagher-Jones, M.' 7  ?                   
+primary 'Borges, R.J.'        8  ?                   
+primary 'Uson, I.'            9  ?                   
+primary 'Rodriguez, J.A.'     10 0000-0002-0248-4964 
+# 
+_entity_poly.entity_id                      1 
+_entity_poly.type                           'polypeptide(L)' 
+_entity_poly.nstd_linkage                   no 
+_entity_poly.nstd_monomer                   no 
+_entity_poly.pdbx_seq_one_letter_code       QIGLAQTQ 
+_entity_poly.pdbx_seq_one_letter_code_can   QIGLAQTQ 
+_entity_poly.pdbx_sequence_evidence_code    'depositor provided' 
+_entity_poly.pdbx_strand_id                 A 
+_entity_poly.pdbx_target_identifier         ? 
+# 
+loop_
+_entity_poly_seq.entity_id 
+_entity_poly_seq.num 
+_entity_poly_seq.mon_id 
+_entity_poly_seq.hetero 
+1 1 GLN n 
+1 2 ILE n 
+1 3 GLY n 
+1 4 LEU n 
+1 5 ALA n 
+1 6 GLN n 
+1 7 THR n 
+1 8 GLN n 
+# 
+_entity.id                         1 
+_entity.type                       polymer 
+_entity.src_method                 syn 
+_entity.pdbx_description           CPEB3 
+_entity.formula_weight             857.951 
+_entity.pdbx_number_of_molecules   1 
+_entity.pdbx_ec                    ? 
+_entity.pdbx_mutation              ? 
+_entity.pdbx_fragment              'residues 154-161' 
+_entity.details                    ? 
+# 
+_pdbx_entity_src_syn.entity_id              1 
+_pdbx_entity_src_syn.pdbx_src_id            1 
+_pdbx_entity_src_syn.pdbx_alt_source_flag   sample 
+_pdbx_entity_src_syn.pdbx_beg_seq_num       1 
+_pdbx_entity_src_syn.pdbx_end_seq_num       8 
+_pdbx_entity_src_syn.organism_scientific    'Homo sapiens' 
+_pdbx_entity_src_syn.organism_common_name   ? 
+_pdbx_entity_src_syn.ncbi_taxonomy_id       9606 
+_pdbx_entity_src_syn.details                ? 
+# 
+_struct_ref.id                         1 
+_struct_ref.db_name                    PDB 
+_struct_ref.db_code                    7N2F 
+_struct_ref.pdbx_db_accession          7N2F 
+_struct_ref.pdbx_db_isoform            ? 
+_struct_ref.entity_id                  1 
+_struct_ref.pdbx_seq_one_letter_code   ? 
+_struct_ref.pdbx_align_begin           1 
+# 
+_struct_ref_seq.align_id                      1 
+_struct_ref_seq.ref_id                        1 
+_struct_ref_seq.pdbx_PDB_id_code              7N2F 
+_struct_ref_seq.pdbx_strand_id                A 
+_struct_ref_seq.seq_align_beg                 1 
+_struct_ref_seq.pdbx_seq_align_beg_ins_code   ? 
+_struct_ref_seq.seq_align_end                 8 
+_struct_ref_seq.pdbx_seq_align_end_ins_code   ? 
+_struct_ref_seq.pdbx_db_accession             7N2F 
+_struct_ref_seq.db_align_beg                  1 
+_struct_ref_seq.pdbx_db_align_beg_ins_code    ? 
+_struct_ref_seq.db_align_end                  8 
+_struct_ref_seq.pdbx_db_align_end_ins_code    ? 
+_struct_ref_seq.pdbx_auth_seq_align_beg       1 
+_struct_ref_seq.pdbx_auth_seq_align_end       8 
+# 
+loop_
+_chem_comp.id 
+_chem_comp.type 
+_chem_comp.mon_nstd_flag 
+_chem_comp.name 
+_chem_comp.pdbx_synonyms 
+_chem_comp.formula 
+_chem_comp.formula_weight 
+ALA 'L-peptide linking' y ALANINE    ? 'C3 H7 N O2'   89.093  
+GLN 'L-peptide linking' y GLUTAMINE  ? 'C5 H10 N2 O3' 146.144 
+GLY 'peptide linking'   y GLYCINE    ? 'C2 H5 N O2'   75.067  
+ILE 'L-peptide linking' y ISOLEUCINE ? 'C6 H13 N O2'  131.173 
+LEU 'L-peptide linking' y LEUCINE    ? 'C6 H13 N O2'  131.173 
+THR 'L-peptide linking' y THREONINE  ? 'C4 H9 N O3'   119.119 
+# 
+_struct_asym.id                            A 
+_struct_asym.pdbx_PDB_id                   A 
+_struct_asym.pdbx_alt_id                   A 
+_struct_asym.pdbx_blank_PDB_chainid_flag   N 
+_struct_asym.pdbx_type                     ATOMP 
+_struct_asym.pdbx_order                    1 
+_struct_asym.pdbx_modified                 N 
+_struct_asym.entity_id                     1 
+_struct_asym.details                       ? 
+# 
+_pdbx_struct_assembly.id                   1 
+_pdbx_struct_assembly.details              author_and_software_defined_assembly 
+_pdbx_struct_assembly.method_details       PISA 
+_pdbx_struct_assembly.oligomeric_details   monomeric 
+_pdbx_struct_assembly.oligomeric_count     1 
+# 
+_pdbx_struct_assembly_gen.assembly_id       1 
+_pdbx_struct_assembly_gen.oper_expression   1 
+_pdbx_struct_assembly_gen.asym_id_list      A 
+# 
+loop_
+_pdbx_struct_assembly_prop.biol_id 
+_pdbx_struct_assembly_prop.type 
+_pdbx_struct_assembly_prop.value 
+_pdbx_struct_assembly_prop.details 
+1 'ABSA (A^2)' 0    ? 
+1 MORE         0    ? 
+1 'SSA (A^2)'  1260 ? 
+# 
+_pdbx_struct_oper_list.id                   1 
+_pdbx_struct_oper_list.type                 'identity operation' 
+_pdbx_struct_oper_list.name                 1_555 
+_pdbx_struct_oper_list.symmetry_operation   x,y,z 
+_pdbx_struct_oper_list.matrix[1][1]         1.0000000000 
+_pdbx_struct_oper_list.matrix[1][2]         0.0000000000 
+_pdbx_struct_oper_list.matrix[1][3]         0.0000000000 
+_pdbx_struct_oper_list.vector[1]            0.0000000000 
+_pdbx_struct_oper_list.matrix[2][1]         0.0000000000 
+_pdbx_struct_oper_list.matrix[2][2]         1.0000000000 
+_pdbx_struct_oper_list.matrix[2][3]         0.0000000000 
+_pdbx_struct_oper_list.vector[2]            0.0000000000 
+_pdbx_struct_oper_list.matrix[3][1]         0.0000000000 
+_pdbx_struct_oper_list.matrix[3][2]         0.0000000000 
+_pdbx_struct_oper_list.matrix[3][3]         1.0000000000 
+_pdbx_struct_oper_list.vector[3]            0.0000000000 
+# 
+loop_
+_database_PDB_rev.num 
+_database_PDB_rev.date 
+_database_PDB_rev.date_original 
+_database_PDB_rev.status 
+_database_PDB_rev.replaces 
+_database_PDB_rev.mod_type 
+1 2022-06-01 2021-05-29 ? 7N2F 0 
+2 2023-05-10 ?          ? 7N2F 1 
+3 2024-05-22 ?          ? 7N2F 1 
+# 
+loop_
+_database_PDB_rev_record.rev_num 
+_database_PDB_rev_record.type 
+_database_PDB_rev_record.details 
+2 JRNL   ? 
+3 REMARK ? 
+# 
+loop_
+_pdbx_audit_revision_history.ordinal 
+_pdbx_audit_revision_history.data_content_type 
+_pdbx_audit_revision_history.major_revision 
+_pdbx_audit_revision_history.minor_revision 
+_pdbx_audit_revision_history.revision_date 
+_pdbx_audit_revision_history.internal_deposition_id 
+_pdbx_audit_revision_history.internal_version 
+1 'Structure model' 1 0 2022-06-01 D_1000254793 6 
+2 'Structure model' 1 1 2023-05-10 D_1000254793 7 
+3 'Structure model' 1 2 2024-05-22 D_1000254793 8 
+# 
+_pdbx_audit_revision_details.ordinal             1 
+_pdbx_audit_revision_details.revision_ordinal    1 
+_pdbx_audit_revision_details.data_content_type   'Structure model' 
+_pdbx_audit_revision_details.provider            repository 
+_pdbx_audit_revision_details.type                'Initial release' 
+_pdbx_audit_revision_details.description         ? 
+_pdbx_audit_revision_details.details             ? 
+# 
+loop_
+_pdbx_audit_revision_group.ordinal 
+_pdbx_audit_revision_group.revision_ordinal 
+_pdbx_audit_revision_group.data_content_type 
+_pdbx_audit_revision_group.group 
+1 2 'Structure model' 'Database references' 
+2 3 'Structure model' 'Data collection'     
+# 
+loop_
+_pdbx_audit_revision_category.ordinal 
+_pdbx_audit_revision_category.revision_ordinal 
+_pdbx_audit_revision_category.data_content_type 
+_pdbx_audit_revision_category.category 
+1 2 'Structure model' citation        
+2 2 'Structure model' citation_author 
+3 3 'Structure model' chem_comp_atom  
+4 3 'Structure model' chem_comp_bond  
+# 
+loop_
+_pdbx_audit_revision_item.ordinal 
+_pdbx_audit_revision_item.revision_ordinal 
+_pdbx_audit_revision_item.data_content_type 
+_pdbx_audit_revision_item.item 
+1  2 'Structure model' '_citation.country'                 
+2  2 'Structure model' '_citation.journal_abbrev'          
+3  2 'Structure model' '_citation.journal_id_CSD'          
+4  2 'Structure model' '_citation.journal_id_ISSN'         
+5  2 'Structure model' '_citation.journal_volume'          
+6  2 'Structure model' '_citation.page_first'              
+7  2 'Structure model' '_citation.page_last'               
+8  2 'Structure model' '_citation.pdbx_database_id_DOI'    
+9  2 'Structure model' '_citation.pdbx_database_id_PubMed' 
+10 2 'Structure model' '_citation.title'                   
+11 2 'Structure model' '_citation.year'                    
+12 2 'Structure model' '_citation_author.identifier_ORCID' 
+13 2 'Structure model' '_citation_author.name'             
+# 
+_exptl_crystal.colour                         ? 
+_exptl_crystal.density_diffrn                 ? 
+_exptl_crystal.density_Matthews               ? 
+_exptl_crystal.density_method                 ? 
+_exptl_crystal.density_percent_sol            ? 
+_exptl_crystal.description                    ? 
+_exptl_crystal.F_000                          ? 
+_exptl_crystal.id                             1 
+_exptl_crystal.preparation                    ? 
+_exptl_crystal.size_max                       ? 
+_exptl_crystal.size_mid                       ? 
+_exptl_crystal.size_min                       ? 
+_exptl_crystal.size_rad                       ? 
+_exptl_crystal.colour_lustre                  ? 
+_exptl_crystal.colour_modifier                ? 
+_exptl_crystal.colour_primary                 ? 
+_exptl_crystal.density_meas                   ? 
+_exptl_crystal.density_meas_esd               ? 
+_exptl_crystal.density_meas_gt                ? 
+_exptl_crystal.density_meas_lt                ? 
+_exptl_crystal.density_meas_temp              ? 
+_exptl_crystal.density_meas_temp_esd          ? 
+_exptl_crystal.density_meas_temp_gt           ? 
+_exptl_crystal.density_meas_temp_lt           ? 
+_exptl_crystal.pdbx_crystal_image_url         ? 
+_exptl_crystal.pdbx_crystal_image_format      ? 
+_exptl_crystal.pdbx_mosaicity                 ? 
+_exptl_crystal.pdbx_mosaicity_esd             ? 
+_exptl_crystal.pdbx_crystal_image             ? 
+_exptl_crystal.pdbx_x-ray_image               ? 
+_exptl_crystal.pdbx_x-ray_image_type          ? 
+_exptl_crystal.pdbx_crystal_diffrn_limit      ? 
+_exptl_crystal.pdbx_crystal_diffrn_lifetime   ? 
+_exptl_crystal.pdbx_crystal_direction_1       ? 
+_exptl_crystal.pdbx_crystal_direction_2       ? 
+_exptl_crystal.pdbx_crystal_direction_3       ? 
+# 
+_cell.angle_alpha                  90.000 
+_cell.angle_alpha_esd              ? 
+_cell.angle_beta                   94.610 
+_cell.angle_beta_esd               ? 
+_cell.angle_gamma                  90.000 
+_cell.angle_gamma_esd              ? 
+_cell.entry_id                     D_1000254793 
+_cell.details                      ? 
+_cell.formula_units_Z              ? 
+_cell.length_a                     4.830 
+_cell.length_a_esd                 ? 
+_cell.length_b                     16.290 
+_cell.length_b_esd                 ? 
+_cell.length_c                     29.020 
+_cell.length_c_esd                 ? 
+_cell.volume                       ? 
+_cell.volume_esd                   ? 
+_cell.Z_PDB                        2 
+_cell.reciprocal_angle_alpha       ? 
+_cell.reciprocal_angle_beta        ? 
+_cell.reciprocal_angle_gamma       ? 
+_cell.reciprocal_angle_alpha_esd   ? 
+_cell.reciprocal_angle_beta_esd    ? 
+_cell.reciprocal_angle_gamma_esd   ? 
+_cell.reciprocal_length_a          ? 
+_cell.reciprocal_length_b          ? 
+_cell.reciprocal_length_c          ? 
+_cell.reciprocal_length_a_esd      ? 
+_cell.reciprocal_length_b_esd      ? 
+_cell.reciprocal_length_c_esd      ? 
+_cell.pdbx_unique_axis             ? 
+# 
+_symmetry.entry_id                         D_1000254793 
+_symmetry.cell_setting                     ? 
+_symmetry.Int_Tables_number                4 
+_symmetry.space_group_name_Hall            ? 
+_symmetry.space_group_name_H-M             'P 1 21 1' 
+_symmetry.pdbx_full_space_group_name_H-M   ? 
+# 
+_atom_sites.entry_id                    D_1000254793 
+_atom_sites.Cartn_transf_matrix[1][1]   ? 
+_atom_sites.Cartn_transf_matrix[1][2]   ? 
+_atom_sites.Cartn_transf_matrix[1][3]   ? 
+_atom_sites.Cartn_transf_matrix[2][1]   ? 
+_atom_sites.Cartn_transf_matrix[2][2]   ? 
+_atom_sites.Cartn_transf_matrix[2][3]   ? 
+_atom_sites.Cartn_transf_matrix[3][1]   ? 
+_atom_sites.Cartn_transf_matrix[3][2]   ? 
+_atom_sites.Cartn_transf_matrix[3][3]   ? 
+_atom_sites.Cartn_transf_vector[1]      ? 
+_atom_sites.Cartn_transf_vector[2]      ? 
+_atom_sites.Cartn_transf_vector[3]      ? 
+_atom_sites.fract_transf_matrix[1][1]   0.207039 
+_atom_sites.fract_transf_matrix[1][2]   0.000000 
+_atom_sites.fract_transf_matrix[1][3]   0.016676 
+_atom_sites.fract_transf_matrix[2][1]   0.000000 
+_atom_sites.fract_transf_matrix[2][2]   0.061387 
+_atom_sites.fract_transf_matrix[2][3]   0.000000 
+_atom_sites.fract_transf_matrix[3][1]   0.000000 
+_atom_sites.fract_transf_matrix[3][2]   0.000000 
+_atom_sites.fract_transf_matrix[3][3]   0.034571 
+_atom_sites.fract_transf_vector[1]      0.000000 
+_atom_sites.fract_transf_vector[2]      0.000000 
+_atom_sites.fract_transf_vector[3]      0.000000 
+_atom_sites.solution_primary            ? 
+_atom_sites.solution_secondary          ? 
+_atom_sites.solution_hydrogens          ? 
+_atom_sites.special_details             ? 
+# 
+_diffrn.ambient_environment              ? 
+_diffrn.ambient_temp                     ? 
+_diffrn.ambient_temp_details             ? 
+_diffrn.ambient_temp_esd                 ? 
+_diffrn.crystal_id                       1 
+_diffrn.crystal_support                  ? 
+_diffrn.crystal_treatment                ? 
+_diffrn.details                          ? 
+_diffrn.id                               1 
+_diffrn.ambient_pressure                 ? 
+_diffrn.ambient_pressure_esd             ? 
+_diffrn.ambient_pressure_gt              ? 
+_diffrn.ambient_pressure_lt              ? 
+_diffrn.ambient_temp_gt                  ? 
+_diffrn.ambient_temp_lt                  ? 
+_diffrn.pdbx_serial_crystal_experiment   N 
+# 
+_diffrn_radiation.collimation                      ? 
+_diffrn_radiation.diffrn_id                        1 
+_diffrn_radiation.filter_edge                      ? 
+_diffrn_radiation.inhomogeneity                    ? 
+_diffrn_radiation.monochromator                    ? 
+_diffrn_radiation.polarisn_norm                    ? 
+_diffrn_radiation.polarisn_ratio                   ? 
+_diffrn_radiation.probe                            ? 
+_diffrn_radiation.type                             ? 
+_diffrn_radiation.xray_symbol                      ? 
+_diffrn_radiation.wavelength_id                    1 
+_diffrn_radiation.pdbx_monochromatic_or_laue_m_l   ? 
+_diffrn_radiation.pdbx_wavelength_list             ? 
+_diffrn_radiation.pdbx_wavelength                  ? 
+_diffrn_radiation.pdbx_diffrn_protocol             ? 
+_diffrn_radiation.pdbx_analyzer                    ? 
+_diffrn_radiation.pdbx_scattering_type             electron 
+# 
+_diffrn_radiation_wavelength.id           1 
+_diffrn_radiation_wavelength.wavelength   0.0251 
+_diffrn_radiation_wavelength.wt           1.0 
+# 
+_reflns.B_iso_Wilson_estimate                          8.277 
+_reflns.entry_id                                       D_1000254793 
+_reflns.data_reduction_details                         ? 
+_reflns.data_reduction_method                          ? 
+_reflns.d_resolution_high                              1.200 
+_reflns.d_resolution_low                               7.097 
+_reflns.details                                        ? 
+_reflns.limit_h_max                                    ? 
+_reflns.limit_h_min                                    ? 
+_reflns.limit_k_max                                    ? 
+_reflns.limit_k_min                                    ? 
+_reflns.limit_l_max                                    ? 
+_reflns.limit_l_min                                    ? 
+_reflns.number_all                                     ? 
+_reflns.number_obs                                     1130 
+_reflns.observed_criterion                             ? 
+_reflns.observed_criterion_F_max                       ? 
+_reflns.observed_criterion_F_min                       ? 
+_reflns.observed_criterion_I_max                       ? 
+_reflns.observed_criterion_I_min                       ? 
+_reflns.observed_criterion_sigma_F                     ? 
+_reflns.observed_criterion_sigma_I                     ? 
+_reflns.percent_possible_obs                           78.700 
+_reflns.R_free_details                                 ? 
+_reflns.Rmerge_F_all                                   ? 
+_reflns.Rmerge_F_obs                                   ? 
+_reflns.Friedel_coverage                               ? 
+_reflns.number_gt                                      ? 
+_reflns.threshold_expression                           ? 
+_reflns.pdbx_redundancy                                5.690 
+_reflns.pdbx_Rmerge_I_obs                              0.144 
+_reflns.pdbx_Rmerge_I_all                              ? 
+_reflns.pdbx_Rsym_value                                ? 
+_reflns.pdbx_netI_over_av_sigmaI                       ? 
+_reflns.pdbx_netI_over_sigmaI                          8.310 
+_reflns.pdbx_res_netI_over_av_sigmaI_2                 ? 
+_reflns.pdbx_res_netI_over_sigmaI_2                    ? 
+_reflns.pdbx_chi_squared                               0.948 
+_reflns.pdbx_scaling_rejects                           7 
+_reflns.pdbx_d_res_high_opt                            ? 
+_reflns.pdbx_d_res_low_opt                             ? 
+_reflns.pdbx_d_res_opt_method                          ? 
+_reflns.phase_calculation_details                      ? 
+_reflns.pdbx_Rrim_I_all                                0.159 
+_reflns.pdbx_Rpim_I_all                                ? 
+_reflns.pdbx_d_opt                                     ? 
+_reflns.pdbx_number_measured_all                       6430 
+_reflns.pdbx_diffrn_id                                 1 
+_reflns.pdbx_ordinal                                   1 
+_reflns.pdbx_CC_half                                   0.981 
+_reflns.pdbx_CC_star                                   ? 
+_reflns.pdbx_R_split                                   ? 
+_reflns.pdbx_redundancy_reflns_obs                     ? 
+_reflns.pdbx_number_anomalous                          ? 
+_reflns.pdbx_Rrim_I_all_anomalous                      ? 
+_reflns.pdbx_Rpim_I_all_anomalous                      ? 
+_reflns.pdbx_Rmerge_I_anomalous                        ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_1_ortho[1]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_1_ortho[2]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_1_ortho[3]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_2_ortho[1]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_2_ortho[2]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_2_ortho[3]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_3_ortho[1]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_3_ortho[2]   ? 
+_reflns.pdbx_aniso_diffraction_limit_axis_3_ortho[3]   ? 
+_reflns.pdbx_aniso_diffraction_limit_1                 ? 
+_reflns.pdbx_aniso_diffraction_limit_2                 ? 
+_reflns.pdbx_aniso_diffraction_limit_3                 ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_1_ortho[1]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_1_ortho[2]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_1_ortho[3]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_2_ortho[1]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_2_ortho[2]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_2_ortho[3]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_3_ortho[1]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_3_ortho[2]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvector_3_ortho[3]     ? 
+_reflns.pdbx_aniso_B_tensor_eigenvalue_1               ? 
+_reflns.pdbx_aniso_B_tensor_eigenvalue_2               ? 
+_reflns.pdbx_aniso_B_tensor_eigenvalue_3               ? 
+_reflns.pdbx_orthogonalization_convention              ? 
+_reflns.pdbx_percent_possible_ellipsoidal              ? 
+_reflns.pdbx_percent_possible_spherical                ? 
+_reflns.pdbx_percent_possible_ellipsoidal_anomalous    ? 
+_reflns.pdbx_percent_possible_spherical_anomalous      ? 
+_reflns.pdbx_redundancy_anomalous                      ? 
+_reflns.pdbx_CC_half_anomalous                         ? 
+_reflns.pdbx_absDiff_over_sigma_anomalous              ? 
+_reflns.pdbx_percent_possible_anomalous                ? 
+_reflns.pdbx_observed_signal_threshold                 ? 
+_reflns.pdbx_signal_type                               ? 
+_reflns.pdbx_signal_details                            ? 
+_reflns.pdbx_signal_software_id                        ? 
+# 
+loop_
+_reflns_shell.d_res_high 
+_reflns_shell.d_res_low 
+_reflns_shell.meanI_over_sigI_all 
+_reflns_shell.meanI_over_sigI_obs 
+_reflns_shell.number_measured_all 
+_reflns_shell.number_measured_obs 
+_reflns_shell.number_possible 
+_reflns_shell.number_unique_all 
+_reflns_shell.number_unique_obs 
+_reflns_shell.percent_possible_all 
+_reflns_shell.percent_possible_obs 
+_reflns_shell.Rmerge_F_all 
+_reflns_shell.Rmerge_F_obs 
+_reflns_shell.Rmerge_I_all 
+_reflns_shell.Rmerge_I_obs 
+_reflns_shell.meanI_over_sigI_gt 
+_reflns_shell.meanI_over_uI_all 
+_reflns_shell.meanI_over_uI_gt 
+_reflns_shell.number_measured_gt 
+_reflns_shell.number_unique_gt 
+_reflns_shell.percent_possible_gt 
+_reflns_shell.Rmerge_F_gt 
+_reflns_shell.Rmerge_I_gt 
+_reflns_shell.pdbx_redundancy 
+_reflns_shell.pdbx_Rsym_value 
+_reflns_shell.pdbx_chi_squared 
+_reflns_shell.pdbx_netI_over_sigmaI_all 
+_reflns_shell.pdbx_netI_over_sigmaI_obs 
+_reflns_shell.pdbx_Rrim_I_all 
+_reflns_shell.pdbx_Rpim_I_all 
+_reflns_shell.pdbx_rejects 
+_reflns_shell.pdbx_ordinal 
+_reflns_shell.pdbx_diffrn_id 
+_reflns_shell.pdbx_CC_half 
+_reflns_shell.pdbx_CC_star 
+_reflns_shell.pdbx_R_split 
+_reflns_shell.pdbx_redundancy_reflns_obs 
+_reflns_shell.pdbx_number_anomalous 
+_reflns_shell.pdbx_Rrim_I_all_anomalous 
+_reflns_shell.pdbx_Rpim_I_all_anomalous 
+_reflns_shell.pdbx_Rmerge_I_all_anomalous 
+_reflns_shell.pdbx_percent_possible_ellipsoidal 
+_reflns_shell.pdbx_percent_possible_spherical 
+_reflns_shell.pdbx_percent_possible_ellipsoidal_anomalous 
+_reflns_shell.pdbx_percent_possible_spherical_anomalous 
+_reflns_shell.pdbx_redundancy_anomalous 
+_reflns_shell.pdbx_CC_half_anomalous 
+_reflns_shell.pdbx_absDiff_over_sigma_anomalous 
+_reflns_shell.pdbx_percent_possible_anomalous 
+1.200 1.260 ? 5.900  ? 738 183 ? 145 79.200 10 ? ? ? 0.187 ? ? ? ? ? ? ? ? 5.090 ? ? ? ? 0.209 ? ? 1  1 0.976 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.260 1.330 ? 6.580  ? 690 166 ? 131 78.900 ?  ? ? ? 0.157 ? ? ? ? ? ? ? ? 5.267 ? ? ? ? 0.175 ? ? 2  1 0.989 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.330 1.410 ? 6.940  ? 764 167 ? 130 77.800 ?  ? ? ? 0.186 ? ? ? ? ? ? ? ? 5.877 ? ? ? ? 0.204 ? ? 3  1 0.956 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.410 1.500 ? 7.320  ? 887 170 ? 138 81.200 ?  ? ? ? 0.176 ? ? ? ? ? ? ? ? 6.428 ? ? ? ? 0.192 ? ? 4  1 0.978 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.500 1.630 ? 9.370  ? 885 167 ? 139 83.200 ?  ? ? ? 0.170 ? ? ? ? ? ? ? ? 6.367 ? ? ? ? 0.183 ? ? 5  1 0.980 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.630 1.780 ? 8.430  ? 447 123 ? 93  75.600 ?  ? ? ? 0.144 ? ? ? ? ? ? ? ? 4.806 ? ? ? ? 0.162 ? ? 6  1 0.971 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.780 1.990 ? 8.970  ? 467 118 ? 90  76.300 ?  ? ? ? 0.139 ? ? ? ? ? ? ? ? 5.189 ? ? ? ? 0.153 ? ? 7  1 0.989 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+1.990 2.300 ? 11.170 ? 679 128 ? 104 81.200 ?  ? ? ? 0.134 ? ? ? ? ? ? ? ? 6.529 ? ? ? ? 0.146 ? ? 8  1 0.990 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+2.300 2.810 ? 10.780 ? 407 95  ? 70  73.700 ?  ? ? ? 0.147 ? ? ? ? ? ? ? ? 5.814 ? ? ? ? 0.161 ? ? 9  1 0.990 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+2.810 3.980 ? 9.820  ? 273 72  ? 60  83.300 ?  ? ? ? 0.115 ? ? ? ? ? ? ? ? 4.550 ? ? ? ? 0.132 ? ? 10 1 0.970 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+3.980 7.097 ? 11.960 ? 193 47  ? 30  63.800 ?  ? ? ? 0.120 ? ? ? ? ? ? ? ? 6.433 ? ? ? ? 0.130 ? ? 11 1 0.975 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 
+# 
+_refine.aniso_B[1][1]                            ? 
+_refine.aniso_B[1][2]                            ? 
+_refine.aniso_B[1][3]                            ? 
+_refine.aniso_B[2][2]                            ? 
+_refine.aniso_B[2][3]                            ? 
+_refine.aniso_B[3][3]                            ? 
+_refine.B_iso_max                                35.110 
+_refine.B_iso_mean                               4.1187 
+_refine.B_iso_min                                0.000 
+_refine.correlation_coeff_Fo_to_Fc               ? 
+_refine.correlation_coeff_Fo_to_Fc_free          ? 
+_refine.details                                  ? 
+_refine.diff_density_max                         ? 
+_refine.diff_density_max_esd                     ? 
+_refine.diff_density_min                         ? 
+_refine.diff_density_min_esd                     ? 
+_refine.diff_density_rms                         ? 
+_refine.diff_density_rms_esd                     ? 
+_refine.entry_id                                 D_1000254793 
+_refine.pdbx_refine_id                           'ELECTRON CRYSTALLOGRAPHY' 
+_refine.ls_abs_structure_details                 ? 
+_refine.ls_abs_structure_Flack                   ? 
+_refine.ls_abs_structure_Flack_esd               ? 
+_refine.ls_abs_structure_Rogers                  ? 
+_refine.ls_abs_structure_Rogers_esd              ? 
+_refine.ls_d_res_high                            1.2000 
+_refine.ls_d_res_low                             7.0970 
+_refine.ls_extinction_coef                       ? 
+_refine.ls_extinction_coef_esd                   ? 
+_refine.ls_extinction_expression                 ? 
+_refine.ls_extinction_method                     ? 
+_refine.ls_goodness_of_fit_all                   ? 
+_refine.ls_goodness_of_fit_all_esd               ? 
+_refine.ls_goodness_of_fit_obs                   ? 
+_refine.ls_goodness_of_fit_obs_esd               ? 
+_refine.ls_hydrogen_treatment                    ? 
+_refine.ls_matrix_type                           ? 
+_refine.ls_number_constraints                    ? 
+_refine.ls_number_parameters                     ? 
+_refine.ls_number_reflns_all                     ? 
+_refine.ls_number_reflns_obs                     1121 
+_refine.ls_number_reflns_R_free                  113 
+_refine.ls_number_reflns_R_work                  1008 
+_refine.ls_number_restraints                     ? 
+_refine.ls_percent_reflns_obs                    78.5600 
+_refine.ls_percent_reflns_R_free                 10.0800 
+_refine.ls_R_factor_all                          ? 
+_refine.ls_R_factor_obs                          0.2048 
+_refine.ls_R_factor_R_free                       0.2325 
+_refine.ls_R_factor_R_free_error                 ? 
+_refine.ls_R_factor_R_free_error_details         ? 
+_refine.ls_R_factor_R_work                       0.2017 
+_refine.ls_R_Fsqd_factor_obs                     ? 
+_refine.ls_R_I_factor_obs                        ? 
+_refine.ls_redundancy_reflns_all                 ? 
+_refine.ls_redundancy_reflns_obs                 ? 
+_refine.ls_restrained_S_all                      ? 
+_refine.ls_restrained_S_obs                      ? 
+_refine.ls_shift_over_esd_max                    ? 
+_refine.ls_shift_over_esd_mean                   ? 
+_refine.ls_structure_factor_coef                 ? 
+_refine.ls_weighting_details                     ? 
+_refine.ls_weighting_scheme                      ? 
+_refine.ls_wR_factor_all                         ? 
+_refine.ls_wR_factor_obs                         ? 
+_refine.ls_wR_factor_R_free                      ? 
+_refine.ls_wR_factor_R_work                      ? 
+_refine.occupancy_max                            ? 
+_refine.occupancy_min                            ? 
+_refine.solvent_model_details                    'FLAT BULK SOLVENT MODEL' 
+_refine.solvent_model_param_bsol                 ? 
+_refine.solvent_model_param_ksol                 ? 
+_refine.pdbx_R_complete                          ? 
+_refine.ls_R_factor_gt                           ? 
+_refine.ls_goodness_of_fit_gt                    ? 
+_refine.ls_goodness_of_fit_ref                   ? 
+_refine.ls_shift_over_su_max                     ? 
+_refine.ls_shift_over_su_max_lt                  ? 
+_refine.ls_shift_over_su_mean                    ? 
+_refine.ls_shift_over_su_mean_lt                 ? 
+_refine.pdbx_ls_sigma_I                          ? 
+_refine.pdbx_ls_sigma_F                          1.580 
+_refine.pdbx_ls_sigma_Fsqd                       ? 
+_refine.pdbx_data_cutoff_high_absF               ? 
+_refine.pdbx_data_cutoff_high_rms_absF           ? 
+_refine.pdbx_data_cutoff_low_absF                ? 
+_refine.pdbx_isotropic_thermal_model             ? 
+_refine.pdbx_ls_cross_valid_method               THROUGHOUT 
+_refine.pdbx_method_to_determine_struct          ? 
+_refine.pdbx_starting_model                      ? 
+_refine.pdbx_stereochemistry_target_values       ML 
+_refine.pdbx_R_Free_selection_details            ? 
+_refine.pdbx_stereochem_target_val_spec_case     ? 
+_refine.pdbx_overall_ESU_R                       ? 
+_refine.pdbx_overall_ESU_R_Free                  ? 
+_refine.pdbx_solvent_vdw_probe_radii             1.1100 
+_refine.pdbx_solvent_ion_probe_radii             ? 
+_refine.pdbx_solvent_shrinkage_radii             0.9000 
+_refine.pdbx_real_space_R                        ? 
+_refine.pdbx_density_correlation                 ? 
+_refine.pdbx_pd_number_of_powder_patterns        ? 
+_refine.pdbx_pd_number_of_points                 ? 
+_refine.pdbx_pd_meas_number_of_points            ? 
+_refine.pdbx_pd_proc_ls_prof_R_factor            ? 
+_refine.pdbx_pd_proc_ls_prof_wR_factor           ? 
+_refine.pdbx_pd_Marquardt_correlation_coeff      ? 
+_refine.pdbx_pd_Fsqrd_R_factor                   ? 
+_refine.pdbx_pd_ls_matrix_band_width             ? 
+_refine.pdbx_overall_phase_error                 30.6800 
+_refine.pdbx_overall_SU_R_free_Cruickshank_DPI   ? 
+_refine.pdbx_overall_SU_R_free_Blow_DPI          ? 
+_refine.pdbx_overall_SU_R_Blow_DPI               ? 
+_refine.pdbx_TLS_residual_ADP_flag               ? 
+_refine.pdbx_diffrn_id                           1 
+_refine.overall_SU_B                             ? 
+_refine.overall_SU_ML                            0.1300 
+_refine.overall_SU_R_Cruickshank_DPI             ? 
+_refine.overall_SU_R_free                        ? 
+_refine.overall_FOM_free_R_set                   ? 
+_refine.overall_FOM_work_R_set                   ? 
+_refine.pdbx_average_fsc_overall                 ? 
+_refine.pdbx_average_fsc_work                    ? 
+_refine.pdbx_average_fsc_free                    ? 
+_refine.pdbx_overall_ESU_B                       ? 
+_refine.pdbx_overall_ESU_ML                      ? 
+# 
+loop_
+_refine_ls_shell.pdbx_refine_id 
+_refine_ls_shell.d_res_high 
+_refine_ls_shell.d_res_low 
+_refine_ls_shell.number_reflns_all 
+_refine_ls_shell.number_reflns_obs 
+_refine_ls_shell.number_reflns_R_free 
+_refine_ls_shell.number_reflns_R_work 
+_refine_ls_shell.percent_reflns_obs 
+_refine_ls_shell.percent_reflns_R_free 
+_refine_ls_shell.R_factor_all 
+_refine_ls_shell.R_factor_obs 
+_refine_ls_shell.R_factor_R_free 
+_refine_ls_shell.R_factor_R_free_error 
+_refine_ls_shell.R_factor_R_work 
+_refine_ls_shell.redundancy_reflns_all 
+_refine_ls_shell.redundancy_reflns_obs 
+_refine_ls_shell.wR_factor_all 
+_refine_ls_shell.wR_factor_obs 
+_refine_ls_shell.wR_factor_R_free 
+_refine_ls_shell.wR_factor_R_work 
+_refine_ls_shell.pdbx_R_complete 
+_refine_ls_shell.pdbx_total_number_of_bins_used 
+_refine_ls_shell.pdbx_phase_error 
+_refine_ls_shell.pdbx_fsc_work 
+_refine_ls_shell.pdbx_fsc_free 
+'ELECTRON CRYSTALLOGRAPHY' 1.2002 1.2429 . . 10 96  79.0000 . . . 0.1785 0.0000 0.2119 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.2429 1.2923 . . 11 93  81.0000 . . . 0.1658 0.0000 0.2008 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.2923 1.3508 . . 10 95  77.0000 . . . 0.1769 0.0000 0.2173 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.3508 1.4215 . . 12 100 78.0000 . . . 0.2215 0.0000 0.2461 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.4215 1.5097 . . 12 108 81.0000 . . . 0.2942 0.0000 0.2187 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.5097 1.6250 . . 13 117 83.0000 . . . 0.2071 0.0000 0.1811 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.6250 1.7862 . . 10 86  76.0000 . . . 0.1822 0.0000 0.1906 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 1.7862 2.0392 . . 11 102 79.0000 . . . 0.1737 0.0000 0.1669 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 2.0392 2.5493 . . 12 107 75.0000 . . . 0.2301 0.0000 0.2027 . . . . . . . . . . . 
+'ELECTRON CRYSTALLOGRAPHY' 2.5493 7.0970 . . 12 104 79.0000 . . . 0.3326 0.0000 0.2096 . . . . . . . . . . . 
+# 
+_refine_hist.pdbx_refine_id                   'ELECTRON CRYSTALLOGRAPHY' 
+_refine_hist.cycle_id                         final 
+_refine_hist.details                          ? 
+_refine_hist.d_res_high                       1.2000 
+_refine_hist.d_res_low                        7.0970 
+_refine_hist.number_atoms_solvent             0 
+_refine_hist.number_atoms_total               60 
+_refine_hist.number_reflns_all                ? 
+_refine_hist.number_reflns_obs                ? 
+_refine_hist.number_reflns_R_free             ? 
+_refine_hist.number_reflns_R_work             ? 
+_refine_hist.R_factor_all                     ? 
+_refine_hist.R_factor_obs                     ? 
+_refine_hist.R_factor_R_free                  ? 
+_refine_hist.R_factor_R_work                  ? 
+_refine_hist.pdbx_number_residues_total       8 
+_refine_hist.pdbx_B_iso_mean_ligand           ? 
+_refine_hist.pdbx_B_iso_mean_solvent          ? 
+_refine_hist.pdbx_number_atoms_protein        60 
+_refine_hist.pdbx_number_atoms_nucleic_acid   0 
+_refine_hist.pdbx_number_atoms_ligand         0 
+_refine_hist.pdbx_number_atoms_lipid          ? 
+_refine_hist.pdbx_number_atoms_carb           ? 
+_refine_hist.pdbx_pseudo_atom_details         ? 
+_refine_hist.pdbx_number_atoms_solvent        ? 
+_refine_hist.pdbx_number_atoms_total          ? 
+# 
+loop_
+_software.citation_id 
+_software.classification 
+_software.compiler_name 
+_software.compiler_version 
+_software.contact_author 
+_software.contact_author_email 
+_software.date 
+_software.description 
+_software.dependencies 
+_software.hardware 
+_software.language 
+_software.location 
+_software.mods 
+_software.name 
+_software.os 
+_software.os_version 
+_software.type 
+_software.version 
+_software.pdbx_ordinal 
+? 'data scaling'    ? ? 'Wolfgang Kabsch' ?                        ?               ? ? ? ?   http://www.mpimf-heidelberg.mpg.de/~kabsch/xds/html_doc/xscale_program.html ? XSCALE      ? ? package .         1 
+? refinement        ? ? 'Paul D. Adams'   PDAdams@lbl.gov          ?               ? ? ? C++ http://www.phenix-online.org/                                               ? PHENIX      ? ? package 1.16_3549 2 
+? 'data extraction' ? ? PDB               deposit@deposit.rcsb.org 'Oct. 31, 2020' ? ? ? C++ http://sw-tools.pdb.org/apps/PDB_EXTRACT/                                   ? PDB_EXTRACT ? ? package 3.27      3 
+# 
+_database_PDB_remark.id     1 
+_database_PDB_remark.text   
+;
+REMARK Date 2019-08-26 Time 16:52:51 PDT -0700 (1566863571.12 s)
+REMARK PHENIX refinement
+REMARK 
+REMARK ****************** INPUT FILES AND LABELS ******************************
+REMARK Reflections:
+REMARK   file name      : /home/mflores/ARCIMBOLDO/QIGLAQTQ_straight/QIGLAQT_122227_1.2A.mtz
+REMARK   labels         : ['IMEAN,SIGIMEAN']
+REMARK R-free flags:
+REMARK   file name      : /home/mflores/ARCIMBOLDO/QIGLAQTQ_straight/QIGLAQT_122227_1.2A.mtz
+REMARK   label          : FreeRflag
+REMARK   test_flag_value: 0
+REMARK Model file name(s): 
+REMARK   /home/mflores/QIGLAQTQ_ARC_refine/straight2/refine12.pdb
+REMARK 
+REMARK ******************** REFINEMENT SUMMARY: QUICK FACTS *******************
+REMARK Start: r_work = 0.2112 r_free = 0.2359 bonds = 0.015 angles = 1.690
+REMARK Final: r_work = 0.2017 r_free = 0.2325 bonds = 0.005 angles = 0.934
+REMARK ************************************************************************
+REMARK 
+REMARK ****************** REFINEMENT STATISTICS STEP BY STEP ******************
+REMARK leading digit, like 1_, means number of macro-cycle                     
+REMARK 0    : statistics at the very beginning when nothing is done yet        
+REMARK 1_bss: bulk solvent correction and/or (anisotropic) scaling             
+REMARK 1_xyz: refinement of coordinates                                        
+REMARK 1_adp: refinement of ADPs (Atomic Displacement Parameters)              
+REMARK 1_occ: refinement of occupancies                                        
+REMARK ------------------------------------------------------------------------
+REMARK  stage r-work r-free bonds angles b_min b_max b_ave n_water shift
+REMARK       0    : 0.2458 0.2490 0.015  1.690   0.0  33.4   4.0   0      0.000
+REMARK       1_bss: 0.2112 0.2359 0.015  1.690   0.6  34.0   4.6   0      0.000
+REMARK 1_settarget: 0.2112 0.2359 0.015  1.690   0.6  34.0   4.6   0      0.000
+REMARK       1_nqh: 0.2112 0.2359 0.015  1.690   0.6  34.0   4.6   0      0.000
+REMARK    1_weight: 0.2112 0.2359 0.015  1.690   0.6  34.0   4.6   0      0.000
+REMARK    1_xyzrec: 0.2092 0.2270 0.005  1.143   0.6  34.0   4.6   0      0.053
+REMARK       1_adp: 0.2039 0.2343 0.005  1.143   0.0  35.5   4.4   0      0.053
+REMARK       1_occ: 0.2040 0.2356 0.005  1.143   0.0  35.5   4.4   0      0.053
+REMARK       2_bss: 0.2027 0.2343 0.005  1.143   0.0  35.5   4.4   0      0.053
+REMARK 2_settarget: 0.2027 0.2343 0.005  1.143   0.0  35.5   4.4   0      0.053
+REMARK 2_updatecdl: 0.2027 0.2343 0.005  1.146   0.0  35.5   4.4   0      0.053
+REMARK       2_nqh: 0.2027 0.2343 0.005  1.146   0.0  35.5   4.4   0      0.053
+REMARK   2_realsrl: 0.2082 0.2388 0.005  1.155   0.0  35.5   4.4   0      0.058
+REMARK    2_weight: 0.2082 0.2388 0.005  1.155   0.0  35.5   4.4   0      0.058
+REMARK    2_xyzrec: 0.2022 0.2345 0.004  0.994   0.0  35.5   4.4   0      0.060
+REMARK  2_realsrl2: 0.2022 0.2345 0.004  0.994   0.0  35.5   4.4   0      0.060
+REMARK       2_adp: 0.2016 0.2361 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK       2_occ: 0.2020 0.2365 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK       3_bss: 0.2014 0.2358 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK 3_settarget: 0.2014 0.2358 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK 3_updatecdl: 0.2014 0.2358 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK       3_nqh: 0.2014 0.2358 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK   3_realsrl: 0.2014 0.2358 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK    3_weight: 0.2014 0.2358 0.004  0.994   0.0  35.1   4.3   0      0.060
+REMARK    3_xyzrec: 0.2020 0.2328 0.005  0.976   0.0  35.1   4.3   0      0.063
+REMARK  3_realsrl2: 0.2020 0.2328 0.005  0.976   0.0  35.1   4.3   0      0.063
+REMARK       3_adp: 0.2029 0.2370 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK       3_occ: 0.2029 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK       4_bss: 0.2028 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK 4_settarget: 0.2028 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK 4_updatecdl: 0.2028 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK       4_nqh: 0.2028 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK   4_realsrl: 0.2028 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK    4_weight: 0.2028 0.2368 0.005  0.976   0.0  35.3   4.0   0      0.063
+REMARK    4_xyzrec: 0.2019 0.2342 0.005  0.938   0.0  35.3   4.0   0      0.069
+REMARK  4_realsrl2: 0.2019 0.2342 0.005  0.938   0.0  35.3   4.0   0      0.069
+REMARK       4_adp: 0.2020 0.2341 0.005  0.938   0.1  35.2   4.0   0      0.069
+REMARK       4_occ: 0.2019 0.2340 0.005  0.938   0.1  35.2   4.0   0      0.069
+REMARK       5_bss: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK 5_settarget: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK 5_updatecdl: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK     5_setrh: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK       5_nqh: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK   5_realsrl: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK    5_weight: 0.2018 0.2332 0.005  0.938   0.0  35.1   3.9   0      0.069
+REMARK    5_xyzrec: 0.2017 0.2326 0.005  0.934   0.0  35.1   3.9   0      0.070
+REMARK  5_realsrl2: 0.2017 0.2326 0.005  0.934   0.0  35.1   3.9   0      0.070
+REMARK       5_adp: 0.2017 0.2326 0.005  0.934   0.0  35.1   3.9   0      0.070
+REMARK       5_occ: 0.2017 0.2326 0.005  0.934   0.0  35.1   3.9   0      0.070
+REMARK         end: 0.2017 0.2325 0.005  0.934   0.0  35.1   3.9   0      0.070
+REMARK ------------------------------------------------------------------------
+REMARK MODEL CONTENT.
+REMARK  ELEMENT        ATOM RECORD COUNT   OCCUPANCY SUM
+REMARK        C                       46           36.00
+REMARK        O                       16           13.00
+REMARK        N                       13           11.00
+REMARK    TOTAL                       75           60.00
+REMARK -----------------------------------------------------------------------
+REMARK r_free_flags.md5.hexdigest e81f70f54ffe0c998b5edd9f4592b26c
+REMARK 
+REMARK IF THIS FILE IS FOR PDB DEPOSITION: REMOVE ALL FROM THIS LINE UP.
+REMARK   3
+REMARK   3 REFINEMENT.
+REMARK   3   PROGRAM     : PHENIX (1.16_3549: ???)
+REMARK   3   AUTHORS     : Adams,Afonine,Bunkoczi,Burnley,Chen,Dar,Davis,
+REMARK   3               : Draizen,Echols,Gildea,Gros,Grosse-Kunstleve,Headd,
+REMARK   3               : Hintze,Hung,Ioerger,Liebschner,McCoy,McKee,Moriarty,
+REMARK   3               : Oeffner,Poon,Read,Richardson,Richardson,Sacchettini,
+REMARK   3               : Sauter,Sobolev,Storoni,Terwilliger,Williams,Zwart
+REMARK   3
+REMARK   3  X-RAY DATA.
+REMARK   3  
+REMARK   3  REFINEMENT TARGET : ML
+REMARK   3  
+REMARK   3  DATA USED IN REFINEMENT.
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 1.200   
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 7.097   
+REMARK   3   MIN(FOBS/SIGMA_FOBS)              : 1.58  
+REMARK   3   COMPLETENESS FOR RANGE        (%) : 78.56 
+REMARK   3   NUMBER OF REFLECTIONS             : 1121      
+REMARK   3   NUMBER OF REFLECTIONS (NON-ANOMALOUS) : 1121      
+REMARK   3  
+REMARK   3  FIT TO DATA USED IN REFINEMENT.
+REMARK   3   R VALUE     (WORKING + TEST SET) : 0.2048
+REMARK   3   R VALUE            (WORKING SET) : 0.2017
+REMARK   3   FREE R VALUE                     : 0.2325
+REMARK   3   FREE R VALUE TEST SET SIZE   (%) : 10.08 
+REMARK   3   FREE R VALUE TEST SET COUNT      : 113       
+REMARK   3  
+REMARK   3  FIT TO DATA USED IN REFINEMENT (IN BINS).
+REMARK   3   BIN  RESOLUTION RANGE  COMPL.    NWORK NFREE   RWORK  RFREE  CCWORK CCFREE
+REMARK   3     1 7.0971 - 2.5493      0.79      104    12  0.2096 0.3326   0.955  0.893
+REMARK   3     2 2.5493 - 2.0392      0.75      107    12  0.2027 0.2301   0.923  0.933
+REMARK   3     3 2.0392 - 1.7862      0.79      102    11  0.1669 0.1737   0.931  0.939
+REMARK   3     4 1.7862 - 1.6250      0.76       86    10  0.1906 0.1822   0.905  0.926
+REMARK   3     5 1.6250 - 1.5097      0.83      117    13  0.1811 0.2071   0.920  0.904
+REMARK   3     6 1.5097 - 1.4215      0.81      108    12  0.2187 0.2942   0.917  0.618
+REMARK   3     7 1.4215 - 1.3508      0.78      100    12  0.2461 0.2215   0.855  0.855
+REMARK   3     8 1.3508 - 1.2923      0.77       95    10  0.2173 0.1769   0.880  0.879
+REMARK   3     9 1.2923 - 1.2429      0.81       93    11  0.2008 0.1658   0.941  0.987
+REMARK   3    10 1.2429 - 1.2002      0.79       96    10  0.2119 0.1785   0.922  0.867
+REMARK   3  
+REMARK   3  BULK SOLVENT MODELLING.
+REMARK   3   METHOD USED        : FLAT BULK SOLVENT MODEL
+REMARK   3   SOLVENT RADIUS     : 1.11    
+REMARK   3   SHRINKAGE RADIUS   : 0.90    
+REMARK   3   GRID STEP FACTOR   : 4.00    
+REMARK   3  
+REMARK   3  ERROR ESTIMATES.
+REMARK   3   COORDINATE ERROR (MAXIMUM-LIKELIHOOD BASED)     : 0.13    
+REMARK   3   PHASE ERROR (DEGREES, MAXIMUM-LIKELIHOOD BASED) : 30.68   
+REMARK   3  
+REMARK   3  STRUCTURE FACTORS CALCULATION ALGORITHM : FFT
+REMARK   3  
+REMARK   3  
+REMARK   3  GEOMETRY RESTRAINTS LIBRARY: GEOSTD + MONOMER LIBRARY + CDL V1.2
+REMARK   3  DEVIATIONS FROM IDEAL VALUES.
+REMARK   3    BOND      :  0.005   0.015     76
+REMARK   3    ANGLE     :  0.934   3.679    106
+REMARK   3    CHIRALITY :  0.069   0.130     14
+REMARK   3    PLANARITY :  0.004   0.011     15
+REMARK   3    DIHEDRAL  :  3.313   9.123     40
+REMARK   3    MIN NONBONDED DISTANCE : 2.590
+REMARK   3  
+REMARK   3  MOLPROBITY STATISTICS.
+REMARK   3    ALL-ATOM CLASHSCORE : 0.00
+REMARK   3    RAMACHANDRAN PLOT:
+REMARK   3      OUTLIERS :  0.00 %
+REMARK   3      ALLOWED  :  0.00 %
+REMARK   3      FAVORED  : 100.00 %
+REMARK   3    ROTAMER OUTLIERS :  0.00 %
+REMARK   3    CBETA DEVIATIONS :  0.00 %
+REMARK   3    PEPTIDE PLANE:
+REMARK   3      CIS-PROLINE     : 0.00 %
+REMARK   3      CIS-GENERAL     : 0.00 %
+REMARK   3      TWISTED PROLINE : 0.00 %
+REMARK   3      TWISTED GENERAL : 0.00 %
+REMARK   3  
+REMARK   3                  min    max   mean <Bi,j>   iso aniso
+REMARK   3     Overall:    0.00  35.11   3.90   3.10    75     0
+REMARK   3     Protein:    0.00  35.11   3.90   3.10    75     0
+REMARK   3     Chain  A:   0.00  35.11   3.90    N/A    75     0
+REMARK   3     Histogram:
+REMARK   3         Values      Number of atoms
+REMARK   3       0.00 - 3.51         45
+REMARK   3       3.51 - 7.02         22
+REMARK   3       7.02 - 10.53         4
+REMARK   3      10.53 - 14.04         3
+REMARK   3      14.04 - 17.55         0
+REMARK   3      17.55 - 21.06         0
+REMARK   3      21.06 - 24.57         0
+REMARK   3      24.57 - 28.09         0
+REMARK   3      28.09 - 31.60         0
+REMARK   3      31.60 - 35.11         1
+REMARK   3  
+REMARK   3
+;
+# 
+_em_3d_fitting.entry_id          D_1000254793 
+_em_3d_fitting.id                1 
+_em_3d_fitting.details           ? 
+_em_3d_fitting.overall_b_value   ? 
+_em_3d_fitting.ref_protocol      'AB INITIO MODEL' 
+_em_3d_fitting.ref_space         ? 
+_em_3d_fitting.target_criteria   ? 
+_em_3d_fitting.method            ? 
+_em_3d_fitting.software_name     ? 
+# 
+_em_3d_reconstruction.entry_id                    D_1000254793 
+_em_3d_reconstruction.id                          1 
+_em_3d_reconstruction.algorithm                   ? 
+_em_3d_reconstruction.details                     ? 
+_em_3d_reconstruction.fsc_type                    ? 
+_em_3d_reconstruction.refinement_type             ? 
+_em_3d_reconstruction.image_processing_id         1 
+_em_3d_reconstruction.num_class_averages          ? 
+_em_3d_reconstruction.num_particles               ? 
+_em_3d_reconstruction.resolution                  ? 
+_em_3d_reconstruction.resolution_method           'DIFFRACTION PATTERN/LAYERLINES' 
+_em_3d_reconstruction.symmetry_type               '3D CRYSTAL' 
+_em_3d_reconstruction.method                      ? 
+_em_3d_reconstruction.nominal_pixel_size          ? 
+_em_3d_reconstruction.actual_pixel_size           ? 
+_em_3d_reconstruction.magnification_calibration   ? 
+# 
+_em_buffer.id            1 
+_em_buffer.details       ? 
+_em_buffer.pH            6.5 
+_em_buffer.specimen_id   1 
+_em_buffer.name          ? 
+# 
+_em_entity_assembly.id                   1 
+_em_entity_assembly.parent_id            0 
+_em_entity_assembly.details              ? 
+_em_entity_assembly.go_id                ? 
+_em_entity_assembly.name                 'Steric zipper structure of huCPEB3 (154-161), truncated resolution' 
+_em_entity_assembly.source               'MULTIPLE SOURCES' 
+_em_entity_assembly.type                 COMPLEX 
+_em_entity_assembly.entity_id_list       1 
+_em_entity_assembly.assembly_id          1 
+_em_entity_assembly.ipr_id               ? 
+_em_entity_assembly.synonym              ? 
+_em_entity_assembly.number_of_copies     ? 
+_em_entity_assembly.oligomeric_details   ? 
+# 
+_em_imaging.id                              1 
+_em_imaging.entry_id                        D_1000254793 
+_em_imaging.accelerating_voltage            200 
+_em_imaging.alignment_procedure             ? 
+_em_imaging.c2_aperture_diameter            ? 
+_em_imaging.calibrated_defocus_max          ? 
+_em_imaging.calibrated_defocus_min          ? 
+_em_imaging.calibrated_magnification        ? 
+_em_imaging.cryogen                         ? 
+_em_imaging.details                         ? 
+_em_imaging.electron_source                 'FIELD EMISSION GUN' 
+_em_imaging.illumination_mode               'FLOOD BEAM' 
+_em_imaging.microscope_model                'FEI TALOS ARCTICA' 
+_em_imaging.mode                            DIFFRACTION 
+_em_imaging.nominal_cs                      ? 
+_em_imaging.nominal_defocus_max             ? 
+_em_imaging.nominal_defocus_min             ? 
+_em_imaging.nominal_magnification           ? 
+_em_imaging.recording_temperature_maximum   ? 
+_em_imaging.recording_temperature_minimum   ? 
+_em_imaging.residual_tilt                   ? 
+_em_imaging.specimen_holder_model           ? 
+_em_imaging.specimen_id                     1 
+_em_imaging.sample_support_id               1 
+_em_imaging.citation_id                     ? 
+_em_imaging.detector_id                     1 
+_em_imaging.scans_id                        1 
+_em_imaging.date                            ? 
+_em_imaging.temperature                     ? 
+_em_imaging.tilt_angle_min                  ? 
+_em_imaging.tilt_angle_max                  ? 
+_em_imaging.electron_dose                   ? 
+_em_imaging.astigmatism                     ? 
+_em_imaging.detector_distance               ? 
+_em_imaging.electron_beam_tilt_params       ? 
+_em_imaging.energy_filter                   ? 
+_em_imaging.energy_window                   ? 
+_em_imaging.specimen_holder_type            ? 
+# 
+_em_vitrification.id                      1 
+_em_vitrification.specimen_id             1 
+_em_vitrification.chamber_temperature     ? 
+_em_vitrification.cryogen_name            ETHANE 
+_em_vitrification.details                 ? 
+_em_vitrification.humidity                ? 
+_em_vitrification.instrument              ? 
+_em_vitrification.entry_id                D_1000254793 
+_em_vitrification.sample_preparation_id   ? 
+_em_vitrification.citation_id             ? 
+_em_vitrification.method                  ? 
+_em_vitrification.temp                    ? 
+_em_vitrification.time_resolved_state     ? 
+# 
+_em_experiment.entry_id                D_1000254793 
+_em_experiment.id                      1 
+_em_experiment.aggregation_state       FILAMENT 
+_em_experiment.reconstruction_method   CRYSTALLOGRAPHY 
+_em_experiment.entity_assembly_id      1 
+_em_experiment.specimen_type           ? 
+# 
+loop_
+_atom_type.symbol 
+C 
+N 
+O 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_ordinal 
+ALA N    N N N 1   
+ALA CA   C N S 2   
+ALA C    C N N 3   
+ALA O    O N N 4   
+ALA CB   C N N 5   
+ALA OXT  O N N 6   
+ALA H    H N N 7   
+ALA H2   H N N 8   
+ALA HA   H N N 9   
+ALA HB1  H N N 10  
+ALA HB2  H N N 11  
+ALA HB3  H N N 12  
+ALA HXT  H N N 13  
+GLN N    N N N 14  
+GLN CA   C N S 15  
+GLN C    C N N 16  
+GLN O    O N N 17  
+GLN CB   C N N 18  
+GLN CG   C N N 19  
+GLN CD   C N N 20  
+GLN OE1  O N N 21  
+GLN NE2  N N N 22  
+GLN OXT  O N N 23  
+GLN H    H N N 24  
+GLN H2   H N N 25  
+GLN HA   H N N 26  
+GLN HB2  H N N 27  
+GLN HB3  H N N 28  
+GLN HG2  H N N 29  
+GLN HG3  H N N 30  
+GLN HE21 H N N 31  
+GLN HE22 H N N 32  
+GLN HXT  H N N 33  
+GLY N    N N N 34  
+GLY CA   C N N 35  
+GLY C    C N N 36  
+GLY O    O N N 37  
+GLY OXT  O N N 38  
+GLY H    H N N 39  
+GLY H2   H N N 40  
+GLY HA2  H N N 41  
+GLY HA3  H N N 42  
+GLY HXT  H N N 43  
+ILE N    N N N 44  
+ILE CA   C N S 45  
+ILE C    C N N 46  
+ILE O    O N N 47  
+ILE CB   C N S 48  
+ILE CG1  C N N 49  
+ILE CG2  C N N 50  
+ILE CD1  C N N 51  
+ILE OXT  O N N 52  
+ILE H    H N N 53  
+ILE H2   H N N 54  
+ILE HA   H N N 55  
+ILE HB   H N N 56  
+ILE HG12 H N N 57  
+ILE HG13 H N N 58  
+ILE HG21 H N N 59  
+ILE HG22 H N N 60  
+ILE HG23 H N N 61  
+ILE HD11 H N N 62  
+ILE HD12 H N N 63  
+ILE HD13 H N N 64  
+ILE HXT  H N N 65  
+LEU N    N N N 66  
+LEU CA   C N S 67  
+LEU C    C N N 68  
+LEU O    O N N 69  
+LEU CB   C N N 70  
+LEU CG   C N N 71  
+LEU CD1  C N N 72  
+LEU CD2  C N N 73  
+LEU OXT  O N N 74  
+LEU H    H N N 75  
+LEU H2   H N N 76  
+LEU HA   H N N 77  
+LEU HB2  H N N 78  
+LEU HB3  H N N 79  
+LEU HG   H N N 80  
+LEU HD11 H N N 81  
+LEU HD12 H N N 82  
+LEU HD13 H N N 83  
+LEU HD21 H N N 84  
+LEU HD22 H N N 85  
+LEU HD23 H N N 86  
+LEU HXT  H N N 87  
+THR N    N N N 88  
+THR CA   C N S 89  
+THR C    C N N 90  
+THR O    O N N 91  
+THR CB   C N R 92  
+THR OG1  O N N 93  
+THR CG2  C N N 94  
+THR OXT  O N N 95  
+THR H    H N N 96  
+THR H2   H N N 97  
+THR HA   H N N 98  
+THR HB   H N N 99  
+THR HG1  H N N 100 
+THR HG21 H N N 101 
+THR HG22 H N N 102 
+THR HG23 H N N 103 
+THR HXT  H N N 104 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+ALA N   CA   sing N N 1  
+ALA N   H    sing N N 2  
+ALA N   H2   sing N N 3  
+ALA CA  C    sing N N 4  
+ALA CA  CB   sing N N 5  
+ALA CA  HA   sing N N 6  
+ALA C   O    doub N N 7  
+ALA C   OXT  sing N N 8  
+ALA CB  HB1  sing N N 9  
+ALA CB  HB2  sing N N 10 
+ALA CB  HB3  sing N N 11 
+ALA OXT HXT  sing N N 12 
+GLN N   CA   sing N N 13 
+GLN N   H    sing N N 14 
+GLN N   H2   sing N N 15 
+GLN CA  C    sing N N 16 
+GLN CA  CB   sing N N 17 
+GLN CA  HA   sing N N 18 
+GLN C   O    doub N N 19 
+GLN C   OXT  sing N N 20 
+GLN CB  CG   sing N N 21 
+GLN CB  HB2  sing N N 22 
+GLN CB  HB3  sing N N 23 
+GLN CG  CD   sing N N 24 
+GLN CG  HG2  sing N N 25 
+GLN CG  HG3  sing N N 26 
+GLN CD  OE1  doub N N 27 
+GLN CD  NE2  sing N N 28 
+GLN NE2 HE21 sing N N 29 
+GLN NE2 HE22 sing N N 30 
+GLN OXT HXT  sing N N 31 
+GLY N   CA   sing N N 32 
+GLY N   H    sing N N 33 
+GLY N   H2   sing N N 34 
+GLY CA  C    sing N N 35 
+GLY CA  HA2  sing N N 36 
+GLY CA  HA3  sing N N 37 
+GLY C   O    doub N N 38 
+GLY C   OXT  sing N N 39 
+GLY OXT HXT  sing N N 40 
+ILE N   CA   sing N N 41 
+ILE N   H    sing N N 42 
+ILE N   H2   sing N N 43 
+ILE CA  C    sing N N 44 
+ILE CA  CB   sing N N 45 
+ILE CA  HA   sing N N 46 
+ILE C   O    doub N N 47 
+ILE C   OXT  sing N N 48 
+ILE CB  CG1  sing N N 49 
+ILE CB  CG2  sing N N 50 
+ILE CB  HB   sing N N 51 
+ILE CG1 CD1  sing N N 52 
+ILE CG1 HG12 sing N N 53 
+ILE CG1 HG13 sing N N 54 
+ILE CG2 HG21 sing N N 55 
+ILE CG2 HG22 sing N N 56 
+ILE CG2 HG23 sing N N 57 
+ILE CD1 HD11 sing N N 58 
+ILE CD1 HD12 sing N N 59 
+ILE CD1 HD13 sing N N 60 
+ILE OXT HXT  sing N N 61 
+LEU N   CA   sing N N 62 
+LEU N   H    sing N N 63 
+LEU N   H2   sing N N 64 
+LEU CA  C    sing N N 65 
+LEU CA  CB   sing N N 66 
+LEU CA  HA   sing N N 67 
+LEU C   O    doub N N 68 
+LEU C   OXT  sing N N 69 
+LEU CB  CG   sing N N 70 
+LEU CB  HB2  sing N N 71 
+LEU CB  HB3  sing N N 72 
+LEU CG  CD1  sing N N 73 
+LEU CG  CD2  sing N N 74 
+LEU CG  HG   sing N N 75 
+LEU CD1 HD11 sing N N 76 
+LEU CD1 HD12 sing N N 77 
+LEU CD1 HD13 sing N N 78 
+LEU CD2 HD21 sing N N 79 
+LEU CD2 HD22 sing N N 80 
+LEU CD2 HD23 sing N N 81 
+LEU OXT HXT  sing N N 82 
+THR N   CA   sing N N 83 
+THR N   H    sing N N 84 
+THR N   H2   sing N N 85 
+THR CA  C    sing N N 86 
+THR CA  CB   sing N N 87 
+THR CA  HA   sing N N 88 
+THR C   O    doub N N 89 
+THR C   OXT  sing N N 90 
+THR CB  OG1  sing N N 91 
+THR CB  CG2  sing N N 92 
+THR CB  HB   sing N N 93 
+THR OG1 HG1  sing N N 94 
+THR CG2 HG21 sing N N 95 
+THR CG2 HG22 sing N N 96 
+THR CG2 HG23 sing N N 97 
+THR OXT HXT  sing N N 98 
+# 
+_em_3d_crystal_entity.id                    1 
+_em_3d_crystal_entity.image_processing_id   1 
+_em_3d_crystal_entity.angle_alpha           90 
+_em_3d_crystal_entity.angle_beta            94.605 
+_em_3d_crystal_entity.angle_gamma           90 
+_em_3d_crystal_entity.length_a              4.83 
+_em_3d_crystal_entity.length_b              16.29 
+_em_3d_crystal_entity.length_c              29.02 
+_em_3d_crystal_entity.space_group_name      'P 1 21 1' 
+_em_3d_crystal_entity.space_group_num       4 
+# 
+_em_ctf_correction.id                                1 
+_em_ctf_correction.em_image_processing_id            1 
+_em_ctf_correction.type                              NONE 
+_em_ctf_correction.details                           ? 
+_em_ctf_correction.amplitude_correction              ? 
+_em_ctf_correction.amplitude_correction_factor       ? 
+_em_ctf_correction.amplitude_correction_space        ? 
+_em_ctf_correction.correction_operation              ? 
+_em_ctf_correction.phase_reversal                    ? 
+_em_ctf_correction.phase_reversal_anisotropic        ? 
+_em_ctf_correction.phase_reversal_correction_space   ? 
+# 
+_em_diffraction.id                1 
+_em_diffraction.camera_length     750 
+_em_diffraction.imaging_id        1 
+_em_diffraction.tilt_angle_list   ? 
+# 
+loop_
+_em_diffraction_shell.id 
+_em_diffraction_shell.em_diffraction_stats_id 
+_em_diffraction_shell.fourier_space_coverage 
+_em_diffraction_shell.high_resolution 
+_em_diffraction_shell.low_resolution 
+_em_diffraction_shell.multiplicity 
+_em_diffraction_shell.num_structure_factors 
+_em_diffraction_shell.phase_residual 
+1  1 10   7.09   2.5493 2     1   0.01 
+2  1 78   2.5493 2.0392 5.13  117 .01  
+3  1 78.6 2.0392 1.7862 6.664 125 .01  
+4  1 78.7 1.7862 1.6250 5.252 111 .01  
+5  1 75   1.6250 1.5097 4.806 93  .01  
+6  1 83   1.5097 1.4215 6.376 146 .01  
+7  1 82.6 1.4215 1.3508 6.55  109 .01  
+8  1 77.8 1.3508 1.2923 5.857 112 .01  
+9  1 79.3 1.2923 1.2429 5.603 111 .01  
+10 1 78.6 1.2429 1.2002 5.163 104 .01  
+# 
+_em_diffraction_stats.id                               1 
+_em_diffraction_stats.details                          
+;Phase error and phase residual statistics are not routinely reported for crystallographic structures. No imaging was used. The phases were
+obtained by an ab initio crystallographic method described in our
+manuscript
+;
+_em_diffraction_stats.image_processing_id              1 
+_em_diffraction_stats.fourier_space_coverage           78.7 
+_em_diffraction_stats.high_resolution                  1.2 
+_em_diffraction_stats.num_intensities_measured         6430 
+_em_diffraction_stats.num_structure_factors            1130 
+_em_diffraction_stats.overall_phase_error              ? 
+_em_diffraction_stats.overall_phase_residual           ? 
+_em_diffraction_stats.phase_error_rejection_criteria   0 
+_em_diffraction_stats.r_merge                          14.6 
+_em_diffraction_stats.r_sym                            ? 
+# 
+_em_entity_assembly_molwt.entity_assembly_id   1 
+_em_entity_assembly_molwt.id                   1 
+_em_entity_assembly_molwt.experimental_flag    YES 
+_em_entity_assembly_molwt.units                KILODALTONS/NANOMETER 
+_em_entity_assembly_molwt.value                .858 
+# 
+_em_image_processing.id                   1 
+_em_image_processing.image_recording_id   1 
+_em_image_processing.details              ? 
+# 
+_em_image_recording.id                            1 
+_em_image_recording.imaging_id                    1 
+_em_image_recording.avg_electron_dose_per_image   .05 
+_em_image_recording.average_exposure_time         ? 
+_em_image_recording.details                       ? 
+_em_image_recording.detector_mode                 ? 
+_em_image_recording.film_or_detector_model        OTHER 
+_em_image_recording.num_diffraction_images        ? 
+_em_image_recording.num_grids_imaged              ? 
+_em_image_recording.num_real_images               ? 
+# 
+loop_
+_em_software.id 
+_em_software.category 
+_em_software.details 
+_em_software.name 
+_em_software.version 
+_em_software.image_processing_id 
+_em_software.fitting_id 
+_em_software.imaging_id 
+1  'IMAGE ACQUISITION'             ? ? ? ? ? 1 
+2  MASKING                         ? ? ? ? ? ? 
+3  'CTF CORRECTION'                ? ? ? 1 ? ? 
+4  'LAYERLINE INDEXING'            ? ? ? ? ? ? 
+5  'DIFFRACTION INDEXING'          ? ? ? ? ? ? 
+6  'MODEL FITTING'                 ? ? ? ? 1 ? 
+7  OTHER                           ? ? ? ? ? ? 
+8  'MODEL REFINEMENT'              ? ? ? ? 1 ? 
+9  'MOLECULAR REPLACEMENT'         ? ? ? 1 ? ? 
+10 'LATTICE DISTORTION CORRECTION' ? ? ? 1 ? ? 
+11 'SYMMETRY DETERMINATION'        ? ? ? 1 ? ? 
+12 'CRYSTALLOGRAPHY MERGING'       ? ? ? 1 ? ? 
+13 RECONSTRUCTION                  ? ? ? 1 ? ? 
+# 
+_em_specimen.id                      1 
+_em_specimen.experiment_id           1 
+_em_specimen.concentration           ? 
+_em_specimen.details                 ? 
+_em_specimen.embedding_applied       NO 
+_em_specimen.shadowing_applied       NO 
+_em_specimen.staining_applied        NO 
+_em_specimen.vitrification_applied   YES 
+# 
+_entry.id   D_1000254793 
+# 
+loop_
+_pdbx_audit_support.funding_organization 
+_pdbx_audit_support.country 
+_pdbx_audit_support.grant_number 
+_pdbx_audit_support.details 
+_pdbx_audit_support.ordinal 
+'National Science Foundation (NSF, United States)'                                         'United States' DMR-1548924           ? 1  
+'Department of Energy (DOE, United States)'                                                'United States' DE-FC02-02ER63421     ? 2  
+'National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)' 'United States' GM128867              ? 3  
+'National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)' 'United States' P41GM136508           ? 4  
+'National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)' 'United States' GM136614              ? 5  
+'National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)' 'United States' GM007185              ? 6  
+'National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)' 'United States' AI143368              ? 7  
+'Sao Paulo Research Foundation (FAPESP)'                                                   'United States' 16/24191-8            ? 8  
+'Sao Paulo Research Foundation (FAPESP)'                                                   Brazil          17/13485-3            ? 9  
+'Spanish Ministry of Science, Innovation, and Universities'                                'United States' BES-2015-071397       ? 10 
+'Spanish Ministry of Economy and Competitiveness'                                          Spain           PGC2018-101370-B-100, ? 11 
+'Spanish Ministry of Economy and Competitiveness'                                          Spain           MDM2014-0435-01       ? 12 
+'Other government'                                                                         Spain           '2017SGR- 1192'       ? 13 
+# 
+_pdbx_depui_entity_features.dep_dataset_id   D_1000254793 
+_pdbx_depui_entity_features.entity_id        1 
+_pdbx_depui_entity_features.type             'None of these' 
+# 
+_pdbx_depui_entity_status_flags.dep_dataset_id                         D_1000254793 
+_pdbx_depui_entity_status_flags.entity_id                              1 
+_pdbx_depui_entity_status_flags.has_mutation                           ? 
+_pdbx_depui_entity_status_flags.sample_xyz_sequence_alignments_valid   Y 
+# 
+_pdbx_depui_entry_details.dep_dataset_id              D_1000254793 
+_pdbx_depui_entry_details.wwpdb_site_id               WWPDB_DEPLOY_PRODUCTION_RU 
+_pdbx_depui_entry_details.experimental_methods        EC 
+_pdbx_depui_entry_details.requested_accession_types   PDB 
+_pdbx_depui_entry_details.validated_contact_email     flmaria@ucla.edu 
+_pdbx_depui_entry_details.country                     'United States' 
+_pdbx_depui_entry_details.structural_genomics_flag    N 
+_pdbx_depui_entry_details.related_database_name       ? 
+_pdbx_depui_entry_details.related_database_code       ? 
+_pdbx_depui_entry_details.replace_pdb_id              ? 
+# 
+_pdbx_depui_status_flags.dep_dataset_id                         D_1000254793 
+_pdbx_depui_status_flags.primary_citation_status                N 
+_pdbx_depui_status_flags.corresponding_author_status            Y 
+_pdbx_depui_status_flags.reference_citation_status              N 
+_pdbx_depui_status_flags.is_grant_funded                        Y 
+_pdbx_depui_status_flags.has_ncs_data                           N 
+_pdbx_depui_status_flags.prediction_target                      N 
+_pdbx_depui_status_flags.has_helical_symmetry                   ? 
+_pdbx_depui_status_flags.has_point_symmetry                     ? 
+_pdbx_depui_status_flags.has_cyclic_symmetry                    ? 
+_pdbx_depui_status_flags.has_accepted_terms_and_conditions      Y 
+_pdbx_depui_status_flags.has_viewed_validation_report           Y 
+_pdbx_depui_status_flags.validated_model_file_name              ? 
+_pdbx_depui_status_flags.merge_prior_model_file_name            ? 
+_pdbx_depui_status_flags.merge_replace_model_file_name          ? 
+_pdbx_depui_status_flags.merge_output_model_file_name           ? 
+_pdbx_depui_status_flags.is_ligand_processing_complete          Y 
+_pdbx_depui_status_flags.sample_xyz_sequence_alignments_valid   Y 
+_pdbx_depui_status_flags.has_sas_data                           N 
+_pdbx_depui_status_flags.is_sas_deposited                       N 
+_pdbx_depui_status_flags.use_sas_refine                         N 
+_pdbx_depui_status_flags.merged_fail                            ? 
+_pdbx_depui_status_flags.post_rel_replacement_reason            ? 
+_pdbx_depui_status_flags.post_rel_replacement_reason_details    ? 
+# 
+loop_
+_pdbx_depui_upload.ordinal 
+_pdbx_depui_upload.file_content_type 
+_pdbx_depui_upload.file_type 
+_pdbx_depui_upload.file_name 
+_pdbx_depui_upload.file_size 
+_pdbx_depui_upload.valid_flag 
+_pdbx_depui_upload.diagnostic_message 
+_pdbx_depui_upload.sequence_align 
+1 ? co-cif pdb_extract_coord_24423.cif 28431  ? 'Valid mmCIF' ? 
+2 ? xs-cif pdb_extract_sf_24423.cif    131627 ? 'Valid mmCIF' ? 
+# 
+_pdbx_depui_validation_status_flags.dep_dataset_id            D_1000254793 
+_pdbx_depui_validation_status_flags.residual_B_factors_flag   N 
+_pdbx_depui_validation_status_flags.occupancy_outliers_low    0 
+_pdbx_depui_validation_status_flags.occupancy_outliers_high   0 
+_pdbx_depui_validation_status_flags.adp_outliers_low          0 
+_pdbx_depui_validation_status_flags.solvent_outliers          ? 
+_pdbx_depui_validation_status_flags.tls_no_aniso              N 
+_pdbx_depui_validation_status_flags.adp_outliers_zero         1 
+# 
+_pdbx_seq_map_depositor_info.entity_id             1 
+_pdbx_seq_map_depositor_info.auth_asym_id          A 
+_pdbx_seq_map_depositor_info.one_letter_code       QIGLAQTQ 
+_pdbx_seq_map_depositor_info.one_letter_code_mod   QIGLAQTQ 
+# 
+_pdbx_struct_assembly_auth_evidence.id                     1 
+_pdbx_struct_assembly_auth_evidence.assembly_id            1 
+_pdbx_struct_assembly_auth_evidence.experimental_support   none 
+_pdbx_struct_assembly_auth_evidence.details                ? 
+# 
+_pdbx_struct_assembly_auth_evidence_depositor_info.id                     1 
+_pdbx_struct_assembly_auth_evidence_depositor_info.assembly_id            1 
+_pdbx_struct_assembly_auth_evidence_depositor_info.experimental_support   none 
+_pdbx_struct_assembly_auth_evidence_depositor_info.details                ? 
+# 
+_pdbx_struct_assembly_depositor_info.details              'Biological unit is a peptide.' 
+_pdbx_struct_assembly_depositor_info.id                   1 
+_pdbx_struct_assembly_depositor_info.method_details       ? 
+_pdbx_struct_assembly_depositor_info.oligomeric_details   ? 
+_pdbx_struct_assembly_depositor_info.oligomeric_count     ? 
+_pdbx_struct_assembly_depositor_info.matrix_flag          ? 
+_pdbx_struct_assembly_depositor_info.upload_file_name     ? 
+# 
+_pdbx_struct_assembly_gen_depositor_info.id                   1 
+_pdbx_struct_assembly_gen_depositor_info.asym_id_list         A 
+_pdbx_struct_assembly_gen_depositor_info.assembly_id          1 
+_pdbx_struct_assembly_gen_depositor_info.oper_expression      1 
+_pdbx_struct_assembly_gen_depositor_info.full_matrices        
+;1 0 0 0
+0 1 0 0
+0 0 1 0
+;
+_pdbx_struct_assembly_gen_depositor_info.symmetry_operation   ? 
+_pdbx_struct_assembly_gen_depositor_info.at_unit_matrix       Y 
+_pdbx_struct_assembly_gen_depositor_info.chain_id_list        A 
+_pdbx_struct_assembly_gen_depositor_info.all_chains           Y 
+_pdbx_struct_assembly_gen_depositor_info.helical_rotation     ? 
+_pdbx_struct_assembly_gen_depositor_info.helical_rise         ? 
+# 
+_pdbx_struct_oper_list_depositor_info.id                   1 
+_pdbx_struct_oper_list_depositor_info.name                 ? 
+_pdbx_struct_oper_list_depositor_info.symmetry_operation   ? 
+_pdbx_struct_oper_list_depositor_info.type                 'identity operation' 
+_pdbx_struct_oper_list_depositor_info.matrix[1][1]         1 
+_pdbx_struct_oper_list_depositor_info.matrix[1][2]         0 
+_pdbx_struct_oper_list_depositor_info.matrix[1][3]         0 
+_pdbx_struct_oper_list_depositor_info.matrix[2][1]         0 
+_pdbx_struct_oper_list_depositor_info.matrix[2][2]         1 
+_pdbx_struct_oper_list_depositor_info.matrix[2][3]         0 
+_pdbx_struct_oper_list_depositor_info.matrix[3][1]         0 
+_pdbx_struct_oper_list_depositor_info.matrix[3][2]         0 
+_pdbx_struct_oper_list_depositor_info.matrix[3][3]         1 
+_pdbx_struct_oper_list_depositor_info.vector[1]            0 
+_pdbx_struct_oper_list_depositor_info.vector[2]            0 
+_pdbx_struct_oper_list_depositor_info.vector[3]            0 
+# 
+_pdbx_struct_ref_seq_depositor_info.ref_id                   1 
+_pdbx_struct_ref_seq_depositor_info.entity_id                1 
+_pdbx_struct_ref_seq_depositor_info.db_align_beg             ? 
+_pdbx_struct_ref_seq_depositor_info.db_align_end             ? 
+_pdbx_struct_ref_seq_depositor_info.details                  ? 
+_pdbx_struct_ref_seq_depositor_info.db_accession             ? 
+_pdbx_struct_ref_seq_depositor_info.db_code                  ? 
+_pdbx_struct_ref_seq_depositor_info.db_name                  ? 
+_pdbx_struct_ref_seq_depositor_info.db_seq_one_letter_code   ? 
+_pdbx_struct_ref_seq_depositor_info.seq_align_begin          ? 
+_pdbx_struct_ref_seq_depositor_info.seq_align_end            ? 
+# 
+_diffrn_measurement.diffrn_id                      1 
+_diffrn_measurement.details                        ? 
+_diffrn_measurement.method                         ? 
+_diffrn_measurement.method_precession              N 
+_diffrn_measurement.pdbx_angle_start               ? 
+_diffrn_measurement.pdbx_angle_end                 ? 
+_diffrn_measurement.pdbx_exposure_time_per_image   ? 
+_diffrn_measurement.pdbx_rotation_rate             ? 
+_diffrn_measurement.rotation_mode                  rotation 
+_diffrn_measurement.sample_tracking                ? 
+_diffrn_measurement.sample_tracking_method         ? 
+# 
+_diffrn_detector.id                           1 
+_diffrn_detector.diffrn_id                    1 
+_diffrn_detector.details                      ? 
+_diffrn_detector.detector                     'ELECTRON DETECTOR' 
+_diffrn_detector.pdbx_collection_date         ? 
+_diffrn_detector.pdbx_collection_time_total   ? 
+_diffrn_detector.pdbx_frequency               ? 
+_diffrn_detector.type                         ? 
+# 
+_diffrn_source.diffrn_id                   1 
+_diffrn_source.details                     ? 
+_diffrn_source.pdbx_wavelength_list        0.0251 
+_diffrn_source.source                      'ELECTRON MICROSCOPE' 
+_diffrn_source.type                        'FEI TALOS ARCTICA' 
+_diffrn_source.voltage                     200 
+_diffrn_source.pdbx_synchrotron_y_n        ? 
+_diffrn_source.pdbx_synchrotron_site       ? 
+_diffrn_source.pdbx_synchrotron_beamline   ? 
+_diffrn_source.pdbx_wavelength             ? 
+# 
+_exptl_crystal_grow.crystal_id      1 
+_exptl_crystal_grow.details         ? 
+_exptl_crystal_grow.method          ? 
+_exptl_crystal_grow.pH              6.5 
+_exptl_crystal_grow.pdbx_details    ? 
+_exptl_crystal_grow.pdbx_pH_range   ? 
+_exptl_crystal_grow.temp            ? 
+_exptl_crystal_grow.temp_details    ? 
+# 
+_pdbx_exptl_crystal_cryo_treatment.crystal_id               1 
+_pdbx_exptl_crystal_cryo_treatment.cooling_details          ? 
+_pdbx_exptl_crystal_cryo_treatment.final_solution_details   ? 
+_pdbx_exptl_crystal_cryo_treatment.soaking_details          ? 
+_pdbx_exptl_crystal_cryo_treatment.cryogen                  ETHANE 
+# 
+_pdbx_exptl_crystal_process.id                         1 
+_pdbx_exptl_crystal_process.crystal_id                 1 
+_pdbx_exptl_crystal_process.microcrystal_method        ? 
+_pdbx_exptl_crystal_process.microcrystal_instrument    ? 
+_pdbx_exptl_crystal_process.microcrystal_min_dim       ? 
+_pdbx_exptl_crystal_process.microcrystal_max_dim       ? 
+_pdbx_exptl_crystal_process.microcrystal_description   ? 
+_pdbx_exptl_crystal_process.details                    ? 
+# 
+_pdbx_exptl_subtype.exptl_method   'ELECTRON CRYSTALLOGRAPHY' 
+_pdbx_exptl_subtype.method_type    'Microcrystal Electron Diffraction' 
+_pdbx_exptl_subtype.details        ? 
+# 
+_pdbx_diffrn_ed.id                           1 
+_pdbx_diffrn_ed.diffrn_id                    1 
+_pdbx_diffrn_ed.beam_diameter_sample_plane   ? 
+_pdbx_diffrn_ed.camera_length                750 
+_pdbx_diffrn_ed.c2_aperture_diameter         ? 
+_pdbx_diffrn_ed.details                      ? 
+_pdbx_diffrn_ed.fluence_accumulated          ? 
+_pdbx_diffrn_ed.fluence_rate                 ? 
+_pdbx_diffrn_ed.electron_source              'FIELD EMISSION GUN' 
+_pdbx_diffrn_ed.energyfilter_name            ? 
+_pdbx_diffrn_ed.energyfilter_upper           ? 
+_pdbx_diffrn_ed.energyfilter_lower           ? 
+_pdbx_diffrn_ed.recording_mode               ? 
+_pdbx_diffrn_ed.sa_aperture_diameter         ? 
+# 
+loop_
+_pdbx_poly_seq_scheme.asym_id 
+_pdbx_poly_seq_scheme.entity_id 
+_pdbx_poly_seq_scheme.seq_id 
+_pdbx_poly_seq_scheme.mon_id 
+_pdbx_poly_seq_scheme.ndb_seq_num 
+_pdbx_poly_seq_scheme.pdb_seq_num 
+_pdbx_poly_seq_scheme.auth_seq_num 
+_pdbx_poly_seq_scheme.pdb_mon_id 
+_pdbx_poly_seq_scheme.auth_mon_id 
+_pdbx_poly_seq_scheme.pdb_strand_id 
+_pdbx_poly_seq_scheme.pdb_ins_code 
+_pdbx_poly_seq_scheme.hetero 
+A 1 1 GLN 1 1 1 GLN GLN A . n 
+A 1 2 ILE 2 2 2 ILE ILE A . n 
+A 1 3 GLY 3 3 3 GLY GLY A . n 
+A 1 4 LEU 4 4 4 LEU LEU A . n 
+A 1 5 ALA 5 5 5 ALA ALA A . n 
+A 1 6 GLN 6 6 6 GLN GLN A . n 
+A 1 7 THR 7 7 7 THR THR A . n 
+A 1 8 GLN 8 8 8 GLN GLN A . n 
+# 
+loop_
+_atom_site.group_PDB 
+_atom_site.id 
+_atom_site.type_symbol 
+_atom_site.label_atom_id 
+_atom_site.label_alt_id 
+_atom_site.label_comp_id 
+_atom_site.label_asym_id 
+_atom_site.label_entity_id 
+_atom_site.label_seq_id 
+_atom_site.pdbx_PDB_ins_code 
+_atom_site.Cartn_x 
+_atom_site.Cartn_y 
+_atom_site.Cartn_z 
+_atom_site.occupancy 
+_atom_site.B_iso_or_equiv 
+_atom_site.pdbx_formal_charge 
+_atom_site.auth_seq_id 
+_atom_site.auth_comp_id 
+_atom_site.auth_asym_id 
+_atom_site.auth_atom_id 
+_atom_site.pdbx_auth_seq_id 
+_atom_site.pdbx_auth_comp_id 
+_atom_site.pdbx_auth_asym_id 
+_atom_site.pdbx_auth_atom_name 
+_atom_site.pdbx_PDB_model_num 
+ATOM 1  N N   . GLN A 1 1 ? 1.383  2.535  -11.000 1.00 4.70  ? 1 GLN A N   1 GLN A N   1 
+ATOM 2  C CA  . GLN A 1 1 ? 1.543  3.509  -9.926  1.00 4.07  ? 1 GLN A CA  1 GLN A CA  1 
+ATOM 3  C C   . GLN A 1 1 ? 0.885  2.969  -8.661  1.00 3.03  ? 1 GLN A C   1 GLN A C   1 
+ATOM 4  O O   . GLN A 1 1 ? -0.334 2.814  -8.619  1.00 4.99  ? 1 GLN A O   1 GLN A O   1 
+ATOM 5  C CB  . GLN A 1 1 ? 0.939  4.865  -10.330 1.00 4.05  ? 1 GLN A CB  1 GLN A CB  1 
+ATOM 6  C CG  . GLN A 1 1 ? 1.230  6.022  -9.378  1.00 5.69  ? 1 GLN A CG  1 GLN A CG  1 
+ATOM 7  C CD  . GLN A 1 1 ? 0.613  7.323  -9.846  1.00 2.73  ? 1 GLN A CD  1 GLN A CD  1 
+ATOM 8  O OE1 . GLN A 1 1 ? -0.600 7.473  -9.843  1.00 4.36  ? 1 GLN A OE1 1 GLN A OE1 1 
+ATOM 9  N NE2 . GLN A 1 1 ? 1.448  8.270  -10.254 1.00 5.00  ? 1 GLN A NE2 1 GLN A NE2 1 
+ATOM 10 N N   . ILE A 1 2 ? 1.690  2.663  -7.643  1.00 2.03  ? 2 ILE A N   2 ILE A N   1 
+ATOM 11 C CA  . ILE A 1 2 ? 1.205  2.187  -6.351  1.00 1.85  ? 2 ILE A CA  2 ILE A CA  1 
+ATOM 12 C C   . ILE A 1 2 ? 1.819  3.040  -5.251  1.00 0.00  ? 2 ILE A C   2 ILE A C   1 
+ATOM 13 O O   . ILE A 1 2 ? 3.041  3.209  -5.206  1.00 0.17  ? 2 ILE A O   2 ILE A O   1 
+ATOM 14 C CB  . ILE A 1 2 ? 1.552  0.705  -6.108  1.00 0.67  ? 2 ILE A CB  2 ILE A CB  1 
+ATOM 15 C CG1 . ILE A 1 2 ? 0.858  -0.212 -7.120  1.00 3.56  ? 2 ILE A CG1 2 ILE A CG1 1 
+ATOM 16 C CG2 . ILE A 1 2 ? 1.179  0.313  -4.678  1.00 0.93  ? 2 ILE A CG2 2 ILE A CG2 1 
+ATOM 17 C CD1 . ILE A 1 2 ? 1.149  -1.694 -6.885  1.00 4.22  ? 2 ILE A CD1 2 ILE A CD1 1 
+ATOM 18 N N   . GLY A 1 3 ? 0.974  3.553  -4.354  1.00 2.69  ? 3 GLY A N   3 GLY A N   1 
+ATOM 19 C CA  . GLY A 1 3 ? 1.401  4.254  -3.154  1.00 2.19  ? 3 GLY A CA  3 GLY A CA  1 
+ATOM 20 C C   . GLY A 1 3 ? 0.828  3.577  -1.928  1.00 0.14  ? 3 GLY A C   3 GLY A C   1 
+ATOM 21 O O   . GLY A 1 3 ? -0.393 3.424  -1.831  1.00 1.57  ? 3 GLY A O   3 GLY A O   1 
+ATOM 22 N N   A LEU A 1 4 ? 1.681  3.172  -0.986  0.53 1.06  ? 4 LEU A N   4 LEU A N   1 
+ATOM 23 N N   B LEU A 1 4 ? 1.688  3.174  -0.995  0.47 1.06  ? 4 LEU A N   4 LEU A N   1 
+ATOM 24 C CA  A LEU A 1 4 ? 1.268  2.390  0.176   0.53 1.21  ? 4 LEU A CA  4 LEU A CA  1 
+ATOM 25 C CA  B LEU A 1 4 ? 1.296  2.396  0.174   0.47 1.21  ? 4 LEU A CA  4 LEU A CA  1 
+ATOM 26 C C   A LEU A 1 4 ? 1.896  2.990  1.426   0.53 0.89  ? 4 LEU A C   4 LEU A C   1 
+ATOM 27 C C   B LEU A 1 4 ? 1.906  3.055  1.403   0.47 0.88  ? 4 LEU A C   4 LEU A C   1 
+ATOM 28 O O   A LEU A 1 4 ? 3.123  2.981  1.566   0.53 1.54  ? 4 LEU A O   4 LEU A O   1 
+ATOM 29 O O   B LEU A 1 4 ? 3.132  3.161  1.500   0.47 1.56  ? 4 LEU A O   4 LEU A O   1 
+ATOM 30 C CB  A LEU A 1 4 ? 1.699  0.926  0.004   0.53 2.61  ? 4 LEU A CB  4 LEU A CB  1 
+ATOM 31 C CB  B LEU A 1 4 ? 1.807  0.955  0.028   0.47 2.63  ? 4 LEU A CB  4 LEU A CB  1 
+ATOM 32 C CG  A LEU A 1 4 ? 1.551  -0.044 1.179   0.53 6.31  ? 4 LEU A CG  4 LEU A CG  1 
+ATOM 33 C CG  B LEU A 1 4 ? 1.070  -0.191 0.721   0.47 3.75  ? 4 LEU A CG  4 LEU A CG  1 
+ATOM 34 C CD1 A LEU A 1 4 ? 0.130  -0.060 1.713   0.53 3.05  ? 4 LEU A CD1 4 LEU A CD1 1 
+ATOM 35 C CD1 B LEU A 1 4 ? 1.404  -1.526 0.057   0.47 1.51  ? 4 LEU A CD1 4 LEU A CD1 1 
+ATOM 36 C CD2 A LEU A 1 4 ? 1.984  -1.444 0.756   0.53 2.00  ? 4 LEU A CD2 4 LEU A CD2 1 
+ATOM 37 C CD2 B LEU A 1 4 ? 1.434  -0.221 2.191   0.47 3.74  ? 4 LEU A CD2 4 LEU A CD2 1 
+ATOM 38 N N   . ALA A 1 5 ? 1.058  3.499  2.334   1.00 1.29  ? 5 ALA A N   5 ALA A N   1 
+ATOM 39 C CA  . ALA A 1 5 ? 1.506  4.185  3.542   1.00 1.82  ? 5 ALA A CA  5 ALA A CA  1 
+ATOM 40 C C   . ALA A 1 5 ? 0.878  3.534  4.766   1.00 0.66  ? 5 ALA A C   5 ALA A C   1 
+ATOM 41 O O   . ALA A 1 5 ? -0.347 3.366  4.812   1.00 1.29  ? 5 ALA A O   5 ALA A O   1 
+ATOM 42 C CB  . ALA A 1 5 ? 1.124  5.671  3.502   1.00 2.29  ? 5 ALA A CB  5 ALA A CB  1 
+ATOM 43 N N   . GLN A 1 6 ? 1.705  3.190  5.761   1.00 1.07  ? 6 GLN A N   6 GLN A N   1 
+ATOM 44 C CA  . GLN A 1 6 ? 1.241  2.477  6.948   1.00 2.12  ? 6 GLN A CA  6 GLN A CA  1 
+ATOM 45 C C   . GLN A 1 6 ? 1.856  3.064  8.210   1.00 0.24  ? 6 GLN A C   6 GLN A C   1 
+ATOM 46 O O   . GLN A 1 6 ? 3.067  3.296  8.261   1.00 1.47  ? 6 GLN A O   6 GLN A O   1 
+ATOM 47 C CB  . GLN A 1 6 ? 1.629  0.990  6.882   1.00 2.54  ? 6 GLN A CB  6 GLN A CB  1 
+ATOM 48 C CG  . GLN A 1 6 ? 1.143  0.233  5.661   1.00 2.78  ? 6 GLN A CG  6 GLN A CG  1 
+ATOM 49 C CD  . GLN A 1 6 ? 1.696  -1.190 5.620   1.00 1.36  ? 6 GLN A CD  6 GLN A CD  1 
+ATOM 50 O OE1 . GLN A 1 6 ? 2.905  -1.386 5.564   1.00 2.75  ? 6 GLN A OE1 6 GLN A OE1 1 
+ATOM 51 N NE2 . GLN A 1 6 ? 0.811  -2.183 5.659   1.00 5.04  ? 6 GLN A NE2 6 GLN A NE2 1 
+ATOM 52 N N   A THR A 1 7 ? 1.026  3.233  9.246   0.62 2.36  ? 7 THR A N   7 THR A N   1 
+ATOM 53 N N   B THR A 1 7 ? 1.025  3.293  9.231   0.38 2.38  ? 7 THR A N   7 THR A N   1 
+ATOM 54 C CA  A THR A 1 7 ? 1.450  3.780  10.529  0.62 3.49  ? 7 THR A CA  7 THR A CA  1 
+ATOM 55 C CA  B THR A 1 7 ? 1.492  3.751  10.533  0.38 3.52  ? 7 THR A CA  7 THR A CA  1 
+ATOM 56 C C   A THR A 1 7 ? 0.811  3.005  11.672  0.62 2.70  ? 7 THR A C   7 THR A C   1 
+ATOM 57 C C   B THR A 1 7 ? 0.837  2.947  11.645  0.38 2.70  ? 7 THR A C   7 THR A C   1 
+ATOM 58 O O   A THR A 1 7 ? -0.378 2.679  11.621  0.62 3.11  ? 7 THR A O   7 THR A O   1 
+ATOM 59 O O   B THR A 1 7 ? -0.324 2.539  11.543  0.38 3.66  ? 7 THR A O   7 THR A O   1 
+ATOM 60 C CB  A THR A 1 7 ? 1.033  5.253  10.670  0.62 5.60  ? 7 THR A CB  7 THR A CB  1 
+ATOM 61 C CB  B THR A 1 7 ? 1.193  5.245  10.796  0.38 5.63  ? 7 THR A CB  7 THR A CB  1 
+ATOM 62 O OG1 A THR A 1 7 ? 1.350  5.968  9.470   0.62 8.30  ? 7 THR A OG1 7 THR A OG1 1 
+ATOM 63 O OG1 B THR A 1 7 ? -0.219 5.473  10.761  0.38 2.27  ? 7 THR A OG1 7 THR A OG1 1 
+ATOM 64 C CG2 A THR A 1 7 ? 1.750  5.897  11.844  0.62 7.25  ? 7 THR A CG2 7 THR A CG2 1 
+ATOM 65 C CG2 B THR A 1 7 ? 1.863  6.127  9.775   0.38 7.90  ? 7 THR A CG2 7 THR A CG2 1 
+ATOM 66 N N   . GLN A 1 8 ? 1.589  2.744  12.720  1.00 4.34  ? 8 GLN A N   8 GLN A N   1 
+ATOM 67 C CA  . GLN A 1 8 ? 1.045  2.160  13.947  1.00 5.10  ? 8 GLN A CA  8 GLN A CA  1 
+ATOM 68 C C   . GLN A 1 8 ? 1.801  2.661  15.176  1.00 6.42  ? 8 GLN A C   8 GLN A C   1 
+ATOM 69 O O   . GLN A 1 8 ? 1.379  2.437  16.311  1.00 11.37 ? 8 GLN A O   8 GLN A O   1 
+ATOM 70 C CB  . GLN A 1 8 ? 1.040  0.627  13.898  1.00 6.95  ? 8 GLN A CB  8 GLN A CB  1 
+ATOM 71 C CG  . GLN A 1 8 ? 2.414  -0.044 13.930  1.00 10.41 ? 8 GLN A CG  8 GLN A CG  1 
+ATOM 72 C CD  . GLN A 1 8 ? 2.325  -1.563 13.828  1.00 12.90 ? 8 GLN A CD  8 GLN A CD  1 
+ATOM 73 O OE1 . GLN A 1 8 ? 1.233  -2.125 13.780  1.00 35.11 ? 8 GLN A OE1 8 GLN A OE1 1 
+ATOM 74 N NE2 . GLN A 1 8 ? 3.475  -2.230 13.796  1.00 12.48 ? 8 GLN A NE2 8 GLN A NE2 1 
+ATOM 75 O OXT . GLN A 1 8 ? 2.852  3.290  15.061  1.00 6.53  ? 8 GLN A OXT 8 GLN A OXT 1 
+# 
